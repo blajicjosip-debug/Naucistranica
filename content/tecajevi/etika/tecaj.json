@@ -1,0 +1,198 @@
+{
+  "tema": "etika",
+  "naslov": "Etika",
+  "podnaslov": "Moral i etika, etika vrline, Kantova etika dužnosti, utilitarizam i primijenjena etika (bioetika).",
+  "kategorija": "Filozofija",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Uzmi jednu moralnu dilemu (npr. smiješ li slagati da zaštitiš prijatelja) i riješi je po svakoj teoriji iz tečaja. Vidjet ćeš zašto se filozofi ne slažu.",
+  "kljucneRijeci": [
+    "etika",
+    "moral",
+    "filozofija",
+    "kant",
+    "kategorički imperativ",
+    "kategoricki imperativ",
+    "utilitarizam",
+    "aristotel",
+    "vrlina",
+    "bioetika",
+    "dilema",
+    "dužnost",
+    "duznost",
+    "mill",
+    "bentham"
+  ],
+  "moduli": [
+    {
+      "naslov": "Osnovni pojmovi i etika vrline",
+      "lekcije": [
+        {
+          "id": "pojmovi",
+          "naslov": "Moral i etika",
+          "minuta": 7,
+          "sadrzaj": "| Pojam | Značenje |\n|---|---|\n| **moral** | skup pravila i vrijednosti o dobru i zlu kojima se ljudi stvarno ravnaju |\n| **etika** | filozofska disciplina koja **promišlja i opravdava** moral |\n\n==Moral kaže \"ne laži\", a etika pita: zašto ne bismo smjeli lagati, i postoje li iznimke?==\n\n## Moral i pravo\n\n| | Moral | Pravo |\n|---|---|---|\n| izvor | savjest, društvo | država |\n| sankcija | grižnja savjesti, osuda okoline | službena kazna |\n| primjer | ne iznevjeriti prijatelja | ne krasti |\n\nNije sve što je zakonito ujedno i moralno (npr. ropstvo je nekad bilo zakonito), niti je sve nemoralno zabranjeno zakonom.\n\n## Moralna dilema\n\n**Moralna dilema** je situacija u kojoj nijedno rješenje nije bez moralne cijene: što god izabereš, prekršit ćeš neku vrijednost.\n\nPoznati primjer je **problem tramvaja**: tramvaj bez kočnica juri prema petero ljudi na pruzi. Možeš prebaciti skretnicu pa će stradati jedna osoba na drugom kolosijeku. Smiješ li to učiniti? Moraš li?\n\nRazličite etičke teorije daju različite odgovore.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Ethics",
+              "url": "https://en.wikipedia.org/wiki/Ethics"
+            },
+            {
+              "naziv": "Wikipedia (en): Trolley problem",
+              "url": "https://en.wikipedia.org/wiki/Trolley_problem"
+            }
+          ]
+        },
+        {
+          "id": "vrlina",
+          "naslov": "Aristotelova etika vrline",
+          "minuta": 8,
+          "sadrzaj": "**Aristotel** (4. st. pr. Kr.) pita: kakav čovjek trebam biti? Cilj ljudskog života je **sreća** (*eudaimonia*), a ona se postiže **vrlinama**.\n\n==Vrlina je sredina između dviju krajnosti: manjka i viška.==\n\n| Manjak | Vrlina (sredina) | Višak |\n|---|---|---|\n| kukavičluk | **hrabrost** | luda odvažnost |\n| škrtost | **darežljivost** | rasipnost |\n| ravnodušnost | **blagost** | razdražljivost |\n| skromnost bez samopoštovanja | **ponos** | taština |\n\nSredina nije matematička polovica, nego ono što je **primjereno situaciji**.\n\n## Kako se postaje dobar\n\nVrline se ne uče iz knjige, nego **navikom**: hrabar postaješ čineći hrabra djela, pravedan čineći pravedna djela. Kao što svirač postaje dobar sviranjem.\n\nUzor je **mudar čovjek** koji u svakoj situaciji zna procijeniti što je ispravno (praktična mudrost, *phronesis*).\n\n> Etika vrline u središte stavlja **karakter**, a ne pojedinačne postupke ni pravila.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Virtue ethics",
+              "url": "https://en.wikipedia.org/wiki/Virtue_ethics"
+            },
+            {
+              "naziv": "Wikipedia (en): Nicomachean Ethics",
+              "url": "https://en.wikipedia.org/wiki/Nicomachean_Ethics"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je razlika između morala i etike?",
+          "odgovori": [
+            "Nema je",
+            "Moral su pravila, etika ih filozofski promišlja",
+            "Etika je zakon",
+            "Moral je samo vjerski"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Etika je filozofsko promišljanje morala."
+        },
+        {
+          "pitanje": "Što je vrlina prema Aristotelu?",
+          "odgovori": [
+            "Krajnost",
+            "Sredina između manjka i viška",
+            "Poslušnost zakonu",
+            "Najveća korist"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Vrlina je prava sredina."
+        },
+        {
+          "pitanje": "Koja je vrlina sredina između kukavičluka i lude odvažnosti?",
+          "odgovori": [
+            "Darežljivost",
+            "Hrabrost",
+            "Pravednost",
+            "Blagost"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Hrabrost je sredina."
+        },
+        {
+          "pitanje": "Kako se prema Aristotelu stječu vrline?",
+          "odgovori": [
+            "Rođenjem",
+            "Navikom i djelovanjem",
+            "Čitanjem",
+            "Slučajno"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Vrline se stječu vježbom."
+        }
+      ]
+    },
+    {
+      "naslov": "Etika dužnosti i utilitarizam",
+      "lekcije": [
+        {
+          "id": "kant",
+          "naslov": "Kant i utilitarizam",
+          "minuta": 10,
+          "sadrzaj": "## Kantova etika dužnosti\n\n**Immanuel Kant** (18. st.): postupak je moralan ako je učinjen **iz dužnosti**, po pravilu koje vrijedi za svakoga, bez obzira na posljedice.\n\n**Kategorički imperativ** (bezuvjetna moralna zapovijed), dvije poznate formulacije:\n\n1. *Djeluj samo prema onom načelu za koje možeš htjeti da postane opći zakon.*\n2. *Postupaj s čovjekom, u sebi i u drugima, uvijek kao sa svrhom, a nikada samo kao sa sredstvom.*\n\n**Primjer:** smijem li dati lažno obećanje da posudim novac? Kad bi svi tako radili, nitko više ne bi vjerovao obećanjima. Pravilo se ne može poopćiti, pa je laganje **nemoralno**.\n\n==Za Kanta je presudna **namjera** i pravilo, a ne posljedica.==\n\n## Utilitarizam\n\n**Jeremy Bentham** i **John Stuart Mill** (18. i 19. st.): ispravan je onaj postupak koji donosi **najveću sreću najvećem broju ljudi**.\n\n- gleda se samo **posljedica**\n- sreća svakoga se broji jednako\n- Mill razlikuje više (duhovne) i niže (tjelesne) užitke\n\n## Problem tramvaja po teorijama\n\n| Teorija | Odgovor |\n|---|---|\n| **utilitarizam** | prebaci skretnicu: jedan mrtav bolje je nego petero |\n| **Kant** | problematično: aktivno koristiš čovjeka kao sredstvo za spas drugih |\n| **etika vrline** | što bi učinio mudar i suosjećajan čovjek? |\n\n## Usporedba\n\n| | Etika vrline | Etika dužnosti | Utilitarizam |\n|---|---|---|---|\n| ključno pitanje | kakav trebam biti? | koje je pravilo? | koje su posljedice? |\n| predstavnik | Aristotel | Kant | Bentham, Mill |\n| slabost | nejasno što činiti u konkretnoj situaciji | kruta pravila (ni laž da spasiš život?) | može opravdati žrtvovanje pojedinca |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Categorical imperative",
+              "url": "https://en.wikipedia.org/wiki/Categorical_imperative"
+            },
+            {
+              "naziv": "Wikipedia (en): Utilitarianism",
+              "url": "https://en.wikipedia.org/wiki/Utilitarianism"
+            }
+          ]
+        },
+        {
+          "id": "bioetika",
+          "naslov": "Primijenjena etika",
+          "minuta": 7,
+          "sadrzaj": "**Primijenjena etika** bavi se konkretnim moralnim pitanjima suvremenog života.\n\n| Područje | Pitanja |\n|---|---|\n| **bioetika** | eutanazija, pobačaj, kloniranje, presađivanje organa, genetski inženjering |\n| **ekološka etika** | imamo li obveze prema prirodi i budućim generacijama? |\n| **etika životinja** | smijemo li koristiti životinje za hranu i pokuse? |\n| **poslovna etika** | pošteno poslovanje, prava radnika |\n| **etika tehnologije** | privatnost podataka, umjetna inteligencija, društvene mreže |\n\n## Četiri načela medicinske etike\n\n1. **autonomija**: ==pacijent ima pravo sam odlučivati (informirani pristanak)==\n2. **dobročinstvo**: djeluj u korist pacijenta\n3. **neškodljivost**: ne nanosi štetu\n4. **pravednost**: pravedna raspodjela skrbi\n\nHrvatski filozofi (npr. Ante Čović) razvili su pristup **integrativne bioetike**, koji povezuje medicinske, ekološke i društvene teme.\n\n## Kako raspravljati o etičkim pitanjima\n\n- jasno odvoji **činjenice** od **vrijednosti**\n- navedi argumente i za suprotno stajalište\n- pazi na logičke pogreške (vidi tečaj Logika)\n- poštuj sugovornika i kad se ne slažeš",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Bioethics",
+              "url": "https://en.wikipedia.org/wiki/Bioethics"
+            },
+            {
+              "naziv": "Wikipedia (en): Applied ethics",
+              "url": "https://en.wikipedia.org/wiki/Applied_ethics"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je za Kanta presudno za moralnost postupka?",
+          "odgovori": [
+            "Posljedice",
+            "Namjera i opće pravilo",
+            "Korist",
+            "Sreća većine"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kant gleda namjeru i dužnost."
+        },
+        {
+          "pitanje": "Koje je osnovno načelo utilitarizma?",
+          "odgovori": [
+            "Dužnost iznad svega",
+            "Najveća sreća najvećeg broja",
+            "Vrlina je sredina",
+            "Slijedi tradiciju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bentham i Mill."
+        },
+        {
+          "pitanje": "Što bi utilitarist učinio u problemu tramvaja?",
+          "odgovori": [
+            "Ništa",
+            "Prebacio skretnicu",
+            "Pitao Kanta",
+            "Pobjegao"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Jedna žrtva manja je šteta od pet."
+        },
+        {
+          "pitanje": "Koje načelo medicinske etike znači pravo pacijenta da sam odlučuje?",
+          "odgovori": [
+            "Pravednost",
+            "Autonomija",
+            "Dobročinstvo",
+            "Neškodljivost"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Autonomija i informirani pristanak."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
