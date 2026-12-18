@@ -1,0 +1,198 @@
+{
+  "tema": "glagolski-oblici-hrvatski",
+  "naslov": "Glagolski oblici u hrvatskom",
+  "podnaslov": "Sva glagolska vremena i načini: prezent, perfekt, aorist, imperfekt, futur, kondicional i imperativ.",
+  "kategorija": "Hrvatski jezik",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Za svaki oblik zapamti jedan primjer s glagolom 'pisati'. Kad nisi siguran, usporedi s tim uzorkom.",
+  "kljucneRijeci": [
+    "glagolska vremena",
+    "glagoli",
+    "prezent",
+    "perfekt",
+    "aorist",
+    "imperfekt",
+    "pluskvamperfekt",
+    "futur",
+    "kondicional",
+    "imperativ",
+    "glagolski pridjev",
+    "hrvatski jezik",
+    "gramatika",
+    "bih",
+    "biste"
+  ],
+  "moduli": [
+    {
+      "naslov": "Glagolska vremena",
+      "lekcije": [
+        {
+          "id": "pregled",
+          "naslov": "Pregled: jednostavna i složena vremena",
+          "minuta": 9,
+          "sadrzaj": "Glagolska vremena kazuju **kada** se radnja događa u odnosu na trenutak govorenja.\n\n| | Vremena |\n|---|---|\n| **sadašnjost** | prezent |\n| **prošlost** | perfekt, aorist, imperfekt, pluskvamperfekt |\n| **budućnost** | futur I., futur II. |\n\n## Jednostavna i složena\n\n- **jednostavna** (jedna riječ): prezent, aorist, imperfekt\n- **složena** (pomoćni glagol + glagolski pridjev ili infinitiv): perfekt, pluskvamperfekt, futur I., futur II.\n\n## Glagolski pridjev radni\n\nZa većinu složenih oblika treba **glagolski pridjev radni**. Tvori se od infinitivne osnove i nastavka **-o / -la / -lo**:\n\n| Infinitiv | m. r. | ž. r. | s. r. | množina |\n|---|---|---|---|---|\n| pisati | pisao | pisala | pisalo | pisali, pisale, pisala |\n| reći | rekao | rekla | reklo | rekli |\n| ići | išao | išla | išlo | išli |\n\n==Uvijek piši \"pisao\", \"rekao\", \"išao\" (ne \"piso\", \"reko\", \"išo\"): to je razgovorni izgovor.==\n\n## Prezent\n\nPrezent izriče radnju koja se događa **sada**, ali i ono što vrijedi uvijek (\"Zemlja se okreće oko Sunca\").\n\n| | jednina | množina |\n|---|---|---|\n| 1. | pišem | pišemo |\n| 2. | pišeš | pišete |\n| 3. | piše | pišu |\n\nPrezent se koristi i za budućnost (\"Sutra putujem\") i za živo pričanje o prošlosti (\"Jučer ulazim u razred, kad ono…\").",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Glagol",
+              "url": "https://hr.wikipedia.org/wiki/Glagol"
+            },
+            {
+              "naziv": "Wikipedia (hr): Gramatika hrvatskoga jezika",
+              "url": "https://hr.wikipedia.org/wiki/Gramatika_hrvatskoga_jezika"
+            }
+          ]
+        },
+        {
+          "id": "proslost",
+          "naslov": "Perfekt, aorist, imperfekt i pluskvamperfekt",
+          "minuta": 10,
+          "sadrzaj": "## Perfekt: najčešće prošlo vrijeme\n\n> **nenaglašeni prezent glagola biti + glagolski pridjev radni**\n\n| | jednina | množina |\n|---|---|---|\n| 1. | pisao/pisala sam | pisali smo |\n| 2. | pisao si | pisali ste |\n| 3. | pisao je | pisali su |\n\nU upitnoj rečenici pomoćni glagol ide na početak u naglašenom obliku: *Jesi li pisao?*\n\n## Aorist: upravo završena radnja\n\nIzriče radnju koja se dogodila **netom prije** govorenja, najčešće od svršenih glagola: *Stigoh! Rekoh ti. Pade snijeg.*\n\n| | jednina | množina |\n|---|---|---|\n| 1. | napisah | napisasmo |\n| 2. | napisa | napisaste |\n| 3. | napisa | napisaše |\n\n## Imperfekt: trajna radnja u prošlosti\n\nDanas ga gotovo i nema u govoru, javlja se u književnosti: *Bijaše jednom jedan kralj. Pisah, pisaše…*\n\nNajčešći je imperfekt glagola biti: **bijah, bijaše, bijahu** (ili *bjeh, bješe, bjehu*).\n\n## Pluskvamperfekt: pretprošlo vrijeme\n\nIzriče radnju koja se dogodila **prije neke druge prošle radnje**.\n\n> **perfekt ili imperfekt glagola biti + glagolski pridjev radni**\n\n*Kad sam stigao, film **je bio počeo**.* (film je počeo prije mog dolaska)\n\n==Pluskvamperfekt = \"prošlost prošlosti\".==\n\n## Koje vrijeme za što\n\n| Vrijeme | Uporaba danas |\n|---|---|\n| perfekt | gotovo sva prošlost u govoru i pisanju |\n| aorist | dojmljive, upravo završene radnje, pripovijedanje |\n| imperfekt | uglavnom književni i stari tekstovi |\n| pluskvamperfekt | radnja prije druge prošle radnje |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Glagol",
+              "url": "https://hr.wikipedia.org/wiki/Glagol"
+            },
+            {
+              "naziv": "Wikipedia (hr): Perfekt",
+              "url": "https://hr.wikipedia.org/wiki/Perfekt"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koje je vrijeme 'pisali smo'?",
+          "odgovori": [
+            "Prezent",
+            "Perfekt",
+            "Aorist",
+            "Futur I."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pomoćni glagol biti + glagolski pridjev radni = perfekt."
+        },
+        {
+          "pitanje": "Što je pravilno napisano?",
+          "odgovori": [
+            "reko",
+            "rekao",
+            "rekla je reko",
+            "reka"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Glagolski pridjev radni pišemo 'rekao'."
+        },
+        {
+          "pitanje": "Koje vrijeme izriče radnju prije druge prošle radnje?",
+          "odgovori": [
+            "Aorist",
+            "Imperfekt",
+            "Pluskvamperfekt",
+            "Futur II."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Pluskvamperfekt je pretprošlo vrijeme."
+        },
+        {
+          "pitanje": "'Stigoh!' je primjer kojeg vremena?",
+          "odgovori": [
+            "Aorista",
+            "Perfekta",
+            "Prezenta",
+            "Imperfekta"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Aorist izriče upravo završenu radnju."
+        }
+      ]
+    },
+    {
+      "naslov": "Budućnost i glagolski načini",
+      "lekcije": [
+        {
+          "id": "futur",
+          "naslov": "Futur I. i futur II.",
+          "minuta": 8,
+          "sadrzaj": "## Futur I.\n\n> **nenaglašeni prezent glagola htjeti + infinitiv**\n\n| | jednina | množina |\n|---|---|---|\n| 1. | pisat ću | pisat ćemo |\n| 2. | pisat ćeš | pisat ćete |\n| 3. | pisat će | pisat će |\n\n### Pravopisno pravilo\n\n==Kad infinitiv na -ti dolazi **ispred** pomoćnog glagola, krnji se: \"pisat ću\" (rastavljeno, bez -i).==\n\n| Redoslijed | Kako se piše |\n|---|---|\n| infinitiv ispred | **pisat ću**, čitat ćeš, učit ćemo |\n| infinitiv iza | **ja ću pisati**, ti ćeš čitati |\n| infinitiv na -ći | **reći ću**, doći ćeš (ništa se ne krnji) |\n\nNikad \"pisatću\" ni \"pisaću\".\n\n## Futur II.\n\nIzriče buduću radnju koja se dogodi **prije neke druge buduće radnje**. Dolazi samo u zavisnim rečenicama, iza veznika *kad, ako, dok*:\n\n> **svršeni prezent glagola biti (budem, budeš…) + glagolski pridjev radni**\n\n*Kad **budeš završio** zadaću, ići ćemo van.*\n*Ako **budem stigao** na vrijeme, javit ću ti se.*",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Glagol",
+              "url": "https://hr.wikipedia.org/wiki/Glagol"
+            },
+            {
+              "naziv": "Wikipedia (hr): Futur prvi",
+              "url": "https://hr.wikipedia.org/wiki/Futur_prvi"
+            }
+          ]
+        },
+        {
+          "id": "nacini",
+          "naslov": "Kondicional i imperativ",
+          "minuta": 9,
+          "sadrzaj": "Glagolski **načini** ne izriču vrijeme, nego **kakva** je radnja: moguća, željena ili zapovjedna.\n\n## Kondicional I.\n\nIzriče **mogućnost, želju ili uvjet**.\n\n> **aorist glagola biti + glagolski pridjev radni**\n\n| | jednina | množina |\n|---|---|---|\n| 1. | pisao **bih** | pisali **bismo** |\n| 2. | pisao **bi** | pisali **biste** |\n| 3. | pisao **bi** | pisali **bi** |\n\n==Najčešća greška: \"ja bi\", \"mi bi\", \"vi bi\". Pravilno je **ja bih, mi bismo, vi biste**.==\n\n| Krivo | Pravilno |\n|---|---|\n| Ja bi došao. | Ja **bih** došao. |\n| Mi bi htjeli… | Mi **bismo** htjeli… |\n| Vi bi trebali učiti. | Vi **biste** trebali učiti. |\n\n**Kondicional II.** (prošli) izriče uvjet koji se nije ostvario: *Bio bih došao da sam znao.* Rijedak je, u govoru se zamjenjuje kondicionalom I.\n\n## Imperativ\n\nIzriče **zapovijed, molbu ili poticaj**. Ima samo 2. lice jednine i 1. i 2. lice množine (3. lice tvori se opisno s *neka*).\n\n| Glagol | 2. jd. | 1. mn. | 2. mn. |\n|---|---|---|---|\n| pisati | piši | pišimo | pišite |\n| čitati | čitaj | čitajmo | čitajte |\n| reći | reci | recimo | recite |\n| ići | idi | idimo | idite |\n\nPravilno je **reci**, **pomozi**, **peci** (ne \"reči\", \"pomoži\").\n\nZabrana se izriče s *nemoj* + infinitiv: *Nemoj kasniti!*",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Glagol",
+              "url": "https://hr.wikipedia.org/wiki/Glagol"
+            },
+            {
+              "naziv": "Wikipedia (hr): Kondicional",
+              "url": "https://hr.wikipedia.org/wiki/Kondicional"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je oblik pravilan?",
+          "odgovori": [
+            "pisaću",
+            "pisatću",
+            "pisat ću",
+            "pisati ću"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Infinitiv ispred pomoćnog glagola krnji se i piše rastavljeno."
+        },
+        {
+          "pitanje": "Kako glasi kondicional u 1. licu jednine?",
+          "odgovori": [
+            "ja bi došao",
+            "ja bih došao",
+            "ja bismo došao",
+            "ja bum došao"
+          ],
+          "tocno": 1,
+          "objasnjenje": "1. lice jednine: bih."
+        },
+        {
+          "pitanje": "Dopuni: 'Kad ___ završio, javi mi se.'",
+          "odgovori": [
+            "budeš",
+            "ćeš",
+            "bi",
+            "si bio"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Futur II.: budeš + glagolski pridjev radni."
+        },
+        {
+          "pitanje": "Koji je pravilan imperativ glagola reći?",
+          "odgovori": [
+            "reči",
+            "reci",
+            "rekni",
+            "reć"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Imperativ glasi: reci, recimo, recite."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
