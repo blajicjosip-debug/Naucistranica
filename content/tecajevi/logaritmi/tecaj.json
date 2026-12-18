@@ -1,0 +1,194 @@
+{
+  "tema": "logaritmi",
+  "naslov": "Logaritmi",
+  "podnaslov": "Što je logaritam, pravila računanja i rješavanje eksponencijalnih i logaritamskih jednadžbi.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Logaritam je samo pitanje: \"na koju potenciju?\". Ako to zapamtiš, pravila postaju logična, a ne nešto što treba bubati.",
+  "kljucneRijeci": [
+    "logaritam",
+    "logaritmi",
+    "log",
+    "ln",
+    "prirodni logaritam",
+    "eksponencijalna jednadzba",
+    "eksponencijalna jednadžba",
+    "logaritamska jednadzba",
+    "logaritamska jednadžba",
+    "matematika",
+    "matura",
+    "3. razred"
+  ],
+  "moduli": [
+    {
+      "naslov": "Što je logaritam",
+      "lekcije": [
+        {
+          "id": "definicija",
+          "naslov": "Logaritam kao pitanje",
+          "minuta": 8,
+          "sadrzaj": "Znaš da je 2³ = 8. Logaritam postavlja obrnuto pitanje: **na koju potenciju treba dići 2 da bi dobio 8?** Odgovor je 3.\n\n> **log_a b = c  ⇔  aᶜ = b**\n\n==Logaritam je eksponent.== Čitaš ga: \"logaritam od b po bazi a\".\n\n## Primjeri\n\n| Logaritam | Pitanje | Rješenje |\n|---|---|---|\n| log₂ 8 | 2 na koju je 8? | 3 |\n| log₃ 81 | 3 na koju je 81? | 4 |\n| log₁₀ 1000 | 10 na koju je 1000? | 3 |\n| log₂ 1/4 | 2 na koju je 1/4? | −2 |\n| log₅ 1 | 5 na koju je 1? | 0 |\n\n## Uvjeti\n\n- baza a > 0 i a ≠ 1\n- broj b > 0 (==logaritam negativnog broja i nule ne postoji==, jer pozitivna baza na bilo koju potenciju daje pozitivan broj)\n\n## Posebni logaritmi\n\n- **log x** (bez baze) = logaritam po bazi 10, **dekadski**\n- **ln x** = logaritam po bazi **e ≈ 2,718**, **prirodni**\n\n## Dva korisna pravila\n\n- log_a a = 1 (jer a¹ = a)\n- log_a 1 = 0 (jer a⁰ = 1)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Logaritam",
+              "url": "https://hr.wikipedia.org/wiki/Logaritam"
+            },
+            {
+              "naziv": "Wikipedia (en): Logarithm",
+              "url": "https://en.wikipedia.org/wiki/Logarithm"
+            }
+          ]
+        },
+        {
+          "id": "pravila",
+          "naslov": "Pravila logaritmiranja",
+          "minuta": 10,
+          "sadrzaj": "Pravila slijede iz pravila za potencije. Neka su x, y > 0.\n\n| Pravilo | Formula |\n|---|---|\n| umnožak | log_a(x · y) = log_a x + log_a y |\n| kvocijent | log_a(x / y) = log_a x − log_a y |\n| potencija | log_a(xⁿ) = n · log_a x |\n| promjena baze | log_a b = log b / log a |\n\n==Logaritam pretvara množenje u zbrajanje, a potenciranje u množenje.== Zbog toga su ljudi stoljećima računali pomoću logaritamskih tablica.\n\n## Primjeri\n\n- log₂ 4 + log₂ 8 = log₂ 32 = **5** (provjera: 2 + 3 = 5 ✓)\n- log 500 − log 5 = log 100 = **2**\n- log₃ 9⁵ = 5 · log₃ 9 = 5 · 2 = **10**\n\n## Promjena baze\n\nKalkulator obično ima samo log i ln. Za log₃ 7:\n\nlog₃ 7 = log 7 / log 3 ≈ **1,771**\n\n## Česte greške\n\n| Netočno | Zašto |\n|---|---|\n| log(x + y) = log x + log y | pravilo vrijedi samo za umnožak |\n| log(x) · log(y) = log(xy) | umnožak logaritama nije logaritam umnoška |\n| log x / log y = log(x / y) | lijevo je log_y x (promjena baze), a ne logaritam kvocijenta |\n\n> Za logaritam zbroja log(x + y) nema pravila.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Logaritam",
+              "url": "https://hr.wikipedia.org/wiki/Logaritam"
+            },
+            {
+              "naziv": "Wikipedia (en): Logarithm",
+              "url": "https://en.wikipedia.org/wiki/Logarithm"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je log₂ 32?",
+          "odgovori": [
+            "4",
+            "5",
+            "6",
+            "16"
+          ],
+          "tocno": 1,
+          "objasnjenje": "2⁵ = 32."
+        },
+        {
+          "pitanje": "Koliko je log 0,01?",
+          "odgovori": [
+            "−2",
+            "2",
+            "−1",
+            "0,01"
+          ],
+          "tocno": 0,
+          "objasnjenje": "10⁻² = 0,01."
+        },
+        {
+          "pitanje": "Koliko je log₆ 4 + log₆ 9?",
+          "odgovori": [
+            "log₆ 13",
+            "2",
+            "36",
+            "1"
+          ],
+          "tocno": 1,
+          "objasnjenje": "log₆(4 · 9) = log₆ 36 = 2."
+        },
+        {
+          "pitanje": "Što od navedenog NIJE definirano?",
+          "odgovori": [
+            "log 1",
+            "log₂ 0,5",
+            "log(−10)",
+            "ln e"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Logaritam negativnog broja ne postoji."
+        }
+      ]
+    },
+    {
+      "naslov": "Jednadžbe i primjena",
+      "lekcije": [
+        {
+          "id": "jednadzbe",
+          "naslov": "Eksponencijalne i logaritamske jednadžbe",
+          "minuta": 11,
+          "sadrzaj": "## Eksponencijalne jednadžbe\n\nNepoznanica je u eksponentu.\n\n**Ista baza:** izjednači eksponente.\n\n- 2ˣ = 32 → 2ˣ = 2⁵ → **x = 5**\n- 9ˣ = 27 → 3²ˣ = 3³ → 2x = 3 → **x = 3/2**\n\n**Različite baze:** logaritmiraj obje strane.\n\n- 3ˣ = 7 → x · log 3 = log 7 → x = log 7 / log 3 ≈ **1,771**\n\n## Logaritamske jednadžbe\n\nNepoznanica je u logaritmu.\n\n**Postupak:** prebaci u eksponencijalni oblik.\n\n- log₂(x − 1) = 3 → x − 1 = 2³ = 8 → **x = 9**\n\n==Obavezno provjeri uvjet: izraz pod logaritmom mora biti veći od nule.==\n\nZa x = 9: x − 1 = 8 > 0 ✓\n\n**Primjer s dva logaritma:**\n\nlog x + log(x − 3) = 1\n\n1. Spoji: log(x(x − 3)) = 1\n2. Eksponencijalni oblik: x(x − 3) = 10\n3. x² − 3x − 10 = 0, pa je x = 5 ili x = −2\n4. **Provjera:** za x = −2 log(−2) ne postoji, pa otpada. Rješenje je **x = 5**.\n\n> Bez provjere uvjeta ovaj zadatak na ispitu nije točan, čak i ako je račun dobar.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Logaritam",
+              "url": "https://hr.wikipedia.org/wiki/Logaritam"
+            },
+            {
+              "naziv": "Wikipedia (en): Exponentiation",
+              "url": "https://en.wikipedia.org/wiki/Exponentiation"
+            }
+          ]
+        },
+        {
+          "id": "primjena",
+          "naslov": "Gdje se koriste logaritmi",
+          "minuta": 7,
+          "sadrzaj": "Logaritmi se pojavljuju gdje god se veličine mijenjaju u ogromnom rasponu.\n\n## pH vrijednost\n\n> **pH = −log[H⁺]**\n\nAko je koncentracija vodikovih iona 10⁻³ mol/L, pH = 3 (kiselo). Svaka jedinica pH znači **deset puta** veću ili manju koncentraciju. Otopina s pH 3 deset je puta kiselija od one s pH 4.\n\n## Decibeli\n\nJačina zvuka mjeri se u decibelima, a skala je logaritamska. ==Povećanje od 10 dB znači 10 puta veći intenzitet zvuka.== Zato je 100 dB (koncert) puno, puno glasnije od 60 dB (razgovor).\n\n## Potresi\n\nRichterova (i moment-magnitudna) ljestvica su logaritamske. Potres magnitude 6 ima oko 10 puta veću amplitudu od potresa magnitude 5, a oslobađa oko 32 puta više energije.\n\n## Rast i raspad\n\nKad nešto raste ili opada eksponencijalno, logaritam kaže **koliko vremena** treba:\n\nUz kamatu od 5 % godišnje, kada će se novac udvostručiti?\n\n1,05ⁿ = 2 → n = log 2 / log 1,05 ≈ **14,2 godine**\n\n> Logaritam odgovara na pitanje \"koliko puta\", dok eksponent odgovara na pitanje \"koliko\".",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Logarithm",
+              "url": "https://en.wikipedia.org/wiki/Logarithm"
+            },
+            {
+              "naziv": "Wikipedia (en): pH",
+              "url": "https://en.wikipedia.org/wiki/PH"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Riješi: 5ˣ = 125",
+          "odgovori": [
+            "x = 2",
+            "x = 3",
+            "x = 25",
+            "x = 5"
+          ],
+          "tocno": 1,
+          "objasnjenje": "125 = 5³."
+        },
+        {
+          "pitanje": "Riješi: log₃ x = 4",
+          "odgovori": [
+            "x = 12",
+            "x = 64",
+            "x = 81",
+            "x = 7"
+          ],
+          "tocno": 2,
+          "objasnjenje": "x = 3⁴ = 81."
+        },
+        {
+          "pitanje": "Zašto u jednadžbi log x + log(x − 3) = 1 otpada x = −2?",
+          "odgovori": [
+            "Jer je negativan pa log(−2) ne postoji",
+            "Jer je cijeli broj",
+            "Jer je manji od 3",
+            "Ne otpada"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Izraz pod logaritmom mora biti pozitivan."
+        },
+        {
+          "pitanje": "Otopina A ima pH 2, a B pH 4. Koliko je puta A kiselija?",
+          "odgovori": [
+            "2 puta",
+            "20 puta",
+            "100 puta",
+            "4 puta"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Razlika 2 jedinice znači 10² = 100 puta."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
