@@ -1,0 +1,261 @@
+{
+  "tema": "kvadratna-jednadzba",
+  "naslov": "Kvadratna jednadžba",
+  "podnaslov": "Od oblika ax² + bx + c = 0 do rješavanja problemskih zadataka, korak po korak.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 4,
+  "napomena": "Matematika se uči rješavanjem, ne čitanjem. Nakon svake lekcije riješi barem 5 zadataka iz svoje zbirke prije nego kreneš dalje.",
+  "kljucneRijeci": [
+    "kvadratna",
+    "jednadzba",
+    "jednadžba",
+    "diskriminanta",
+    "formula",
+    "viete",
+    "vièteove formule",
+    "nultocke",
+    "matematika",
+    "matura",
+    "2. razred"
+  ],
+  "moduli": [
+    {
+      "naslov": "Što je kvadratna jednadžba",
+      "lekcije": [
+        {
+          "id": "oblik",
+          "naslov": "Oblik i nepotpune jednadžbe",
+          "minuta": 8,
+          "sadrzaj": "Kvadratna jednadžba je svaka jednadžba koja se može zapisati u obliku:\n\n> **ax² + bx + c = 0**, gdje je **a ≠ 0**\n\nBrojeve **a**, **b** i **c** zovemo **koeficijenti**. Uvjet a ≠ 0 je bitan: da je a = 0, ne bi bilo člana s x², pa bi to bila obična linearna jednadžba.\n\n## Kako prepoznati koeficijente\n\n| Jednadžba | a | b | c |\n|---|---|---|---|\n| 2x² − 3x − 2 = 0 | 2 | −3 | −2 |\n| x² + 5 = 0 | 1 | 0 | 5 |\n| −x² + 4x = 0 | −1 | 4 | 0 |\n\nPazi na predznak: ==koeficijent uvijek uzimaš zajedno s predznakom ispred njega==.\n\n## Nepotpune jednadžbe\n\nAko je b = 0 ili c = 0, jednadžba je \"nepotpuna\" i rješava se brže, bez formule.\n\n**Kad je b = 0**, npr. x² − 9 = 0:\n\n- prebaci broj na drugu stranu: x² = 9\n- korjenuj, ali ne zaboravi oba predznaka: **x = 3 ili x = −3**\n\n**Kad je c = 0**, npr. x² − 4x = 0:\n\n- izluči x: x(x − 4) = 0\n- umnožak je nula ako je barem jedan faktor nula: **x = 0 ili x = 4**\n\n> Nikad ne dijeli jednadžbu s x! Ako x² − 4x = 0 podijeliš s x, dobiješ samo x = 4 i izgubiš rješenje x = 0.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kvadratna jednadžba",
+              "url": "https://hr.wikipedia.org/wiki/Kvadratna_jednad%C5%BEba"
+            }
+          ]
+        },
+        {
+          "id": "faktori",
+          "naslov": "Rastav na faktore",
+          "minuta": 8,
+          "sadrzaj": "Ako se izraz ax² + bx + c može rastaviti na umnožak dviju zagrada, jednadžba se rješava gotovo napamet.\n\n## Ideja\n\nZa jednadžbu oblika **x² + bx + c = 0** (kad je a = 1) traži dva broja koji:\n\n- **pomnoženi daju c**\n- **zbrojeni daju b**\n\n## Primjer\n\nx² − 5x + 6 = 0\n\nTražimo brojeve čiji je umnožak 6, a zbroj −5. To su **−2 i −3**. Zato:\n\n> x² − 5x + 6 = (x − 2)(x − 3) = 0\n\nUmnožak je nula ako je jedna zagrada nula, pa su rješenja **x = 2** i **x = 3**.\n\n## Provjera\n\nUvijek vrati rješenje u početnu jednadžbu. Za x = 2: 4 − 10 + 6 = 0 ✓. ==Provjera traje 20 sekundi i spašava bodove na testu.==\n\n## Kad rastav ne ide\n\nAko ne možeš brzo pogoditi brojeve (npr. x² + x − 1 = 0), ne gubi vrijeme. Za to postoji formula, koja radi uvijek. Nju učiš u sljedećem poglavlju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kvadratna jednadžba",
+              "url": "https://hr.wikipedia.org/wiki/Kvadratna_jednad%C5%BEba"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji su koeficijenti jednadžbe 3x² − x + 7 = 0?",
+          "odgovori": [
+            "a = 3, b = 1, c = 7",
+            "a = 3, b = −1, c = 7",
+            "a = 3, b = −x, c = 7",
+            "a = −3, b = 1, c = −7"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Koeficijent se uzima s predznakom ispred: član −x znači b = −1."
+        },
+        {
+          "pitanje": "Koja su rješenja jednadžbe x² − 16 = 0?",
+          "odgovori": [
+            "Samo x = 4",
+            "x = 4 i x = −4",
+            "x = 16 i x = −16",
+            "Nema rješenja"
+          ],
+          "tocno": 1,
+          "objasnjenje": "x² = 16, a kvadrat daje 16 i za 4 i za −4."
+        },
+        {
+          "pitanje": "Koja su rješenja jednadžbe x² + 3x = 0?",
+          "odgovori": [
+            "x = 0 i x = −3",
+            "Samo x = −3",
+            "x = 0 i x = 3",
+            "Samo x = 3"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Izlučivanjem: x(x + 3) = 0, pa je x = 0 ili x = −3."
+        },
+        {
+          "pitanje": "Na što se rastavlja x² + x − 6?",
+          "odgovori": [
+            "(x + 2)(x − 3)",
+            "(x − 2)(x + 3)",
+            "(x + 1)(x − 6)",
+            "(x − 1)(x + 6)"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Tražimo brojeve s umnoškom −6 i zbrojem 1: to su 3 i −2."
+        }
+      ]
+    },
+    {
+      "naslov": "Formula i diskriminanta",
+      "lekcije": [
+        {
+          "id": "formula",
+          "naslov": "Formula za rješenja",
+          "minuta": 10,
+          "sadrzaj": "Za svaku kvadratnu jednadžbu ax² + bx + c = 0 rješenja su:\n\n> **x₁,₂ = (−b ± √(b² − 4ac)) / 2a**\n\nOznaka **±** znači da računaš dva puta: jednom s plusom (x₁), jednom s minusom (x₂).\n\n## Primjer korak po korak\n\nRiješi 2x² − 3x − 2 = 0.\n\n1. **Očitaj koeficijente:** a = 2, b = −3, c = −2\n2. **Izračunaj izraz pod korijenom:** b² − 4ac = (−3)² − 4 · 2 · (−2) = 9 + 16 = 25\n3. **Korjenuj:** √25 = 5\n4. **Uvrsti u formulu:** x = (3 ± 5) / 4\n5. **Dva rješenja:** x₁ = 8 / 4 = **2**, x₂ = −2 / 4 = **−1/2**\n\n## Na što paziti\n\n- **−b** znači \"suprotan predznak od b\". Ako je b = −3, onda je −b = **+3**.\n- ==(−3)² je 9, a ne −9==. Kad kvadriraš negativan broj, uvijek ga stavi u zagradu.\n- Razlomačka crta ide ispod **cijelog** brojnika, ne samo ispod korijena.\n\n> Formulu moraš znati napamet. Najbrže je zapamtiš ako je sljedeći tjedan svaki dan jednom napišeš po sjećanju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kvadratna jednadžba",
+              "url": "https://hr.wikipedia.org/wiki/Kvadratna_jednad%C5%BEba"
+            },
+            {
+              "naziv": "Wikipedia (en): Quadratic formula",
+              "url": "https://en.wikipedia.org/wiki/Quadratic_formula"
+            }
+          ]
+        },
+        {
+          "id": "diskriminanta",
+          "naslov": "Diskriminanta: koliko ima rješenja",
+          "minuta": 8,
+          "sadrzaj": "Izraz pod korijenom u formuli toliko je važan da ima svoje ime: **diskriminanta**.\n\n> **D = b² − 4ac**\n\n==Diskriminanta ti kaže koliko jednadžba ima rješenja, prije nego što je riješiš.==\n\n## Tri slučaja\n\n| Diskriminanta | Rješenja | Primjer |\n|---|---|---|\n| D > 0 | dva različita realna | x² − 5x + 6 = 0, D = 1 |\n| D = 0 | jedno (dvostruko) realno | x² − 4x + 4 = 0, D = 0 |\n| D < 0 | nema realnih rješenja | x² + x + 1 = 0, D = −3 |\n\n## Zašto je tako\n\n- Ako je D > 0, √D je pozitivan broj, pa \"+√D\" i \"−√D\" daju dva različita rezultata.\n- Ako je D = 0, √D = 0, pa obje verzije formule daju isto: x = −b / 2a.\n- Ako je D < 0, korijen negativnog broja ne postoji među realnim brojevima.\n\n> Kad je D < 0, rješenja ipak postoje, ali su **kompleksni brojevi**. Ako ih još niste učili, na testu napiši \"nema realnih rješenja\".\n\n## Graf\n\nGraf funkcije f(x) = ax² + bx + c je **parabola**. Rješenja jednadžbe su mjesta gdje parabola siječe os x (**nultočke**). D > 0: siječe je dvaput, D = 0: samo je dotakne, D < 0: uopće je ne dira.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kvadratna jednadžba",
+              "url": "https://hr.wikipedia.org/wiki/Kvadratna_jednad%C5%BEba"
+            },
+            {
+              "naziv": "Wikipedia (en): Discriminant",
+              "url": "https://en.wikipedia.org/wiki/Discriminant"
+            }
+          ]
+        },
+        {
+          "id": "viete",
+          "naslov": "Vièteove formule",
+          "minuta": 7,
+          "sadrzaj": "Francuski matematičar François Viète otkrio je jednostavnu vezu između rješenja i koeficijenata. Ako su x₁ i x₂ rješenja jednadžbe ax² + bx + c = 0, onda vrijedi:\n\n> **x₁ + x₂ = −b / a**\n>\n> **x₁ · x₂ = c / a**\n\n## Primjer\n\nZa x² − 5x + 6 = 0 (a = 1, b = −5, c = 6):\n\n- zbroj rješenja: −(−5) / 1 = **5**\n- umnožak rješenja: 6 / 1 = **6**\n\nStvarna rješenja su 2 i 3: 2 + 3 = 5 ✓, 2 · 3 = 6 ✓.\n\n## Čemu služe\n\n- **Brza provjera:** riješio si jednadžbu? Zbroji i pomnoži rješenja i usporedi s formulama.\n- **Zadaci bez rješavanja:** \"Koliki je zbroj rješenja jednadžbe 3x² − 12x + 1 = 0?\" Odgovor odmah: 12 / 3 = 4.\n- **Sastavljanje jednadžbe:** ako su rješenja 1 i 4, jednadžba je x² − 5x + 4 = 0 (zbroj 5, umnožak 4).\n\n==Rastav na faktore iz prve lekcije zapravo je Vièteova formula u praksi.==",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Vieta's formulas",
+              "url": "https://en.wikipedia.org/wiki/Vieta%27s_formulas"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kolika je diskriminanta jednadžbe x² + 2x − 3 = 0?",
+          "odgovori": [
+            "−8",
+            "16",
+            "4",
+            "8"
+          ],
+          "tocno": 1,
+          "objasnjenje": "D = 2² − 4 · 1 · (−3) = 4 + 12 = 16."
+        },
+        {
+          "pitanje": "Ako je D = 0, jednadžba ima:",
+          "odgovori": [
+            "dva različita realna rješenja",
+            "jedno (dvostruko) realno rješenje",
+            "nema rješenja",
+            "beskonačno rješenja"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kad je √D = 0, plus i minus u formuli daju isti rezultat."
+        },
+        {
+          "pitanje": "Koja su rješenja jednadžbe x² − 6x + 8 = 0?",
+          "odgovori": [
+            "2 i 4",
+            "−2 i −4",
+            "1 i 8",
+            "−1 i 8"
+          ],
+          "tocno": 0,
+          "objasnjenje": "D = 36 − 32 = 4, x = (6 ± 2) / 2, pa je x₁ = 4, x₂ = 2."
+        },
+        {
+          "pitanje": "Koliki je umnožak rješenja jednadžbe 2x² + 7x − 10 = 0?",
+          "odgovori": [
+            "−10",
+            "5",
+            "−5",
+            "7/2"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Po Vièteu: x₁ · x₂ = c / a = −10 / 2 = −5."
+        }
+      ]
+    },
+    {
+      "naslov": "Primjena",
+      "lekcije": [
+        {
+          "id": "problemski",
+          "naslov": "Problemski zadaci",
+          "minuta": 10,
+          "sadrzaj": "Na testovima i na maturi kvadratna jednadžba često se \"skriva\" u tekstu zadatka. Postupak je uvijek isti.\n\n## Četiri koraka\n\n1. **Označi nepoznanicu.** Što tražimo? Neka to bude x.\n2. **Prevedi tekst u jednadžbu.**\n3. **Riješi jednadžbu.**\n4. **Provjeri ima li rješenje smisla.** Duljina, broj ljudi ili vrijeme ne mogu biti negativni.\n\n## Primjer\n\n*Pravokutnik je 3 cm dulji nego širok, a površina mu je 40 cm². Kolike su mu stranice?*\n\n1. Neka je širina **x**. Tada je duljina **x + 3**.\n2. Površina je duljina puta širina: x(x + 3) = 40\n3. Sredi: x² + 3x − 40 = 0. D = 9 + 160 = 169, √D = 13. x = (−3 ± 13) / 2, pa je x₁ = **5**, x₂ = **−8**.\n4. Širina ne može biti −8 cm, pa ==odbacujemo negativno rješenje==.\n\n**Odgovor:** širina je 5 cm, duljina 8 cm. Provjera: 5 · 8 = 40 ✓\n\n## Česti tipovi zadataka\n\n- **Površine** (pravokutnik, kvadrat, trokut)\n- **Brojevi** (\"umnožak dvaju uzastopnih brojeva je 56\")\n- **Hitac uvis:** visina tijela u vremenu dana je kvadratnom funkcijom, a pitanje je kada pada na tlo (visina = 0)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kvadratna jednadžba",
+              "url": "https://hr.wikipedia.org/wiki/Kvadratna_jednad%C5%BEba"
+            }
+          ]
+        },
+        {
+          "id": "greske",
+          "naslov": "Najčešće greške",
+          "minuta": 6,
+          "sadrzaj": "Ove greške koštaju najviše bodova. Pročitaj ih sad, da ih ne otkriješ na testu.\n\n## 1. Dijeljenje s x\n\nx² = 5x → podijeliš s x → x = 5. **Krivo!** Izgubio si rješenje x = 0. Umjesto toga: x² − 5x = 0, pa x(x − 5) = 0.\n\n## 2. Predznak od b\n\nZa x² − 7x + 10 = 0 je b = **−7**, pa je −b = **+7**. Mnogi u formulu napišu −7.\n\n## 3. Kvadrat negativnog broja\n\n==Na kalkulatoru −3² daje −9, a (−3)² daje 9.== U diskriminanti ti uvijek treba (−3)² = 9.\n\n## 4. Jednadžba nije u obliku \"= 0\"\n\nx² + 2x = 8 **nije spremna** za formulu. Prvo prebaci sve na lijevu stranu: x² + 2x − 8 = 0, tek onda je c = −8.\n\n## 5. Zaboravljeni ±\n\nx² = 25 ima **dva** rješenja: 5 i −5.\n\n## 6. Nema provjere\n\n> Kad imaš vremena na kraju testa, uvrsti rješenja natrag u početnu jednadžbu. To je najbrži način da uhvatiš vlastitu grešku.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kvadratna jednadžba",
+              "url": "https://hr.wikipedia.org/wiki/Kvadratna_jednad%C5%BEba"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Pravokutniku je duljina 2 cm veća od širine, a površina 24 cm². Kolika je širina?",
+          "odgovori": [
+            "4 cm",
+            "6 cm",
+            "−6 cm",
+            "3 cm"
+          ],
+          "tocno": 0,
+          "objasnjenje": "x(x + 2) = 24 → x² + 2x − 24 = 0 → x = 4 ili x = −6. Širina ne može biti negativna."
+        },
+        {
+          "pitanje": "Što prvo napraviti s jednadžbom x² + 3x = 10 prije formule?",
+          "odgovori": [
+            "Podijeliti s x",
+            "Prebaciti 10 na lijevu stranu: x² + 3x − 10 = 0",
+            "Korjenovati obje strane",
+            "Ništa, može odmah u formulu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Formula traži oblik ax² + bx + c = 0, pa je ovdje c = −10."
+        },
+        {
+          "pitanje": "Učenik je jednadžbu x² = 3x riješio dijeljenjem s x i dobio x = 3. Što je propustio?",
+          "odgovori": [
+            "Ništa, točno je",
+            "Rješenje x = 0",
+            "Rješenje x = −3",
+            "Rješenje x = 9"
+          ],
+          "tocno": 1,
+          "objasnjenje": "x² − 3x = 0 → x(x − 3) = 0, pa su rješenja 0 i 3."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
