@@ -1,0 +1,182 @@
+{
+  "tema": "probavni-i-disni-sustav",
+  "naslov": "Probavni i dišni sustav",
+  "podnaslov": "Put hrane kroz tijelo, enzimi, jetra i gušterača, pluća i izmjena plinova.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Prati put: zalogaj kruha od usta do debelog crijeva i molekulu kisika od nosa do stanice. Ako možeš ispričati oba puta, znaš gradivo.",
+  "kljucneRijeci": [
+    "probavni sustav",
+    "probava",
+    "dišni sustav",
+    "disni sustav",
+    "disanje",
+    "pluća",
+    "pluca",
+    "želudac",
+    "zeludac",
+    "crijeva",
+    "enzimi",
+    "jetra",
+    "gušterača",
+    "alveole",
+    "biologija"
+  ],
+  "moduli": [
+    {
+      "naslov": "Probavni sustav",
+      "lekcije": [
+        {
+          "id": "put",
+          "naslov": "Put hrane kroz tijelo",
+          "minuta": 9,
+          "sadrzaj": "**Probava** je razgradnja hrane na male molekule koje mogu ući u krv.\n\n| Organ | Što se događa |\n|---|---|\n| **usna šupljina** | zubi usitnjavaju hranu, slina vlaži; enzim **amilaza** počinje razgrađivati škrob |\n| **ždrijelo i jednjak** | gutanje; mišići jednjaka valovito guraju zalogaj (peristaltika) |\n| **želudac** | **klorovodična kiselina** ubija bakterije; enzim **pepsin** razgrađuje bjelančevine |\n| **tanko crijevo** | glavna probava i ==upijanje hranjivih tvari u krv== |\n| **debelo crijevo** | upija vodu; bakterije razgrađuju ostatke |\n| **završno crijevo i anus** | izbacivanje neprobavljenih ostataka |\n\n## Tanko crijevo\n\nDugo je oko 6 metara. Unutrašnjost mu je naborana i prekrivena sitnim izdancima, **crijevnim resicama**. One jako povećavaju površinu za upijanje, pa hranjive tvari brzo prelaze u krv.\n\n## Probavne žlijezde\n\n| Žlijezda | Izlučuje | Uloga |\n|---|---|---|\n| **žlijezde slinovnice** | slinu | vlaženje, amilaza |\n| **jetra** | **žuč** | žuč usitnjava masti u kapljice (ne razgrađuje ih enzimski) |\n| **gušterača** | probavni sok | enzimi za škrob, bjelančevine i masti |\n\nŽuč se skuplja u **žučnom mjehuru**. Gušterača izlučuje i hormon **inzulin** koji regulira šećer u krvi.\n\n> Jetra je najveća žlijezda u tijelu. Osim žuči, razgrađuje otrove (npr. alkohol) i sprema glikogen.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Human digestive system",
+              "url": "https://en.wikipedia.org/wiki/Human_digestive_system"
+            },
+            {
+              "naziv": "Wikipedia (en): Liver",
+              "url": "https://en.wikipedia.org/wiki/Liver"
+            }
+          ]
+        },
+        {
+          "id": "hrana",
+          "naslov": "Hranjive tvari i enzimi",
+          "minuta": 8,
+          "sadrzaj": "## Što razgrađujemo\n\n| Hranjiva tvar | Razgrađuje se na | Enzim |\n|---|---|---|\n| **ugljikohidrati** (škrob) | glukozu | amilaza |\n| **bjelančevine** | aminokiseline | pepsin, tripsin |\n| **masti** | masne kiseline i glicerol | lipaza |\n\n==Enzimi su bjelančevine koje ubrzavaju kemijske reakcije, a sami se ne troše.==\n\nSvaki enzim djeluje na samo jednu vrstu tvari (kao ključ i brava) i radi najbolje na određenoj temperaturi i pH. Pepsin voli kiselo (želudac), a amilaza neutralno (usta).\n\n## Uloga pojedinih tvari\n\n| Tvar | Uloga | Izvori |\n|---|---|---|\n| ugljikohidrati | glavni izvor energije | kruh, tjestenina, voće |\n| bjelančevine | izgradnja tijela, mišića, enzima | meso, jaja, mahunarke |\n| masti | energija, zaliha, stanične membrane | ulje, orašasti plodovi |\n| vitamini i minerali | pravilan rad organizma | voće, povrće |\n| vlakna | rad crijeva | cjelovite žitarice, povrće |\n| voda | otapalo, prijenos tvari | voda, juhe, voće i povrće |\n\n## Pravilna prehrana\n\n- jedi raznoliko, više povrća i voća\n- cjelovite žitarice umjesto bijelog brašna\n- manje šećera, soli i prerađene hrane\n- dovoljno vode",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Human digestive system",
+              "url": "https://en.wikipedia.org/wiki/Human_digestive_system"
+            },
+            {
+              "naziv": "Wikipedia (en): Digestive enzyme",
+              "url": "https://en.wikipedia.org/wiki/Digestive_enzyme"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Gdje se hranjive tvari najviše upijaju u krv?",
+          "odgovori": [
+            "U želucu",
+            "U tankom crijevu",
+            "U debelom crijevu",
+            "U jednjaku"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Tanko crijevo s resicama upija hranjive tvari."
+        },
+        {
+          "pitanje": "Što radi žuč?",
+          "odgovori": [
+            "Razgrađuje bjelančevine",
+            "Usitnjava masti u kapljice",
+            "Ubija bakterije",
+            "Razgrađuje škrob"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Žuč emulgira masti, a lipaza ih zatim razgrađuje."
+        },
+        {
+          "pitanje": "Na što se razgrađuju bjelančevine?",
+          "odgovori": [
+            "Glukozu",
+            "Aminokiseline",
+            "Masne kiseline",
+            "Vitamine"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bjelančevine se razgrađuju na aminokiseline."
+        },
+        {
+          "pitanje": "Koja je glavna uloga debelog crijeva?",
+          "odgovori": [
+            "Upijanje vode",
+            "Razgradnja bjelančevina",
+            "Lučenje žuči",
+            "Gutanje"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Debelo crijevo upija vodu iz ostataka."
+        }
+      ]
+    },
+    {
+      "naslov": "Dišni sustav",
+      "lekcije": [
+        {
+          "id": "disanje",
+          "naslov": "Dišni putovi, pluća i izmjena plinova",
+          "minuta": 9,
+          "sadrzaj": "Stanicama treba **kisik** za stanično disanje, a moraju se riješiti **ugljikova dioksida**. Dišni sustav izmjenjuje te plinove.\n\n## Put zraka\n\n| Dio | Uloga |\n|---|---|\n| **nosna šupljina** | grije, vlaži i pročišćava zrak (dlačice, sluz) |\n| **ždrijelo** | zajednički put za hranu i zrak |\n| **grkljan** | sadrži glasnice; poklopac (epiglotis) pri gutanju zatvara put u dušnik |\n| **dušnik** | cijev ojačana hrskavičnim prstenovima |\n| **dušnice (bronhi)** | dva ogranka, u svako plućno krilo |\n| **bronhiole** | sve tanji ogranci |\n| **alveole** | plućni mjehurići u kojima se izmjenjuju plinovi |\n\n## Izmjena plinova u alveolama\n\nAlveole su okružene mrežom tankih krvnih žila (kapilara). Stijenke su vrlo tanke, pa plinovi prelaze **difuzijom**:\n\n- **kisik** iz alveola prelazi u krv\n- **ugljikov dioksid** iz krvi prelazi u alveole i izdišemo ga\n\n==Pluća imaju stotine milijuna alveola, a ukupna im je površina oko 70 m², kao mali stan.==\n\n## Udisaj i izdisaj\n\n| | Udisaj | Izdisaj |\n|---|---|---|\n| ošit | steže se i spušta | opušta se i podiže |\n| prsni koš | širi se | sužava se |\n| zrak | ulazi | izlazi |\n\nDisanjem upravlja moždano deblo, ovisno o količini CO₂ u krvi.\n\n## Zdravlje dišnog sustava\n\nPušenje oštećuje dlačice u dišnim putovima i alveole, a glavni je uzrok raka pluća. Tjelesna aktivnost povećava kapacitet pluća.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Respiratory system",
+              "url": "https://en.wikipedia.org/wiki/Respiratory_system"
+            },
+            {
+              "naziv": "Wikipedia (en): Pulmonary alveolus",
+              "url": "https://en.wikipedia.org/wiki/Pulmonary_alveolus"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Gdje se izmjenjuju plinovi u plućima?",
+          "odgovori": [
+            "U dušniku",
+            "U alveolama",
+            "U grkljanu",
+            "U bronhima"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Plinovi se izmjenjuju u alveolama."
+        },
+        {
+          "pitanje": "Kako plinovi prelaze između alveola i krvi?",
+          "odgovori": [
+            "Difuzijom",
+            "Peristaltikom",
+            "Pomoću enzima",
+            "Filtracijom"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Kisik i CO₂ prelaze difuzijom kroz tanke stijenke."
+        },
+        {
+          "pitanje": "Što se događa s ošitom pri udisaju?",
+          "odgovori": [
+            "Opušta se i podiže",
+            "Steže se i spušta",
+            "Ne mijenja se",
+            "Pomiče se u stranu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pri udisaju se ošit steže i spušta."
+        },
+        {
+          "pitanje": "Gdje se nalaze glasnice?",
+          "odgovori": [
+            "U nosu",
+            "U grkljanu",
+            "U dušniku",
+            "U plućima"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Glasnice su u grkljanu."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
