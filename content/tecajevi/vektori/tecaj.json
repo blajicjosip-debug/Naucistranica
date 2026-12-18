@@ -1,0 +1,188 @@
+{
+  "tema": "vektori",
+  "naslov": "Vektori",
+  "podnaslov": "Što je vektor, zbrajanje i množenje skalarom, koordinatni zapis i skalarni produkt.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 3,
+  "napomena": "Za svaki zadatak nacrtaj strelice. Vektori su geometrija, a crtež gotovo uvijek pokaže rješenje.",
+  "kljucneRijeci": [
+    "vektori",
+    "vektor",
+    "zbrajanje vektora",
+    "skalarni produkt",
+    "duljina vektora",
+    "jedinični vektor",
+    "koordinate vektora",
+    "kut izmedu vektora",
+    "kut između vektora",
+    "matematika",
+    "fizika",
+    "2. razred",
+    "linearna algebra"
+  ],
+  "moduli": [
+    {
+      "naslov": "Pojam i računanje",
+      "lekcije": [
+        {
+          "id": "pojam",
+          "naslov": "Što je vektor",
+          "minuta": 8,
+          "sadrzaj": "Neke veličine opisuje samo jedan broj: temperatura 20 °C, masa 5 kg. To su **skalari**.\n\nDruge trebaju i **smjer**: vjetar puše 30 km/h **prema jugu**, sila od 10 N **prema gore**. To su **vektori**.\n\n==Vektor je usmjerena dužina: ima duljinu (iznos), pravac i orijentaciju.==\n\n## Zapis\n\nVektor od točke A do točke B piše se **AB** sa strelicom iznad, ili jednim slovom: **a**, **v**.\n\n- **A** je početak, **B** kraj (vrh strelice)\n- **duljina** (modul) vektora piše se |a|\n\n## Jednaki vektori\n\nDva su vektora **jednaka** ako imaju istu duljinu, isti pravac i istu orijentaciju, bez obzira na to gdje se nalaze. Vektor možeš slobodno pomicati, sve dok ga ne okrećeš i ne mijenjaš mu duljinu.\n\n## Posebni vektori\n\n| Vektor | Opis |\n|---|---|\n| **nulvektor** 0 | duljina 0, nema smjer |\n| **suprotni vektor** −a | iste duljine, suprotne orijentacije |\n| **jedinični vektor** | duljina 1 |\n| **kolinearni vektori** | leže na paralelnim pravcima |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Vektor",
+              "url": "https://hr.wikipedia.org/wiki/Vektor"
+            },
+            {
+              "naziv": "Wikipedia (en): Euclidean vector",
+              "url": "https://en.wikipedia.org/wiki/Euclidean_vector"
+            }
+          ]
+        },
+        {
+          "id": "zbrajanje",
+          "naslov": "Zbrajanje i množenje skalarom",
+          "minuta": 9,
+          "sadrzaj": "## Zbrajanje: pravilo trokuta\n\n==Na kraj prvog vektora nadoveži početak drugog. Zbroj ide od početka prvog do kraja drugog.==\n\nHodaš 3 km na istok, pa 4 km na sjever. Ukupni pomak je vektor duljine √(3² + 4²) = **5 km** (Pitagorin poučak).\n\n## Pravilo paralelograma\n\nPostavi oba vektora iz iste točke i dovrši paralelogram. Zbroj je dijagonala iz zajedničke početne točke. Daje isti rezultat kao pravilo trokuta.\n\n## Oduzimanje\n\na − b = a + (−b): zbroji s suprotnim vektorom.\n\n## Množenje skalarom\n\nVektor pomnožen brojem k:\n\n- **k > 0**: ista orijentacija, duljina k puta veća\n- **k < 0**: suprotna orijentacija\n- **k = 0**: nulvektor\n\n2a je dvostruko dulji od a, a −½a upola kraći i okrenut.\n\n## Primjer iz fizike\n\nBrod plovi 12 km/h prema sjeveru, a struja ga nosi 5 km/h prema istoku. Stvarna brzina je zbroj vektora: √(144 + 25) = √169 = **13 km/h**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Euclidean vector",
+              "url": "https://en.wikipedia.org/wiki/Euclidean_vector"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je od navedenih veličina vektor?",
+          "odgovori": [
+            "Masa",
+            "Temperatura",
+            "Sila",
+            "Vrijeme"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Sila ima iznos i smjer."
+        },
+        {
+          "pitanje": "Hodaš 6 m istočno i 8 m sjeverno. Koliki je ukupni pomak?",
+          "odgovori": [
+            "14 m",
+            "10 m",
+            "2 m",
+            "48 m"
+          ],
+          "tocno": 1,
+          "objasnjenje": "√(36 + 64) = 10 m."
+        },
+        {
+          "pitanje": "Što je vektor −3a u odnosu na a?",
+          "odgovori": [
+            "Tri puta dulji, iste orijentacije",
+            "Tri puta dulji, suprotne orijentacije",
+            "Tri puta kraći",
+            "Jednak a"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Negativan skalar okreće orijentaciju."
+        },
+        {
+          "pitanje": "Kada su dva vektora jednaka?",
+          "odgovori": [
+            "Kad počinju u istoj točki",
+            "Kad imaju istu duljinu, pravac i orijentaciju",
+            "Kad su okomiti",
+            "Kad imaju istu duljinu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Položaj nije važan, važni su duljina i smjer."
+        }
+      ]
+    },
+    {
+      "naslov": "Koordinate",
+      "lekcije": [
+        {
+          "id": "koordinate",
+          "naslov": "Vektori u koordinatnom sustavu",
+          "minuta": 10,
+          "sadrzaj": "U ravnini svaki vektor možemo zapisati pomoću **jediničnih vektora** **i** (u smjeru osi x) i **j** (u smjeru osi y):\n\n> **a = aₓ i + aᵧ j**, kraće **a = (aₓ, aᵧ)**\n\n## Vektor između dviju točaka\n\nZa A(x₁, y₁) i B(x₂, y₂):\n\n> **AB = (x₂ − x₁, y₂ − y₁)**\n\n==Kraj minus početak.==\n\nA(1, 2), B(4, 6): AB = (3, 4)\n\n## Duljina\n\n> **|a| = √(aₓ² + aᵧ²)**\n\n|(3, 4)| = √(9 + 16) = **5**\n\n## Računanje po koordinatama\n\nSve se radi koordinatu po koordinatu:\n\n- (2, 3) + (1, −5) = **(3, −2)**\n- 3 · (2, −1) = **(6, −3)**\n- (5, 1) − (2, 4) = **(3, −3)**\n\n## Jedinični vektor u smjeru a\n\nPodijeli vektor njegovom duljinom:\n\na = (3, 4), |a| = 5, jedinični vektor je **(3/5, 4/5)**\n\n> U prostoru se dodaje treća koordinata (os z, jedinični vektor k), a sva pravila ostaju ista.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Euclidean vector",
+              "url": "https://en.wikipedia.org/wiki/Euclidean_vector"
+            }
+          ]
+        },
+        {
+          "id": "skalarni",
+          "naslov": "Skalarni produkt",
+          "minuta": 10,
+          "sadrzaj": "**Skalarni produkt** dvaju vektora daje **broj** (skalar), a ne vektor.\n\n## Dvije formule\n\nGeometrijski:\n\n> **a · b = |a| · |b| · cos φ**\n\ngdje je φ kut između vektora.\n\nPo koordinatama:\n\n> **a · b = aₓbₓ + aᵧbᵧ**\n\n## Primjer\n\na = (2, 3), b = (4, −1)\n\na · b = 2 · 4 + 3 · (−1) = 8 − 3 = **5**\n\n## Kut između vektora\n\nIz obiju formula slijedi:\n\n> **cos φ = (a · b) / (|a| · |b|)**\n\na = (1, 0), b = (1, 1): a · b = 1, |a| = 1, |b| = √2\n\ncos φ = 1/√2, pa je **φ = 45°**\n\n## Okomiti vektori\n\n==Dva vektora su okomita ako i samo ako im je skalarni produkt nula== (jer je cos 90° = 0).\n\nJesu li (2, 3) i (3, −2) okomiti? 6 − 6 = 0 ✓ Jesu.\n\n## Primjena u fizici\n\n**Rad** je skalarni produkt sile i pomaka: W = F · s · cos φ. Kad je sila okomita na pomak, rad je nula.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Euclidean vector",
+              "url": "https://en.wikipedia.org/wiki/Euclidean_vector"
+            },
+            {
+              "naziv": "Wikipedia (en): Dot product",
+              "url": "https://en.wikipedia.org/wiki/Dot_product"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je vektor AB za A(2, 1) i B(5, 5)?",
+          "odgovori": [
+            "(3, 4)",
+            "(7, 6)",
+            "(−3, −4)",
+            "(5, 5)"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Kraj minus početak: (5 − 2, 5 − 1)."
+        },
+        {
+          "pitanje": "Kolika je duljina vektora (6, 8)?",
+          "odgovori": [
+            "14",
+            "10",
+            "48",
+            "100"
+          ],
+          "tocno": 1,
+          "objasnjenje": "√(36 + 64) = 10."
+        },
+        {
+          "pitanje": "Koliko je (1, 2) · (3, 4)?",
+          "odgovori": [
+            "(3, 8)",
+            "11",
+            "10",
+            "7"
+          ],
+          "tocno": 1,
+          "objasnjenje": "1 · 3 + 2 · 4 = 11."
+        },
+        {
+          "pitanje": "Kada su dva vektora okomita?",
+          "odgovori": [
+            "Kad su jednake duljine",
+            "Kad im je skalarni produkt nula",
+            "Kad im je zbroj nula",
+            "Kad su kolinearni"
+          ],
+          "tocno": 1,
+          "objasnjenje": "cos 90° = 0."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
