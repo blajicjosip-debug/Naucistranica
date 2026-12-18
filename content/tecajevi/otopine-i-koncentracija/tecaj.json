@@ -1,0 +1,179 @@
+{
+  "tema": "otopine-i-koncentracija",
+  "naslov": "Otopine i koncentracija",
+  "podnaslov": "Smjese i otopine, topljivost, maseni udio, množinska koncentracija i razrjeđivanje.",
+  "kategorija": "Kemija",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Kod svakog zadatka napiši što je zadano, s jedinicama. Pola grešaka u kemijskom računu su mililitri koji nisu pretvoreni u litre.",
+  "kljucneRijeci": [
+    "otopine",
+    "otopina",
+    "koncentracija",
+    "maseni udio",
+    "množinska koncentracija",
+    "mnozinska koncentracija",
+    "topljivost",
+    "razrjeđivanje",
+    "razrjedivanje",
+    "otapalo",
+    "otopljena tvar",
+    "zasićena otopina",
+    "smjese",
+    "kemija",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Smjese i otopine",
+      "lekcije": [
+        {
+          "id": "smjese",
+          "naslov": "Smjese, otopine i topljivost",
+          "minuta": 8,
+          "sadrzaj": "## Smjese\n\n| Vrsta | Obilježje | Primjer |\n|---|---|---|\n| **homogena** | sastojci se ne razlikuju ni pod mikroskopom | slana voda, zrak, mjed |\n| **heterogena** | sastojci se vide | pijesak i voda, ulje i voda, granit |\n\n**Otopina** je homogena smjesa: **otapalo** (najčešće voda) + **otopljena tvar**.\n\n## Topljivost\n\n**Topljivost** je najveća masa tvari koja se može otopiti u određenoj masi otapala pri određenoj temperaturi (često u g na 100 g vode).\n\n| Otopina | Značenje |\n|---|---|\n| **nezasićena** | može se otopiti još tvari |\n| **zasićena** | otopljeno je najviše moguće pri toj temperaturi |\n| **prezasićena** | sadrži više nego što bi smjela; nestabilna, lako kristalizira |\n\n==Topljivost većine čvrstih tvari raste s temperaturom, a topljivost plinova pada.== Zato topla gazirana pića brže gube mjehuriće, a ribama ljeti u toploj vodi nedostaje kisika.\n\n## Slično se otapa u sličnom\n\n- **polarne** tvari (sol, šećer) dobro se otapaju u **polarnoj** vodi\n- **nepolarne** tvari (ulje, masti) otapaju se u nepolarnim otapalima (benzin)\n\nZato ulje ne pomiješaš s vodom, a mrlju od masti ne skineš samo vodom (treba sapun, koji ima polarni i nepolarni kraj).\n\n## Odvajanje sastojaka\n\n| Postupak | Odvaja | Primjer |\n|---|---|---|\n| **filtracija** | netopljivu čvrstu tvar od tekućine | pijesak iz vode |\n| **isparavanje** | otopljenu čvrstu tvar od otapala | sol iz morske vode (solane u Stonu i Ninu) |\n| **destilacija** | tekućine različitih vrelišta | alkohol iz vina |\n| **kromatografija** | tvari različite pokretljivosti | boje u tinti |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Solution (chemistry)",
+              "url": "https://en.wikipedia.org/wiki/Solution_(chemistry)"
+            },
+            {
+              "naziv": "Wikipedia (en): Solubility",
+              "url": "https://en.wikipedia.org/wiki/Solubility"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je smjesa homogena?",
+          "odgovori": [
+            "Pijesak i voda",
+            "Ulje i voda",
+            "Slana voda",
+            "Granit"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Slana voda je otopina, homogena smjesa."
+        },
+        {
+          "pitanje": "Kako se topljivost plinova mijenja s temperaturom?",
+          "odgovori": [
+            "Raste",
+            "Pada",
+            "Ne mijenja se",
+            "Najprije raste pa pada"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Plinovi su slabije topljivi u toploj vodi."
+        },
+        {
+          "pitanje": "Kojim postupkom dobivamo sol iz morske vode?",
+          "odgovori": [
+            "Filtracijom",
+            "Isparavanjem",
+            "Kromatografijom",
+            "Magnetom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Voda ispari, sol ostaje."
+        },
+        {
+          "pitanje": "Kako se zove otopina u kojoj se više ne može otopiti tvar pri toj temperaturi?",
+          "odgovori": [
+            "Nezasićena",
+            "Zasićena",
+            "Razrijeđena",
+            "Heterogena"
+          ],
+          "tocno": 1,
+          "objasnjenje": "To je zasićena otopina."
+        }
+      ]
+    },
+    {
+      "naslov": "Računanje koncentracije",
+      "lekcije": [
+        {
+          "id": "maseni",
+          "naslov": "Maseni udio",
+          "minuta": 8,
+          "sadrzaj": "**Maseni udio** w kaže koliki dio mase otopine čini otopljena tvar.\n\n> **w = m(tvari) / m(otopine)**\n\nm(otopine) = m(tvari) + m(otapala)\n\nRezultat je broj između 0 i 1, ili se množi sa 100 % da dobiješ postotak.\n\n## Primjer\n\nOtopimo 20 g šećera u 180 g vode.\n\nm(otopine) = 20 + 180 = 200 g\nw = 20 / 200 = 0,10 = **10 %**\n\n==Najčešća greška: dijeliti masom vode umjesto masom cijele otopine.==\n\n## Obrnuti zadatak\n\nKoliko soli treba za 500 g otopine masenog udjela 2 %?\n\nm(soli) = w · m(otopine) = 0,02 · 500 = **10 g**, a vode 490 g.\n\n## Iz svakodnevice\n\n| Proizvod | Što znači postotak |\n|---|---|\n| ocat 9 % | 9 g octene kiseline u 100 g otopine |\n| fiziološka otopina 0,9 % | 0,9 g NaCl na 100 g otopine |\n| alkohol u pivu, vinu | izražava se **volumnim** udjelom (vol. %) |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Concentration",
+              "url": "https://en.wikipedia.org/wiki/Concentration"
+            }
+          ]
+        },
+        {
+          "id": "mnozinska",
+          "naslov": "Množinska koncentracija i razrjeđivanje",
+          "minuta": 10,
+          "sadrzaj": "## Množinska koncentracija\n\n> **c = n / V**\n\n| Oznaka | Značenje | Jedinica |\n|---|---|---|\n| c | množinska koncentracija | mol/L (mol/dm³) |\n| n | množina otopljene tvari | mol |\n| V | volumen **otopine** | L |\n\nMnožinu dobiješ iz mase: **n = m / M** (M je molarna masa).\n\n## Primjer 1\n\n5,85 g NaCl otopi se u vodi do 500 mL otopine. M(NaCl) = 58,44 g/mol.\n\nn = 5,85 / 58,44 ≈ 0,100 mol\nV = 500 mL = **0,5 L**\nc = 0,100 / 0,5 = **0,2 mol/L**\n\n## Primjer 2\n\nKoliko grama NaOH (M = 40 g/mol) treba za 250 mL otopine c = 0,1 mol/L?\n\nn = c · V = 0,1 · 0,25 = 0,025 mol\nm = n · M = 0,025 · 40 = **1 g**\n\n## Razrjeđivanje\n\nKad otopini dodaš vodu, množina tvari se **ne mijenja**, samo volumen raste:\n\n> **c₁ · V₁ = c₂ · V₂**\n\n==Pri razrjeđivanju se dodaje samo otapalo, pa je množina otopljene tvari prije i poslije jednaka.==\n\n**Primjer:** koliko mL otopine 2 mol/L treba za 100 mL otopine 0,5 mol/L?\n\nV₁ = c₂ · V₂ / c₁ = 0,5 · 100 / 2 = **25 mL** (i dopuni vodom do 100 mL)\n\n> Kod razrjeđivanja kiselina uvijek dodaj **kiselinu u vodu**, nikad vodu u kiselinu: oslobađa se toplina i smjesa može prskati.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Concentration",
+              "url": "https://en.wikipedia.org/wiki/Concentration"
+            },
+            {
+              "naziv": "Wikipedia (en): Molar concentration",
+              "url": "https://en.wikipedia.org/wiki/Molar_concentration"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "10 g soli otopi se u 40 g vode. Koliki je maseni udio soli?",
+          "odgovori": [
+            "25 %",
+            "20 %",
+            "10 %",
+            "40 %"
+          ],
+          "tocno": 1,
+          "objasnjenje": "w = 10 / 50 = 20 %."
+        },
+        {
+          "pitanje": "Kolika je koncentracija ako je 0,5 mol tvari u 2 L otopine?",
+          "odgovori": [
+            "1 mol/L",
+            "0,25 mol/L",
+            "4 mol/L",
+            "2,5 mol/L"
+          ],
+          "tocno": 1,
+          "objasnjenje": "c = 0,5 / 2 = 0,25 mol/L."
+        },
+        {
+          "pitanje": "Što ostaje isto pri razrjeđivanju?",
+          "odgovori": [
+            "Volumen",
+            "Koncentracija",
+            "Množina otopljene tvari",
+            "Masa otopine"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Dodaje se samo otapalo."
+        },
+        {
+          "pitanje": "Kako se pravilno razrjeđuje kiselina?",
+          "odgovori": [
+            "Voda u kiselinu",
+            "Kiselina u vodu",
+            "Svejedno je",
+            "Kiselina se ne razrjeđuje"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uvijek kiselinu u vodu."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
