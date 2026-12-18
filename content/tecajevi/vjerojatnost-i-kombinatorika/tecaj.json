@@ -1,0 +1,197 @@
+{
+  "tema": "vjerojatnost-i-kombinatorika",
+  "naslov": "Vjerojatnost i kombinatorika",
+  "podnaslov": "Koliko ima mogućnosti i kolike su šanse: permutacije, kombinacije i osnovna pravila vjerojatnosti.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 3,
+  "napomena": "Kod svakog zadatka postavi dva pitanja: je li redoslijed bitan i smiju li se elementi ponavljati? Odgovori ti kažu koju formulu koristiti.",
+  "kljucneRijeci": [
+    "vjerojatnost",
+    "kombinatorika",
+    "permutacije",
+    "kombinacije",
+    "varijacije",
+    "faktorijel",
+    "binomni koeficijent",
+    "slucajni dogadaj",
+    "slučajni događaj",
+    "kocka",
+    "lutrija",
+    "loto",
+    "matematika",
+    "4. razred"
+  ],
+  "moduli": [
+    {
+      "naslov": "Kombinatorika",
+      "lekcije": [
+        {
+          "id": "prebrojavanje",
+          "naslov": "Pravilo umnoška i permutacije",
+          "minuta": 9,
+          "sadrzaj": "Kombinatorika je \"pametno brojanje\": kako prebrojiti mogućnosti bez da ih sve ispišeš.\n\n## Pravilo umnoška\n\n==Ako jedan izbor ima m mogućnosti, a drugi n, zajedno ih ima m · n.==\n\nImaš 3 majice i 4 hlače. Koliko različitih kombinacija odjeće? 3 · 4 = **12**\n\nPIN od 4 znamenke: 10 · 10 · 10 · 10 = **10 000** mogućnosti.\n\n## Permutacije\n\nNa koliko načina možeš poredati n različitih stvari?\n\n> **n! = n · (n − 1) · … · 2 · 1**\n\n(n! se čita \"n faktorijel\")\n\n5 knjiga na polici: 5! = 5 · 4 · 3 · 2 · 1 = **120** rasporeda.\n\nZa prvo mjesto imaš 5 izbora, za drugo 4 (jer je jedna knjiga već postavljena) i tako dalje.\n\n> Faktorijeli rastu nevjerojatno brzo. Špil od 52 karte može se promiješati na 52! načina, a to je broj s 68 znamenki. Gotovo je sigurno da nijedno miješanje u povijesti nije dvaput dalo isti redoslijed.\n\nDogovor: **0! = 1**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Vjerojatnost",
+              "url": "https://hr.wikipedia.org/wiki/Vjerojatnost"
+            },
+            {
+              "naziv": "Wikipedia (en): Permutation",
+              "url": "https://en.wikipedia.org/wiki/Permutation"
+            }
+          ]
+        },
+        {
+          "id": "kombinacije",
+          "naslov": "Varijacije i kombinacije",
+          "minuta": 10,
+          "sadrzaj": "Često ne biramo sve elemente, nego samo **k od n**. Tada je ključno pitanje: ==je li redoslijed bitan?==\n\n## Varijacije: redoslijed JE bitan\n\nNa natjecanju je 10 sudionika. Na koliko načina mogu biti podijeljene zlatna, srebrna i brončana medalja?\n\n10 · 9 · 8 = **720**\n\n> **V(n, k) = n! / (n − k)!**\n\n## Kombinacije: redoslijed NIJE bitan\n\nIz razreda od 10 učenika biraš 3 za projekt. Sad nije važno tko je \"prvi\", samo tko je u skupini.\n\nSvaka skupina od 3 učenika pojavila bi se u varijacijama 3! = 6 puta (u svim redoslijedima), pa dijelimo:\n\n720 / 6 = **120**\n\n> **C(n, k) = n! / (k! · (n − k)!)**\n\nTo se zove **binomni koeficijent** i čita \"n povrh k\".\n\n## Kako odabrati\n\n| Pitanje | Formula | Primjer |\n|---|---|---|\n| poredaj sve | n! | raspored sjedenja |\n| odaberi k, redoslijed bitan | V(n, k) | predsjednik, zamjenik, tajnik |\n| odaberi k, redoslijed nebitan | C(n, k) | ekipa, loto brojevi |\n\n## Loto 7/35\n\nBira se 7 brojeva od 35, redoslijed nije bitan:\n\nC(35, 7) = **6 724 520** mogućih kombinacija.\n\n> Na kalkulatoru kombinacije se obično nalaze pod tipkom **nCr**, a varijacije pod **nPr**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Combination",
+              "url": "https://en.wikipedia.org/wiki/Combination"
+            },
+            {
+              "naziv": "Wikipedia (en): Binomial coefficient",
+              "url": "https://en.wikipedia.org/wiki/Binomial_coefficient"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Na koliko se načina može poredati 4 osobe u red?",
+          "odgovori": [
+            "4",
+            "16",
+            "24",
+            "12"
+          ],
+          "tocno": 2,
+          "objasnjenje": "4! = 24."
+        },
+        {
+          "pitanje": "Koliko je različitih trojki (predsjednik, zamjenik, tajnik) iz skupine od 5 ljudi?",
+          "odgovori": [
+            "10",
+            "60",
+            "125",
+            "15"
+          ],
+          "tocno": 1,
+          "objasnjenje": "5 · 4 · 3 = 60, redoslijed je bitan."
+        },
+        {
+          "pitanje": "Na koliko načina iz 5 ljudi biraš 2 za dežurstvo?",
+          "odgovori": [
+            "10",
+            "20",
+            "25",
+            "5"
+          ],
+          "tocno": 0,
+          "objasnjenje": "C(5, 2) = 10, redoslijed nije bitan."
+        },
+        {
+          "pitanje": "Kada se koriste kombinacije?",
+          "odgovori": [
+            "Kad je redoslijed bitan",
+            "Kad redoslijed nije bitan",
+            "Kad se biraju svi elementi",
+            "Nikad"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kombinacije broje skupove bez obzira na redoslijed."
+        }
+      ]
+    },
+    {
+      "naslov": "Vjerojatnost",
+      "lekcije": [
+        {
+          "id": "osnove",
+          "naslov": "Klasična vjerojatnost",
+          "minuta": 9,
+          "sadrzaj": "**Vjerojatnost** je broj od 0 do 1 koji kaže koliko je događaj izgledan.\n\n- **0**: nemoguć događaj\n- **1**: siguran događaj\n- **0,5**: jednako izgledno da se dogodi i da se ne dogodi\n\n## Klasična formula\n\nKad su svi ishodi jednako mogući:\n\n> **P(A) = broj povoljnih ishoda / broj svih ishoda**\n\n**Kocka:** vjerojatnost da padne 6 je **1/6**. Vjerojatnost parnog broja: {2, 4, 6} → 3/6 = **1/2**.\n\n**Dvije kocke:** svih ishoda je 6 · 6 = 36. Zbroj 7 daju parovi (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): P = 6/36 = **1/6**. ==Zbroj 7 najčešći je zbroj dviju kocaka.==\n\n## Suprotni događaj\n\n> **P(ne A) = 1 − P(A)**\n\nČesto je lakše izračunati suprotno.\n\n**Primjer:** bacaš novčić 3 puta. Kolika je vjerojatnost da barem jednom padne pismo?\n\nSuprotno: nijednom pismo, tj. tri puta glava: (1/2)³ = 1/8.\n\nP = 1 − 1/8 = **7/8**\n\n> Riječi \"barem jedan\" gotovo uvijek znače: izračunaj suprotni događaj i oduzmi od 1.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Vjerojatnost",
+              "url": "https://hr.wikipedia.org/wiki/Vjerojatnost"
+            },
+            {
+              "naziv": "Wikipedia (en): Probability",
+              "url": "https://en.wikipedia.org/wiki/Probability"
+            }
+          ]
+        },
+        {
+          "id": "pravila",
+          "naslov": "Zbrajanje i množenje vjerojatnosti",
+          "minuta": 9,
+          "sadrzaj": "## Nezavisni događaji: množi\n\nDogađaji su **nezavisni** kad jedan ne utječe na drugi (dva bacanja kocke, dva novčića).\n\n> **P(A i B) = P(A) · P(B)**\n\nVjerojatnost dviju šestica zaredom: 1/6 · 1/6 = **1/36**.\n\n## Događaji koji se isključuju: zbrajaj\n\nAko se A i B ne mogu dogoditi istovremeno:\n\n> **P(A ili B) = P(A) + P(B)**\n\nNa kocki pada 1 ili 2: 1/6 + 1/6 = **1/3**.\n\n## Zavisni događaji\n\nIz vrećice s 3 crvene i 2 plave kuglice izvlačiš dvije, **bez vraćanja**. Kolika je vjerojatnost da su obje crvene?\n\n- prva crvena: 3/5\n- druga crvena (ostale su 2 crvene od 4): 2/4\n- P = 3/5 · 2/4 = 6/20 = **3/10**\n\n==Bez vraćanja se vjerojatnosti mijenjaju jer se mijenja sadržaj vrećice.==\n\n## Kockarska zabluda\n\nNovčić je pao 5 puta zaredom glava. Je li sad veća šansa za pismo? **Ne.** Novčić nema pamćenje, vjerojatnost je i dalje 1/2.\n\n## Rođendanski paradoks\n\nU grupi od samo **23** osobe vjerojatnost da dvoje ima rođendan isti dan veća je od **50 %**. Zvuči nemoguće, ali parova ljudi ima čak 253, pa je \"sudar\" vrlo izgledan.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Probability",
+              "url": "https://en.wikipedia.org/wiki/Probability"
+            },
+            {
+              "naziv": "Wikipedia (en): Birthday problem",
+              "url": "https://en.wikipedia.org/wiki/Birthday_problem"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kolika je vjerojatnost da na kocki padne broj veći od 4?",
+          "odgovori": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Povoljni su 5 i 6: 2/6 = 1/3."
+        },
+        {
+          "pitanje": "Kolika je vjerojatnost da dva novčića oba padnu na glavu?",
+          "odgovori": [
+            "1/2",
+            "1/4",
+            "1/3",
+            "3/4"
+          ],
+          "tocno": 1,
+          "objasnjenje": "1/2 · 1/2 = 1/4."
+        },
+        {
+          "pitanje": "Vjerojatnost kiše je 0,3. Kolika je vjerojatnost da neće padati?",
+          "odgovori": [
+            "0,3",
+            "0,7",
+            "1,3",
+            "0"
+          ],
+          "tocno": 1,
+          "objasnjenje": "1 − 0,3 = 0,7."
+        },
+        {
+          "pitanje": "Novčić je pao 10 puta zaredom glava. Kolika je vjerojatnost glave u sljedećem bacanju?",
+          "odgovori": [
+            "Manja od 1/2",
+            "1/2",
+            "Veća od 1/2",
+            "0"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bacanja su nezavisna."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
