@@ -1,0 +1,196 @@
+{
+  "tema": "magnetizam-i-elektromagnetska-indukcija",
+  "naslov": "Magnetizam i elektromagnetska indukcija",
+  "podnaslov": "Magneti i magnetsko polje, elektromagnet, elektromotor, generator i transformator.",
+  "kategorija": "Fizika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Struja stvara magnetsko polje, a promjenjivo magnetsko polje stvara struju. Ako razumiješ te dvije rečenice, razumiješ cijelo gradivo.",
+  "kljucneRijeci": [
+    "magnetizam",
+    "magnet",
+    "magnetsko polje",
+    "elektromagnet",
+    "elektromotor",
+    "generator",
+    "indukcija",
+    "elektromagnetska indukcija",
+    "transformator",
+    "izmjenična struja",
+    "faraday",
+    "kompas",
+    "fizika"
+  ],
+  "moduli": [
+    {
+      "naslov": "Magneti i struja",
+      "lekcije": [
+        {
+          "id": "magneti",
+          "naslov": "Magneti i magnetsko polje",
+          "minuta": 8,
+          "sadrzaj": "**Magnet** privlači željezo, nikal i kobalt. Svaki magnet ima dva pola: **sjeverni (N)** i **južni (S)**.\n\n==Istoimeni polovi se odbijaju, a raznoimeni privlače.==\n\nAko magnet prepoloviš, ne dobiješ zaseban sjeverni i južni pol: dobiješ dva manja magneta, svaki s oba pola.\n\n## Magnetsko polje\n\nProstor oko magneta u kojem djeluje magnetska sila zove se **magnetsko polje**. Prikazujemo ga **silnicama**:\n\n- izlaze iz sjevernog pola, a ulaze u južni\n- najgušće su kod polova, gdje je polje najjače\n- nikad se ne sijeku\n\nSilnice možeš vidjeti ako željeznu piljevinu pospeš po papiru iznad magneta.\n\n## Zemlja je magnet\n\nZemlja ima magnetsko polje, zato igla **kompasa** pokazuje prema sjeveru. Sjeverni pol igle privlači se prema Zemljinom **geografskom sjeveru**, gdje je zapravo magnetski **južni** pol Zemlje.\n\nZemljino magnetsko polje štiti nas od nabijenih čestica sa Sunca. Kad one ipak prodru blizu polova, nastaje **polarna svjetlost**.\n\n| Tvar | Ponašanje u polju |\n|---|---|\n| **feromagnetske** (željezo, nikal, kobalt) | jako se privlače, mogu postati magneti |\n| ostale (drvo, plastika, bakar, aluminij) | gotovo ne reagiraju |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Magnetism",
+              "url": "https://en.wikipedia.org/wiki/Magnetism"
+            },
+            {
+              "naziv": "Wikipedia (en): Earth's magnetic field",
+              "url": "https://en.wikipedia.org/wiki/Earth%27s_magnetic_field"
+            }
+          ]
+        },
+        {
+          "id": "elektromagnet",
+          "naslov": "Struja stvara magnetsko polje",
+          "minuta": 8,
+          "sadrzaj": "Godine **1820.** Hans Christian **Ørsted** primijetio je da se igla kompasa pomakne kad pokraj nje teče struja.\n\n==Svaka električna struja stvara oko sebe magnetsko polje.==\n\nOko ravnog vodiča silnice su kružnice. Smjer određuje **pravilo desne ruke**: palac u smjeru struje, savijeni prsti pokazuju smjer silnica.\n\n## Elektromagnet\n\nAko žicu namotaš u **zavojnicu** i kroz nju pustiš struju, ona se ponaša kao štapićasti magnet. Ako u zavojnicu staviš **željeznu jezgru**, polje postaje puno jače. To je **elektromagnet**.\n\nElektromagnet je jači ako:\n\n- teče jača struja\n- ima više zavoja\n- ima željeznu jezgru\n\nPrednost: ==elektromagnet možeš uključiti i isključiti==. Primjene: dizalice na otpadu, električno zvono, zvučnici, magnetska brava, MRI uređaj u bolnici.\n\n## Elektromotor\n\nNa vodič kojim teče struja u magnetskom polju djeluje **sila**. U elektromotoru zavojnica se nalazi među polovima magneta, sila je zakreće, a struja se stalno preusmjerava pa se okretanje nastavlja.\n\n> Elektromotor pretvara **električnu energiju u mehaničku** (gibanje). Nalazi se u fenu, perilici, ventilatoru, električnom autu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Electromagnet",
+              "url": "https://en.wikipedia.org/wiki/Electromagnet"
+            },
+            {
+              "naziv": "Wikipedia (en): Electric motor",
+              "url": "https://en.wikipedia.org/wiki/Electric_motor"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što se događa kad približiš dva sjeverna pola?",
+          "odgovori": [
+            "Privlače se",
+            "Odbijaju se",
+            "Ništa",
+            "Postanu južni"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Istoimeni polovi se odbijaju."
+        },
+        {
+          "pitanje": "Tko je otkrio da struja stvara magnetsko polje?",
+          "odgovori": [
+            "Faraday",
+            "Ørsted",
+            "Newton",
+            "Tesla"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ørsted je 1820. primijetio otklon igle kompasa."
+        },
+        {
+          "pitanje": "Što NE pojačava elektromagnet?",
+          "odgovori": [
+            "Jača struja",
+            "Više zavoja",
+            "Željezna jezgra",
+            "Plastična jezgra"
+          ],
+          "tocno": 3,
+          "objasnjenje": "Plastika ne pojačava magnetsko polje."
+        },
+        {
+          "pitanje": "Koju pretvorbu energije radi elektromotor?",
+          "odgovori": [
+            "Mehaničku u električnu",
+            "Električnu u mehaničku",
+            "Toplinsku u električnu",
+            "Kemijsku u svjetlosnu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Elektromotor pretvara električnu energiju u gibanje."
+        }
+      ]
+    },
+    {
+      "naslov": "Elektromagnetska indukcija",
+      "lekcije": [
+        {
+          "id": "indukcija",
+          "naslov": "Indukcija i generator",
+          "minuta": 9,
+          "sadrzaj": "Ako struja stvara magnetsko polje, može li magnetsko polje stvoriti struju? **Michael Faraday** je **1831.** pokazao da može.\n\n## Elektromagnetska indukcija\n\nAko magnet gurneš u zavojnicu, kroz nju poteče struja. Kad magnet miruje, struje nema. Kad ga izvlačiš, struja teče u suprotnom smjeru.\n\n==Struja se inducira samo kad se magnetsko polje kroz zavojnicu **mijenja**.==\n\nInducirani napon je veći ako:\n\n- se magnet brže giba\n- je magnet jači\n- zavojnica ima više zavoja\n\n## Generator\n\n**Generator** okreće zavojnicu u magnetskom polju (ili magnet u zavojnici) i tako proizvodi struju. Pretvara **mehaničku energiju u električnu**, obrnuto od motora.\n\n| Elektrana | Što okreće generator |\n|---|---|\n| hidroelektrana | voda |\n| vjetroelektrana | vjetar |\n| termoelektrana i nuklearna elektrana | para |\n\nGotovo sva električna energija u mreži dolazi iz generatora. Iznimka su solarne ćelije.\n\n## Izmjenična struja\n\nGenerator koji se okreće daje struju koja stalno mijenja smjer: **izmjeničnu struju**. U Europi gradska mreža ima napon **230 V** i frekvenciju **50 Hz**: struja promijeni smjer 100 puta u sekundi.\n\nBaterije daju **istosmjernu** struju koja teče stalno u jednom smjeru.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Electromagnetic induction",
+              "url": "https://en.wikipedia.org/wiki/Electromagnetic_induction"
+            },
+            {
+              "naziv": "Wikipedia (en): Electric generator",
+              "url": "https://en.wikipedia.org/wiki/Electric_generator"
+            }
+          ]
+        },
+        {
+          "id": "transformator",
+          "naslov": "Transformator i prijenos energije",
+          "minuta": 8,
+          "sadrzaj": "**Transformator** mijenja napon izmjenične struje. Ima dvije zavojnice na zajedničkoj željeznoj jezgri:\n\n- **primarna** zavojnica spojena je na izvor\n- **sekundarna** daje novi napon\n\nPromjenjiva struja u primarnoj stvara promjenjivo magnetsko polje, a ono indukcijom stvara napon u sekundarnoj.\n\n## Omjer napona\n\n> **U₁ / U₂ = N₁ / N₂**\n\nN je broj zavoja. Više zavoja na sekundarnoj znači viši napon.\n\n**Primjer:** primarna 1000 zavoja, sekundarna 50 zavoja, ulaz 230 V.\n\nU₂ = 230 · 50 / 1000 = **11,5 V**\n\n==Transformator radi samo s izmjeničnom strujom, jer mu treba promjenjivo magnetsko polje.==\n\n## Zašto dalekovodi imaju visok napon\n\nKad struja teče žicom, dio energije se gubi kao toplina, i to više što je struja jača. Ista snaga (P = U · I) može se prenijeti uz **visok napon i malu struju**, pa su gubici mali.\n\n| Mjesto | Napon |\n|---|---|\n| generator u elektrani | nekoliko kV do oko 20 kV |\n| dalekovod | 110 kV, 220 kV ili 400 kV |\n| kućna utičnica | 230 V |\n| punjač mobitela | oko 5 V |\n\nTransformatori uz elektranu podižu napon, a oni u gradu ga spuštaju.\n\n> Punjač za mobitel u sebi ima mali transformator (ili elektronički pretvarač) i ispravljač koji izmjeničnu struju pretvara u istosmjernu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Transformer",
+              "url": "https://en.wikipedia.org/wiki/Transformer"
+            },
+            {
+              "naziv": "Wikipedia (en): Electric power transmission",
+              "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kada se u zavojnici inducira struja?",
+          "odgovori": [
+            "Kad magnet miruje u njoj",
+            "Kad se magnetsko polje kroz nju mijenja",
+            "Uvijek kad je blizu magnet",
+            "Samo ako je spojena na bateriju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Inducira se samo pri promjeni polja."
+        },
+        {
+          "pitanje": "Koju pretvorbu energije radi generator?",
+          "odgovori": [
+            "Električnu u mehaničku",
+            "Mehaničku u električnu",
+            "Svjetlosnu u električnu",
+            "Kemijsku u električnu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Generator pretvara gibanje u struju."
+        },
+        {
+          "pitanje": "Transformator: 230 V, primarna 1000 zavoja, sekundarna 50. Koliki je izlazni napon?",
+          "odgovori": [
+            "4600 V",
+            "11,5 V",
+            "23 V",
+            "50 V"
+          ],
+          "tocno": 1,
+          "objasnjenje": "U₂ = 230 · 50 / 1000 = 11,5 V."
+        },
+        {
+          "pitanje": "Zašto dalekovodi koriste visok napon?",
+          "odgovori": [
+            "Struja je brža",
+            "Manji su gubici energije",
+            "Žice su tanje pa jeftinije, a gubici veći",
+            "Visok napon je sigurniji"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uz visok napon struja je mala, pa su toplinski gubici mali."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
