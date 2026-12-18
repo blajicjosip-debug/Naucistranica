@@ -1,0 +1,194 @@
+{
+  "tema": "javascript-osnove",
+  "naslov": "JavaScript osnove",
+  "podnaslov": "Varijable, tipovi, uvjeti, petlje, funkcije, nizovi i objekti te upravljanje web-stranicom (DOM).",
+  "kategorija": "Programiranje",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 3,
+  "napomena": "Ne treba ništa instalirati: u pregledniku pritisni F12, otvori karticu Console i upisuj primjere iz lekcija. Najbolje je proći tečaj HTML i CSS prije ovoga.",
+  "kljucneRijeci": [
+    "javascript",
+    "js",
+    "programiranje",
+    "web",
+    "varijable",
+    "funkcije",
+    "petlje",
+    "nizovi",
+    "objekti",
+    "dom",
+    "let",
+    "const",
+    "console.log",
+    "frontend",
+    "array"
+  ],
+  "moduli": [
+    {
+      "naslov": "Osnove jezika",
+      "lekcije": [
+        {
+          "id": "varijable",
+          "naslov": "Varijable i tipovi podataka",
+          "minuta": 9,
+          "sadrzaj": "**JavaScript** je programski jezik weba. HTML određuje sadržaj stranice, CSS izgled, a JavaScript **ponašanje**: klikove, animacije, provjeru obrazaca.\n\n## Varijable\n\n```js\nlet ime = \"Ana\";      // može se promijeniti\nconst godine = 17;    // ne može se ponovno dodijeliti\n```\n\n==Koristi **const** kad god možeš, a **let** samo kad se vrijednost mijenja. Stari *var* izbjegavaj.==\n\n## Ispis\n\n```js\nconsole.log(`Bok, ${ime}! Imaš ${godine} godina.`);\n// Bok, Ana! Imaš 17 godina.\n```\n\nTekst u kosim navodnicima (backtick) može sadržavati izraze u `${ }`.\n\n## Tipovi podataka\n\n| Tip | Primjer |\n|---|---|\n| **number** | `42`, `3.14` |\n| **string** (tekst) | `\"Zagreb\"`, `'Split'` |\n| **boolean** | `true`, `false` |\n| **undefined** | varijabla bez vrijednosti |\n| **null** | namjerno \"ništa\" |\n| **array** (niz) | `[1, 2, 3]` |\n| **object** | `{ ime: \"Ana\", godine: 17 }` |\n\n## Zamka: automatska pretvorba\n\n```js\n\"5\" + 3   // \"53\"  (spaja tekst)\n\"5\" - 3   // 2     (pretvara u broj)\n5 == \"5\"  // true  (pretvara pa uspoređuje)\n5 === \"5\" // false (uspoređuje i tip)\n```\n\n> Uvijek koristi **===** i **!==** za usporedbu. Izbjeći ćeš čudne greške.",
+          "izvori": [
+            {
+              "naziv": "MDN: JavaScript Guide",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+            },
+            {
+              "naziv": "Wikipedia (en): JavaScript",
+              "url": "https://en.wikipedia.org/wiki/JavaScript"
+            }
+          ]
+        },
+        {
+          "id": "uvjeti",
+          "naslov": "Uvjeti, petlje i funkcije",
+          "minuta": 10,
+          "sadrzaj": "## Uvjeti\n\n```js\nconst bodovi = 72;\n\nif (bodovi >= 85) {\n  console.log(\"Odličan\");\n} else if (bodovi >= 50) {\n  console.log(\"Prolaz\");\n} else {\n  console.log(\"Pad\");\n}\n```\n\nLogički operatori: `&&` (i), `||` (ili), `!` (ne).\n\n## Petlje\n\n```js\nfor (let i = 1; i <= 3; i++) {\n  console.log(i);    // 1, 2, 3\n}\n\nlet n = 10;\nwhile (n > 0) {\n  n = n - 3;\n}\n```\n\n## Funkcije\n\nFunkcija je imenovani blok koda koji se može pozvati više puta.\n\n```js\nfunction zbroj(a, b) {\n  return a + b;\n}\n\nconsole.log(zbroj(2, 3));  // 5\n```\n\nKraći zapis, **arrow funkcija**:\n\n```js\nconst kvadrat = (x) => x * x;\nconsole.log(kvadrat(4));   // 16\n```\n\n==return vraća vrijednost iz funkcije. Funkcija bez return vraća undefined.==\n\n## Opseg (scope)\n\nVarijabla napravljena s `let` ili `const` unutar `{ }` postoji samo unutar tog bloka.\n\n```js\nif (true) {\n  const tajna = 42;\n}\nconsole.log(tajna);  // greška: tajna nije definirana\n```",
+          "izvori": [
+            {
+              "naziv": "MDN: JavaScript Guide",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja ključna riječ stvara varijablu koja se ne može ponovno dodijeliti?",
+          "odgovori": [
+            "let",
+            "var",
+            "const",
+            "fix"
+          ],
+          "tocno": 2,
+          "objasnjenje": "const ne dopušta ponovnu dodjelu."
+        },
+        {
+          "pitanje": "Koliko je \"5\" + 3 u JavaScriptu?",
+          "odgovori": [
+            "8",
+            "\"53\"",
+            "2",
+            "Greška"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Plus sa stringom spaja tekst."
+        },
+        {
+          "pitanje": "Koju usporedbu treba koristiti?",
+          "odgovori": [
+            "==",
+            "===",
+            "=",
+            "=>"
+          ],
+          "tocno": 1,
+          "objasnjenje": "=== uspoređuje i vrijednost i tip."
+        },
+        {
+          "pitanje": "Što vraća funkcija bez naredbe return?",
+          "odgovori": [
+            "0",
+            "null",
+            "undefined",
+            "false"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Funkcija bez return vraća undefined."
+        }
+      ]
+    },
+    {
+      "naslov": "Podaci i web-stranica",
+      "lekcije": [
+        {
+          "id": "nizovi",
+          "naslov": "Nizovi i objekti",
+          "minuta": 9,
+          "sadrzaj": "## Nizovi (arrays)\n\n```js\nconst brojevi = [3, 7, 1, 9];\n\nbrojevi[0];          // 3 (indeksi kreću od 0)\nbrojevi.length;      // 4\nbrojevi.push(5);     // dodaje na kraj\n```\n\n## Korisne metode\n\n```js\nconst brojevi = [3, 7, 1, 9];\n\nbrojevi.map(x => x * 2);         // [6, 14, 2, 18]\nbrojevi.filter(x => x > 2);      // [3, 7, 9]\nbrojevi.reduce((a, b) => a + b, 0); // 20\nbrojevi.includes(7);             // true\n```\n\n| Metoda | Što radi |\n|---|---|\n| `map` | pretvori svaki element i vrati novi niz |\n| `filter` | zadrži elemente koji zadovoljavaju uvjet |\n| `reduce` | svedi niz na jednu vrijednost (npr. zbroj) |\n| `forEach` | napravi nešto za svaki element |\n| `find` | prvi element koji zadovoljava uvjet |\n\n==map i filter ne mijenjaju izvorni niz, nego vraćaju novi.==\n\n## Objekti\n\nObjekt grupira povezane podatke kao parove **ključ: vrijednost**.\n\n```js\nconst ucenik = {\n  ime: \"Marko\",\n  razred: \"3b\",\n  ocjene: [5, 4, 5]\n};\n\nucenik.ime;             // \"Marko\"\nucenik.ocjene.length;   // 3\nucenik.grad = \"Split\";  // dodaje novo svojstvo\n```\n\nNiz objekata je najčešći oblik podataka na webu (popis proizvoda, korisnika, poruka). Format **JSON**, kojim web-aplikacije razmjenjuju podatke, izgleda gotovo isto kao JavaScript objekti.",
+          "izvori": [
+            {
+              "naziv": "MDN: JavaScript Guide",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+            },
+            {
+              "naziv": "MDN: Array",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+            }
+          ]
+        },
+        {
+          "id": "dom",
+          "naslov": "Upravljanje stranicom (DOM)",
+          "minuta": 9,
+          "sadrzaj": "Preglednik pretvara HTML u stablo objekata, **DOM** (Document Object Model). JavaScript preko DOM-a može čitati i mijenjati stranicu.\n\n## Odabir elemenata\n\n```html\n<h1 id=\"naslov\">Bok!</h1>\n<button class=\"gumb\">Klikni</button>\n```\n\n```js\nconst naslov = document.querySelector(\"#naslov\");\nconst gumb = document.querySelector(\".gumb\");\n```\n\n`querySelector` prima isti zapis kao CSS: `#id`, `.klasa`, `p`.\n\n## Mijenjanje\n\n```js\nnaslov.textContent = \"Dobrodošli!\";\nnaslov.style.color = \"crimson\";\nnaslov.classList.add(\"istaknuto\");\n```\n\n## Događaji\n\n==addEventListener kaže pregledniku: kad se dogodi X, pokreni ovu funkciju.==\n\n```js\nlet brojac = 0;\n\ngumb.addEventListener(\"click\", () => {\n  brojac++;\n  naslov.textContent = `Kliknuto ${brojac} puta`;\n});\n```\n\nČesti događaji: `click`, `input` (tipkanje u polje), `submit` (slanje obrasca), `keydown`, `mouseover`.\n\n## Spajanje s HTML-om\n\nSkriptu dodaješ na kraj `<body>` ili s atributom `defer`:\n\n```html\n<script src=\"skripta.js\" defer></script>\n```\n\n> Sljedeći koraci nakon osnova: dohvaćanje podataka s interneta (`fetch`), asinkroni kod (`async/await`), a zatim alati poput Reacta.",
+          "izvori": [
+            {
+              "naziv": "MDN: Introduction to the DOM",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction"
+            },
+            {
+              "naziv": "MDN: addEventListener",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je indeks prvog elementa niza?",
+          "odgovori": [
+            "1",
+            "0",
+            "−1",
+            "Ovisi o nizu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Indeksi u JavaScriptu kreću od 0."
+        },
+        {
+          "pitanje": "Što vraća [1, 2, 3].map(x => x * 10)?",
+          "odgovori": [
+            "[10, 20, 30]",
+            "60",
+            "[1, 2, 3]",
+            "[11, 12, 13]"
+          ],
+          "tocno": 0,
+          "objasnjenje": "map primjenjuje funkciju na svaki element."
+        },
+        {
+          "pitanje": "Kako odabrati element s id=\"naslov\"?",
+          "odgovori": [
+            "document.querySelector(\"naslov\")",
+            "document.querySelector(\"#naslov\")",
+            "document.querySelector(\".naslov\")",
+            "document.id(\"naslov\")"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Id se označava s #, kao u CSS-u."
+        },
+        {
+          "pitanje": "Čime se reagira na klik gumba?",
+          "odgovori": [
+            "gumb.onClick = true",
+            "gumb.addEventListener(\"click\", funkcija)",
+            "gumb.click.listen()",
+            "document.click(gumb)"
+          ],
+          "tocno": 1,
+          "objasnjenje": "addEventListener veže funkciju za događaj."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
