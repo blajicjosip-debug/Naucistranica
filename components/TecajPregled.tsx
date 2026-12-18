@@ -211,7 +211,7 @@ export default function TecajPregled({
             })}
           </ol>
 
-          <Link href="/" className="k-izbornik-dom">
+          <Link href="/tecajevi" className="k-izbornik-dom">
             Svi tečajevi
           </Link>
         </div>
