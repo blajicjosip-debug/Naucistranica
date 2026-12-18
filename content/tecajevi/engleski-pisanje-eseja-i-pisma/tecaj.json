@@ -1,0 +1,176 @@
+{
+  "tema": "engleski-pisanje-eseja-i-pisma",
+  "naslov": "Engleski: pisanje eseja i formalnog e-maila",
+  "podnaslov": "Struktura eseja mišljenja, poveznice (linking words), formalni i neformalni stil te pisanje e-maila.",
+  "kategorija": "Engleski jezik",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Na ispitu prvo napiši plan od 4 do 5 natuknica (uvod, 2 do 3 argumenta, zaključak). Dvije minute planiranja štede deset minuta lutanja. Točne upute i broj riječi uvijek provjeri u ispitnom katalogu NCVVO-a.",
+  "kljucneRijeci": [
+    "engleski esej",
+    "essay",
+    "opinion essay",
+    "linking words",
+    "formal email",
+    "formalno pismo",
+    "writing",
+    "pisanje",
+    "matura engleski",
+    "engleski jezik",
+    "however",
+    "furthermore",
+    "in conclusion"
+  ],
+  "moduli": [
+    {
+      "naslov": "Esej",
+      "lekcije": [
+        {
+          "id": "struktura",
+          "naslov": "Struktura eseja mišljenja",
+          "minuta": 9,
+          "sadrzaj": "**Esej mišljenja** (*opinion essay*) iznosi tvoj stav o nekoj temi i potkrepljuje ga argumentima.\n\n## Struktura\n\n| Dio | Sadržaj | Duljina |\n|---|---|---|\n| **uvod** | uvedi temu i jasno iznesi svoj stav (teza) | 2 – 3 rečenice |\n| **razrada 1** | prvi argument + objašnjenje + primjer | odlomak |\n| **razrada 2** | drugi argument + objašnjenje + primjer | odlomak |\n| **(protuargument)** | suprotno mišljenje i zašto ga odbacuješ | odlomak |\n| **zaključak** | ponovi stav drugim riječima, sažmi | 2 – 3 rečenice |\n\n==Svaki odlomak počinje rečenicom koja kaže o čemu je odlomak (*topic sentence*).==\n\n## Primjer uvoda\n\n*Topic: Should mobile phones be banned in schools?*\n\n> *Mobile phones have become an essential part of teenagers' lives. However, I strongly believe that their use during lessons should be restricted, as they distract students and reduce face-to-face communication.*\n\n## Primjer odlomka\n\n> ***Firstly**, phones are a major source of distraction. Notifications from social media constantly interrupt students' concentration. **For example**, a student who checks messages during a maths lesson may miss a key explanation. **As a result**, their grades are likely to suffer.*\n\nStruktura: **tvrdnja → objašnjenje → primjer → posljedica**.\n\n## Zaključak\n\n> ***In conclusion**, although phones can be useful learning tools, I am convinced that limiting their use in class would help students focus and communicate better.*\n\nU zaključku **ne uvodi nove argumente**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Essay",
+              "url": "https://en.wikipedia.org/wiki/Essay"
+            },
+            {
+              "naziv": "Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            }
+          ]
+        },
+        {
+          "id": "linking",
+          "naslov": "Poveznice i formalni stil",
+          "minuta": 8,
+          "sadrzaj": "## Poveznice (linking words)\n\n| Svrha | Izrazi |\n|---|---|\n| nabrajanje | Firstly, Secondly, Finally, In addition, Furthermore, Moreover |\n| suprotnost | However, On the other hand, Although, Despite, Nevertheless, Whereas |\n| primjer | For example, For instance, such as |\n| posljedica | Therefore, As a result, Consequently, Thus |\n| mišljenje | In my opinion, I believe, I am convinced that, It seems to me |\n| zaključak | In conclusion, To sum up, All in all |\n\n==Despite i in spite of idu s imenicom ili -ing oblikom, ne s rečenicom: *Despite the rain*, *Despite being tired*. Although ide s rečenicom: *Although it was raining*.==\n\n## Formalni stil u eseju\n\n| Izbjegavaj | Koristi |\n|---|---|\n| don't, can't, it's | do not, cannot, it is |\n| a lot of | many, a great deal of, a large number of |\n| get | obtain, receive, become |\n| kids | children |\n| I think (stalno) | I believe, In my view, It is clear that |\n| So,… na početku | Therefore,… |\n\n## Česte greške\n\n- **people is** → people **are**\n- **informations** → **information** (nebrojivo)\n- **more better** → **better**\n- **I am agree** → **I agree**\n- **depend of** → depend **on**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Essay",
+              "url": "https://en.wikipedia.org/wiki/Essay"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što treba sadržavati uvod eseja mišljenja?",
+          "odgovori": [
+            "Sve argumente",
+            "Temu i jasan stav",
+            "Samo pitanje",
+            "Zaključak"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uvod uvodi temu i iznosi tezu."
+        },
+        {
+          "pitanje": "Koja poveznica izražava suprotnost?",
+          "odgovori": [
+            "Furthermore",
+            "However",
+            "For instance",
+            "Therefore"
+          ],
+          "tocno": 1,
+          "objasnjenje": "However znači međutim."
+        },
+        {
+          "pitanje": "Koja je rečenica pravilna?",
+          "odgovori": [
+            "Despite it was raining, we went out.",
+            "Although the rain, we went out.",
+            "Despite the rain, we went out.",
+            "Despite of the rain, we went out."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Despite + imenica."
+        },
+        {
+          "pitanje": "Što ne smiješ raditi u zaključku?",
+          "odgovori": [
+            "Ponoviti stav",
+            "Sažeti argumente",
+            "Uvoditi nove argumente",
+            "Koristiti 'In conclusion'"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Zaključak ne donosi nove argumente."
+        }
+      ]
+    },
+    {
+      "naslov": "E-mail i pismo",
+      "lekcije": [
+        {
+          "id": "email",
+          "naslov": "Formalni i neformalni e-mail",
+          "minuta": 9,
+          "sadrzaj": "## Formalni e-mail\n\nPiše se nepoznatoj osobi ili ustanovi: prijava za posao, upit, pritužba.\n\n| Dio | Primjer |\n|---|---|\n| pozdrav (ne znaš ime) | *Dear Sir or Madam,* |\n| pozdrav (znaš ime) | *Dear Mr Smith, / Dear Ms Jones,* |\n| razlog pisanja | *I am writing to enquire about… / to apply for… / to complain about…* |\n| glavni dio | jasni odlomci, svaki s jednom temom |\n| završetak | *I look forward to hearing from you.* |\n| odjava (ne znaš ime) | *Yours faithfully,* |\n| odjava (znaš ime) | *Yours sincerely,* |\n\n==Dear Sir or Madam → Yours faithfully. Dear Mr Smith → Yours sincerely.== (U američkom engleskom češće se koristi samo *Sincerely,*.)\n\n## Primjer formalnog e-maila\n\n> *Dear Sir or Madam,*\n>\n> *I am writing to enquire about the summer language course advertised on your website. I would be grateful if you could send me more information about the accommodation and the total cost.*\n>\n> *Could you also tell me whether there are any discounts for students?*\n>\n> *I look forward to hearing from you.*\n>\n> *Yours faithfully,*\n> *Ana Horvat*\n\n## Neformalni e-mail\n\nPrijatelju: opušteniji stil, skraćeni oblici, pitanja, uzvici.\n\n| Formalno | Neformalno |\n|---|---|\n| Dear Sir or Madam, | Hi Tom, / Dear Tom, |\n| I am writing to inform you… | Just wanted to let you know… |\n| I would be grateful if… | Could you…? |\n| I look forward to hearing from you. | Write soon! / Can't wait to hear from you! |\n| Yours faithfully, | Best wishes, / Love, / See you, |\n\n## Savjeti za ispit\n\n- odgovori na **sve točke** zadatka (često su tri ili četiri natuknice)\n- drži se zadanog broja riječi\n- ne miješaj formalni i neformalni stil",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Letter (message)",
+              "url": "https://en.wikipedia.org/wiki/Letter_(message)"
+            },
+            {
+              "naziv": "Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kojom odjavom završava pismo koje počinje s 'Dear Sir or Madam'?",
+          "odgovori": [
+            "Yours sincerely",
+            "Yours faithfully",
+            "Love",
+            "See you"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kad ne znaš ime: Yours faithfully."
+        },
+        {
+          "pitanje": "Kako formalno započeti e-mail s upitom?",
+          "odgovori": [
+            "Hey!",
+            "I am writing to enquire about…",
+            "What's up?",
+            "Just wanted to ask…"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Formalni razlog pisanja: I am writing to enquire about…"
+        },
+        {
+          "pitanje": "Koja je fraza prikladna za kraj formalnog e-maila?",
+          "odgovori": [
+            "Write soon!",
+            "I look forward to hearing from you.",
+            "Bye!",
+            "Catch you later!"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Standardna formalna završna rečenica."
+        },
+        {
+          "pitanje": "Što je najvažnije u ispitnom zadatku pisanja?",
+          "odgovori": [
+            "Koristiti što teže riječi",
+            "Odgovoriti na sve tražene točke",
+            "Pisati što dulje",
+            "Pisati samo jednim odlomkom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Treba pokriti sve točke zadatka."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
