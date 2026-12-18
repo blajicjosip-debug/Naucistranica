@@ -1,0 +1,194 @@
+{
+  "tema": "toplina-i-temperatura",
+  "naslov": "Toplina i temperatura",
+  "podnaslov": "Temperatura i čestice, toplina i specifični toplinski kapacitet, agregatna stanja i prijenos topline.",
+  "kategorija": "Fizika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Temperatura i toplina nisu isto. Temperatura kaže koliko je nešto toplo, a toplina koliko je energije prešlo. Ako to razlikuješ, pola zadataka je riješeno.",
+  "kljucneRijeci": [
+    "toplina",
+    "temperatura",
+    "kelvin",
+    "celzij",
+    "specifični toplinski kapacitet",
+    "specificni toplinski kapacitet",
+    "taljenje",
+    "isparavanje",
+    "agregatna stanja",
+    "vođenje topline",
+    "strujanje",
+    "zračenje",
+    "termodinamika",
+    "fizika",
+    "toplinsko širenje"
+  ],
+  "moduli": [
+    {
+      "naslov": "Temperatura i toplina",
+      "lekcije": [
+        {
+          "id": "temperatura",
+          "naslov": "Temperatura",
+          "minuta": 8,
+          "sadrzaj": "Sve tvari sastoje se od čestica koje se neprestano gibaju. ==Temperatura je mjera prosječne kinetičke energije čestica: što se brže gibaju, temperatura je viša.==\n\n## Temperaturne ljestvice\n\n| Ljestvica | Oznaka | Voda se ledi | Voda vrije |\n|---|---|---|---|\n| Celzijeva | °C | 0 °C | 100 °C |\n| Kelvinova | K | 273,15 K | 373,15 K |\n| Fahrenheitova | °F | 32 °F | 212 °F |\n\n**Pretvorba:** T(K) = t(°C) + 273,15 (u zadacima često + 273)\n\n## Apsolutna nula\n\n**0 K = −273,15 °C** je najniža moguća temperatura, pri kojoj bi gibanje čestica bilo najmanje moguće. Ne može se postići, ali može joj se jako približiti. Kelvinova ljestvica nema negativnih vrijednosti.\n\nPromjena od 1 °C jednaka je promjeni od 1 K. Zato je razlika temperatura ista u obje ljestvice: s 20 °C na 30 °C je porast od 10 K.\n\n## Toplinsko širenje\n\nVećina tvari pri zagrijavanju se **širi**, jer čestice titraju jače i razmiču se.\n\n- tračnice i mostovi imaju **dilatacijske procjepe**\n- dalekovodi ljeti više vise\n- termometar radi jer se tekućina u njemu širi\n\n**Iznimka: voda.** Voda ima najveću gustoću pri **4 °C**. Led je rjeđi od vode pa pliva. Zato se jezera lede odozgo, a ribe preživljavaju zimu u vodi od oko 4 °C na dnu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Temperature",
+              "url": "https://en.wikipedia.org/wiki/Temperature"
+            },
+            {
+              "naziv": "Wikipedia (en): Absolute zero",
+              "url": "https://en.wikipedia.org/wiki/Absolute_zero"
+            }
+          ]
+        },
+        {
+          "id": "toplina",
+          "naslov": "Toplina i specifični toplinski kapacitet",
+          "minuta": 9,
+          "sadrzaj": "**Toplina** (Q) je energija koja prelazi s tijela više temperature na tijelo niže temperature. Mjeri se u **džulima (J)**.\n\n==Toplina sama od sebe uvijek prelazi s toplijeg na hladnije tijelo, dok se temperature ne izjednače.==\n\n## Koliko topline treba za zagrijavanje\n\n> **Q = m · c · Δt**\n\n| Oznaka | Značenje | Jedinica |\n|---|---|---|\n| m | masa | kg |\n| c | specifični toplinski kapacitet | J/(kg·°C) ili J/(kg·K) |\n| Δt | promjena temperature | °C ili K |\n\n**Specifični toplinski kapacitet** kaže koliko je topline potrebno da se 1 kg tvari zagrije za 1 °C.\n\n| Tvar | c u J/(kg·°C) |\n|---|---|\n| **voda** | 4186 (često 4200) |\n| led | oko 2100 |\n| aluminij | oko 900 |\n| željezo | oko 450 |\n| bakar | oko 385 |\n\n**Primjer:** koliko topline treba da se 2 kg vode zagrije od 20 °C do 100 °C?\n\nQ = 2 · 4186 · 80 = **669 760 J ≈ 670 kJ**\n\n## Zašto je voda posebna\n\nVoda ima vrlo velik specifični toplinski kapacitet: sporo se grije i sporo hladi. Zato:\n\n- more ljeti hladi, a zimi grije obalu (blaga sredozemna klima)\n- vodom se hlade motori automobila\n- termofor s vodom dugo ostaje topao\n\n## Toplinska ravnoteža\n\nKad pomiješaš toplu i hladnu vodu, toplina koju preda topla jednaka je toplini koju primi hladna:\n\nQ(predano) = Q(primljeno)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Heat",
+              "url": "https://en.wikipedia.org/wiki/Heat"
+            },
+            {
+              "naziv": "Wikipedia (en): Specific heat capacity",
+              "url": "https://en.wikipedia.org/wiki/Specific_heat_capacity"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je 27 °C u kelvinima (približno)?",
+          "odgovori": [
+            "27 K",
+            "300 K",
+            "246 K",
+            "327 K"
+          ],
+          "tocno": 1,
+          "objasnjenje": "27 + 273 = 300 K."
+        },
+        {
+          "pitanje": "Što je temperatura?",
+          "odgovori": [
+            "Količina topline u tijelu",
+            "Mjera prosječne kinetičke energije čestica",
+            "Masa čestica",
+            "Isto što i toplina"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Temperatura mjeri prosječnu kinetičku energiju čestica."
+        },
+        {
+          "pitanje": "Pri kojoj temperaturi voda ima najveću gustoću?",
+          "odgovori": [
+            "0 °C",
+            "4 °C",
+            "100 °C",
+            "−4 °C"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Voda je najgušća pri 4 °C."
+        },
+        {
+          "pitanje": "Koliko topline treba da se 1 kg vode zagrije za 10 °C (c = 4200 J/kg°C)?",
+          "odgovori": [
+            "420 J",
+            "4200 J",
+            "42 000 J",
+            "420 000 J"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Q = 1 · 4200 · 10 = 42 000 J."
+        }
+      ]
+    },
+    {
+      "naslov": "Agregatna stanja i prijenos topline",
+      "lekcije": [
+        {
+          "id": "stanja",
+          "naslov": "Promjene agregatnih stanja",
+          "minuta": 8,
+          "sadrzaj": "| Promjena | Iz | U | Toplina |\n|---|---|---|---|\n| **taljenje** | čvrsto | tekuće | prima se |\n| **skrućivanje** | tekuće | čvrsto | oslobađa se |\n| **isparavanje** | tekuće | plinovito | prima se |\n| **kondenzacija** | plinovito | tekuće | oslobađa se |\n| **sublimacija** | čvrsto | plinovito | prima se |\n| **depozicija** | plinovito | čvrsto | oslobađa se |\n\n## Temperatura se ne mijenja\n\n==Dok se led tali, temperatura ostaje 0 °C, iako stalno dovodiš toplinu.== Sva energija troši se na kidanje veza među česticama. Isto vrijedi za vrenje na 100 °C.\n\n## Latentna toplina\n\nToplina potrebna za promjenu stanja:\n\n> **Q = m · L**\n\n| Promjena (voda) | L |\n|---|---|\n| taljenje leda | oko 334 kJ/kg |\n| isparavanje vode | oko 2260 kJ/kg |\n\nZa taljenje 0,5 kg leda treba Q = 0,5 · 334 = **167 kJ**.\n\n## Hlapljenje i vrenje\n\n- **hlapljenje** se događa na površini tekućine pri bilo kojoj temperaturi (rublje se suši)\n- **vrenje** se događa u cijeloj tekućini pri točno određenoj temperaturi (vrelište)\n\nVrelište ovisi o tlaku. Na vrhu visoke planine voda vrije ispod 100 °C, a u ekspres-loncu iznad 100 °C, pa se hrana brže kuha.\n\nHlapljenje hladi: znoj isparava i odnosi toplinu s kože.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Phase transition",
+              "url": "https://en.wikipedia.org/wiki/Phase_transition"
+            },
+            {
+              "naziv": "Wikipedia (en): Latent heat",
+              "url": "https://en.wikipedia.org/wiki/Latent_heat"
+            }
+          ]
+        },
+        {
+          "id": "prijenos",
+          "naslov": "Prijenos topline",
+          "minuta": 7,
+          "sadrzaj": "Toplina se prenosi na tri načina:\n\n| Način | Kako | Primjer |\n|---|---|---|\n| **vođenje** (kondukcija) | čestice predaju energiju susjednim česticama, bez premještanja tvari | žlica u vrućem čaju se zagrije |\n| **strujanje** (konvekcija) | topla tekućina ili plin se diže, a hladna spušta | grijanje sobe radijatorom, morske struje |\n| **zračenje** (radijacija) | elektromagnetski valovi, ne treba tvar | Sunce grije Zemlju kroz svemir |\n\n==Zračenje je jedini način prijenosa topline kroz vakuum.==\n\n## Vodiči i izolatori\n\n| Dobri vodiči topline | Loši vodiči (izolatori) |\n|---|---|\n| metali (bakar, aluminij, srebro) | drvo, plastika, stiropor, **zrak**, perje, vuna |\n\nMnogi izolatori dobro griju jer **zadržavaju zrak**: perjanica, vunena vesta, dvostruki prozori, stiropor na fasadi.\n\n## Termosica\n\nTermosica sprječava sva tri načina:\n\n- vakuum između stijenki sprječava vođenje i strujanje\n- posrebrene stijenke odbijaju zračenje\n- čep sprječava strujanje i hlapljenje\n\n## Boja i zračenje\n\nTamne površine bolje upijaju zračenje (crna majica ljeti je vruća), a svijetle ga odbijaju. Zato su kuće u toplim krajevima često bijele.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Heat transfer",
+              "url": "https://en.wikipedia.org/wiki/Heat_transfer"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što se događa s temperaturom leda dok se tali?",
+          "odgovori": [
+            "Raste",
+            "Pada",
+            "Ostaje 0 °C",
+            "Naglo skače na 100 °C"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Toplina se troši na promjenu stanja, temperatura je stalna."
+        },
+        {
+          "pitanje": "Kako se zove prijelaz iz plinovitog u tekuće stanje?",
+          "odgovori": [
+            "Isparavanje",
+            "Kondenzacija",
+            "Sublimacija",
+            "Taljenje"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kondenzacija je prijelaz plina u tekućinu."
+        },
+        {
+          "pitanje": "Kojim načinom Sunčeva toplina dolazi do Zemlje?",
+          "odgovori": [
+            "Vođenjem",
+            "Strujanjem",
+            "Zračenjem",
+            "Kondenzacijom"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Kroz vakuum toplina putuje samo zračenjem."
+        },
+        {
+          "pitanje": "Zašto vunena vesta grije?",
+          "odgovori": [
+            "Proizvodi toplinu",
+            "Zadržava zrak koji je loš vodič topline",
+            "Upija sunčevu svjetlost",
+            "Vodi toplinu prema tijelu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zarobljeni zrak je dobar izolator."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
