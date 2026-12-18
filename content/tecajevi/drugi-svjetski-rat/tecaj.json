@@ -1,0 +1,260 @@
+{
+  "tema": "drugi-svjetski-rat",
+  "naslov": "Drugi svjetski rat",
+  "podnaslov": "Uzroci, glavne prekretnice i posljedice najvećeg rata u povijesti (1939. – 1945.) te rat na hrvatskom tlu.",
+  "kategorija": "Povijest",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 4,
+  "napomena": "Rat najlakše pamtiš kao priču u tri čina: uspjesi Sila Osovine (1939. – 1941.), prekretnica (1942. – 1943.) i pobjeda saveznika (1944. – 1945.).",
+  "kljucneRijeci": [
+    "drugi svjetski rat",
+    "2. svjetski rat",
+    "1939",
+    "1945",
+    "hitler",
+    "holokaust",
+    "staljingrad",
+    "normandija",
+    "dan d",
+    "nezavisna drzava hrvatska",
+    "ndh",
+    "partizani",
+    "antifasizam",
+    "zavnoh",
+    "povijest",
+    "sile osovine",
+    "saveznici"
+  ],
+  "moduli": [
+    {
+      "naslov": "Put u rat i prve pobjede Osovine",
+      "lekcije": [
+        {
+          "id": "uzroci",
+          "naslov": "Uzroci rata",
+          "minuta": 9,
+          "sadrzaj": "## Posljedice Prvog svjetskog rata\n\n**Versajski ugovor** ponizio je Njemačku: ratne odštete, gubitak teritorija i ograničena vojska. Mnogi Nijemci tražili su osvetu.\n\n## Velika gospodarska kriza\n\nKriza 1929. donijela je masovnu nezaposlenost. U teškim vremenima ljudi su se okretali onima koji su obećavali jednostavna rješenja.\n\n## Totalitarni režimi\n\n- **Italija**: fašisti pod vodstvom **Benita Mussolinija** na vlasti od 1922.\n- **Njemačka**: nacisti pod vodstvom **Adolfa Hitlera** na vlasti od 1933.\n- **SSSR**: komunistička diktatura **Josifa Staljina**\n- **Japan**: militaristička vlada koja osvaja Kinu\n\n==Nacistička ideologija temeljila se na rasizmu i antisemitizmu== te na ideji \"životnog prostora\" (Lebensraum) na istoku Europe.\n\n## Politika popuštanja\n\nHitler je korak po korak kršio Versajski ugovor: ponovno je naoružao vojsku, 1938. pripojio Austriju (**Anschluss**), a zatim tražio dio Čehoslovačke. Britanija i Francuska su na **Münchenskoj konferenciji** (1938.) popustile, nadajući se da će tako sačuvati mir.\n\n## Pakt Ribbentrop – Molotov\n\nU kolovozu 1939. Njemačka i SSSR potpisali su ugovor o nenapadanju, s tajnim dogovorom o podjeli Poljske. Hitler više nije morao strahovati od rata na istoku.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Drugi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Drugi_svjetski_rat"
+            },
+            {
+              "naziv": "Wikipedia (en): World War II",
+              "url": "https://en.wikipedia.org/wiki/World_War_II"
+            }
+          ]
+        },
+        {
+          "id": "pocetak",
+          "naslov": "1939. – 1941.: munjeviti rat",
+          "minuta": 9,
+          "sadrzaj": "## Početak rata\n\n**1. rujna 1939.** Njemačka napada **Poljsku**. Dva dana kasnije Velika Britanija i Francuska objavljuju rat Njemačkoj.\n\n## Blitzkrieg\n\nNijemci su ratovali **munjevitim ratom**: brzi prodori tenkova uz podršku zrakoplovstva. Poljska je pala za nekoliko tjedana.\n\n| Godina | Događaj |\n|---|---|\n| 1940. | Njemačka zauzima Dansku, Norvešku, Nizozemsku, Belgiju |\n| lipanj 1940. | ==pada **Francuska**== |\n| 1940. | **Bitka za Britaniju**: britansko zrakoplovstvo odbija njemačke napade |\n| travanj 1941. | napad na Jugoslaviju i Grčku |\n| 22. 6. 1941. | **Operacija Barbarossa**: napad na SSSR |\n| 7. 12. 1941. | Japan napada američku bazu **Pearl Harbor**; SAD ulaze u rat |\n\n## Dva saveza\n\n| Sile Osovine | Saveznici |\n|---|---|\n| Njemačka | Velika Britanija |\n| Italija | SSSR (od 1941.) |\n| Japan | SAD (od 1941.) |\n| | i mnoge druge države |\n\nBritanijom je tada upravljao **Winston Churchill**, a SAD-om **Franklin D. Roosevelt**.\n\n> Krajem 1941. Osovina je bila na vrhuncu moći, ali je ulaskom SSSR-a i SAD-a u rat protiv sebe imala daleko jače neprijatelje.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Drugi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Drugi_svjetski_rat"
+            },
+            {
+              "naziv": "Wikipedia (en): World War II",
+              "url": "https://en.wikipedia.org/wiki/World_War_II"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kojim je događajem započeo Drugi svjetski rat?",
+          "odgovori": [
+            "Napadom na Pearl Harbor",
+            "Njemačkim napadom na Poljsku",
+            "Padom Francuske",
+            "Anschlussom Austrije"
+          ],
+          "tocno": 1,
+          "objasnjenje": "1. rujna 1939. Njemačka napada Poljsku."
+        },
+        {
+          "pitanje": "Što je bila Operacija Barbarossa?",
+          "odgovori": [
+            "Iskrcavanje u Normandiji",
+            "Njemački napad na SSSR",
+            "Bitka za Britaniju",
+            "Japanski napad na SAD"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Napad na SSSR počeo je 22. lipnja 1941."
+        },
+        {
+          "pitanje": "Zašto su SAD ušle u rat?",
+          "odgovori": [
+            "Zbog pada Francuske",
+            "Zbog napada na Pearl Harbor",
+            "Zbog napada na Poljsku",
+            "Zbog Münchenske konferencije"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Japan je 7. prosinca 1941. napao Pearl Harbor."
+        }
+      ]
+    },
+    {
+      "naslov": "Prekretnica i kraj",
+      "lekcije": [
+        {
+          "id": "prekretnica",
+          "naslov": "Prekretnica i pobjeda saveznika",
+          "minuta": 10,
+          "sadrzaj": "## Prekretnica (1942. – 1943.)\n\n| Bitka | Što se dogodilo |\n|---|---|\n| **Midway** (1942.) | američka mornarica pobjeđuje Japan na Pacifiku |\n| **El Alamein** (1942.) | Britanci zaustavljaju Nijemce u sjevernoj Africi |\n| **Staljingrad** (1942. – 1943.) | ==najveći poraz njemačke vojske; Sovjeti prelaze u napad== |\n\nNakon Staljingrada Crvena armija polako potiskuje Nijemce prema zapadu. Saveznici 1943. iskrcavaju se u Italiji i Mussolini pada.\n\n## Dan D\n\n**6. lipnja 1944.** saveznici se iskrcavaju u **Normandiji** (Francuska). To je bila najveća pomorska invazija u povijesti. Njemačka je sad bila stisnuta sa zapada i istoka.\n\n## Kraj rata u Europi\n\n- u travnju 1945. Sovjeti ulaze u **Berlin**, Hitler počini samoubojstvo\n- **8. svibnja 1945.** Njemačka bezuvjetno kapitulira (**Dan pobjede u Europi**)\n\n## Kraj rata na Pacifiku\n\nSAD bacaju **atomske bombe** na **Hirošimu** (6. kolovoza) i **Nagasaki** (9. kolovoza 1945.). Japan kapitulira **2. rujna 1945.** Rat je završen.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Drugi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Drugi_svjetski_rat"
+            },
+            {
+              "naziv": "Wikipedia (en): World War II",
+              "url": "https://en.wikipedia.org/wiki/World_War_II"
+            }
+          ]
+        },
+        {
+          "id": "posljedice",
+          "naslov": "Holokaust i posljedice rata",
+          "minuta": 9,
+          "sadrzaj": "## Holokaust\n\n**Holokaust** (Šoa) je sustavno ubijanje Židova koje su provodili nacistička Njemačka i njezini saveznici. ==Ubijeno je oko 6 milijuna Židova==, kao i stotine tisuća Roma, osoba s invaliditetom, političkih protivnika i drugih.\n\nUbijanja su se provodila u **logorima smrti** poput Auschwitza, gdje su ljudi ubijani u plinskim komorama. 27. siječnja, dan oslobođenja Auschwitza, obilježava se kao Međunarodni dan sjećanja na žrtve holokausta.\n\n## Ljudske žrtve\n\nU ratu je poginulo oko **70 do 85 milijuna ljudi**, više civila nego vojnika. Najviše žrtava imali su SSSR, Kina, Poljska i Njemačka.\n\n## Posljedice\n\n- osnovani su **Ujedinjeni narodi** (1945.) da bi čuvali mir\n- **Nürnberški procesi**: nacistički vođe suđeni su za ratne zločine i zločine protiv čovječnosti\n- Europa je podijeljena na zapadni i istočni (sovjetski) blok, što vodi u **Hladni rat**\n- SAD i SSSR postaju dvije **supersile**\n- počinje **dekolonizacija**: kolonije u Aziji i Africi postupno dobivaju neovisnost\n\n> Pojmovi \"genocid\" i \"zločin protiv čovječnosti\" ušli su u međunarodno pravo upravo nakon Drugog svjetskog rata.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): World War II",
+              "url": "https://en.wikipedia.org/wiki/World_War_II"
+            },
+            {
+              "naziv": "Wikipedia (en): The Holocaust",
+              "url": "https://en.wikipedia.org/wiki/The_Holocaust"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja se bitka smatra prekretnicom rata na istočnom bojištu?",
+          "odgovori": [
+            "Bitka za Britaniju",
+            "Staljingradska bitka",
+            "Bitka kod Midwaya",
+            "Bitka na Marni"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Nakon Staljingrada Sovjeti prelaze u napad."
+        },
+        {
+          "pitanje": "Što se dogodilo 6. lipnja 1944.?",
+          "odgovori": [
+            "Kapitulacija Njemačke",
+            "Iskrcavanje u Normandiji",
+            "Bomba na Hirošimu",
+            "Napad na Poljsku"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Dan D, iskrcavanje saveznika u Normandiji."
+        },
+        {
+          "pitanje": "Koliko je Židova ubijeno u holokaustu?",
+          "odgovori": [
+            "Oko 600 000",
+            "Oko 6 milijuna",
+            "Oko 60 milijuna",
+            "Oko 1 milijun"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Oko 6 milijuna."
+        },
+        {
+          "pitanje": "Koja je organizacija osnovana 1945. radi očuvanja mira?",
+          "odgovori": [
+            "Liga naroda",
+            "Europska unija",
+            "Ujedinjeni narodi",
+            "NATO"
+          ],
+          "tocno": 2,
+          "objasnjenje": "UN su osnovani 1945."
+        }
+      ]
+    },
+    {
+      "naslov": "Hrvatska u Drugom svjetskom ratu",
+      "lekcije": [
+        {
+          "id": "hrvatska",
+          "naslov": "NDH i antifašistički pokret",
+          "minuta": 11,
+          "sadrzaj": "## Napad na Jugoslaviju\n\nSile Osovine napale su Kraljevinu Jugoslaviju **6. travnja 1941.**, a ona je kapitulirala za manje od dva tjedna.\n\n## Nezavisna Država Hrvatska\n\n**10. travnja 1941.** proglašena je **Nezavisna Država Hrvatska (NDH)**, pod vlašću ustaškog pokreta i **Ante Pavelića**. NDH je bila ==država pod zaštitom i kontrolom Njemačke i Italije==.\n\n- **Rimskim ugovorima** (svibanj 1941.) NDH je Italiji prepustila velik dio Dalmacije i otoka.\n- Ustaški režim provodio je rasne zakone i progone **Srba, Židova, Roma** i antifašista. U sustavu logora, od kojih je najveći bio **Jasenovac**, ubijeni su deseci tisuća ljudi.\n\n## Antifašistički pokret\n\nOtpor je organizirala Komunistička partija pod vodstvom **Josipa Broza Tita**.\n\n| Datum | Događaj |\n|---|---|\n| 22. 6. 1941. | kod Siska osnovan **Sisački partizanski odred** |\n| 1943. | zasjeda **ZAVNOH**, najviše političko tijelo antifašističkog pokreta u Hrvatskoj |\n| 29. 11. 1943. | zasjedanje **AVNOJ-a** u Jajcu postavlja temelje nove Jugoslavije |\n\nPartizanski pokret postao je jedan od najvećih pokreta otpora u okupiranoj Europi. Djelovali su i **četnici**, srpski nacionalistički pokret, koji su također činili zločine nad Hrvatima i Muslimanima.\n\n## Kraj rata\n\nU svibnju 1945. partizanske snage oslobađaju Zagreb. Dio vojnika NDH i civila povlačio se prema Austriji, gdje su kod **Bleiburga** predani jugoslavenskoj vojsci. ==Uslijedila su masovna ubijanja zarobljenika i civila na takozvanom križnom putu.==\n\n## Važnost za današnju Hrvatsku\n\nNa odlukama ZAVNOH-a temelji se hrvatska državnost unutar socijalističke Jugoslavije. **Ustav Republike Hrvatske** u izvorišnim osnovama spominje odluke ZAVNOH-a kao jedan od temelja hrvatske državnosti.\n\n> 22. lipnja, Dan antifašističke borbe, državni je praznik u Hrvatskoj.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Drugi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Drugi_svjetski_rat"
+            },
+            {
+              "naziv": "Wikipedia (hr): Nezavisna Država Hrvatska",
+              "url": "https://hr.wikipedia.org/wiki/Nezavisna_Dr%C5%BEava_Hrvatska"
+            },
+            {
+              "naziv": "Wikipedia (hr): ZAVNOH",
+              "url": "https://hr.wikipedia.org/wiki/ZAVNOH"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kada je proglašena NDH?",
+          "odgovori": [
+            "6. travnja 1941.",
+            "10. travnja 1941.",
+            "22. lipnja 1941.",
+            "29. studenoga 1943."
+          ],
+          "tocno": 1,
+          "objasnjenje": "NDH je proglašena 10. travnja 1941."
+        },
+        {
+          "pitanje": "Što je Italija dobila Rimskim ugovorima?",
+          "odgovori": [
+            "Slavoniju",
+            "Velik dio Dalmacije i otoka",
+            "Zagreb",
+            "Istru i Slavoniju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "NDH je Italiji prepustila velik dio Dalmacije."
+        },
+        {
+          "pitanje": "Kada se obilježava Dan antifašističke borbe?",
+          "odgovori": [
+            "1. svibnja",
+            "22. lipnja",
+            "8. svibnja",
+            "25. lipnja"
+          ],
+          "tocno": 1,
+          "objasnjenje": "22. lipnja, u spomen na osnivanje Sisačkog odreda 1941."
+        },
+        {
+          "pitanje": "Koje je tijelo bilo najviše političko tijelo antifašističkog pokreta u Hrvatskoj?",
+          "odgovori": [
+            "AVNOJ",
+            "ZAVNOH",
+            "Sabor NDH",
+            "Liga naroda"
+          ],
+          "tocno": 1,
+          "objasnjenje": "ZAVNOH, Zemaljsko antifašističko vijeće narodnog oslobođenja Hrvatske."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
