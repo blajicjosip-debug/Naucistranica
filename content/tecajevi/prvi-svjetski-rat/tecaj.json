@@ -1,0 +1,267 @@
+{
+  "tema": "prvi-svjetski-rat",
+  "naslov": "Prvi svjetski rat",
+  "podnaslov": "Uzroci, tijek i posljedice Velikog rata (1914. – 1918.) i što je on značio za Hrvatsku.",
+  "kategorija": "Povijest",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Ne pokušavaj zapamtiti sve datume. Zapamti desetak ključnih i shvati uzroke i posljedice, jer to se najviše pita.",
+  "kljucneRijeci": [
+    "prvi svjetski rat",
+    "1. svjetski rat",
+    "veliki rat",
+    "1914",
+    "1918",
+    "sarajevski atentat",
+    "antanta",
+    "centralne sile",
+    "versailles",
+    "rovovski rat",
+    "povijest",
+    "soška fronta"
+  ],
+  "moduli": [
+    {
+      "naslov": "Uzroci i početak",
+      "lekcije": [
+        {
+          "id": "uzroci",
+          "naslov": "Zašto je izbio rat",
+          "minuta": 9,
+          "sadrzaj": "Početkom 20. stoljeća Europa je bila puna napetosti. Atentat u Sarajevu bio je samo **povod**, iskra u bačvi baruta. Pravi **uzroci** bili su dublji.\n\n## Četiri glavna uzroka\n\n**1. Imperijalizam.** Velike sile natjecale su se za kolonije i tržišta. Njemačka se ujedinila kasno (1871.) i osjećala se zakinutom.\n\n**2. Utrka u naoružanju.** Posebno pomorska utrka između Velike Britanije i Njemačke. Vojske su rasle, generali su imali gotove planove rata.\n\n**3. Nacionalizam.** Narodi Austro-Ugarske i Balkana tražili su vlastite države. Srbija je željela okupiti južne Slavene, što je Beč doživljavao kao prijetnju.\n\n**4. Savezi.** Europa se podijelila u dva bloka:\n\n| Antanta | Centralne sile |\n|---|---|\n| Francuska | Njemačka |\n| Velika Britanija | Austro-Ugarska |\n| Rusija | (kasnije Osmansko Carstvo i Bugarska) |\n\n==Zbog saveza je lokalni sukob mogao u nekoliko dana postati rat cijele Europe.==\n\n> Italija je prije rata bila u savezu s Njemačkom i Austro-Ugarskom (Trojni savez), ali je 1915. prešla na stranu Antante.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Prvi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Prvi_svjetski_rat"
+            },
+            {
+              "naziv": "Hrvatska enciklopedija: Prvi svjetski rat",
+              "url": "https://www.enciklopedija.hr/clanak/prvi-svjetski-rat"
+            }
+          ]
+        },
+        {
+          "id": "pocetak",
+          "naslov": "Od atentata do rata",
+          "minuta": 8,
+          "sadrzaj": "## Sarajevski atentat\n\n**28. lipnja 1914.** u Sarajevu je **Gavrilo Princip**, pripadnik organizacije Mlada Bosna, ubio austrougarskog prijestolonasljednika **Franju Ferdinanda** i njegovu suprugu Sofiju.\n\n## Lančana reakcija\n\n| Datum | Događaj |\n|---|---|\n| 28. 7. 1914. | Austro-Ugarska objavljuje rat Srbiji |\n| 1. 8. 1914. | Njemačka objavljuje rat Rusiji |\n| 3. 8. 1914. | Njemačka objavljuje rat Francuskoj |\n| 4. 8. 1914. | Njemačka napada Belgiju, Britanija ulazi u rat |\n\n==Za samo tjedan dana rat između dviju država postao je rat svih velikih sila.==\n\n## Schlieffenov plan\n\nNjemačka se bojala rata na dvije strane. Plan je bio brzo pobijediti Francusku (napadom preko neutralne Belgije), a zatim sve snage prebaciti na istok protiv Rusije.\n\nPlan je propao u **bitci na Marni** (rujan 1914.), kad su Francuzi i Britanci zaustavili Nijemce blizu Pariza.\n\n> Svi su očekivali da će rat biti gotov \"do Božića\". Trajao je više od četiri godine.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Prvi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Prvi_svjetski_rat"
+            },
+            {
+              "naziv": "Wikipedia (en): World War I",
+              "url": "https://en.wikipedia.org/wiki/World_War_I"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je bio neposredni povod Prvom svjetskom ratu?",
+          "odgovori": [
+            "Napad na Belgiju",
+            "Sarajevski atentat",
+            "Ruska revolucija",
+            "Potonuće Lusitanije"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Atentat na Franju Ferdinanda 28. lipnja 1914. bio je povod, a ne uzrok."
+        },
+        {
+          "pitanje": "Koje su države činile Antantu na početku rata?",
+          "odgovori": [
+            "Njemačka, Austro-Ugarska, Italija",
+            "Francuska, Velika Britanija, Rusija",
+            "SAD, Francuska, Italija",
+            "Rusija, Njemačka, Srbija"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Antanta: Francuska, Velika Britanija i Rusija."
+        },
+        {
+          "pitanje": "Gdje je zaustavljen Schlieffenov plan?",
+          "odgovori": [
+            "Kod Verduna",
+            "Na Marni",
+            "Na Somi",
+            "Kod Galipolja"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bitka na Marni u rujnu 1914. zaustavila je njemačko napredovanje."
+        }
+      ]
+    },
+    {
+      "naslov": "Tijek rata",
+      "lekcije": [
+        {
+          "id": "rovovi",
+          "naslov": "Rovovski rat i fronte",
+          "minuta": 10,
+          "sadrzaj": "Nakon Marne zapadna se fronta ukopala. Od Sjevernog mora do Švicarske protezali su se **rovovi**, a između njih \"ničija zemlja\" pod bodljikavom žicom.\n\n## Rovovski rat\n\n- napadi su donosili **ogromne gubitke** za pomake od nekoliko stotina metara\n- vojnici su mjesecima živjeli u blatu, sa štakorima i bolestima\n- novo oružje: **strojnice, bojni otrovi, tenkovi, zrakoplovi**\n\n## Najveće bitke\n\n| Bitka | Godina | Zašto je važna |\n|---|---|---|\n| Verdun | 1916. | najdulja bitka rata, simbol iscrpljivanja |\n| Somme (Soma) | 1916. | prvi dan Britanci gube oko 57 000 ljudi, prvi put tenkovi |\n| Galipolje | 1915. | neuspjeli napad Antante na Osmansko Carstvo |\n\n## Soška fronta\n\nKad je Italija 1915. ušla u rat, otvorena je fronta na rijeci **Soči** (današnja Slovenija). ==Na Soškoj fronti borilo se i ginulo puno Hrvata u austrougarskoj vojsci.== Vodilo se 12 bitaka, a u posljednjoj, kod **Kobarida** (1917.), Talijani su doživjeli težak poraz.\n\n> Većina vojnika na fronti umirala je zbog topništva, a ne zbog borbe prsa o prsa.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Prvi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Prvi_svjetski_rat"
+            },
+            {
+              "naziv": "Wikipedia (en): Trench warfare",
+              "url": "https://en.wikipedia.org/wiki/Trench_warfare"
+            }
+          ]
+        },
+        {
+          "id": "preokret",
+          "naslov": "1917.: godina preokreta",
+          "minuta": 8,
+          "sadrzaj": "Dva događaja 1917. godine promijenila su tijek rata.\n\n## SAD ulaze u rat\n\nSAD su dugo bili neutralni. Promijenilo se to zbog:\n\n- **neograničenog podmorničkog rata**: njemačke podmornice potapale su i neutralne brodove (već 1915. potopljen je putnički brod **Lusitania**, poginulo je i više od stotinu Amerikanaca)\n- **Zimmermannova telegrama**: Njemačka je nudila Meksiku savez protiv SAD-a\n\nU **travnju 1917.** SAD objavljuju rat Njemačkoj. Svježe snage i resursi presudno su pomogli Antanti.\n\n## Rusija izlazi iz rata\n\nRusija je bila iscrpljena porazima i glađu. **1917.** izbila je revolucija: car je svrgnut, a u listopadu vlast preuzimaju **boljševici** pod vodstvom Lenjina. Oni u ožujku 1918. sklapaju mir s Njemačkom (**mir u Brest-Litovsku**).\n\n==Njemačka je dobila slobodne ruke na istoku, ali dolazak Amerikanaca na zapadu bio je jači.==\n\n## Kraj rata\n\nPosljednja njemačka ofenziva u proljeće 1918. nije uspjela. Centralne sile su se raspadale jedna za drugom. **11. studenoga 1918.** Njemačka potpisuje **primirje**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Prvi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Prvi_svjetski_rat"
+            },
+            {
+              "naziv": "Wikipedia (en): World War I",
+              "url": "https://en.wikipedia.org/wiki/World_War_I"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Na kojoj su se fronti borili brojni Hrvati u austrougarskoj vojsci?",
+          "odgovori": [
+            "Na Somi",
+            "Na Soči",
+            "Kod Galipolja",
+            "Na Marni"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Soška fronta otvorena je 1915. kad je Italija ušla u rat."
+        },
+        {
+          "pitanje": "Kada su SAD ušle u rat?",
+          "odgovori": [
+            "1914.",
+            "1915.",
+            "1917.",
+            "1918."
+          ],
+          "tocno": 2,
+          "objasnjenje": "U travnju 1917."
+        },
+        {
+          "pitanje": "Koji je ugovor Rusija potpisala s Njemačkom?",
+          "odgovori": [
+            "Versajski",
+            "Brest-Litovski",
+            "Londonski",
+            "Rapalski"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Mir u Brest-Litovsku, ožujak 1918."
+        },
+        {
+          "pitanje": "Kada je potpisano primirje kojim je završio rat?",
+          "odgovori": [
+            "28. 6. 1919.",
+            "11. 11. 1918.",
+            "1. 12. 1918.",
+            "28. 7. 1918."
+          ],
+          "tocno": 1,
+          "objasnjenje": "11. studenoga 1918."
+        }
+      ]
+    },
+    {
+      "naslov": "Posljedice",
+      "lekcije": [
+        {
+          "id": "posljedice",
+          "naslov": "Mirovni ugovori i nova karta Europe",
+          "minuta": 9,
+          "sadrzaj": "## Ljudske žrtve\n\nU ratu je poginulo oko **10 milijuna vojnika**, a uz civile i više. Odmah nakon rata **španjolska gripa** odnijela je još desetke milijuna života diljem svijeta.\n\n## Pariška mirovna konferencija\n\nPobjednici su 1919. diktirali uvjete mira. Najvažniji je **Versajski ugovor s Njemačkom** (28. lipnja 1919., točno pet godina nakon atentata):\n\n- Njemačka priznaje **krivnju za rat**\n- plaća ogromne **ratne odštete**\n- gubi kolonije i dio teritorija (Alsace-Lorraine vraćen Francuskoj)\n- vojska ograničena na 100 000 vojnika\n\n==Ponižavajući uvjeti stvorili su ogorčenost u Njemačkoj, koju je kasnije iskoristio Hitler.== Zato se kaže da je Versajski mir posijao sjeme Drugog svjetskog rata.\n\n## Raspad carstava\n\nNestala su četiri carstva: **Austro-Ugarsko, Njemačko, Rusko i Osmansko**. Na njihovu su mjestu nastale nove države: Poljska, Čehoslovačka, Austrija, Mađarska, Kraljevstvo SHS i druge.\n\nOsnovana je **Liga naroda** da bi spriječila buduće ratove, ali bez SAD-a nije bila dovoljno snažna.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Prvi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Prvi_svjetski_rat"
+            },
+            {
+              "naziv": "Wikipedia (en): Treaty of Versailles",
+              "url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+            }
+          ]
+        },
+        {
+          "id": "hrvatska",
+          "naslov": "Hrvatska u Prvom svjetskom ratu",
+          "minuta": 8,
+          "sadrzaj": "Hrvatska je u ratu bila dio **Austro-Ugarske Monarhije**, pa su hrvatski vojnici ratovali na strani Centralnih sila: u Srbiji, Galiciji (protiv Rusije) i na Soči (protiv Italije).\n\n## Londonski ugovor (1915.)\n\nDa bi Italiju privukla na svoju stranu, Antanta joj je tajnim **Londonskim ugovorom** obećala dijelove hrvatske obale: **Istru, dio Dalmacije i otoke**. To je kasnije bio velik problem za hrvatske političare.\n\n## Kraj rata i nova država\n\n| Datum | Događaj |\n|---|---|\n| 29. 10. 1918. | Hrvatski sabor raskida veze s Austro-Ugarskom |\n| 29. 10. 1918. | proglašena **Država Slovenaca, Hrvata i Srba** |\n| 1. 12. 1918. | ujedinjenje sa Srbijom u **Kraljevstvo SHS** |\n\n==Država SHS trajala je nešto više od mjesec dana.== Zbog straha od talijanskog zauzimanja obale vodstvo je žurno pristalo na ujedinjenje sa Srbijom, bez jasnih uvjeta. Neki su političari, poput **Stjepana Radića**, upozoravali na takvo ujedinjenje.\n\n## Granice\n\nTalijanske su postrojbe zauzele Istru, Rijeku i dio Dalmacije. Granica s Italijom određena je **Rapalskim ugovorom** (1920.): Italija je dobila Istru, Zadar i nekoliko otoka.\n\n> Kraljevstvo SHS 1929. preimenovano je u Kraljevinu Jugoslaviju.",
+          "izvori": [
+            {
+              "naziv": "Hrvatska enciklopedija: Prvi svjetski rat",
+              "url": "https://www.enciklopedija.hr/clanak/prvi-svjetski-rat"
+            },
+            {
+              "naziv": "Wikipedia (hr): Prvi svjetski rat",
+              "url": "https://hr.wikipedia.org/wiki/Prvi_svjetski_rat"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je Italiji obećao Londonski ugovor?",
+          "odgovori": [
+            "Bosnu",
+            "Istru i dio Dalmacije",
+            "Slavoniju",
+            "Rijeku i Beograd"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Antanta je Italiji tajno obećala dijelove hrvatske obale."
+        },
+        {
+          "pitanje": "Kada je proglašena Država Slovenaca, Hrvata i Srba?",
+          "odgovori": [
+            "28. 6. 1914.",
+            "29. 10. 1918.",
+            "1. 12. 1918.",
+            "11. 11. 1918."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Hrvatski sabor je 29. listopada 1918. raskinuo veze s Monarhijom."
+        },
+        {
+          "pitanje": "Koja posljedica Versajskog ugovora je kasnije pomogla Hitleru?",
+          "odgovori": [
+            "Osnivanje Lige naroda",
+            "Ogorčenost Nijemaca zbog ponižavajućeg mira",
+            "Raspad Rusije",
+            "Ulazak SAD-a u rat"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Odštete, krivnja za rat i gubitak teritorija stvorili su ogorčenost."
+        },
+        {
+          "pitanje": "Koje carstvo NIJE nestalo nakon rata?",
+          "odgovori": [
+            "Austro-Ugarsko",
+            "Osmansko",
+            "Britansko",
+            "Rusko"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Britansko carstvo je preživjelo i čak se proširilo."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
