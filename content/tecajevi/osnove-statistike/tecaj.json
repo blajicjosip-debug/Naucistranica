@@ -1,0 +1,193 @@
+{
+  "tema": "osnove-statistike",
+  "naslov": "Osnove statistike",
+  "podnaslov": "Aritmetička sredina, medijan, standardna devijacija i kako ne nasjesti na lošu statistiku.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 3,
+  "napomena": "Statistika je najkorisnija matematika za svakodnevni život. Kad god vidiš neki postotak ili prosjek u vijestima, pitaj se: od čega, na kome i tko to tvrdi?",
+  "kljucneRijeci": [
+    "statistika",
+    "prosjek",
+    "aritmeticka sredina",
+    "aritmetička sredina",
+    "medijan",
+    "mod",
+    "standardna devijacija",
+    "varijanca",
+    "korelacija",
+    "uzorak",
+    "vjerojatnost",
+    "podaci",
+    "matematika",
+    "fakultet"
+  ],
+  "moduli": [
+    {
+      "naslov": "Srednje vrijednosti",
+      "lekcije": [
+        {
+          "id": "sredine",
+          "naslov": "Aritmetička sredina, medijan i mod",
+          "minuta": 9,
+          "sadrzaj": "Kad imaš puno brojeva, želiš jednim brojem reći kakvi su \"obično\". Za to postoje tri mjere.\n\nPrimjer: ocjene iz šest testova: **2, 4, 4, 5, 7, 8** (bodovi od 10).\n\n## Aritmetička sredina (prosjek)\n\nZbroji sve i podijeli s brojem podataka.\n\n> **x̄ = (x₁ + x₂ + … + xₙ) / n**\n\n(2 + 4 + 4 + 5 + 7 + 8) / 6 = 30 / 6 = **5**\n\n## Medijan\n\nSrednji podatak kad ih **poredaš po veličini**. Pola podataka je ispod, pola iznad.\n\n- neparan broj podataka: točno srednji\n- paran broj: prosjek dvaju srednjih\n\n2, 4, **4, 5**, 7, 8 → (4 + 5) / 2 = **4,5**\n\n## Mod\n\nPodatak koji se pojavljuje **najčešće**: **4**.\n\n## Koji odabrati?\n\n==Prosjek je osjetljiv na ekstremne vrijednosti, a medijan nije.==\n\nU firmi devetero ljudi zarađuje 1000 €, a direktor 21 000 €.\n\n- prosjek: (9 · 1000 + 21 000) / 10 = **3000 €**\n- medijan: **1000 €**\n\nKoji broj bolje opisuje \"tipičnu\" plaću? Medijan. Zato se za plaće i cijene stanova često navodi medijan.\n\n> Mod je jedina mjera koja radi i za podatke koji nisu brojevi: najčešća boja auta, najčešće ime.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Statistika",
+              "url": "https://hr.wikipedia.org/wiki/Statistika"
+            },
+            {
+              "naziv": "Wikipedia (en): Descriptive statistics",
+              "url": "https://en.wikipedia.org/wiki/Descriptive_statistics"
+            }
+          ]
+        },
+        {
+          "id": "rasprsenje",
+          "naslov": "Raspršenje: raspon i standardna devijacija",
+          "minuta": 10,
+          "sadrzaj": "Dva razreda mogu imati isti prosjek, a biti vrlo različita.\n\n- razred A: 5, 5, 5, 5 → prosjek 5\n- razred B: 1, 9, 1, 9 → prosjek 5\n\nTreba nam mjera **koliko su podaci raspršeni**.\n\n## Raspon\n\nNajveći minus najmanji. Za naš primjer 2, 4, 4, 5, 7, 8: raspon = 8 − 2 = **6**. Jednostavno, ali ovisi samo o dva podatka.\n\n## Standardna devijacija\n\n==Standardna devijacija (σ) govori koliko su podaci prosječno udaljeni od aritmetičke sredine.==\n\nPostupak za 2, 4, 4, 5, 7, 8 (x̄ = 5):\n\n| x | x − x̄ | (x − x̄)² |\n|---|---|---|\n| 2 | −3 | 9 |\n| 4 | −1 | 1 |\n| 4 | −1 | 1 |\n| 5 | 0 | 0 |\n| 7 | 2 | 4 |\n| 8 | 3 | 9 |\n| | | **zbroj 24** |\n\n1. **Varijanca:** σ² = 24 / 6 = **4**\n2. **Standardna devijacija:** σ = √4 = **2**\n\nKvadriramo zato da se pozitivna i negativna odstupanja ne ponište, a na kraju korjenujemo da se vratimo u iste jedinice.\n\n> Kad računaš iz uzorka (a ne cijele populacije), u nazivniku je n − 1 umjesto n: 24 / 5 = 4,8. Na fakultetu ćeš to često sresti.\n\n## Normalna razdioba\n\nMnoge veličine (visina, rezultati testova) raspoređene su u obliku \"zvona\". Tada vrijedi otprilike:\n\n- 68 % podataka je unutar x̄ ± σ\n- 95 % unutar x̄ ± 2σ",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Descriptive statistics",
+              "url": "https://en.wikipedia.org/wiki/Descriptive_statistics"
+            },
+            {
+              "naziv": "Wikipedia (en): Standard deviation",
+              "url": "https://en.wikipedia.org/wiki/Standard_deviation"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je medijan podataka 3, 9, 1, 7, 5?",
+          "odgovori": [
+            "5",
+            "7",
+            "4,5",
+            "25"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Poredano: 1, 3, 5, 7, 9, srednji je 5."
+        },
+        {
+          "pitanje": "Kolika je aritmetička sredina podataka 2, 6, 10?",
+          "odgovori": [
+            "5",
+            "6",
+            "10",
+            "18"
+          ],
+          "tocno": 1,
+          "objasnjenje": "(2 + 6 + 10) / 3 = 6."
+        },
+        {
+          "pitanje": "Koja mjera je najmanje osjetljiva na ekstremne vrijednosti?",
+          "odgovori": [
+            "Aritmetička sredina",
+            "Raspon",
+            "Medijan",
+            "Zbroj"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Medijan ovisi samo o poretku, ne o veličini ekstrema."
+        },
+        {
+          "pitanje": "Što mjeri standardna devijacija?",
+          "odgovori": [
+            "Najčešću vrijednost",
+            "Raspršenost podataka oko prosjeka",
+            "Srednji podatak",
+            "Broj podataka"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pokazuje koliko su podaci prosječno udaljeni od sredine."
+        }
+      ]
+    },
+    {
+      "naslov": "Čitanje podataka",
+      "lekcije": [
+        {
+          "id": "uzorak",
+          "naslov": "Populacija, uzorak i ankete",
+          "minuta": 8,
+          "sadrzaj": "**Populacija** su svi o kojima želimo nešto saznati (npr. svi srednjoškolci u Hrvatskoj). Najčešće ih ne možemo sve pitati, pa ispitamo **uzorak**: manju skupinu.\n\n## Dobar uzorak\n\n==Uzorak mora biti reprezentativan: sličan populaciji po važnim osobinama.==\n\n- **slučajan odabir**: svatko ima jednaku šansu biti odabran\n- **dovoljno velik**: rezultati iz ankete s 20 ljudi jako \"plešu\"\n\n## Pristranost (bias)\n\n| Problem | Primjer |\n|---|---|\n| loš odabir | anketu o sportu provedeš samo u teretani |\n| samoodabir | na anketu na portalu odgovaraju samo oni koje tema jako zanima |\n| navodeća pitanja | \"Slažete li se da je nova odluka loša?\" |\n| premali uzorak | \"4 od 5 ljudi preporučuje\", a pitano je 5 ljudi |\n\n## Margina pogreške\n\nOzbiljne ankete navode **marginu pogreške**, npr. ±3 %. Ako stranka A ima 31 %, a B 29 %, uz ±3 % zapravo ne znamo tko vodi.\n\n> Kad vidiš rezultat ankete, pitaj: koliko je ljudi pitano, kako su odabrani i kako je glasilo pitanje?",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Statistika",
+              "url": "https://hr.wikipedia.org/wiki/Statistika"
+            },
+            {
+              "naziv": "Wikipedia (en): Sampling (statistics)",
+              "url": "https://en.wikipedia.org/wiki/Sampling_(statistics)"
+            }
+          ]
+        },
+        {
+          "id": "korelacija",
+          "naslov": "Korelacija nije uzročnost",
+          "minuta": 8,
+          "sadrzaj": "**Korelacija** znači da se dvije veličine mijenjaju zajedno. Mjeri se **koeficijentom korelacije r**, od −1 do 1:\n\n| r | Značenje |\n|---|---|\n| blizu 1 | jaka pozitivna veza (jedno raste, raste i drugo) |\n| blizu 0 | nema linearne veze |\n| blizu −1 | jaka negativna veza (jedno raste, drugo pada) |\n\n## Najvažnija lekcija statistike\n\n==Ako su dvije stvari povezane, to NE znači da jedna uzrokuje drugu.==\n\n**Primjer:** kad se proda više sladoleda, ima više utapanja. Uzrokuje li sladoled utapanje? Ne. Obje stvari uzrokuje **treća varijabla**: ljeto i vrućina.\n\n## Tri moguća objašnjenja korelacije\n\n1. **A uzrokuje B** (pušenje i rak pluća, dokazano mnogim istraživanjima)\n2. **Treća varijabla** uzrokuje i A i B (sladoled i utapanja)\n3. **Slučajnost**: kad usporediš dovoljno podataka, neke će se slučajno poklapati\n\nNa internetu postoje cijele zbirke smiješnih korelacija, npr. broj filmova nekog glumca i broj utapanja u bazenima. Brojevi se poklapaju, ali veze nema.\n\n## Kako se dokazuje uzrok\n\nPomoću **pokusa**: sudionike slučajno podijeliš u dvije skupine, jednoj daš lijek, drugoj placebo, i usporediš. Slučajna podjela osigurava da se skupine razlikuju samo po onome što ispituješ.\n\n> Rečenicu \"istraživanje je pokazalo da ljudi koji X žive dulje\" čitaj oprezno. Možda ljudi koji X imaju i više novca, manje stresa ili zdraviju prehranu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Correlation does not imply causation",
+              "url": "https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Anketa na portalu o biciklizmu pokazala je da 80 % ljudi svaki dan vozi bicikl. U čemu je problem?",
+          "odgovori": [
+            "Premalo pitanja",
+            "Pristran uzorak: odgovaraju čitatelji portala o biciklizmu",
+            "Ništa, rezultat je pouzdan",
+            "Postotak je previsok"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uzorak nije reprezentativan za cijelu populaciju."
+        },
+        {
+          "pitanje": "Koeficijent korelacije r = −0,9 znači:",
+          "odgovori": [
+            "Nema veze",
+            "Jaka negativna veza",
+            "Slaba pozitivna veza",
+            "Jedno uzrokuje drugo"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Blizu −1: kad jedno raste, drugo pada."
+        },
+        {
+          "pitanje": "Što je najbolji način da se dokaže da lijek djeluje?",
+          "odgovori": [
+            "Pitati ljude koji ga uzimaju",
+            "Pokus sa slučajnom podjelom i placebom",
+            "Usporediti cijene",
+            "Pronaći korelaciju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Slučajna podjela isključuje treće varijable."
+        },
+        {
+          "pitanje": "Prodaja sladoleda i broj opeklina od sunca rastu zajedno. Najvjerojatnije objašnjenje je:",
+          "odgovori": [
+            "Sladoled uzrokuje opekline",
+            "Opekline uzrokuju želju za sladoledom",
+            "Treća varijabla: sunčano i toplo vrijeme",
+            "Slučajnost"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Vrijeme utječe na oboje."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
