@@ -1,0 +1,188 @@
+{
+  "tema": "postotni-racun",
+  "naslov": "Postotni račun",
+  "podnaslov": "Postoci, popusti, PDV i kamate: matematika koju ćeš koristiti cijeli život.",
+  "kategorija": "Matematika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Najvažniji trik iz ovog tečaja: postotak pretvori u decimalni broj (15 % = 0,15) i množi. Onda većina zadataka postaje jedan redak.",
+  "kljucneRijeci": [
+    "postotak",
+    "postoci",
+    "postotni racun",
+    "postotni račun",
+    "posto",
+    "popust",
+    "pdv",
+    "kamate",
+    "promil",
+    "matematika",
+    "povecanje",
+    "sniženje",
+    "snizenje"
+  ],
+  "moduli": [
+    {
+      "naslov": "Osnove",
+      "lekcije": [
+        {
+          "id": "sto-je",
+          "naslov": "Što je postotak",
+          "minuta": 7,
+          "sadrzaj": "**Posto** znači \"od sto\". 1 % je jedna stotinka cjeline.\n\n> **1 % = 1/100 = 0,01**\n\n| Postotak | Razlomak | Decimalni broj |\n|---|---|---|\n| 50 % | 1/2 | 0,5 |\n| 25 % | 1/4 | 0,25 |\n| 10 % | 1/10 | 0,1 |\n| 20 % | 1/5 | 0,2 |\n| 75 % | 3/4 | 0,75 |\n| 100 % | 1 | 1 |\n\n## Pretvaranje\n\n- postotak → decimalni broj: podijeli sa 100 (pomakni zarez dva mjesta ulijevo): 37 % = 0,37\n- decimalni broj → postotak: pomnoži sa 100: 0,08 = 8 %\n\n## Tri veličine\n\nU svakom zadatku pojavljuju se tri stvari:\n\n- **osnovna vrijednost (S)**: cjelina, ono od čega računamo\n- **postotak (p)**\n- **postotni iznos (P)**: dio cjeline\n\n> **P = S · p** (p kao decimalni broj)\n\n==Ako znaš bilo koje dvije veličine, treću izračunaš iz te formule.==\n\n## Promil\n\n**Promil** (‰) je tisućinka: 1 ‰ = 0,001. Koristi se npr. za alkohol u krvi: 0,5 ‰ znači pola grama alkohola na litru krvi (otprilike).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Postotak",
+              "url": "https://hr.wikipedia.org/wiki/Postotak"
+            },
+            {
+              "naziv": "Wikipedia (en): Percentage",
+              "url": "https://en.wikipedia.org/wiki/Percentage"
+            }
+          ]
+        },
+        {
+          "id": "tri-zadatka",
+          "naslov": "Tri vrste zadataka",
+          "minuta": 9,
+          "sadrzaj": "Iz formule **P = S · p** slijede tri vrste zadataka.\n\n## 1. Koliko je p % od S?\n\n> **P = S · p**\n\nKoliko je 20 % od 150? P = 150 · 0,2 = **30**\n\n## 2. Koliko posto je P od S?\n\n> **p = P / S**\n\nOd 30 učenika njih 12 su djevojke. Koliki je to postotak?\n\np = 12 / 30 = 0,4 = **40 %**\n\n## 3. Od čega je P p %?\n\n> **S = P / p**\n\n18 je 15 % kojeg broja?\n\nS = 18 / 0,15 = **120**\n\n## Brzi trikovi napamet\n\n- **10 %**: pomakni zarez za jedno mjesto ulijevo. 10 % od 340 = 34\n- **5 %**: pola od 10 %. 5 % od 340 = 17\n- **1 %**: pomakni zarez dva mjesta. 1 % od 340 = 3,4\n- **15 %**: 10 % + 5 % = 34 + 17 = 51\n\n==Postotak se može \"okrenuti\": 8 % od 50 isto je što i 50 % od 8, a to je 4.==\n\n> Prije računanja procijeni rezultat. Ako je 20 % od 150 ispalo 300, odmah znaš da nešto ne valja.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Postotak",
+              "url": "https://hr.wikipedia.org/wiki/Postotak"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je 25 % od 80?",
+          "odgovori": [
+            "20",
+            "25",
+            "32",
+            "40"
+          ],
+          "tocno": 0,
+          "objasnjenje": "80 · 0,25 = 20."
+        },
+        {
+          "pitanje": "Od 40 pitanja točno si riješio 34. Koliki je to postotak?",
+          "odgovori": [
+            "34 %",
+            "80 %",
+            "85 %",
+            "90 %"
+          ],
+          "tocno": 2,
+          "objasnjenje": "34 / 40 = 0,85 = 85 %."
+        },
+        {
+          "pitanje": "21 je 30 % kojeg broja?",
+          "odgovori": [
+            "63",
+            "70",
+            "51",
+            "6,3"
+          ],
+          "tocno": 1,
+          "objasnjenje": "S = 21 / 0,3 = 70."
+        },
+        {
+          "pitanje": "Kako 7 % zapisati kao decimalni broj?",
+          "odgovori": [
+            "0,7",
+            "7,0",
+            "0,07",
+            "0,007"
+          ],
+          "tocno": 2,
+          "objasnjenje": "7 / 100 = 0,07."
+        }
+      ]
+    },
+    {
+      "naslov": "Primjena",
+      "lekcije": [
+        {
+          "id": "povecanje",
+          "naslov": "Povećanje i sniženje",
+          "minuta": 10,
+          "sadrzaj": "## Faktor promjene\n\nUmjesto da računaš postotni iznos pa ga dodaješ ili oduzimaš, ==pomnoži odmah faktorom==:\n\n- **povećanje za p %**: pomnoži s **(1 + p)**\n- **sniženje za p %**: pomnoži s **(1 − p)**\n\n| Promjena | Faktor |\n|---|---|\n| +15 % | 1,15 |\n| +25 % | 1,25 |\n| −20 % | 0,8 |\n| −30 % | 0,7 |\n\n**Primjer:** tenisice koštaju 80 €, snižene su 25 %.\n\n80 · 0,75 = **60 €**\n\n## PDV\n\nU Hrvatskoj je opća stopa PDV-a **25 %**. Ako je cijena bez PDV-a 100 €, s PDV-om je 100 · 1,25 = **125 €**.\n\n## Unatrag: kolika je bila stara cijena?\n\nNakon sniženja od 20 % jakna košta 64 €. Kolika je bila prije?\n\nČesta greška: 64 + 20 % = 76,80 €. **Netočno!**\n\nTočno: stara · 0,8 = 64, pa je stara = 64 / 0,8 = **80 €**\n\n## Uzastopne promjene\n\nCijena 100 € poraste 10 %, pa padne 10 %. Je li opet 100 €?\n\n100 · 1,1 = 110, pa 110 · 0,9 = **99 €**\n\n==Postoci se ne zbrajaju, nego se faktori množe.== Drugi postotak računa se od nove, veće osnovice.\n\n## Postotni bodovi\n\nStopa nezaposlenosti narasla je s 20 % na 25 %. To je rast od **5 postotnih bodova**, ali rast od **25 %** (jer je 5 četvrtina od 20). Novinari ovo često pomiješaju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Postotak",
+              "url": "https://hr.wikipedia.org/wiki/Postotak"
+            },
+            {
+              "naziv": "Wikipedia (en): Percentage point",
+              "url": "https://en.wikipedia.org/wiki/Percentage_point"
+            }
+          ]
+        },
+        {
+          "id": "kamate",
+          "naslov": "Kamate",
+          "minuta": 9,
+          "sadrzaj": "**Kamata** je naknada za posuđeni novac. Kad štediš, banka plaća tebi; kad dižeš kredit, ti plaćaš banci.\n\n## Jednostavne kamate\n\nKamata se svake godine računa samo od **početnog** iznosa.\n\n> **K = G · p · n**\n\n- G: glavnica (početni iznos)\n- p: godišnja kamatna stopa\n- n: broj godina\n\n1000 € uz 3 % godišnje kroz 2 godine: K = 1000 · 0,03 · 2 = **60 €**\n\n## Složene kamate\n\nKamata se svake godine dodaje glavnici i sljedeće godine i ona donosi kamatu (\"kamata na kamatu\").\n\n> **Gₙ = G · (1 + p)ⁿ**\n\n1000 € uz 3 % kroz 2 godine: 1000 · 1,03² = **1060,90 €**\n\nRazlika je mala za dvije godine, ali raste s vremenom:\n\n| Godina | Jednostavne (3 %) | Složene (3 %) |\n|---|---|---|\n| 10 | 1300 € | 1343,92 € |\n| 30 | 1900 € | 2427,26 € |\n\n==Kod složenih kamata vrijeme je najvažniji sastojak.== Zato se isplati rano početi štedjeti, a skupo je dugo vraćati kredit.\n\n> Pravilo 72: podijeli 72 s kamatnom stopom i dobiješ približan broj godina za koje se iznos udvostruči. Uz 6 %: 72 / 6 = 12 godina.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Compound interest",
+              "url": "https://en.wikipedia.org/wiki/Compound_interest"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko košta majica od 40 € nakon sniženja od 30 %?",
+          "odgovori": [
+            "12 €",
+            "28 €",
+            "30 €",
+            "52 €"
+          ],
+          "tocno": 1,
+          "objasnjenje": "40 · 0,7 = 28 €."
+        },
+        {
+          "pitanje": "Nakon sniženja od 50 % cijena je 30 €. Kolika je bila stara cijena?",
+          "odgovori": [
+            "45 €",
+            "60 €",
+            "15 €",
+            "80 €"
+          ],
+          "tocno": 1,
+          "objasnjenje": "30 / 0,5 = 60 €."
+        },
+        {
+          "pitanje": "Cijena 200 € poraste 20 %, a zatim padne 20 %. Kolika je nova cijena?",
+          "odgovori": [
+            "200 €",
+            "192 €",
+            "208 €",
+            "160 €"
+          ],
+          "tocno": 1,
+          "objasnjenje": "200 · 1,2 · 0,8 = 192 €."
+        },
+        {
+          "pitanje": "Koliko je 1000 € nakon 2 godine uz 10 % složenih kamata?",
+          "odgovori": [
+            "1200 €",
+            "1210 €",
+            "1100 €",
+            "1020 €"
+          ],
+          "tocno": 1,
+          "objasnjenje": "1000 · 1,1² = 1210 €."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
