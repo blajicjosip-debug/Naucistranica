@@ -1,0 +1,196 @@
+{
+  "tema": "algoritmi",
+  "naslov": "Algoritmi",
+  "podnaslov": "Što je algoritam, dijagram toka, slijed, grananje i petlje, pretraživanje i sortiranje.",
+  "kategorija": "Informatika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Svaki algoritam prvo 'odigraj' na papiru s malim primjerom (npr. 5 brojeva). Tek kad razumiješ korake, piši kod.",
+  "kljucneRijeci": [
+    "algoritam",
+    "algoritmi",
+    "dijagram toka",
+    "petlja",
+    "grananje",
+    "pseudokod",
+    "sortiranje",
+    "pretraživanje",
+    "binarno pretraživanje",
+    "bubble sort",
+    "informatika",
+    "programiranje",
+    "složenost"
+  ],
+  "moduli": [
+    {
+      "naslov": "Osnove algoritama",
+      "lekcije": [
+        {
+          "id": "sto-je",
+          "naslov": "Što je algoritam",
+          "minuta": 8,
+          "sadrzaj": "**Algoritam** je konačan niz jasnih koraka koji rješava neki problem. Recept za kolač, upute za sastavljanje ormara i postupak dijeljenja brojeva na papiru su algoritmi.\n\n## Svojstva dobrog algoritma\n\n| Svojstvo | Značenje |\n|---|---|\n| **konačnost** | završi nakon konačnog broja koraka |\n| **jednoznačnost** | svaki korak je jasan, bez nagađanja |\n| **ulaz** | prima podatke (ili nijedan) |\n| **izlaz** | daje barem jedan rezultat |\n| **djelotvornost** | koraci su izvedivi |\n\n==Računalo ne razmišlja: radi točno ono što mu kažeš, korak po korak.==\n\n## Kako zapisati algoritam\n\n1. **prirodnim jezikom**: \"Uzmi dva broja. Zbroji ih. Ispiši rezultat.\"\n2. **pseudokodom**: polu-formalni zapis, sličan kodu\n3. **dijagramom toka**: crtež sa simbolima\n4. **programskim jezikom**: Python, C++…\n\n## Dijagram toka\n\n| Simbol | Značenje |\n|---|---|\n| zaobljeni pravokutnik (elipsa) | početak / kraj |\n| paralelogram | ulaz / izlaz (učitaj, ispiši) |\n| pravokutnik | obrada (račun, dodjela) |\n| romb | odluka (uvjet, da/ne) |\n| strelica | smjer toka |\n\n## Primjer: veći od dva broja (pseudokod)\n\n```\nučitaj a, b\nako je a > b onda\n    ispiši a\ninače\n    ispiši b\n```",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Algorithm",
+              "url": "https://en.wikipedia.org/wiki/Algorithm"
+            },
+            {
+              "naziv": "Wikipedia (en): Flowchart",
+              "url": "https://en.wikipedia.org/wiki/Flowchart"
+            }
+          ]
+        },
+        {
+          "id": "strukture",
+          "naslov": "Slijed, grananje i petlje",
+          "minuta": 9,
+          "sadrzaj": "Svaki se algoritam može složiti od samo **tri osnovne strukture**:\n\n| Struktura | Što radi |\n|---|---|\n| **slijed** | koraci jedan za drugim |\n| **grananje** (odluka) | ovisno o uvjetu radi jedno ili drugo |\n| **petlja** (ponavljanje) | ponavlja korake |\n\n## Grananje\n\n```\nako je bodovi >= 50 onda\n    ispiši \"Prolaz\"\ninače\n    ispiši \"Pad\"\n```\n\n## Petlje\n\n**Petlja s poznatim brojem ponavljanja** (for):\n\n```\nza i od 1 do 10\n    ispiši i * i\n```\n\n**Petlja s uvjetom** (while): ponavlja dok je uvjet istinit.\n\n```\nzbroj = 0\ndok je zbroj < 100\n    učitaj x\n    zbroj = zbroj + x\n```\n\n==Pazi da se uvjet petlje jednom prestane ispunjavati, inače nastaje beskonačna petlja.==\n\n## Primjer: zbroj brojeva od 1 do n\n\n```\nučitaj n\nzbroj = 0\nza i od 1 do n\n    zbroj = zbroj + i\nispiši zbroj\n```\n\nZa n = 5: 1 + 2 + 3 + 4 + 5 = **15**.\n\n> Isti rezultat daje formula n · (n + 1) / 2. Za n = 100 to je 5050. Dobar algoritam ponekad znači naći pametniji put.\n\n## Varijable\n\n**Varijabla** je imenovano mjesto u memoriji koje čuva vrijednost. Naredba `zbroj = zbroj + i` znači: uzmi staru vrijednost, dodaj i, spremi natrag.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Algorithm",
+              "url": "https://en.wikipedia.org/wiki/Algorithm"
+            },
+            {
+              "naziv": "Wikipedia (en): Control flow",
+              "url": "https://en.wikipedia.org/wiki/Control_flow"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji simbol u dijagramu toka označava odluku?",
+          "odgovori": [
+            "Pravokutnik",
+            "Romb",
+            "Paralelogram",
+            "Elipsa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Romb je uvjet s izlazima da/ne."
+        },
+        {
+          "pitanje": "Koje su tri osnovne algoritamske strukture?",
+          "odgovori": [
+            "Ulaz, izlaz, obrada",
+            "Slijed, grananje, petlja",
+            "Varijabla, broj, tekst",
+            "Početak, sredina, kraj"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Svaki algoritam slaže se od slijeda, grananja i petlji."
+        },
+        {
+          "pitanje": "Koliko iznosi zbroj nakon petlje 'za i od 1 do 4: zbroj = zbroj + i' (početno 0)?",
+          "odgovori": [
+            "4",
+            "10",
+            "24",
+            "16"
+          ],
+          "tocno": 1,
+          "objasnjenje": "1 + 2 + 3 + 4 = 10."
+        },
+        {
+          "pitanje": "Što je beskonačna petlja?",
+          "odgovori": [
+            "Petlja koja ima 100 koraka",
+            "Petlja čiji uvjet nikad ne postane lažan",
+            "Petlja bez varijabli",
+            "Petlja u petlji"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ako se uvjet nikad ne promijeni, petlja ne završava."
+        }
+      ]
+    },
+    {
+      "naslov": "Pretraživanje i sortiranje",
+      "lekcije": [
+        {
+          "id": "pretrazivanje",
+          "naslov": "Linearno i binarno pretraživanje",
+          "minuta": 8,
+          "sadrzaj": "Zadatak: u popisu brojeva pronađi zadani broj.\n\n## Linearno pretraživanje\n\nProvjeravaš element po element od početka.\n\n```\nza svaki element x u popisu\n    ako je x == traženi\n        ispiši \"pronađeno\"\n```\n\nU najgorem slučaju za popis od n elemenata treba **n provjera**.\n\n## Binarno pretraživanje\n\nRadi samo na **sortiranom** popisu. Kao traženje riječi u rječniku:\n\n1. pogledaj srednji element\n2. ako je to traženi, gotovo\n3. ako je traženi manji, nastavi u lijevoj polovici, inače u desnoj\n4. ponavljaj dok ne nađeš ili dok ne ostane ništa\n\n==Svaki korak prepolovi popis, zato je binarno pretraživanje vrlo brzo.==\n\n## Usporedba\n\n| Broj elemenata | linearno (najviše) | binarno (najviše) |\n|---|---|---|\n| 10 | 10 | 4 |\n| 1000 | 1000 | 10 |\n| 1 000 000 | 1 000 000 | 20 |\n\nBroj koraka binarnog pretraživanja raste kao **log₂ n**. Igra \"zamislio sam broj od 1 do 100, pogađaj, reći ću veći ili manji\" uvijek se riješi u najviše 7 pokušaja.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Binary search",
+              "url": "https://en.wikipedia.org/wiki/Binary_search"
+            },
+            {
+              "naziv": "Wikipedia (en): Linear search",
+              "url": "https://en.wikipedia.org/wiki/Linear_search"
+            }
+          ]
+        },
+        {
+          "id": "sortiranje",
+          "naslov": "Sortiranje",
+          "minuta": 9,
+          "sadrzaj": "**Sortiranje** je slaganje elemenata po redu (npr. od najmanjeg prema najvećem).\n\n## Bubble sort (mjehuričasto sortiranje)\n\nProlaziš popisom i uspoređuješ **susjedne** elemente. Ako su u krivom redu, zamijeniš ih. Nakon prvog prolaza najveći je \"isplivao\" na kraj.\n\nPrimjer, popis 5, 3, 8, 1:\n\n| Prolaz | Stanje nakon prolaza |\n|---|---|\n| 1. | 3, 5, 1, **8** |\n| 2. | 3, 1, **5, 8** |\n| 3. | **1, 3, 5, 8** |\n\n## Selection sort (sortiranje izborom)\n\nNađi najmanji element i stavi ga na prvo mjesto. Zatim nađi najmanji od ostalih i stavi ga na drugo mjesto, i tako dalje.\n\n## Brži algoritmi\n\nBubble i selection sort za n elemenata trebaju otprilike **n²** usporedbi: za 1000 elemenata to je oko milijun. Brži algoritmi poput **merge sorta** i **quicksorta** trebaju otprilike **n · log₂ n**, za 1000 elemenata oko 10 000.\n\n| Algoritam | Brzina (otprilike) | Ideja |\n|---|---|---|\n| bubble sort | n² | zamjena susjednih |\n| selection sort | n² | biranje najmanjeg |\n| merge sort | n · log n | podijeli na pola, sortiraj, spoji |\n| quicksort | n · log n (u prosjeku) | podijeli oko jednog elementa (pivota) |\n\n==Kod velikih podataka izbor algoritma je razlika između sekunde i nekoliko sati.==\n\nU Pythonu sortiranje gotovim alatom: `sorted(popis)` ili `popis.sort()`.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Sorting algorithm",
+              "url": "https://en.wikipedia.org/wiki/Sorting_algorithm"
+            },
+            {
+              "naziv": "Wikipedia (en): Bubble sort",
+              "url": "https://en.wikipedia.org/wiki/Bubble_sort"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je uvjet za binarno pretraživanje?",
+          "odgovori": [
+            "Popis mora biti kratak",
+            "Popis mora biti sortiran",
+            "Elementi moraju biti parni",
+            "Nema uvjeta"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Binarno pretraživanje radi samo na sortiranom popisu."
+        },
+        {
+          "pitanje": "Koliko najviše koraka treba binarnom pretraživanju za 1000 elemenata?",
+          "odgovori": [
+            "1000",
+            "500",
+            "Oko 10",
+            "2"
+          ],
+          "tocno": 2,
+          "objasnjenje": "log₂ 1000 ≈ 10."
+        },
+        {
+          "pitanje": "Što radi bubble sort?",
+          "odgovori": [
+            "Uspoređuje i mijenja susjedne elemente",
+            "Dijeli popis na pola",
+            "Bira slučajni element",
+            "Briše duplikate"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Bubble sort zamjenjuje susjedne elemente u krivom redu."
+        },
+        {
+          "pitanje": "Koji je od ovih algoritama najbrži za velike popise?",
+          "odgovori": [
+            "Bubble sort",
+            "Selection sort",
+            "Merge sort",
+            "Linearno pretraživanje"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Merge sort ima otprilike n · log n usporedbi."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
