@@ -1,0 +1,199 @@
+{
+  "tema": "vrijeme-i-klima",
+  "naslov": "Vrijeme i klima",
+  "podnaslov": "Atmosfera, klimatski elementi i čimbenici, klimatski pojasevi, klima Hrvatske i klimatske promjene.",
+  "kategorija": "Geografija",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Klimatski dijagram (temperatura crta, oborine stupci) čest je zadatak. Vježbaj čitati: koji je najtopliji mjesec, kad pada najviše kiše, i koja je to klima.",
+  "kljucneRijeci": [
+    "klima",
+    "vrijeme",
+    "atmosfera",
+    "klimatski pojasevi",
+    "klimatske promjene",
+    "efekt staklenika",
+    "temperatura",
+    "oborine",
+    "tlak zraka",
+    "vjetar",
+    "bura",
+    "jugo",
+    "geografija",
+    "klimatski dijagram",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Atmosfera i vrijeme",
+      "lekcije": [
+        {
+          "id": "atmosfera",
+          "naslov": "Atmosfera i klimatski elementi",
+          "minuta": 8,
+          "sadrzaj": "**Vrijeme** je trenutno stanje atmosfere na nekom mjestu (danas pada kiša). **Klima** je prosječno stanje vremena kroz dulje razdoblje, obično 30 godina.\n\n==Vrijeme se mijenja iz sata u sat, a klima je ono što se dugoročno može očekivati.==\n\n## Atmosfera\n\n| Sloj | Visina (približno) | Obilježje |\n|---|---|---|\n| **troposfera** | do 8 – 18 km | sve vremenske pojave; temperatura pada s visinom |\n| **stratosfera** | do 50 km | **ozonski sloj** koji upija UV zračenje |\n| mezosfera | do 85 km | izgaraju meteori |\n| termosfera | iznad 85 km | polarna svjetlost, svemirske postaje |\n\nZrak se sastoji od oko **78 % dušika**, **21 % kisika** i 1 % ostalih plinova (argon, ugljikov dioksid, vodena para).\n\n## Klimatski elementi (što mjerimo)\n\n| Element | Mjeri se | Jedinica |\n|---|---|---|\n| temperatura zraka | termometrom | °C |\n| tlak zraka | barometrom | hPa |\n| oborine | kišomjerom | mm (1 mm = 1 L/m²) |\n| vlažnost | higrometrom | % |\n| vjetar | anemometrom (brzina), vjetrokazom (smjer) | m/s, km/h |\n| naoblaka | procjenom | osmine neba |\n\nU troposferi temperatura pada za oko **0,65 °C na svakih 100 m** visine. Zato je na planinama hladnije.\n\n## Vjetar\n\nVjetar puše iz područja **visokog tlaka** prema području **niskog tlaka**. Vjetar se imenuje prema smjeru **iz kojeg puše**: sjeverni vjetar puše sa sjevera.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Climate",
+              "url": "https://en.wikipedia.org/wiki/Climate"
+            },
+            {
+              "naziv": "Wikipedia (en): Atmosphere of Earth",
+              "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+            }
+          ]
+        },
+        {
+          "id": "cimbenici",
+          "naslov": "Klimatski čimbenici i pojasevi",
+          "minuta": 9,
+          "sadrzaj": "**Klimatski čimbenici** određuju kakva je klima nekog mjesta.\n\n| Čimbenik | Utjecaj |\n|---|---|\n| **geografska širina** | što bliže ekvatoru, toplije (Sunčeve zrake padaju okomitije) |\n| **nadmorska visina** | što više, hladnije |\n| **udaljenost od mora** | more ublažava: blaže zime, svježija ljeta, više vlage |\n| **morske struje** | tople struje griju obalu (Golfska struja zapadnu Europu) |\n| **reljef** | planine zaustavljaju vlažne zračne mase |\n| **biljni pokrov i čovjek** | gradovi su topliji od okolice |\n\n## Toplinski pojasevi\n\n| Pojas | Gdje | Obilježje |\n|---|---|---|\n| **žarki (tropski)** | između obratnica | toplo cijele godine |\n| **umjereni** (dva) | između obratnice i polarnice | četiri godišnja doba |\n| **hladni (polarni)** (dva) | iza polarnica | hladno cijele godine |\n\n## Glavni tipovi klime\n\n| Klima | Obilježja | Primjer |\n|---|---|---|\n| **ekvatorska** | vruće i vlažno svaki dan, kiša svaki dan | porječje Amazone, Kongo |\n| **savanska** | sušno i kišno razdoblje | istočna Afrika |\n| **pustinjska** | vrlo malo oborina, velike dnevne razlike temperature | Sahara |\n| **sredozemna** | vruća suha ljeta, blage vlažne zime | Dalmacija, Grčka |\n| **umjereno kontinentalna** | topla ljeta, hladne zime, oborine cijele godine | Slavonija, Mađarska |\n| **polarna** | vrlo hladno, malo oborina | Antarktika, Grenland |\n\n==Najpoznatija podjela klima je Köppenova, koja se temelji na temperaturi i oborinama.==",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Köppen climate classification",
+              "url": "https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification"
+            },
+            {
+              "naziv": "Wikipedia (en): Climate",
+              "url": "https://en.wikipedia.org/wiki/Climate"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je razlika između vremena i klime?",
+          "odgovori": [
+            "Nema razlike",
+            "Vrijeme je trenutno stanje, klima prosjek kroz dulje razdoblje",
+            "Klima je trenutna, vrijeme dugoročno",
+            "Klima se odnosi samo na temperaturu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Klima je prosjek kroz oko 30 godina."
+        },
+        {
+          "pitanje": "U kojem se sloju atmosfere odvijaju vremenske pojave?",
+          "odgovori": [
+            "Stratosferi",
+            "Troposferi",
+            "Mezosferi",
+            "Termosferi"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sve vremenske pojave su u troposferi."
+        },
+        {
+          "pitanje": "Kako se mijenja temperatura s visinom u troposferi?",
+          "odgovori": [
+            "Raste",
+            "Pada za oko 0,65 °C na 100 m",
+            "Ne mijenja se",
+            "Pada za 10 °C na 100 m"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pad je oko 0,65 °C na svakih 100 m."
+        },
+        {
+          "pitanje": "Koja klima ima vruća suha ljeta i blage vlažne zime?",
+          "odgovori": [
+            "Ekvatorska",
+            "Sredozemna",
+            "Polarna",
+            "Pustinjska"
+          ],
+          "tocno": 1,
+          "objasnjenje": "To je sredozemna klima."
+        }
+      ]
+    },
+    {
+      "naslov": "Hrvatska i klimatske promjene",
+      "lekcije": [
+        {
+          "id": "hrvatska",
+          "naslov": "Klima Hrvatske",
+          "minuta": 8,
+          "sadrzaj": "Hrvatska je mala, ali ima tri glavna tipa klime:\n\n| Područje | Klima | Obilježja |\n|---|---|---|\n| **Jadranska obala i otoci** | **sredozemna** | vruća suha ljeta, blage kišovite zime |\n| **Gorska Hrvatska** (Lika, Gorski kotar) | **planinska** | hladne snježne zime, svježa ljeta, puno oborina |\n| **Panonska Hrvatska** (Slavonija, Zagreb) | **umjereno kontinentalna** | topla ljeta, hladne zime, oborine cijele godine |\n\n==Gorski kotar je jedno od najkišovitijih područja u Hrvatskoj, a vanjski otoci (npr. Vis, Lastovo) primaju najmanje oborina i imaju najviše sunčanih sati.==\n\n## Vjetrovi na Jadranu\n\n| Vjetar | Smjer | Obilježje |\n|---|---|---|\n| **bura** | sjeveroistok, s planina na more | hladna, suha, na mahove vrlo jaka; donosi vedro vrijeme; najjača ispod Velebita |\n| **jugo** | jugoistok, s mora | topao, vlažan; donosi oblake, kišu i velike valove |\n| **maestral** | sjeverozapad | ljetni osvježavajući vjetar s mora, puše danju |\n\nBura zna zatvoriti Paški most i autocestu kod Senja, a jugo često donosi glavobolje i \"teško\" vrijeme.\n\n## Čitanje klimadijagrama\n\n- **crta** prikazuje srednju mjesečnu temperaturu\n- **stupci** prikazuju mjesečne oborine\n- Split: najtopliji srpanj, najviše oborina u kasnu jesen i zimu, ljeti malo kiše\n- Osijek: najtopliji srpanj, najviše oborina krajem proljeća i ljeti",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Climate of Croatia",
+              "url": "https://en.wikipedia.org/wiki/Climate_of_Croatia"
+            },
+            {
+              "naziv": "Wikipedia (en): Bora (wind)",
+              "url": "https://en.wikipedia.org/wiki/Bora_(wind)"
+            }
+          ]
+        },
+        {
+          "id": "promjene",
+          "naslov": "Klimatske promjene",
+          "minuta": 8,
+          "sadrzaj": "## Efekt staklenika\n\nSunčevo zračenje prolazi kroz atmosferu i grije Zemlju. Zemlja zatim isijava toplinu, a dio te topline zadržavaju **staklenički plinovi**: vodena para, ugljikov dioksid (CO₂), metan (CH₄), dušikov oksid.\n\nPrirodni efekt staklenika je dobar: bez njega bi prosječna temperatura na Zemlji bila oko −18 °C umjesto oko +15 °C.\n\n==Problem je pojačani efekt staklenika: ljudi povećavaju količinu stakleničkih plinova, pa se Zemlja dodatno zagrijava.==\n\n## Uzroci\n\n- izgaranje fosilnih goriva (ugljen, nafta, plin) u prometu, industriji i elektranama\n- krčenje šuma (šume upijaju CO₂)\n- stočarstvo i rižina polja (metan)\n\nKoncentracija CO₂ porasla je s oko 280 ppm prije industrijske revolucije na više od 420 ppm danas. Prosječna globalna temperatura porasla je za oko 1,1 – 1,2 °C.\n\n## Posljedice\n\n| Posljedica | Primjer |\n|---|---|\n| toplinski valovi i suše | češći i jači |\n| topljenje ledenjaka | Alpe, Grenland, Antarktika |\n| porast razine mora | ugroženi obalni gradovi i otoci |\n| ekstremne oborine i poplave | jače oluje |\n| promjene u prirodi | selidba vrsta, izumiranje |\n\n## Što se može učiniti\n\n- obnovljivi izvori energije: sunce, vjetar, voda\n- energetska učinkovitost (izolacija, štedljivi uređaji)\n- javni prijevoz, bicikl, električna vozila\n- očuvanje i sadnja šuma\n- Pariški sporazum (2015.): cilj zadržati zagrijavanje znatno ispod 2 °C, po mogućnosti 1,5 °C",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Climate change",
+              "url": "https://en.wikipedia.org/wiki/Climate_change"
+            },
+            {
+              "naziv": "Wikipedia (en): Greenhouse effect",
+              "url": "https://en.wikipedia.org/wiki/Greenhouse_effect"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je vjetar hladan, suh i puše na mahove s planina prema moru?",
+          "odgovori": [
+            "Jugo",
+            "Bura",
+            "Maestral",
+            "Tramontana"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bura je hladan i suh vjetar."
+        },
+        {
+          "pitanje": "Koja je klima u Slavoniji?",
+          "odgovori": [
+            "Sredozemna",
+            "Planinska",
+            "Umjereno kontinentalna",
+            "Pustinjska"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Panonska Hrvatska ima umjereno kontinentalnu klimu."
+        },
+        {
+          "pitanje": "Koji plin je glavni uzrok pojačanog efekta staklenika zbog ljudske djelatnosti?",
+          "odgovori": [
+            "Kisik",
+            "Dušik",
+            "Ugljikov dioksid",
+            "Argon"
+          ],
+          "tocno": 2,
+          "objasnjenje": "CO₂ iz izgaranja fosilnih goriva."
+        },
+        {
+          "pitanje": "Kolika bi bila prosječna temperatura Zemlje bez prirodnog efekta staklenika?",
+          "odgovori": [
+            "Oko +30 °C",
+            "Oko −18 °C",
+            "Oko 0 °C",
+            "Ista kao danas"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bez efekta staklenika Zemlja bi bila oko −18 °C."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
