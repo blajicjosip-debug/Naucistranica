@@ -1,0 +1,183 @@
+{
+  "tema": "recenicni-dijelovi-i-slozene-recenice",
+  "naslov": "Rečenični dijelovi i složene rečenice",
+  "podnaslov": "Subjekt, predikat, objekt, priložne oznake i atribut; nezavisno i zavisno složene rečenice i zarez.",
+  "kategorija": "Hrvatski jezik",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Uvijek kreni od predikata (što se radi?). Onda pitaj tko to radi (subjekt), koga ili što (objekt), gdje, kada, kako (priložne oznake).",
+  "kljucneRijeci": [
+    "sintaksa",
+    "rečenični dijelovi",
+    "recenicni dijelovi",
+    "subjekt",
+    "predikat",
+    "objekt",
+    "priložna oznaka",
+    "prilozna oznaka",
+    "atribut",
+    "apozicija",
+    "složena rečenica",
+    "slozena recenica",
+    "zarez",
+    "hrvatski jezik",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Rečenični dijelovi",
+      "lekcije": [
+        {
+          "id": "predikat",
+          "naslov": "Predikat i subjekt",
+          "minuta": 8,
+          "sadrzaj": "**Sintaksa** proučava kako se riječi slažu u rečenice.\n\n## Predikat\n\n**Predikat** kazuje što subjekt radi, što se s njim događa ili kakav je. ==Predikat je središte rečenice: bez njega nema rečenice.==\n\n| Vrsta | Oblik | Primjer |\n|---|---|---|\n| **glagolski** | glagol u licu | Ana **piše**. Ana **je pisala**. |\n| **imenski** | glagol biti + imenica ili pridjev | Ana **je učenica**. Nebo **je plavo**. |\n\nU imenskom predikatu *je* je **spona**, a imenica ili pridjev **imenski dio predikata**.\n\n## Subjekt\n\n**Subjekt** je ono o čemu se govori: vršitelj radnje. Pitanje: **tko? što?** + predikat.\n\n*Marko čita.* Tko čita? **Marko**.\n\nSubjekt je obično u **nominativu**. Može biti:\n\n| Vrsta | Primjer |\n|---|---|\n| izrečen | **Pas** laje. |\n| neizrečen (skriven u glagolu) | Čitam. (subjekt je *ja*) |\n| subjektna rečenica | **Tko rano rani**, dvije sreće grabi. |\n\nNeke rečenice nemaju subjekta, npr. *Grmi.* ili *Smrkava se.* To su **besubjektne** rečenice. Pazi: u rečenici *Pada kiša.* subjekt postoji, to je *kiša*.\n\n## Sročnost\n\nPredikat se slaže sa subjektom u licu, broju i (u prošlom vremenu) rodu:\n\n*Djevojke su **došle**.* (ž. r. mn.) *Djeca su **došla**.* (sr. r. mn.)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Predikat",
+              "url": "https://hr.wikipedia.org/wiki/Predikat"
+            },
+            {
+              "naziv": "Wikipedia (hr): Sintaksa",
+              "url": "https://hr.wikipedia.org/wiki/Sintaksa"
+            }
+          ]
+        },
+        {
+          "id": "dodaci",
+          "naslov": "Objekt, priložne oznake i atribut",
+          "minuta": 10,
+          "sadrzaj": "## Objekt\n\n**Objekt** je ono na što prelazi radnja. Odgovara na pitanja kosih padeža (osim pitanja za mjesto, vrijeme…).\n\n| Vrsta | Padež | Primjer |\n|---|---|---|\n| **izravni** | akuzativ bez prijedloga (koga? što?) | Čitam **knjigu**. |\n| **izravni** | dijelni genitiv | Daj mi **vode**. |\n| **neizravni** | ostali kosi padeži | Pomogao sam **prijatelju**. Razgovaramo **o filmu**. |\n\n==Izravni objekt je u akuzativu bez prijedloga. Sve ostalo je neizravni objekt.==\n\n## Priložne oznake\n\nPobliže određuju okolnosti radnje.\n\n| Oznaka | Pitanje | Primjer |\n|---|---|---|\n| **mjesta** | gdje? kamo? odakle? | Živim **u Zadru**. |\n| **vremena** | kada? otkad? dokad? | Doći ću **sutra**. |\n| **načina** | kako? | Govori **polako**. |\n| **uzroka** | zašto? zbog čega? | Nije došao **zbog bolesti**. |\n| **namjere** | s kojom namjerom? | Došao je **po knjigu**. |\n| **količine** | koliko? | Spavao je **deset sati**. |\n| **sredstva** | čime? | Piše **olovkom**. |\n| **društva** | s kim? | Šeće **s psom**. |\n\n## Atribut i apozicija\n\nNe određuju predikat, nego **imenicu**.\n\n- **atribut**: *koji? čiji? kakav?* → **Crveni** auto. Kuća **od kamena**.\n- **apozicija**: imenica uz imenicu, u istom padežu → Grad **Split**. Moj brat, **liječnik**, živi u Rijeci.\n\n> Apozicija dodana iza imenice odvaja se zarezima: *Marulić, **otac hrvatske književnosti**, rođen je u Splitu.*",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Sintaksa",
+              "url": "https://hr.wikipedia.org/wiki/Sintaksa"
+            },
+            {
+              "naziv": "Wikipedia (hr): Rečenica",
+              "url": "https://hr.wikipedia.org/wiki/Re%C4%8Denica"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je vrsta predikata u rečenici 'Ana je učenica'?",
+          "odgovori": [
+            "Glagolski",
+            "Imenski",
+            "Nema predikata",
+            "Priložni"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Spona je + imenica = imenski predikat."
+        },
+        {
+          "pitanje": "Koji je rečenični dio 'knjigu' u rečenici 'Čitam knjigu'?",
+          "odgovori": [
+            "Subjekt",
+            "Izravni objekt",
+            "Priložna oznaka",
+            "Atribut"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Akuzativ bez prijedloga je izravni objekt."
+        },
+        {
+          "pitanje": "Što je 'zbog bolesti' u rečenici 'Nije došao zbog bolesti'?",
+          "odgovori": [
+            "Priložna oznaka uzroka",
+            "Priložna oznaka vremena",
+            "Objekt",
+            "Atribut"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Odgovara na pitanje zašto."
+        },
+        {
+          "pitanje": "Koja je rečenica besubjektna?",
+          "odgovori": [
+            "Pada kiša.",
+            "Grmi.",
+            "Pas laje.",
+            "Čitam."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Grmi nema subjekta; u 'Čitam' je subjekt neizrečen."
+        }
+      ]
+    },
+    {
+      "naslov": "Složene rečenice",
+      "lekcije": [
+        {
+          "id": "slozene",
+          "naslov": "Nezavisno i zavisno složene rečenice",
+          "minuta": 10,
+          "sadrzaj": "**Složena rečenica** ima dva ili više predikata. Koliko predikata, toliko surečenica.\n\n## Nezavisno složene\n\nSurečenice su **ravnopravne**: svaka bi mogla stajati sama.\n\n| Vrsta | Veznici | Primjer | Zarez? |\n|---|---|---|---|\n| **sastavna** | i, pa, te, ni, niti | Došao je **i** sjeo. | ne |\n| **rastavna** | ili | Učit ćeš **ili** ćeš ići van. | ne |\n| **suprotna** | a, ali, nego, već, no, međutim | Htio je doći, **ali** nije stigao. | **da** |\n| **isključna** | samo, samo što, jedino | Sve je dobro, **samo** je hladno. | **da** |\n| **zaključna** | dakle, zato, stoga, pa (u značenju zato) | Kasnio je, **zato** je trčao. | **da** |\n\n==Ispred suprotnih veznika (a, ali, nego, već) uvijek dolazi zarez.==\n\n## Zavisno složene\n\nJedna surečenica (**zavisna**) ovisi o drugoj (**glavnoj**) i ima ulogu njezina rečeničnog dijela.\n\n| Vrsta | Zamjenjuje | Primjer |\n|---|---|---|\n| **subjektna** | subjekt | **Tko radi**, ne boji se gladi. |\n| **predikatna** | imenski dio predikata | On je **što je oduvijek bio**. |\n| **objektna** | objekt | Znam **da si umoran**. |\n| **atributna (odnosna)** | atribut | Knjiga **koju čitam** je dobra. |\n| **mjesna** | priložnu oznaku mjesta | Idem **kamo me srce vodi**. |\n| **vremenska** | p. o. vremena | **Kad dođeš**, nazovi me. |\n| **uzročna** | p. o. uzroka | Ostao je kod kuće **jer je bolestan**. |\n| **namjerna** | p. o. namjere | Učim **da bih položio**. |\n| **posljedična** | posljedicu | Toliko je vikao **da je promukao**. |\n| **pogodbena** | uvjet | **Ako padne kiša**, ostajemo. |\n| **dopusna** | dopuštanje | **Iako je umoran**, uči. |\n\n## Zarez u zavisnosloženima\n\n- kad **zavisna dolazi ispred glavne**, odvaja se zarezom: *Kad dođeš, nazovi me.*\n- kad je iza glavne, obično **nema** zareza: *Nazovi me kad dođeš.*\n- umetnuta atributna rečenica odvaja se zarezima s obje strane ako je dodatna: *Moj brat, **koji živi u Zagrebu**, dolazi sutra.*",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Sintaksa",
+              "url": "https://hr.wikipedia.org/wiki/Sintaksa"
+            },
+            {
+              "naziv": "Wikipedia (en): Croatian grammar",
+              "url": "https://en.wikipedia.org/wiki/Croatian_grammar"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je vrsta rečenice 'Htio sam doći, ali nisam mogao'?",
+          "odgovori": [
+            "Sastavna",
+            "Suprotna",
+            "Rastavna",
+            "Uzročna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Veznik ali uvodi suprotnu rečenicu."
+        },
+        {
+          "pitanje": "Gdje je zarez pravilan?",
+          "odgovori": [
+            "Došao je, i sjeo.",
+            "Kad dođeš, nazovi me.",
+            "Znam, da si umoran.",
+            "Učim, ili spavam."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zavisna rečenica ispred glavne odvaja se zarezom."
+        },
+        {
+          "pitanje": "Koja je vrsta zavisne rečenice u 'Ostao je doma jer je bolestan'?",
+          "odgovori": [
+            "Namjerna",
+            "Uzročna",
+            "Vremenska",
+            "Objektna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Jer uvodi uzročnu rečenicu."
+        },
+        {
+          "pitanje": "Kojeg je tipa 'Ako padne kiša, ostajemo'?",
+          "odgovori": [
+            "Dopusna",
+            "Pogodbena",
+            "Posljedična",
+            "Mjesna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ako uvodi uvjet: pogodbena rečenica."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
