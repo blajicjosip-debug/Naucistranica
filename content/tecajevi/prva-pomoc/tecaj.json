@@ -1,0 +1,199 @@
+{
+  "tema": "prva-pomoc",
+  "naslov": "Prva pomoć",
+  "podnaslov": "Što napraviti dok ne stigne hitna: poziv 112, oživljavanje, bočni položaj, gušenje, krvarenje i opekline.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 1,
+  "napomena": "Ovaj tečaj ne zamjenjuje praktični tečaj prve pomoći. Oživljavanje se uči rukama, na lutki. Prijavi se na tečaj Crvenog križa ili autoškole, a ovo koristi za ponavljanje.",
+  "kljucneRijeci": [
+    "prva pomoć",
+    "prva pomoc",
+    "oživljavanje",
+    "ozivljavanje",
+    "reanimacija",
+    "112",
+    "bočni položaj",
+    "bocni polozaj",
+    "gušenje",
+    "krvarenje",
+    "opekline",
+    "defibrilator",
+    "aed",
+    "vozački",
+    "vozacki"
+  ],
+  "moduli": [
+    {
+      "naslov": "Hitni postupci",
+      "lekcije": [
+        {
+          "id": "112",
+          "naslov": "Prvi koraci i poziv 112",
+          "minuta": 7,
+          "sadrzaj": "## 1. Sigurnost\n\nPrije nego priđeš, provjeri je li mjesto sigurno za tebe: promet, struja, vatra, plin. ==Mrtav ili ozlijeđen spasilac nikome ne pomaže.==\n\n## 2. Provjeri svijest\n\nPriđi, lagano protresi osobu za ramena i glasno pitaj: *\"Jeste li dobro?\"*\n\n## 3. Pozovi pomoć\n\nGlasno pozovi ljude oko sebe. Nazovi **112** (jedinstveni europski broj za hitne slučajeve) ili **194** (hitna medicinska pomoć).\n\nŠto reći dispečeru:\n\n| Što | Primjer |\n|---|---|\n| **gdje** | točna adresa ili opis mjesta |\n| **što** | što se dogodilo |\n| **koliko** | broj ozlijeđenih |\n| **stanje** | dišu li, jesu li pri svijesti |\n\nNe prekidaj prvi poziv. Dispečer će ti reći što raditi, a možeš staviti mobitel na zvučnik.\n\n> Broj 112 radi i s mobitela bez kredita i bez SIM kartice, u cijeloj Europskoj uniji.\n\n## 4. Provjeri disanje\n\nZabaci glavu (jedna ruka na čelo, dva prsta podignu bradu) i **do 10 sekundi** gledaj, slušaj i osjećaj diše li normalno.\n\n| Stanje | Postupak |\n|---|---|\n| ne reagira i **ne diše normalno** | odmah **oživljavanje** |\n| ne reagira, ali **diše normalno** | **bočni položaj** |\n\nRijetki, isprekidani, hropčući udisaji (agonalno disanje) **nisu normalno disanje**. Tada odmah počni oživljavanje.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): First aid",
+              "url": "https://en.wikipedia.org/wiki/First_aid"
+            },
+            {
+              "naziv": "European Resuscitation Council",
+              "url": "https://www.erc.edu/"
+            }
+          ]
+        },
+        {
+          "id": "ozivljavanje",
+          "naslov": "Oživljavanje i defibrilator",
+          "minuta": 9,
+          "sadrzaj": "Kad srce stane, mozak bez kisika počinje trajno propadati za nekoliko minuta. Hitna pomoć često stiže kasnije. ==Tvoje oživljavanje drži osobu na životu dok ne stigne pomoć.==\n\n## Masaža srca\n\n1. klekni pokraj osobe koja leži na leđima na tvrdoj podlozi\n2. stavi petu dlana na **sredinu prsnog koša**, drugu ruku na nju, isprepleti prste\n3. ruke ispružene, ramena okomito iznad prsa\n4. pritišći **5 do 6 cm duboko**\n5. ritmom **100 do 120 pritisaka u minuti** (otprilike ritam pjesme *Stayin' Alive*)\n6. nakon svakog pritiska pusti da se prsa potpuno vrate\n\n## Omjer 30 : 2\n\n**30 pritisaka, pa 2 upuhivanja** (ako znaš i želiš). Ako ne znaš ili ne želiš upuhivati, radi **samo pritiske bez prekida**. I to spašava živote.\n\nNe prekidaj dok:\n\n- ne stigne hitna pomoć i preuzme\n- osoba ne počne normalno disati\n- ne postaneš potpuno iscrpljen (zamijeni se s nekim ako možeš)\n\n## AED: automatski vanjski defibrilator\n\nAED se nalazi na javnim mjestima (trgovački centri, zračne luke, škole, sportske dvorane), označen zelenim znakom sa srcem i munjom.\n\n- uključi ga i **slušaj glasovne upute**\n- nalijepi elektrode na golu kožu kako pokazuje slika\n- uređaj sam analizira ritam srca i kaže treba li šok\n- nitko ne smije dirati osobu tijekom analize i šoka\n- nakon šoka odmah nastavi s masažom\n\n> AED je napravljen za laike. Ne možeš ga krivo upotrijebiti: šok neće dati ako nije potreban.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Cardiopulmonary resuscitation",
+              "url": "https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation"
+            },
+            {
+              "naziv": "Wikipedia (en): Automated external defibrillator",
+              "url": "https://en.wikipedia.org/wiki/Automated_external_defibrillator"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je jedinstveni europski broj za hitne slučajeve?",
+          "odgovori": [
+            "911",
+            "112",
+            "192",
+            "193"
+          ],
+          "tocno": 1,
+          "objasnjenje": "112 radi u cijeloj EU."
+        },
+        {
+          "pitanje": "Koliko duboko se pritišće prsni koš odrasle osobe?",
+          "odgovori": [
+            "1 – 2 cm",
+            "5 – 6 cm",
+            "10 cm",
+            "Što jače"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Smjernice preporučuju 5 do 6 cm."
+        },
+        {
+          "pitanje": "Koji je omjer pritisaka i upuhivanja?",
+          "odgovori": [
+            "15 : 2",
+            "30 : 2",
+            "5 : 1",
+            "10 : 10"
+          ],
+          "tocno": 1,
+          "objasnjenje": "30 pritisaka, 2 upuhivanja."
+        },
+        {
+          "pitanje": "Osoba ne reagira, ali normalno diše. Što radiš?",
+          "odgovori": [
+            "Počneš masažu srca",
+            "Staviš je u bočni položaj i zoveš 112",
+            "Daš joj vode",
+            "Ostaviš je i odeš po pomoć"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Onesviještenu osobu koja diše stavljaš u bočni položaj."
+        }
+      ]
+    },
+    {
+      "naslov": "Česte ozljede",
+      "lekcije": [
+        {
+          "id": "bocni",
+          "naslov": "Bočni položaj i gušenje",
+          "minuta": 8,
+          "sadrzaj": "## Bočni položaj\n\nZa osobu koja je **bez svijesti, ali diše normalno**. U tom položaju jezik ne zatvara dišni put, a povraćeni sadržaj može otjecati iz usta.\n\n1. klekni pokraj osobe, bližu ruku savij pod pravim kutom prema gore\n2. dalju ruku prebaci preko prsa i nadlanicu prisloni na obraz osobe\n3. savij dalju nogu u koljenu\n4. povuci za koljeno i okreni osobu prema sebi na bok\n5. zabaci glavu da dišni put ostane otvoren\n6. stalno provjeravaj disanje\n\n==Ako osoba prestane normalno disati, okreni je na leđa i počni oživljavanje.==\n\nAko se sumnja na ozljedu kralježnice (pad s visine, prometna nesreća), osobu ne pomiči ako diše i nije u opasnosti.\n\n## Gušenje stranim tijelom\n\n**Ako osoba kašlje**, potiči je da kašlje. Kašalj je najbolji način.\n\n**Ako ne može govoriti, kašljati ni disati:**\n\n1. **5 udaraca po leđima**: nagni osobu naprijed i petom dlana udari između lopatica\n2. ako ne pomogne, **5 potisaka na trbuh** (Heimlichov hvat): stani iza osobe, šaku stavi iznad pupka, drugom rukom je uhvati i snažno povuci prema sebi i gore\n3. izmjenjuj 5 + 5 dok strano tijelo ne izađe\n4. ako osoba izgubi svijest, nazovi 112 i počni oživljavanje\n\n> Nakon potisaka na trbuh osobu uvijek treba pregledati liječnik, jer mogu nastati unutarnje ozljede.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Recovery position",
+              "url": "https://en.wikipedia.org/wiki/Recovery_position"
+            },
+            {
+              "naziv": "Wikipedia (en): Abdominal thrusts",
+              "url": "https://en.wikipedia.org/wiki/Abdominal_thrusts"
+            }
+          ]
+        },
+        {
+          "id": "krvarenje",
+          "naslov": "Krvarenje, opekline i ostalo",
+          "minuta": 8,
+          "sadrzaj": "## Jako krvarenje\n\n1. zaštiti se (rukavice ili vrećica, ako ih imaš)\n2. **snažno pritisni ranu** čistom tkaninom ili gazom\n3. drži pritisak bez prestanka, ne podiži da gledaš\n4. ako krv probije, dodaj novu tkaninu **preko** stare\n5. nazovi 112\n\n==Izravan pritisak na ranu zaustavlja većinu krvarenja.==\n\nPodvezu (*tourniquet*) na ruci ili nozi koristi samo kod po život opasnog krvarenja koje se ne može zaustaviti pritiskom.\n\n## Krvarenje iz nosa\n\nSjedni, glavu nagni **naprijed** (ne natrag!) i stisni mekani dio nosa 10 do 15 minuta.\n\n## Opekline\n\n1. hladi opeklinu **mlakom tekućom vodom** najmanje 10 minuta, najbolje 20\n2. skini prstenje i satove prije nego što otekne\n3. prekrij čistom, neprianjajućom folijom ili tkaninom\n\n| Ne radi | Zašto |\n|---|---|\n| led | dodatno oštećuje tkivo |\n| ulje, maslac, pasta za zube | zadržavaju toplinu, uzrokuju infekciju |\n| bušenje mjehura | otvara put infekciji |\n\nVeće opekline, opekline lica, ruku, spolovila i kod male djece uvijek treba pregledati liječnik.\n\n## Prijelomi\n\nNe ispravljaj ozlijeđeni dio. Učvrsti ga u položaju u kojem jest (ruku u marami), ohladi i potraži pomoć.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): First aid",
+              "url": "https://en.wikipedia.org/wiki/First_aid"
+            },
+            {
+              "naziv": "Wikipedia (en): Burn",
+              "url": "https://en.wikipedia.org/wiki/Burn"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kako se postupa kod krvarenja iz nosa?",
+          "odgovori": [
+            "Glava natrag",
+            "Glava naprijed i stisnuti nos",
+            "Leći na leđa",
+            "Staviti led u nos"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Glavu naprijed da krv ne curi u grlo."
+        },
+        {
+          "pitanje": "Čime se hladi opeklina?",
+          "odgovori": [
+            "Ledom",
+            "Maslacem",
+            "Mlakom tekućom vodom",
+            "Pastom za zube"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Mlaka tekuća voda barem 10 minuta."
+        },
+        {
+          "pitanje": "Osoba se guši i ne može kašljati. Što prvo?",
+          "odgovori": [
+            "Dati joj vode",
+            "5 udaraca po leđima",
+            "Čekati",
+            "Položiti je na leđa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prvo 5 udaraca po leđima, zatim 5 potisaka na trbuh."
+        },
+        {
+          "pitanje": "Što je prvi postupak kod jakog krvarenja?",
+          "odgovori": [
+            "Podveza",
+            "Snažan izravan pritisak na ranu",
+            "Ispiranje alkoholom",
+            "Podizanje tkanine da vidiš ranu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Izravan pritisak zaustavlja većinu krvarenja."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
