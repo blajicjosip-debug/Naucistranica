@@ -1,0 +1,183 @@
+{
+  "tema": "stanovnistvo-svijeta-i-hrvatske",
+  "naslov": "Stanovništvo svijeta i Hrvatske",
+  "podnaslov": "Prirodno kretanje i migracije, demografska tranzicija, dobno-spolna piramida, urbanizacija i demografska slika Hrvatske.",
+  "kategorija": "Geografija",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Za maturu nauči čitati dobno-spolnu piramidu: oblik piramide odmah kaže je li stanovništvo mlado (široka baza) ili staro (uska baza).",
+  "kljucneRijeci": [
+    "stanovništvo",
+    "stanovnistvo",
+    "demografija",
+    "prirodni prirast",
+    "natalitet",
+    "mortalitet",
+    "migracije",
+    "iseljavanje",
+    "demografska tranzicija",
+    "dobno-spolna piramida",
+    "urbanizacija",
+    "popis stanovništva",
+    "starenje",
+    "geografija",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Stanovništvo svijeta",
+      "lekcije": [
+        {
+          "id": "kretanje",
+          "naslov": "Prirodno kretanje i migracije",
+          "minuta": 9,
+          "sadrzaj": "**Demografija** proučava stanovništvo: broj, sastav, razmještaj i promjene.\n\nSvjetsko stanovništvo prešlo je **8 milijardi** krajem 2022. Prije 200 godina bila je jedna milijarda.\n\n## Prirodno kretanje\n\n| Pojam | Značenje |\n|---|---|\n| **natalitet** | broj živorođenih na 1000 stanovnika godišnje (‰) |\n| **mortalitet** | broj umrlih na 1000 stanovnika godišnje (‰) |\n| **prirodna promjena** | natalitet − mortalitet |\n\nAko se rodi više ljudi nego što umre, to je **prirodni prirast**. Ako umre više nego što se rodi, to je **prirodni pad**.\n\n**Primjer:** natalitet 9 ‰, mortalitet 14 ‰ → prirodni pad od 5 ‰.\n\n==Ukupna promjena broja stanovnika = prirodna promjena + migracijski saldo (doseljeni − odseljeni).==\n\n## Migracije\n\n| Vrsta | Primjer |\n|---|---|\n| **unutarnje** | selo → grad unutar iste države |\n| **vanjske** | iseljavanje u drugu državu |\n| **ekonomske** | potraga za poslom i boljim životom |\n| **prisilne** | izbjeglice zbog rata, progona, katastrofa |\n\nRazlozi se dijele na **potisne** (nezaposlenost, rat, siromaštvo) i **privlačne** (posao, plaće, sigurnost).\n\n## Razmještaj\n\nStanovništvo je vrlo neravnomjerno razmješteno. Više od polovice ljudi živi u **Aziji**. Najmnogoljudnije zemlje su **Indija** (od 2023. ispred Kine) i **Kina**.\n\n**Gustoća naseljenosti** = broj stanovnika / površina (st./km²).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): World population",
+              "url": "https://en.wikipedia.org/wiki/World_population"
+            },
+            {
+              "naziv": "Wikipedia (en): Human migration",
+              "url": "https://en.wikipedia.org/wiki/Human_migration"
+            }
+          ]
+        },
+        {
+          "id": "tranzicija",
+          "naslov": "Demografska tranzicija i piramide",
+          "minuta": 9,
+          "sadrzaj": "## Demografska tranzicija\n\nModel koji opisuje kako se mijenjaju natalitet i mortalitet kako se društvo razvija.\n\n| Faza | Natalitet | Mortalitet | Porast | Primjer |\n|---|---|---|---|---|\n| **1.** predindustrijska | visok | visok | malen | Europa prije 18. st. |\n| **2.** | visok | **naglo pada** (medicina, higijena) | vrlo brz | mnoge zemlje Afrike |\n| **3.** | **pada** | nizak | usporava | Indija, Južna Amerika |\n| **4.** | nizak | nizak | malen | većina razvijenih zemalja |\n| **5.** | vrlo nizak | raste (starenje) | **prirodni pad** | Hrvatska, Japan, Italija |\n\n==Mortalitet pada prije nataliteta, zato u 2. fazi dolazi do naglog porasta stanovništva (\"demografska eksplozija\").==\n\n## Dobno-spolna piramida\n\nPrikazuje broj muškaraca (lijevo) i žena (desno) po dobnim skupinama.\n\n| Oblik | Značenje | Primjer |\n|---|---|---|\n| **piramida** (široka baza) | mlado stanovništvo, visok natalitet | Niger, Nigerija |\n| **zvono** | ustaljeno stanovništvo, natalitet i mortalitet podjednaki | SAD (približno) |\n| **urna** (uska baza) | staro stanovništvo, nizak natalitet | Hrvatska, Njemačka, Japan |\n\n## Urbanizacija\n\n**Urbanizacija** je porast udjela gradskog stanovništva. Danas više od **polovice** ljudi na svijetu živi u gradovima. Najbrže rastu gradovi u Africi i Aziji, često s velikim siromašnim četvrtima.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Demographic transition",
+              "url": "https://en.wikipedia.org/wiki/Demographic_transition"
+            },
+            {
+              "naziv": "Wikipedia (en): Population pyramid",
+              "url": "https://en.wikipedia.org/wiki/Population_pyramid"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Natalitet je 8 ‰, mortalitet 12 ‰. Kakva je prirodna promjena?",
+          "odgovori": [
+            "Prirast 4 ‰",
+            "Pad 4 ‰",
+            "Prirast 20 ‰",
+            "Nema promjene"
+          ],
+          "tocno": 1,
+          "objasnjenje": "8 − 12 = −4 ‰, prirodni pad."
+        },
+        {
+          "pitanje": "Što se događa u 2. fazi demografske tranzicije?",
+          "odgovori": [
+            "Natalitet naglo pada",
+            "Mortalitet naglo pada, a natalitet ostaje visok",
+            "Oba su niska",
+            "Stanovništvo se smanjuje"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zato je porast vrlo brz."
+        },
+        {
+          "pitanje": "Kakav oblik ima piramida starog stanovništva?",
+          "odgovori": [
+            "Široka baza",
+            "Urna (uska baza)",
+            "Savršen trokut",
+            "Pravokutnik"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uska baza znači malo djece."
+        },
+        {
+          "pitanje": "Koja je zemlja od 2023. najmnogoljudnija?",
+          "odgovori": [
+            "Kina",
+            "SAD",
+            "Indija",
+            "Indonezija"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Indija je pretekla Kinu."
+        }
+      ]
+    },
+    {
+      "naslov": "Stanovništvo Hrvatske",
+      "lekcije": [
+        {
+          "id": "hrvatska",
+          "naslov": "Demografska slika Hrvatske",
+          "minuta": 8,
+          "sadrzaj": "Prema **popisu stanovništva 2021.** Hrvatska je imala **3 871 833** stanovnika, gotovo 400 000 manje nego 2011.\n\n==Hrvatska gubi stanovništvo i prirodnim padom (više umrlih nego rođenih) i iseljavanjem.==\n\n## Uzroci pada\n\n| Uzrok | Objašnjenje |\n|---|---|\n| **prirodni pad** | od 1990-ih godišnje umre više ljudi nego što se rodi |\n| **iseljavanje** | posebno nakon ulaska u EU 2013., najviše u Njemačku i Irsku |\n| **rat** | Domovinski rat: žrtve, izbjeglice, prognanici |\n| **starenje** | sve veći udio starijih od 65 godina |\n\n## Starenje\n\nProsječna starost stanovnika Hrvatske je oko 44 godine, među najvišima u Europi. Posljedice:\n\n- manje radno aktivnih na jednog umirovljenika\n- pritisak na mirovinski i zdravstveni sustav\n- nedostatak radne snage, pa raste broj stranih radnika\n\n## Razmještaj\n\n- najgušće je naseljen **Grad Zagreb** i okolica\n- velik dio stanovništva živi u gradovima i uz obalu\n- **depopulacija** pogađa Liku, Banovinu, Slavoniju i otoke: mnoga sela su gotovo prazna\n\n## Mjere\n\nDemografska politika uključuje doplatke za djecu, rodiljne i roditeljske naknade, stanove za mlade obitelji, poticanje povratka iseljenika i razvoja slabije naseljenih krajeva.\n\nSlužbene podatke objavljuje **Državni zavod za statistiku**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Demographics of Croatia",
+              "url": "https://en.wikipedia.org/wiki/Demographics_of_Croatia"
+            },
+            {
+              "naziv": "Državni zavod za statistiku",
+              "url": "https://podaci.dzs.hr/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je stanovnika Hrvatska imala prema popisu 2021.?",
+          "odgovori": [
+            "Oko 4,3 milijuna",
+            "Oko 3,87 milijuna",
+            "Oko 5 milijuna",
+            "Oko 3 milijuna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "3 871 833 stanovnika."
+        },
+        {
+          "pitanje": "Što je depopulacija?",
+          "odgovori": [
+            "Porast stanovništva",
+            "Smanjenje broja stanovnika nekog područja",
+            "Doseljavanje",
+            "Rast gradova"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Depopulacija je pražnjenje krajeva."
+        },
+        {
+          "pitanje": "Koji su glavni uzroci pada broja stanovnika Hrvatske?",
+          "odgovori": [
+            "Doseljavanje i visok natalitet",
+            "Prirodni pad i iseljavanje",
+            "Samo rat",
+            "Urbanizacija"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Hrvatska gubi stanovništvo na oba načina."
+        },
+        {
+          "pitanje": "Koja institucija provodi popis stanovništva u Hrvatskoj?",
+          "odgovori": [
+            "HNB",
+            "Državni zavod za statistiku",
+            "Sabor",
+            "Ministarstvo obrane"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Popis provodi DZS."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
