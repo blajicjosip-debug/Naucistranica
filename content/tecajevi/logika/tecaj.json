@@ -1,0 +1,182 @@
+{
+  "tema": "logika",
+  "naslov": "Logika",
+  "podnaslov": "Pojam, sud i zaključak, silogizam, dedukcija i indukcija te logičke pogreške.",
+  "kategorija": "Filozofija",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Logika je alat za svaki predmet i svaku raspravu. Kad čuješ argument na vijestima ili društvenim mrežama, pokušaj pronaći premise i zaključak, i provjeri ima li pogreške.",
+  "kljucneRijeci": [
+    "logika",
+    "filozofija",
+    "pojam",
+    "sud",
+    "zaključak",
+    "zakljucak",
+    "silogizam",
+    "dedukcija",
+    "indukcija",
+    "logičke pogreške",
+    "logicke pogreske",
+    "argument",
+    "premisa",
+    "aristotel",
+    "valjanost"
+  ],
+  "moduli": [
+    {
+      "naslov": "Pojam, sud i zaključak",
+      "lekcije": [
+        {
+          "id": "pojam",
+          "naslov": "Pojam i sud",
+          "minuta": 8,
+          "sadrzaj": "**Logika** je filozofska disciplina koja proučava pravilno mišljenje i zaključivanje. Utemeljio ju je **Aristotel** (4. st. pr. Kr.).\n\nTri osnovna oblika mišljenja su **pojam**, **sud** i **zaključak**.\n\n## Pojam\n\n**Pojam** je misao o bitnim obilježjima nekog predmeta. U jeziku ga izražavamo riječju ili izrazom (*trokut*, *demokracija*, *pas*).\n\n| Svojstvo | Značenje | Primjer za \"trokut\" |\n|---|---|---|\n| **sadržaj** | skup bitnih obilježja | lik, tri stranice, tri kuta |\n| **opseg** | skup svih predmeta na koje se odnosi | svi trokuti |\n\n==Što je sadržaj pojma bogatiji, opseg mu je manji.== *Trokut* ima veći opseg od *pravokutni trokut*, jer pravokutni ima jedno obilježje više.\n\n**Definicija** određuje sadržaj pojma: najbliži rodni pojam + specifična razlika.\n\n*Kvadrat je* **pravokutnik** (rod) *kojemu su sve stranice jednake* (razlika).\n\n## Sud\n\n**Sud** je misao koja nešto tvrdi ili niječe, pa može biti **istinit ili lažan**. U jeziku ga izražava izjavna rečenica.\n\n- *Svi ljudi su smrtni.* (sud, istinit)\n- *Neki psi su mačke.* (sud, lažan)\n- *Zatvori vrata!* (nije sud, ne može biti istinit ni lažan)\n\n## Vrste sudova po kvantiteti i kvaliteti\n\n| Oznaka | Vrsta | Oblik |\n|---|---|---|\n| **A** | opći potvrdni | Svi S su P. |\n| **E** | opći niječni | Nijedan S nije P. |\n| **I** | djelomični potvrdni | Neki S su P. |\n| **O** | djelomični niječni | Neki S nisu P. |\n\nPamtilica: A i I od latinskog *affirmo* (tvrdim), E i O od *nego* (niječem).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Logic",
+              "url": "https://en.wikipedia.org/wiki/Logic"
+            },
+            {
+              "naziv": "Wikipedia (en): Term logic",
+              "url": "https://en.wikipedia.org/wiki/Term_logic"
+            }
+          ]
+        },
+        {
+          "id": "silogizam",
+          "naslov": "Zaključak i silogizam",
+          "minuta": 9,
+          "sadrzaj": "**Zaključak** je izvođenje novog suda (**zaključka**) iz jednog ili više poznatih sudova (**premisa**).\n\n## Silogizam\n\nNajpoznatiji oblik zaključka je Aristotelov **silogizam**: dvije premise i zaključak.\n\n> Svi ljudi su smrtni. (gornja premisa)\n> Sokrat je čovjek. (donja premisa)\n> Dakle, Sokrat je smrtan. (zaključak)\n\nPojam koji se javlja u obje premise, a ne javlja se u zaključku, zove se **srednji pojam** (ovdje *čovjek*). On povezuje premise.\n\n## Valjanost i istinitost\n\n==Zaključak je **valjan** ako zaključak nužno slijedi iz premisa. Valjanost ovisi o obliku, a ne o tome jesu li premise istinite.==\n\n| Primjer | Valjan? | Premise istinite? |\n|---|---|---|\n| Sve ptice lete. Pingvin je ptica. Dakle, pingvin leti. | **da** | ne (prva je lažna) |\n| Neki studenti su sportaši. Ivan je student. Dakle, Ivan je sportaš. | **ne** | da |\n| Svi ljudi su smrtni. Sokrat je čovjek. Dakle, Sokrat je smrtan. | **da** | da |\n\nArgument koji je valjan **i** ima istinite premise zove se **ispravan** (dobar). Samo on jamči istinit zaključak.\n\n## Dedukcija i indukcija\n\n| | Dedukcija | Indukcija |\n|---|---|---|\n| smjer | od općeg prema posebnom | od posebnog prema općem |\n| sigurnost | zaključak je nužan (ako su premise istinite) | zaključak je samo vjerojatan |\n| primjer | Svi metali vode struju. Bakar je metal. Bakar vodi struju. | Svaki labud koji sam vidio bio je bijel. Dakle, svi labudovi su bijeli. |\n\nIndukcija je temelj prirodnih znanosti, ali jedan crni labud (a postoje u Australiji) ruši zaključak.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Syllogism",
+              "url": "https://en.wikipedia.org/wiki/Syllogism"
+            },
+            {
+              "naziv": "Wikipedia (en): Deductive reasoning",
+              "url": "https://en.wikipedia.org/wiki/Deductive_reasoning"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kakav je odnos sadržaja i opsega pojma?",
+          "odgovori": [
+            "Rastu zajedno",
+            "Što je sadržaj bogatiji, opseg je manji",
+            "Nisu povezani",
+            "Uvijek su jednaki"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Više obilježja znači manje predmeta koji ih imaju."
+        },
+        {
+          "pitanje": "Koja rečenica izražava sud?",
+          "odgovori": [
+            "Dođi ovamo!",
+            "Je li danas ponedjeljak?",
+            "Zagreb je glavni grad Hrvatske.",
+            "Kamo idemo?"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Sud može biti istinit ili lažan."
+        },
+        {
+          "pitanje": "Kojoj vrsti pripada sud 'Nijedan pas nije mačka'?",
+          "odgovori": [
+            "A",
+            "E",
+            "I",
+            "O"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Opći niječni sud je E."
+        },
+        {
+          "pitanje": "Kako se zove zaključivanje od posebnog prema općem?",
+          "odgovori": [
+            "Dedukcija",
+            "Indukcija",
+            "Definicija",
+            "Silogizam"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Indukcija ide od pojedinačnih slučajeva prema općem."
+        }
+      ]
+    },
+    {
+      "naslov": "Logičke pogreške",
+      "lekcije": [
+        {
+          "id": "pogreske",
+          "naslov": "Česte logičke pogreške",
+          "minuta": 9,
+          "sadrzaj": "**Logička pogreška** (*fallacy*) je argument koji se čini uvjerljivim, ali zaključak zapravo ne slijedi iz premisa. Prepoznati ih znači ne nasjesti na lošu argumentaciju.\n\n| Pogreška | Što je | Primjer |\n|---|---|---|\n| **napad na osobu** (*ad hominem*) | napada se osoba umjesto argumenta | *Ne slušaj ga o zdravlju, ionako je debeo.* |\n| **slamnati čovjek** | iskrivi se tuđi stav pa se napada iskrivljena verzija | *\"Treba više biciklističkih staza.\" → \"Znači, ti bi zabranio aute!\"* |\n| **pozivanje na autoritet** | nešto je istina jer je to rekao poznati, ali nestručni | *Pjevač kaže da cjepivo ne valja.* |\n| **pozivanje na većinu** (*ad populum*) | nešto je istina jer to misle mnogi | *Svi to rade, pa mora biti u redu.* |\n| **lažna dilema** | nude se samo dvije mogućnosti iako ih ima više | *Ili si s nama ili protiv nas.* |\n| **sklizak teren** | mali korak navodno nužno vodi do katastrofe | *Ako dopustimo mobitele pod odmorom, uskoro nitko neće učiti.* |\n| **post hoc** | ako je B došlo nakon A, A je uzrok B | *Obukao sam sretnu majicu i pobijedili smo.* |\n| **kružni dokaz** | zaključak se krije već u premisi | *Istina je jer to tako piše, a ono što piše je istina.* |\n| **brzopleto poopćavanje** | zaključak na temelju premalo slučajeva | *Upoznao sam dva bezobrazna Splićanina, svi su takvi.* |\n\n==Korelacija nije uzročnost: to što se dvije stvari događaju zajedno ne znači da jedna uzrokuje drugu.==\n\n## Kako se obraniti\n\n1. pronađi **zaključak**: što se tvrdi?\n2. pronađi **premise**: na temelju čega?\n3. pitaj se: slijedi li zaključak **nužno**? Jesu li premise **istinite**?\n4. traži što **nedostaje**: koje druge mogućnosti postoje?\n\n> Na maturi iz logike i filozofije često se traži da u tekstu prepoznaš vrstu pogreške. Nauči nazive i po jedan primjer.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Fallacy",
+              "url": "https://en.wikipedia.org/wiki/Fallacy"
+            },
+            {
+              "naziv": "Wikipedia (en): List of fallacies",
+              "url": "https://en.wikipedia.org/wiki/List_of_fallacies"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "'Ne slušaj njegove argumente o ekologiji, on vozi skupi auto.' Koja je to pogreška?",
+          "odgovori": [
+            "Lažna dilema",
+            "Napad na osobu",
+            "Sklizak teren",
+            "Kružni dokaz"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Napada se osoba, ne argument."
+        },
+        {
+          "pitanje": "'Ili ćeš upisati medicinu ili ćeš biti nitko.' Koja je to pogreška?",
+          "odgovori": [
+            "Lažna dilema",
+            "Post hoc",
+            "Pozivanje na većinu",
+            "Slamnati čovjek"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Postoji mnogo više mogućnosti od dvije."
+        },
+        {
+          "pitanje": "'Nakon što je novi trener došao, pala je kiša. Trener donosi kišu.' Koja je to pogreška?",
+          "odgovori": [
+            "Ad hominem",
+            "Post hoc",
+            "Ad populum",
+            "Definicija"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ono što dolazi poslije nije nužno posljedica."
+        },
+        {
+          "pitanje": "Što znači 'korelacija nije uzročnost'?",
+          "odgovori": [
+            "Dvije stvari nikad nisu povezane",
+            "Ako se dvije stvari javljaju zajedno, jedna ne mora uzrokovati drugu",
+            "Uzrok uvijek dolazi poslije",
+            "Korelacija je uvijek slučajna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Povezanost ne dokazuje uzročnu vezu."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}

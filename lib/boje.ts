@@ -28,6 +28,7 @@ const POZNATE: Record<string, number> = {
   ekonomija: 2,
   "njemački jezik": 7,
   geografija: 6,
+  filozofija: 5,
 };
 
 export function bojaKategorije(kategorija: string) {
