@@ -1,0 +1,198 @@
+{
+  "tema": "romantizam-i-realizam",
+  "naslov": "Romantizam i realizam",
+  "podnaslov": "Dva velika književna razdoblja 19. stoljeća: obilježja, pisci, djela i njihovi hrvatski predstavnici.",
+  "kategorija": "Hrvatski jezik",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Za svaki pravac zapamti tri stvari: kada je bio, što mu je bilo važno i dva do tri pisca s djelima. Onda za svaku lektiru koju čitaš provjeri kojem pravcu pripada i zašto.",
+  "kljucneRijeci": [
+    "romantizam",
+    "realizam",
+    "knjizevnost",
+    "književnost",
+    "knjizevni pravci",
+    "književni pravci",
+    "19. stoljece",
+    "19. stoljeće",
+    "senoa",
+    "šenoa",
+    "kovacic",
+    "kovačić",
+    "lektira",
+    "matura hrvatski",
+    "dostojevski",
+    "balzac"
+  ],
+  "moduli": [
+    {
+      "naslov": "Romantizam",
+      "lekcije": [
+        {
+          "id": "obiljezja",
+          "naslov": "Obilježja romantizma",
+          "minuta": 9,
+          "sadrzaj": "**Romantizam** je umjetnički pravac s kraja 18. i u prvoj polovini 19. stoljeća. Nastao je kao **reakcija na prosvjetiteljstvo i klasicizam**, koji su isticali razum, pravila i red.\n\n==Romantičari stavljaju osjećaje, maštu i pojedinca iznad razuma i pravila.==\n\n## Glavna obilježja\n\n| Obilježje | Značenje |\n|---|---|\n| **subjektivnost** | važan je unutarnji svijet i osjećaji pojedinca |\n| **romantični junak** | osamljen, nesretan, buntovan, u sukobu s društvom |\n| **bijeg** | u prirodu, prošlost (srednji vijek), egzotične krajeve, snove |\n| **priroda** | divlja i veličanstvena, zrcalo osjećaja |\n| **narod i nacija** | zanimanje za narodne pjesme, jezik i povijest |\n| **sloboda forme** | miješanje vrsta i odbacivanje strogih pravila |\n\n## Svjetski predstavnici\n\n| Pisac | Zemlja | Djelo |\n|---|---|---|\n| **George Gordon Byron** | Engleska | Childe Haroldovo hodočašće |\n| **Victor Hugo** | Francuska | Jadnici, Zvonar crkve Notre-Dame |\n| **Aleksandr Puškin** | Rusija | Evgenij Onjegin |\n| **Heinrich Heine** | Njemačka | Knjiga pjesama |\n| **Edgar Allan Poe** | SAD | Gavran, priče strave |\n\n> **Bajronizam** je naziv za tip junaka prema Byronu: ponosan, melankoličan, prezire društvo i svoje vrijeme.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Romantizam",
+              "url": "https://hr.wikipedia.org/wiki/Romantizam"
+            },
+            {
+              "naziv": "Wikipedia (en): Romanticism",
+              "url": "https://en.wikipedia.org/wiki/Romanticism"
+            }
+          ]
+        },
+        {
+          "id": "hrvatski-rom",
+          "naslov": "Hrvatski romantizam",
+          "minuta": 8,
+          "sadrzaj": "U Hrvatskoj se romantizam poklapa s **hrvatskim narodnim preporodom** (1830-ih i 1840-ih). Zato je ovdje romantizam prije svega ==domoljuban i budnički==: cilj je bio probuditi narodnu svijest i potvrditi vrijednost hrvatskog jezika.\n\n## Predstavnici\n\n| Pisac | Djelo |\n|---|---|\n| **Ivan Mažuranić** | ep **Smrt Smail-age Čengića** (1846.) |\n| **Petar Preradović** | domoljubna i misaona lirika (Putnik, Rodu o jeziku) |\n| **Stanko Vraz** | ljubavna lirika, **Đulabije** |\n| **Antun Mihanović** | **Horvatska domovina** (tekst himne) |\n| **Dimitrija Demeter** | drama **Teuta**, spjev **Grobničko polje** |\n\n## Smrt Smail-age Čengića\n\nEp u pet pjevanja o osmanskom silniku Smail-agi koji okrutno muči kršćansku raju, a na kraju ga ubijaju Crnogorci. Djelo slavi **slobodu i borbu protiv tiranije**, a pisano je izrazito bogatim jezikom.\n\nPjevanja su: Agovanje, Noćnik, Četa, Harač, Kob.\n\n> Mažuranić je bio i političar: kasnije je postao hrvatski ban, prvi ban koji nije bio plemić (ban pučanin).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Romantizam",
+              "url": "https://hr.wikipedia.org/wiki/Romantizam"
+            },
+            {
+              "naziv": "Wikipedia (hr): Smrt Smail-age Čengića",
+              "url": "https://hr.wikipedia.org/wiki/Smrt_Smail-age_%C4%8Cengi%C4%87a"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Na koji je pravac romantizam bio reakcija?",
+          "odgovori": [
+            "Realizam",
+            "Klasicizam i prosvjetiteljstvo",
+            "Modernu",
+            "Barok"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Romantizam se suprotstavlja kultu razuma i pravila."
+        },
+        {
+          "pitanje": "Tko je napisao Smrt Smail-age Čengića?",
+          "odgovori": [
+            "Petar Preradović",
+            "Ivan Mažuranić",
+            "August Šenoa",
+            "Stanko Vraz"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ivan Mažuranić, 1846."
+        },
+        {
+          "pitanje": "Koje je obilježje romantičnog junaka?",
+          "odgovori": [
+            "Pomiren s društvom",
+            "Osamljen i u sukobu sa svijetom",
+            "Uvijek sretan",
+            "Razuman i hladan"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Romantični junak je usamljen buntovnik."
+        },
+        {
+          "pitanje": "Što je obilježje hrvatskog romantizma?",
+          "odgovori": [
+            "Kritika građanstva",
+            "Domoljublje i budnička uloga",
+            "Naturalizam",
+            "Ironija"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Hrvatski romantizam poklapa se s preporodom."
+        }
+      ]
+    },
+    {
+      "naslov": "Realizam",
+      "lekcije": [
+        {
+          "id": "realizam",
+          "naslov": "Obilježja realizma",
+          "minuta": 9,
+          "sadrzaj": "**Realizam** se razvija od **sredine 19. stoljeća**, u vrijeme industrijalizacije, jačanja građanstva i velikog napretka znanosti.\n\n==Realisti žele prikazati život onakav kakav jest, a ne kakav bi trebao biti.==\n\n## Glavna obilježja\n\n| Obilježje | Značenje |\n|---|---|\n| **objektivnost** | pripovjedač je promatrač, ne izriče otvoreno osjećaje |\n| **tipični likovi** | likovi predstavljaju društvene slojeve (činovnik, trgovac, seljak) |\n| **društvo** | kritika društvenih odnosa, novca, morala |\n| **psihologija** | dubinski prikaz misli i motiva likova |\n| **detaljni opisi** | precizni opisi sredine, predmeta, navika |\n| **roman** | glavna književna vrsta |\n\n## Svjetski predstavnici\n\n| Pisac | Zemlja | Djelo |\n|---|---|---|\n| **Honoré de Balzac** | Francuska | Čiča Goriot |\n| **Stendhal** | Francuska | Crveno i crno |\n| **Gustave Flaubert** | Francuska | Gospođa Bovary |\n| **Nikolaj Gogolj** | Rusija | Kabanica, Mrtve duše |\n| **Fjodor Dostojevski** | Rusija | Zločin i kazna |\n| **Lav Tolstoj** | Rusija | Ana Karenjina, Rat i mir |\n\n## Naturalizam\n\nKrajem stoljeća iz realizma izrasta **naturalizam** (**Émile Zola**): još dosljedniji prikaz, s naglaskom na nasljeđe, okolinu i ružne strane života.\n\n> Dostojevski i Tolstoj vrhunac su **psihološkog realizma**: više od vanjskih događaja zanima ih što se događa u ljudskoj duši.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Realizam (književnost)",
+              "url": "https://hr.wikipedia.org/wiki/Realizam_(knji%C5%BEevnost)"
+            },
+            {
+              "naziv": "Wikipedia (en): Literary realism",
+              "url": "https://en.wikipedia.org/wiki/Literary_realism"
+            }
+          ]
+        },
+        {
+          "id": "hrvatski-rea",
+          "naslov": "Hrvatski realizam i Šenoa",
+          "minuta": 9,
+          "sadrzaj": "## August Šenoa\n\n**August Šenoa** (1838. – 1881.) djeluje između romantizma i realizma, pa se njegovo razdoblje zove **Šenoino doba** (predrealizam). ==Šenoa je stvorio hrvatsku čitateljsku publiku==: pisao je zanimljive povijesne romane kako bi ljude odvikao od čitanja na njemačkom.\n\n- **Zlatarovo zlato** (1871.): prvi hrvatski povijesni roman, ljubav Dore i Pavla u Zagrebu 16. stoljeća\n- **Seljačka buna**: o buni Matije Gupca\n- **Prijan Lovro**, **Prosjak Luka**: pripovijesti iz suvremenog života\n\n## Hrvatski realizam (1881. – 1892.)\n\n| Pisac | Djelo | Tema |\n|---|---|---|\n| **Ante Kovačić** | **U registraturi** | put seljačkog sina Ivice Kičmanovića i propast u gradu |\n| **Eugen Kumičić** | Olga i Lina | gradska sredina, Istra |\n| **Josip Kozarac** | **Mrtvi kapitali** | Slavonija, rad i zemlja kao pravo bogatstvo |\n| **Vjenceslav Novak** | **Posljednji Stipančići** | propast plemićke obitelji u Senju |\n| **Ksaver Šandor Gjalski** | Pod starim krovovima | nestajanje zagorskog plemstva |\n\nHrvatski realisti često prikazuju **propast starih vrijednosti**: plemstva koje propada, seljaka koji se gube u gradu, sukob sela i grada.\n\n## Kako prepoznati pravac u ulomku\n\n| Ako vidiš… | Vjerojatno je… |\n|---|---|\n| burne osjećaje, prirodu kao zrcalo duše, osamljenog junaka | romantizam |\n| precizne opise sredine, društvenu kritiku, tipične likove | realizam |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Realizam (književnost)",
+              "url": "https://hr.wikipedia.org/wiki/Realizam_(knji%C5%BEevnost)"
+            },
+            {
+              "naziv": "Wikipedia (hr): August Šenoa",
+              "url": "https://hr.wikipedia.org/wiki/August_%C5%A0enoa"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je glavni cilj realizma?",
+          "odgovori": [
+            "Bijeg u maštu",
+            "Prikazati život kakav jest",
+            "Slaviti srednji vijek",
+            "Pisati samo poeziju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Realisti teže vjernom prikazu stvarnosti."
+        },
+        {
+          "pitanje": "Tko je napisao Zločin i kaznu?",
+          "odgovori": [
+            "Tolstoj",
+            "Gogolj",
+            "Dostojevski",
+            "Puškin"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Fjodor Mihajlovič Dostojevski."
+        },
+        {
+          "pitanje": "Koji je prvi hrvatski povijesni roman?",
+          "odgovori": [
+            "U registraturi",
+            "Zlatarovo zlato",
+            "Mrtvi kapitali",
+            "Posljednji Stipančići"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Šenoino Zlatarovo zlato, 1871."
+        },
+        {
+          "pitanje": "Tko je napisao roman U registraturi?",
+          "odgovori": [
+            "Ante Kovačić",
+            "Josip Kozarac",
+            "August Šenoa",
+            "Vjenceslav Novak"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Ante Kovačić."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
