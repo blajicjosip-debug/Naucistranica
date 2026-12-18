@@ -1,0 +1,171 @@
+{
+  "tema": "sinusov-i-kosinusov-poucak",
+  "naslov": "Sinusov i kosinusov poučak",
+  "podnaslov": "Rješavanje bilo kojeg trokuta: sinusov poučak, kosinusov poučak, površina trokuta i Heronova formula.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Pravilo izbora: ako imaš par stranica i nasuprotni kut, uzmi sinusov poučak. Ako imaš dvije stranice i kut između njih, ili sve tri stranice, uzmi kosinusov.",
+  "kljucneRijeci": [
+    "sinusov poučak",
+    "sinusov poucak",
+    "kosinusov poučak",
+    "kosinusov poucak",
+    "trigonometrija",
+    "trokut",
+    "rješavanje trokuta",
+    "heronova formula",
+    "površina trokuta",
+    "kut",
+    "matematika",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Dva poučka",
+      "lekcije": [
+        {
+          "id": "sinusov",
+          "naslov": "Sinusov poučak",
+          "minuta": 9,
+          "sadrzaj": "Trigonometrija pravokutnog trokuta (sin = nasuprotna/hipotenuza…) vrijedi samo kad postoji pravi kut. Za **bilo koji** trokut trebaju nam dva poučka.\n\nOznake: stranice a, b, c; nasuprot njima kutovi α, β, γ.\n\n## Sinusov poučak\n\n> **a / sin α = b / sin β = c / sin γ = 2R**\n\nR je polumjer opisane kružnice.\n\n==Omjer stranice i sinusa nasuprotnog kuta jednak je za sve tri stranice.==\n\n## Kada se koristi\n\n- poznata su **dva kuta i jedna stranica**\n- poznate su **dvije stranice i kut nasuprot jednoj od njih**\n\n## Primjer\n\na = 10 cm, α = 30°, β = 45°. Nađi b.\n\nb = a · sin β / sin α = 10 · (√2/2) / (1/2) = 10√2 ≈ **14,14 cm**\n\nTreći kut: γ = 180° − 30° − 45° = 105°.\n\n## Zamka: dvosmislen slučaj\n\nKad tražiš **kut** iz sinusa, sin x = 0,5 daje x = 30° **ili** x = 150°. Provjeri ima li drugo rješenje smisla (zbroj kutova manji od 180°, nasuprot većoj stranici je veći kut).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Law of sines",
+              "url": "https://en.wikipedia.org/wiki/Law_of_sines"
+            }
+          ]
+        },
+        {
+          "id": "kosinusov",
+          "naslov": "Kosinusov poučak",
+          "minuta": 9,
+          "sadrzaj": "> **c² = a² + b² − 2ab · cos γ**\n\nAnalogno: a² = b² + c² − 2bc · cos α, b² = a² + c² − 2ac · cos β.\n\n==Kosinusov poučak je poopćeni Pitagorin poučak: za γ = 90° je cos γ = 0, pa ostaje c² = a² + b².==\n\n## Kada se koristi\n\n- poznate su **dvije stranice i kut između njih** → treća stranica\n- poznate su **sve tri stranice** → bilo koji kut\n\n## Primjer 1: treća stranica\n\na = 5, b = 8, γ = 60°\n\nc² = 25 + 64 − 2 · 5 · 8 · 0,5 = 89 − 40 = 49 → **c = 7**\n\n## Primjer 2: kut iz tri stranice\n\na = 5, b = 6, c = 7. Kut γ (nasuprot najvećoj stranici):\n\ncos γ = (a² + b² − c²) / (2ab) = (25 + 36 − 49) / 60 = 12/60 = 0,2\n\nγ ≈ **78,5°**\n\n## Vrsta trokuta iz stranica\n\nZa najdulju stranicu c:\n\n| Ako je | Trokut je |\n|---|---|\n| c² < a² + b² | šiljastokutan |\n| c² = a² + b² | pravokutan |\n| c² > a² + b² | tupokutan |\n\n## Koji poučak?\n\n| Zadano | Poučak |\n|---|---|\n| 2 kuta + stranica | sinusov |\n| 2 stranice + kut nasuprot jednoj | sinusov |\n| 2 stranice + kut **između** njih | kosinusov |\n| 3 stranice | kosinusov |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Law of cosines",
+              "url": "https://en.wikipedia.org/wiki/Law_of_cosines"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Zadane su dvije stranice i kut između njih. Koji poučak koristiš?",
+          "odgovori": [
+            "Sinusov",
+            "Kosinusov",
+            "Pitagorin",
+            "Talesov"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kut između stranica: kosinusov poučak."
+        },
+        {
+          "pitanje": "a = 3, b = 5, γ = 60°. Koliko je c²?",
+          "odgovori": [
+            "34",
+            "19",
+            "49",
+            "4"
+          ],
+          "tocno": 1,
+          "objasnjenje": "9 + 25 − 2 · 3 · 5 · 0,5 = 19."
+        },
+        {
+          "pitanje": "Trokut ima stranice 4, 5 i 7. Kakav je?",
+          "odgovori": [
+            "Šiljastokutan",
+            "Pravokutan",
+            "Tupokutan",
+            "Ne postoji"
+          ],
+          "tocno": 2,
+          "objasnjenje": "49 > 16 + 25 = 41, pa je tupokutan."
+        },
+        {
+          "pitanje": "Što dobiješ iz kosinusova poučka kad je γ = 90°?",
+          "odgovori": [
+            "Sinusov poučak",
+            "Pitagorin poučak",
+            "Heronovu formulu",
+            "Ništa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "cos 90° = 0, pa c² = a² + b²."
+        }
+      ]
+    },
+    {
+      "naslov": "Površina trokuta",
+      "lekcije": [
+        {
+          "id": "povrsina",
+          "naslov": "Površina i primjene",
+          "minuta": 8,
+          "sadrzaj": "## Površina pomoću sinusa\n\n> **P = (1/2) · a · b · sin γ**\n\nPolovica umnoška dviju stranica i sinusa kuta **između** njih.\n\n**Primjer:** a = 5, b = 8, γ = 60°\nP = 0,5 · 5 · 8 · (√3/2) = 10√3 ≈ **17,32**\n\n## Heronova formula\n\nKad su poznate sve tri stranice:\n\n> **P = √(s(s − a)(s − b)(s − c))**, gdje je **s = (a + b + c)/2** poluopseg\n\n**Primjer:** a = 5, b = 6, c = 7\ns = 9, P = √(9 · 4 · 3 · 2) = √216 = 6√6 ≈ **14,70**\n\n==Heronova formula ne treba nijedan kut, samo duljine stranica.==\n\n## Primjena: udaljenost preko rijeke\n\nGeodet želi izmjeriti udaljenost do točke C s druge strane rijeke. Na svojoj obali izmjeri AB = 100 m i kutove α = 70°, β = 60° prema C.\n\nγ = 180° − 70° − 60° = 50°\nAC = AB · sin β / sin γ = 100 · sin 60° / sin 50° ≈ **113 m**\n\nTako se, bez prelaska rijeke, izmjeri udaljenost. Na istom principu (triangulacija) nastajale su stoljećima zemljopisne karte.\n\n| Formula za površinu | Kada |\n|---|---|\n| P = a · vₐ / 2 | poznata visina |\n| P = (1/2) ab sin γ | dvije stranice i kut između |\n| Heronova | tri stranice |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Heron's formula",
+              "url": "https://en.wikipedia.org/wiki/Heron%27s_formula"
+            },
+            {
+              "naziv": "Wikipedia (en): Triangulation (surveying)",
+              "url": "https://en.wikipedia.org/wiki/Triangulation_(surveying)"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kolika je površina trokuta s a = 6, b = 4 i γ = 30°?",
+          "odgovori": [
+            "12",
+            "6",
+            "24",
+            "3"
+          ],
+          "tocno": 1,
+          "objasnjenje": "0,5 · 6 · 4 · 0,5 = 6."
+        },
+        {
+          "pitanje": "Koliki je poluopseg trokuta sa stranicama 3, 4, 5?",
+          "odgovori": [
+            "12",
+            "6",
+            "5",
+            "7"
+          ],
+          "tocno": 1,
+          "objasnjenje": "s = 12 / 2 = 6."
+        },
+        {
+          "pitanje": "Kolika je površina trokuta 3, 4, 5 po Heronovoj formuli?",
+          "odgovori": [
+            "6",
+            "12",
+            "10",
+            "7,5"
+          ],
+          "tocno": 0,
+          "objasnjenje": "√(6 · 3 · 2 · 1) = 6."
+        },
+        {
+          "pitanje": "Što Heronova formula zahtijeva?",
+          "odgovori": [
+            "Dva kuta",
+            "Visinu",
+            "Tri stranice",
+            "Polumjer kružnice"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Samo duljine stranica."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
