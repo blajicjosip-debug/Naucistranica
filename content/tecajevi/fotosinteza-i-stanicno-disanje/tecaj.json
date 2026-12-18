@@ -1,0 +1,198 @@
+{
+  "tema": "fotosinteza-i-stanicno-disanje",
+  "naslov": "Fotosinteza i stanično disanje",
+  "podnaslov": "Kako biljke od svjetlosti rade hranu i kako sva živa bića iz hrane dobivaju energiju.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Fotosinteza i stanično disanje su dvije strane iste priče: jedna gradi glukozu, druga je razgrađuje. Nauči ih zajedno i uspoređuj ih.",
+  "kljucneRijeci": [
+    "fotosinteza",
+    "stanicno disanje",
+    "stanično disanje",
+    "klorofil",
+    "kloroplast",
+    "mitohondrij",
+    "glukoza",
+    "atp",
+    "vrenje",
+    "fermentacija",
+    "biologija",
+    "kisik",
+    "ugljikov dioksid",
+    "calvinov ciklus",
+    "krebsov ciklus"
+  ],
+  "moduli": [
+    {
+      "naslov": "Fotosinteza",
+      "lekcije": [
+        {
+          "id": "fotosinteza",
+          "naslov": "Što je fotosinteza",
+          "minuta": 9,
+          "sadrzaj": "**Fotosinteza** je proces u kojem biljke, alge i neke bakterije pomoću **sunčeve svjetlosti** od ugljikova dioksida i vode proizvode **glukozu** i **kisik**.\n\n## Jednadžba\n\n> **6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂** (uz svjetlost i klorofil)\n\n- ugljikov dioksid dolazi iz zraka, kroz puči na listu\n- voda dolazi iz tla, kroz korijen\n- glukoza ostaje u biljci kao hrana i građevni materijal\n- kisik odlazi u zrak\n\n==Fotosinteza pretvara svjetlosnu energiju u kemijsku energiju spremljenu u glukozi.==\n\n## Gdje se odvija\n\nU **kloroplastima**, uglavnom u stanicama lista. Kloroplasti sadrže zeleni pigment **klorofil**, koji upija crvenu i plavu svjetlost, a zelenu odbija. Zato su biljke zelene.\n\n## Zašto je važna\n\n- gotovo sva **hrana** na Zemlji potječe od fotosinteze (izravno ili preko životinja koje jedu biljke)\n- daje **kisik** koji udišemo\n- uklanja CO₂ iz atmosfere\n- nafta, ugljen i plin su ostaci davnih organizama, dakle \"spremljena\" fotosinteza\n\n> Kisik iz fotosinteze ne potječe iz CO₂, nego iz **vode**. To su znanstvenici dokazali pokusima s označenim atomima kisika.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Fotosinteza",
+              "url": "https://hr.wikipedia.org/wiki/Fotosinteza"
+            },
+            {
+              "naziv": "Wikipedia (en): Photosynthesis",
+              "url": "https://en.wikipedia.org/wiki/Photosynthesis"
+            }
+          ]
+        },
+        {
+          "id": "faze",
+          "naslov": "Dvije faze fotosinteze",
+          "minuta": 9,
+          "sadrzaj": "Fotosinteza se odvija u dva dijela, na dva mjesta u kloroplastu.\n\n## 1. Reakcije ovisne o svjetlosti\n\n**Gdje:** u membranama **tilakoida** (plosnate vrećice složene u \"hrpice\", grana)\n\n- klorofil upija svjetlost\n- ==voda se razlaže (fotoliza), pri čemu nastaje kisik==\n- energija svjetlosti sprema se u molekule **ATP** i **NADPH**\n\n## 2. Calvinov ciklus (reakcije neovisne o svjetlosti)\n\n**Gdje:** u **stromi** (tekućini oko tilakoida)\n\n- CO₂ iz zraka veže se na organske molekule\n- uz energiju iz ATP-a i NADPH-a nastaje **glukoza**\n\n| | Svjetlosne reakcije | Calvinov ciklus |\n|---|---|---|\n| mjesto | tilakoidi | stroma |\n| ulaz | svjetlost, voda | CO₂, ATP, NADPH |\n| izlaz | O₂, ATP, NADPH | glukoza |\n\n## Što utječe na brzinu fotosinteze\n\n- **jakost svjetlosti**: više svjetla, brža fotosinteza, do neke granice\n- **koncentracija CO₂**: zato se u staklenike ponekad dodaje CO₂\n- **temperatura**: enzimi najbolje rade na umjerenoj temperaturi\n\n> Naziv \"tamne reakcije\" za Calvinov ciklus pomalo zavarava: one se ne odvijaju samo u mraku, nego im svjetlost nije izravno potrebna.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Photosynthesis",
+              "url": "https://en.wikipedia.org/wiki/Photosynthesis"
+            },
+            {
+              "naziv": "Wikipedia (en): Calvin cycle",
+              "url": "https://en.wikipedia.org/wiki/Calvin_cycle"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji su produkti fotosinteze?",
+          "odgovori": [
+            "CO₂ i voda",
+            "Glukoza i kisik",
+            "ATP i CO₂",
+            "Kisik i voda"
+          ],
+          "tocno": 1,
+          "objasnjenje": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+        },
+        {
+          "pitanje": "Odakle potječe kisik koji nastaje u fotosintezi?",
+          "odgovori": [
+            "Iz CO₂",
+            "Iz vode",
+            "Iz glukoze",
+            "Iz tla"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kisik nastaje razlaganjem vode (fotoliza)."
+        },
+        {
+          "pitanje": "Gdje se odvija Calvinov ciklus?",
+          "odgovori": [
+            "U tilakoidima",
+            "U stromi kloroplasta",
+            "U mitohondriju",
+            "U jezgri"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Calvinov ciklus odvija se u stromi."
+        },
+        {
+          "pitanje": "Zašto su biljke zelene?",
+          "odgovori": [
+            "Klorofil upija zelenu svjetlost",
+            "Klorofil odbija zelenu svjetlost",
+            "Zbog vode u listovima",
+            "Zbog CO₂"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zelena se svjetlost odbija, pa je vidimo."
+        }
+      ]
+    },
+    {
+      "naslov": "Stanično disanje",
+      "lekcije": [
+        {
+          "id": "disanje",
+          "naslov": "Stanično disanje",
+          "minuta": 10,
+          "sadrzaj": "**Stanično disanje** je proces u kojem stanice razgrađuju glukozu i oslobađaju energiju u obliku **ATP-a**. Odvija se u **svim** živim bićima, i u biljkama i u životinjama.\n\n## Jednadžba\n\n> **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energija (ATP)**\n\n==Jednadžba staničnog disanja je obrnuta jednadžba fotosinteze.==\n\n## Tri faze\n\n| Faza | Gdje | Što se događa |\n|---|---|---|\n| **glikoliza** | citoplazma | glukoza se cijepa na dvije manje molekule (piruvat), malo ATP-a |\n| **Krebsov ciklus** | mitohondrij (matriks) | razgradnja do CO₂, oslobađanje elektrona |\n| **dišni lanac** | unutarnja membrana mitohondrija | uz kisik nastaje najviše ATP-a i voda |\n\nIz jedne molekule glukoze dobije se otprilike **30 do 38 ATP-a**.\n\n## ATP: energetska \"valuta\"\n\n**ATP** (adenozin-trifosfat) je molekula u kojoj stanica sprema energiju za trenutnu upotrebu: za mišićni rad, prijenos tvari, sintezu proteina. Kad je stanica potroši, ATP se pretvara u ADP, a disanje ga opet \"puni\".\n\n## Disanje i stanično disanje\n\nDisanje plućima (udisanje i izdisanje) samo **dovodi kisik** do stanica i **odvodi CO₂**. Pravo \"sagorijevanje\" hrane odvija se u mitohondrijima.\n\n> Biljke danju fotosintetiziraju i dišu istovremeno, a noću samo dišu. Danju proizvedu više kisika nego što ga potroše.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Cellular respiration",
+              "url": "https://en.wikipedia.org/wiki/Cellular_respiration"
+            },
+            {
+              "naziv": "Wikipedia (en): Adenosine triphosphate",
+              "url": "https://en.wikipedia.org/wiki/Adenosine_triphosphate"
+            }
+          ]
+        },
+        {
+          "id": "vrenje",
+          "naslov": "Vrenje i usporedba",
+          "minuta": 8,
+          "sadrzaj": "## Bez kisika: vrenje\n\nKad nema dovoljno kisika, stanice mogu dobiti malo energije **vrenjem** (fermentacijom). Ono se odvija u citoplazmi i daje samo **2 ATP-a** po glukozi, mnogo manje od staničnog disanja.\n\n**Mliječno vrenje**: glukoza → mliječna kiselina\n\n- u mišićima pri jakom naporu, kad krv ne donosi dovoljno kisika\n- bakterije mliječno-kiselog vrenja rade jogurt, kiselo zelje i sir\n\n**Alkoholno vrenje**: glukoza → etanol + CO₂\n\n- obavljaju ga **kvasci**\n- koristi se za kruh (CO₂ diže tijesto), pivo i vino\n\n==Vrenje je manje učinkovito, ali omogućuje preživljavanje bez kisika.==\n\n## Usporedba fotosinteze i disanja\n\n| | Fotosinteza | Stanično disanje |\n|---|---|---|\n| tko | biljke, alge, neke bakterije | sva živa bića |\n| gdje | kloroplasti | mitohondriji (i citoplazma) |\n| ulaz | CO₂, H₂O, svjetlost | glukoza, O₂ |\n| izlaz | glukoza, O₂ | CO₂, H₂O, ATP |\n| energija | sprema se | oslobađa se |\n\n## Kruženje tvari\n\nProdukti fotosinteze (glukoza i kisik) ulaz su za disanje, a produkti disanja (CO₂ i voda) ulaz su za fotosintezu. Tako ugljik i kisik neprestano kruže između živih bića i atmosfere.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Cellular respiration",
+              "url": "https://en.wikipedia.org/wiki/Cellular_respiration"
+            },
+            {
+              "naziv": "Wikipedia (en): Fermentation",
+              "url": "https://en.wikipedia.org/wiki/Fermentation"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Gdje se odvija većina staničnog disanja?",
+          "odgovori": [
+            "U kloroplastima",
+            "U mitohondrijima",
+            "U ribosomima",
+            "U vakuoli"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Krebsov ciklus i dišni lanac odvijaju se u mitohondrijima."
+        },
+        {
+          "pitanje": "Koja faza staničnog disanja se odvija u citoplazmi?",
+          "odgovori": [
+            "Glikoliza",
+            "Krebsov ciklus",
+            "Dišni lanac",
+            "Calvinov ciklus"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Glikoliza je prva faza i odvija se u citoplazmi."
+        },
+        {
+          "pitanje": "Što nastaje alkoholnim vrenjem?",
+          "odgovori": [
+            "Mliječna kiselina",
+            "Etanol i CO₂",
+            "Glukoza i kisik",
+            "Samo voda"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kvasci glukozu pretvaraju u etanol i CO₂."
+        },
+        {
+          "pitanje": "Dišu li biljke?",
+          "odgovori": [
+            "Ne, samo fotosintetiziraju",
+            "Da, stanično disanje odvija se u svim živim bićima",
+            "Samo noću",
+            "Samo zimi"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Biljke imaju mitohondrije i stalno dišu."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
