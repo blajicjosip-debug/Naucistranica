@@ -1,0 +1,184 @@
+{
+  "tema": "hrvatska-moderna-i-ekspresionizam",
+  "naslov": "Hrvatska moderna i ekspresionizam",
+  "podnaslov": "Matoš, Vidrić, Kamov, Ujević i Krleža: književnost od 1892. do 1930-ih.",
+  "kategorija": "Hrvatski jezik",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Za maturu je najvažnije povezati pisca, djelo i obilježje razdoblja. Napravi tablicu: pisac, 2 djela, 1 ključna crta.",
+  "kljucneRijeci": [
+    "moderna",
+    "hrvatska moderna",
+    "ekspresionizam",
+    "matoš",
+    "matos",
+    "vidrić",
+    "kamov",
+    "ujević",
+    "ujevic",
+    "krleža",
+    "krleza",
+    "kranjčević",
+    "kranjcevic",
+    "književnost",
+    "knjizevnost",
+    "lektira",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Hrvatska moderna",
+      "lekcije": [
+        {
+          "id": "moderna",
+          "naslov": "Obilježja moderne",
+          "minuta": 8,
+          "sadrzaj": "**Moderna** je razdoblje hrvatske književnosti od **1892.** do otprilike **1914.** (početak Prvog svjetskog rata). Pojavila se kao pobuna mladih pisaca protiv realizma i protiv toga da književnost mora služiti narodnim i političkim ciljevima.\n\n==Glavno načelo moderne: umjetnost radi umjetnosti (*l'art pour l'art*), a ne radi pouke ili politike.==\n\n## Početak\n\nHrvatski studenti u Pragu i Beču upoznali su europske pravce i 1890-ih pokrenuli časopise. Godine **1895.** studenti su u Zagrebu spalili mađarsku zastavu za posjeta cara Franje Josipa, a dio njih isključen je sa Sveučilišta i otišao studirati u inozemstvo.\n\n## Pravci unutar moderne\n\n| Pravac | Obilježje |\n|---|---|\n| **simbolizam** | sugestija umjesto opisa, glazbenost stiha, simboli |\n| **impresionizam** | trenutni dojam, boje, svjetlo, raspoloženje |\n| **dekadencija** | umor, propadanje, bolest, otuđenje |\n| **secesija** | ukrasnost, stilizacija (osobito u likovnoj umjetnosti) |\n\n## Obilježja\n\n- individualizam: u središtu su osjećaji pojedinca\n- ljepota i forma važnije od poruke\n- česti oblik je **sonet**, pažnja na zvuk i ritam\n- kratke forme: pjesma, novela, putopis, feljton, esej\n- otvorenost prema Europi, osobito Francuskoj",
+          "izvori": [
+            {
+              "naziv": "Hrvatska enciklopedija: moderna",
+              "url": "https://www.enciklopedija.hr/clanak/moderna"
+            },
+            {
+              "naziv": "Wikipedia (en): Croatian literature",
+              "url": "https://en.wikipedia.org/wiki/Croatian_literature"
+            }
+          ]
+        },
+        {
+          "id": "pisci-moderne",
+          "naslov": "Pisci moderne",
+          "minuta": 9,
+          "sadrzaj": "## Antun Gustav Matoš (1873. – 1914.)\n\nNajvažniji pisac moderne. Pjesnik, novelist, putopisac, feljtonist i kritičar.\n\n| Djelo | Vrsta | Napomena |\n|---|---|---|\n| **Utjeha kose** | sonet | ljubav i smrt, simbolizam |\n| **Jesenje veče** | sonet | pejzaž i domoljublje, impresionizam |\n| **Notturno** | pjesma | glazbenost stiha |\n| **Mora** | pjesma | ljubav, san i smrt |\n| **Kip domovine leta 188*** | pjesma | ironična kritika hrvatske politike |\n| **Camao**, **Moć savjesti** | novele | groteskno i bizarno |\n\n==Kod Matoša se stalno sukobljavaju dvije strane: ljubav prema ljepoti i oštra kritika hrvatskog društva i politike.==\n\n## Vladimir Vidrić (1875. – 1909.)\n\nMalo pjesama, ali izrazito vizualnih, impresionističkih: **Pejsaž I.**, **Mrtve oči**, **Narcis**, **Dva levita**.\n\n## Ostali\n\n| Pisac | Djela |\n|---|---|\n| **Silvije Strahimir Kranjčević** | *Mojsije*, *Iseljenik*, *Moj dom*, *Bugarkinji* (prijelaz realizam-moderna, misaona lirika) |\n| **Dragutin Domjanić** | kajkavska lirika, *Kipci i popevke* |\n| **Vladimir Nazor** | *Galiotova pjesma*, *Veli Jože*, *Bijeli jelen* |\n| **Ivo Vojnović** | drame *Dubrovačka trilogija*, *Ekvinocij* |\n| **Milan Begović** | *Boccadoro*; drama *Pustolov pred vratima* |\n| **Ivana Brlić-Mažuranić** | *Priče iz davnine*, *Čudnovate zgode šegrta Hlapića* |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Croatian literature",
+              "url": "https://en.wikipedia.org/wiki/Croatian_literature"
+            },
+            {
+              "naziv": "Wikipedia (hr): Antun Gustav Matoš",
+              "url": "https://hr.wikipedia.org/wiki/Antun_Gustav_Mato%C5%A1"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koje je načelo moderne?",
+          "odgovori": [
+            "Književnost mora služiti narodu",
+            "Umjetnost radi umjetnosti",
+            "Opisivati stvarnost objektivno",
+            "Oponašati antiku"
+          ],
+          "tocno": 1,
+          "objasnjenje": "L'art pour l'art: ljepota umjesto pouke."
+        },
+        {
+          "pitanje": "Kojim se pravcem ističe težnja za glazbenošću stiha i simbolima?",
+          "odgovori": [
+            "Simbolizam",
+            "Realizam",
+            "Naturalizam",
+            "Klasicizam"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Simbolizam sugerira umjesto da opisuje."
+        },
+        {
+          "pitanje": "Tko je napisao sonet 'Utjeha kose'?",
+          "odgovori": [
+            "Vidrić",
+            "Kranjčević",
+            "Matoš",
+            "Nazor"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Utjeha kose je Matošev sonet."
+        },
+        {
+          "pitanje": "Koji pjesnik moderne je poznat po impresionističkim slikama u pjesmama 'Pejsaž' i 'Mrtve oči'?",
+          "odgovori": [
+            "Vladimir Vidrić",
+            "Ivo Vojnović",
+            "Milan Begović",
+            "Dragutin Domjanić"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Vidrić je pjesnik izrazitih vizualnih slika."
+        }
+      ]
+    },
+    {
+      "naslov": "Ekspresionizam i avangarda",
+      "lekcije": [
+        {
+          "id": "ekspresionizam",
+          "naslov": "Kamov, Ujević i Krleža",
+          "minuta": 10,
+          "sadrzaj": "Nakon Matoševe smrti i izbijanja Prvog svjetskog rata (1914.) nastupa novo razdoblje: **ekspresionizam** i **avangarda**.\n\n## Ekspresionizam\n\n==Ekspresionizam (*expressio* = izraz) izražava snažne unutarnje osjećaje: tjeskobu, krik, bunt.== Rat, smrt i propast starog svijeta potiču pisce da razbijaju pravila.\n\nObilježja:\n\n- krik, uzvici, jaki kontrasti\n- slobodni stih umjesto pravilnog\n- kritika rata i društva\n- vizije, apokaliptične slike\n\n## Janko Polić Kamov (1886. – 1910.)\n\nPreteča avangarde, \"pjesnik psovke\". Rušio je sve tabue, pisao provokativno i protiv građanskog morala.\n\n- zbirke *Psovka* i *Ištipana hartija* (1907.)\n- roman **Isušena kaljuža**, pisan 1906. – 1909., objavljen tek 1957.\n\n## Tin Ujević (1891. – 1955.)\n\nJedan od najvećih hrvatskih pjesnika.\n\n- **Lelek sebra** (1920.): bol, samoća, patnja (\"Svakidašnja jadikovka\")\n- **Kolajna** (1926.): ljubavna lirika (\"Ja sam ti dao\", \"Rukovet\")\n- kasnije zbirke: *Auto na korzu*, *Ojađeno zvono*, *Žedan kamen na studencu* (\"Visoki jablani\")\n\n## Miroslav Krleža (1893. – 1981.)\n\nNajvažniji hrvatski pisac 20. stoljeća, piše u svim vrstama.\n\n| Djelo | Vrsta |\n|---|---|\n| **Hrvatski bog Mars** | novele o Hrvatima u Prvom svjetskom ratu |\n| **Gospoda Glembajevi** | drama o propasti plemićko-građanske obitelji |\n| **Povratak Filipa Latinovicza** | roman o slikaru koji traži sebe |\n| **Balade Petrice Kerempuha** | pjesme na kajkavskom o patnji puka kroz povijest |\n| **Na rubu pameti** | roman o pojedincu protiv malograđanske sredine |\n\n## Ostali\n\n**Antun Branko Šimić** (*Preobraženja*, 1920.) uvodi slobodni stih i jednostavnost (\"Pjesnici\", \"Opomena\"). **Dobriša Cesarić** piše jednostavne, melodiozne pjesme (\"Oblak\", \"Slap\", \"Povratak\").",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Expressionism",
+              "url": "https://en.wikipedia.org/wiki/Expressionism"
+            },
+            {
+              "naziv": "Wikipedia (hr): Miroslav Krleža",
+              "url": "https://hr.wikipedia.org/wiki/Miroslav_Krle%C5%BEa"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što ekspresionizam najviše izražava?",
+          "odgovori": [
+            "Objektivnu stvarnost",
+            "Snažne unutarnje osjećaje i bunt",
+            "Ljepotu prirode",
+            "Antičke ideale"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ekspresionizam je umjetnost krika i unutarnjeg doživljaja."
+        },
+        {
+          "pitanje": "Tko je napisao 'Povratak Filipa Latinovicza'?",
+          "odgovori": [
+            "Tin Ujević",
+            "Janko Polić Kamov",
+            "Miroslav Krleža",
+            "A. G. Matoš"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Roman je Krležin."
+        },
+        {
+          "pitanje": "Kojoj zbirci pripada 'Svakidašnja jadikovka'?",
+          "odgovori": [
+            "Kolajna",
+            "Lelek sebra",
+            "Preobraženja",
+            "Psovka"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Svakidašnja jadikovka je iz zbirke Lelek sebra (1920.)."
+        },
+        {
+          "pitanje": "Tko je napisao roman 'Isušena kaljuža'?",
+          "odgovori": [
+            "Kamov",
+            "Krleža",
+            "Šimić",
+            "Vojnović"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Isušena kaljuža je Kamovljev roman."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
