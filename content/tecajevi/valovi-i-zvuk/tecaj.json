@@ -1,0 +1,194 @@
+{
+  "tema": "valovi-i-zvuk",
+  "naslov": "Valovi i zvuk",
+  "podnaslov": "Valna duljina, frekvencija i brzina vala, zvuk i jeka te Dopplerov efekt.",
+  "kategorija": "Fizika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Jedna formula pokriva većinu zadataka iz valova: v = λ · f. Zapamti je i znaj je okrenuti.",
+  "kljucneRijeci": [
+    "valovi",
+    "val",
+    "zvuk",
+    "frekvencija",
+    "valna duljina",
+    "amplituda",
+    "jeka",
+    "dopplerov efekt",
+    "ultrazvuk",
+    "decibel",
+    "titranje",
+    "fizika",
+    "herc",
+    "transverzalni",
+    "longitudinalni"
+  ],
+  "moduli": [
+    {
+      "naslov": "Valovi",
+      "lekcije": [
+        {
+          "id": "val",
+          "naslov": "Što je val",
+          "minuta": 9,
+          "sadrzaj": "**Val** je širenje poremećaja (titranja) kroz prostor. ==Val prenosi energiju, ali ne prenosi tvar.==\n\nKad baciš kamen u vodu, valovi se šire, ali list na vodi samo poskakuje gore-dolje na istom mjestu.\n\n## Dvije vrste\n\n| Vrsta | Čestice titraju | Primjer |\n|---|---|---|\n| **transverzalni** | okomito na smjer širenja | val na užetu, svjetlost |\n| **longitudinalni** | u smjeru širenja (zgušnjavanja i razrjeđenja) | zvuk |\n\n## Veličine\n\n| Veličina | Oznaka | Jedinica | Značenje |\n|---|---|---|---|\n| **amplituda** | A | m | najveći otklon od ravnoteže |\n| **valna duljina** | λ (lambda) | m | udaljenost između dva susjedna brijega |\n| **period** | T | s | vrijeme jednog titraja |\n| **frekvencija** | f | Hz (herc) | broj titraja u sekundi |\n\nf = 1 / T. Frekvencija 50 Hz znači 50 titraja u sekundi.\n\n## Osnovna formula\n\n> **v = λ · f**\n\n**Primjer:** val na vodi ima valnu duljinu 2 m i frekvenciju 0,5 Hz. Brzina: v = 2 · 0,5 = **1 m/s**.\n\n> Za isti val u istom sredstvu brzina je stalna, pa veća frekvencija znači kraću valnu duljinu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Val",
+              "url": "https://hr.wikipedia.org/wiki/Val"
+            },
+            {
+              "naziv": "Wikipedia (en): Wave",
+              "url": "https://en.wikipedia.org/wiki/Wave"
+            }
+          ]
+        },
+        {
+          "id": "svjetlost",
+          "naslov": "Elektromagnetski valovi",
+          "minuta": 7,
+          "sadrzaj": "**Elektromagnetski valovi** ne trebaju sredstvo: šire se i kroz vakuum. Zato svjetlost Sunca stiže do nas kroz svemir.\n\nSvi putuju brzinom svjetlosti:\n\n> **c ≈ 300 000 km/s = 3 · 10⁸ m/s**\n\n## Elektromagnetski spektar\n\nOd najdulje do najkraće valne duljine:\n\n| Val | Primjena |\n|---|---|\n| radiovalovi | radio, TV |\n| mikrovalovi | mikrovalna pećnica, Wi-Fi, mobitel |\n| infracrveno | toplinske kamere, daljinski upravljač |\n| **vidljiva svjetlost** | ==jedini dio koji vide naše oči== |\n| ultraljubičasto (UV) | uzrokuje opekline od sunca |\n| rendgensko | snimke kostiju |\n| gama zrake | radioaktivnost, liječenje tumora |\n\nŠto je valna duljina kraća, frekvencija je veća i val nosi više energije. Zato su UV, rendgenske i gama zrake opasne za stanice.\n\n## Boje\n\nBijela svjetlost je mješavina svih boja. Prizma ili kapljice kiše (duga) razdvajaju je: **crvena** ima najdulju valnu duljinu, a **ljubičasta** najkraću.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Electromagnetic spectrum",
+              "url": "https://en.wikipedia.org/wiki/Electromagnetic_spectrum"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što val prenosi?",
+          "odgovori": [
+            "Tvar",
+            "Energiju",
+            "I tvar i energiju",
+            "Ništa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Val prenosi energiju, čestice titraju na mjestu."
+        },
+        {
+          "pitanje": "Val ima frekvenciju 10 Hz i valnu duljinu 3 m. Kolika je brzina?",
+          "odgovori": [
+            "30 m/s",
+            "3,3 m/s",
+            "13 m/s",
+            "0,3 m/s"
+          ],
+          "tocno": 0,
+          "objasnjenje": "v = 3 · 10 = 30 m/s."
+        },
+        {
+          "pitanje": "Koja vrsta vala je zvuk?",
+          "odgovori": [
+            "Transverzalni",
+            "Longitudinalni",
+            "Elektromagnetski",
+            "Nijedna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zvuk se širi zgušnjavanjima i razrjeđenjima zraka."
+        },
+        {
+          "pitanje": "Koja boja ima najdulju valnu duljinu?",
+          "odgovori": [
+            "Ljubičasta",
+            "Plava",
+            "Zelena",
+            "Crvena"
+          ],
+          "tocno": 3,
+          "objasnjenje": "Crvena ima najdulju valnu duljinu vidljive svjetlosti."
+        }
+      ]
+    },
+    {
+      "naslov": "Zvuk",
+      "lekcije": [
+        {
+          "id": "zvuk",
+          "naslov": "Zvuk, visina i glasnoća",
+          "minuta": 9,
+          "sadrzaj": "**Zvuk** je mehanički val koji nastaje titranjem tijela (glasnice, žica gitare, membrana zvučnika) i širi se kroz sredstvo.\n\n==Zvuk ne može putovati kroz vakuum.== U svemiru eksplozije ne bi bilo čuti.\n\n## Brzina zvuka\n\n| Sredstvo | Brzina (približno) |\n|---|---|\n| zrak (20 °C) | 340 m/s |\n| voda | 1500 m/s |\n| čelik | 5000 m/s |\n\nZvuk je u zraku oko milijun puta sporiji od svjetlosti. Zato munju vidiš prije nego što čuješ grom.\n\n**Trik:** broji sekunde između munje i groma i podijeli s 3. Dobit ćeš udaljenost oluje u kilometrima.\n\n## Visina i glasnoća\n\n| Osjet | Fizikalna veličina |\n|---|---|\n| **visina tona** | frekvencija: veća frekvencija, viši ton |\n| **glasnoća** | amplituda (i intenzitet) |\n\nČovjek čuje frekvencije od oko **20 Hz do 20 000 Hz**. S godinama gornja granica pada.\n\n- ispod 20 Hz: **infrazvuk** (slonovi, potresi)\n- iznad 20 000 Hz: **ultrazvuk** (šišmiši, dupini, medicinski pregledi)\n\n## Decibeli\n\nGlasnoća se mjeri u **decibelima (dB)**. Skala je logaritamska: +10 dB znači 10 puta veći intenzitet.\n\n| Zvuk | dB (približno) |\n|---|---|\n| šapat | 30 |\n| razgovor | 60 |\n| promet | 80 |\n| koncert, slušalice na maksimumu | 100 i više |\n\n==Dugotrajna buka iznad 85 dB trajno oštećuje sluh.==",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Sound",
+              "url": "https://en.wikipedia.org/wiki/Sound"
+            },
+            {
+              "naziv": "Wikipedia (en): Speed of sound",
+              "url": "https://en.wikipedia.org/wiki/Speed_of_sound"
+            }
+          ]
+        },
+        {
+          "id": "jeka",
+          "naslov": "Jeka i Dopplerov efekt",
+          "minuta": 8,
+          "sadrzaj": "## Jeka\n\n**Jeka** je zvuk koji se odbio od prepreke i vratio. Zvuk prelazi put **dvaput**: do prepreke i natrag.\n\n> **d = v · t / 2**\n\nVikneš prema stijeni i jeku čuješ nakon 2 s. Udaljenost stijene:\n\nd = 340 · 2 / 2 = **340 m**\n\n## Primjena jeke\n\n- **sonar**: brodovi mjere dubinu mora ultrazvukom\n- **eholokacija**: šišmiši i dupini \"vide\" zvukom\n- **ultrazvuk u medicini**: snimke trudnoće, srca i organa\n\n## Dopplerov efekt\n\nKad ti se izvor zvuka **približava**, čuješ **viši** ton; kad se **udaljava**, **niži**. Svi su to čuli kad prolazi vozilo hitne pomoći sa sirenom.\n\n==Valovi se ispred izvora koji se približava \"zgušnjavaju\", pa do tebe dolazi veća frekvencija.==\n\n## Primjene Dopplerova efekta\n\n- policijski radari mjere brzinu automobila\n- meteorološki radari prate kretanje oblaka\n- astronomi po pomaku boje svjetlosti (crveni pomak) zaključuju da se daleke galaksije udaljavaju, što je jedan od dokaza širenja svemira",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Sound",
+              "url": "https://en.wikipedia.org/wiki/Sound"
+            },
+            {
+              "naziv": "Wikipedia (en): Doppler effect",
+              "url": "https://en.wikipedia.org/wiki/Doppler_effect"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Zašto zvuk ne putuje svemirom?",
+          "odgovori": [
+            "Previše je hladno",
+            "Nema sredstva (tvari) kroz koje bi se širio",
+            "Svjetlost ga poništava",
+            "Prebrz je"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zvuk je mehanički val i treba sredstvo."
+        },
+        {
+          "pitanje": "Što određuje visinu tona?",
+          "odgovori": [
+            "Amplituda",
+            "Frekvencija",
+            "Brzina",
+            "Valna duljina svjetlosti"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Veća frekvencija daje viši ton."
+        },
+        {
+          "pitanje": "Jeku čuješ 3 s nakon povika. Koliko je udaljena prepreka (v = 340 m/s)?",
+          "odgovori": [
+            "1020 m",
+            "510 m",
+            "340 m",
+            "113 m"
+          ],
+          "tocno": 1,
+          "objasnjenje": "d = 340 · 3 / 2 = 510 m."
+        },
+        {
+          "pitanje": "Kako se čuje sirena vozila koje se udaljava?",
+          "odgovori": [
+            "Viša",
+            "Niža",
+            "Ista",
+            "Glasnija"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Dopplerov efekt: izvor koji se udaljava daje niži ton."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
