@@ -1,0 +1,179 @@
+{
+  "tema": "elektricni-naboj-i-polje",
+  "naslov": "Električni naboj i električno polje",
+  "podnaslov": "Naboj i elektriziranje, Coulombov zakon, električno polje, napon i kondenzator.",
+  "kategorija": "Fizika",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Coulombov i Newtonov zakon gravitacije imaju isti oblik (umnožak podijeljen kvadratom udaljenosti). Ako znaš jedan, znaš i drugi.",
+  "kljucneRijeci": [
+    "električni naboj",
+    "elektricni naboj",
+    "coulombov zakon",
+    "električno polje",
+    "elektricno polje",
+    "elektriziranje",
+    "napon",
+    "kondenzator",
+    "kapacitet",
+    "elektron",
+    "proton",
+    "munja",
+    "gromobran",
+    "fizika",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Naboj i Coulombov zakon",
+      "lekcije": [
+        {
+          "id": "naboj",
+          "naslov": "Električni naboj",
+          "minuta": 8,
+          "sadrzaj": "Postoje dvije vrste naboja: **pozitivni** i **negativni**.\n\n==Istoimeni naboji se odbijaju, a raznoimeni privlače.==\n\n| Čestica | Naboj |\n|---|---|\n| **proton** | + e |\n| **elektron** | − e |\n| neutron | 0 |\n\n**Elementarni naboj** e ≈ 1,6 · 10⁻¹⁹ C. Jedinica za naboj je **kulon (C)**. Svaki naboj je cjelobrojni višekratnik od e.\n\n## Elektriziranje\n\nTijelo je **nabijeno** kad ima višak ili manjak elektrona. Protoni su čvrsto u jezgri, pa se premještaju samo **elektroni**.\n\n| Način | Kako | Primjer |\n|---|---|---|\n| **trljanjem** | elektroni prelaze s jednog tijela na drugo | balon protrljan o kosu privlači komadiće papira |\n| **dodirom** | nabijeno tijelo predaje dio naboja | dodir s nabijenom kuglom |\n| **influencijom** | naboj se u vodiču preraspodijeli bez dodira | nabijeni štap privuče neutralni papir |\n\nKad protrljaš balon o kosu, elektroni prelaze s kose na balon: balon postaje **negativan**, a kosa **pozitivna**, pa se kosa diže prema balonu.\n\n## Zakon očuvanja naboja\n\nNaboj se ne stvara ni ne uništava, samo se premješta. Ukupni naboj zatvorenog sustava je stalan.\n\n## Vodiči i izolatori\n\n- **vodiči** (metali, slana voda, ljudsko tijelo): naboj se slobodno giba\n- **izolatori** (plastika, staklo, guma, suho drvo): naboj ostaje na mjestu\n\n**Uzemljenje** odvodi višak naboja u zemlju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Electric charge",
+              "url": "https://en.wikipedia.org/wiki/Electric_charge"
+            },
+            {
+              "naziv": "Wikipedia (en): Static electricity",
+              "url": "https://en.wikipedia.org/wiki/Static_electricity"
+            }
+          ]
+        },
+        {
+          "id": "coulomb",
+          "naslov": "Coulombov zakon",
+          "minuta": 8,
+          "sadrzaj": "Francuski fizičar **Charles-Augustin de Coulomb** izmjerio je silu između dva naboja (1785.).\n\n> **F = k · q₁ · q₂ / r²**\n\n**k ≈ 9 · 10⁹ N·m²/C²**\n\n| Promjena | Sila |\n|---|---|\n| jedan naboj udvostručen | 2 puta veća |\n| udaljenost udvostručena | 4 puta manja |\n| udaljenost prepolovljena | 4 puta veća |\n\n==Električna sila je obrnuto proporcionalna kvadratu udaljenosti, kao i gravitacijska.==\n\n**Primjer:** dva naboja po 2 μC na udaljenosti 0,3 m.\n\nF = 9 · 10⁹ · (2 · 10⁻⁶)² / 0,3² = 9 · 10⁹ · 4 · 10⁻¹² / 0,09 = **0,4 N**\n\n## Usporedba s gravitacijom\n\n| | Gravitacija | Električna sila |\n|---|---|---|\n| uzrok | masa | naboj |\n| smjer | samo privlačna | privlačna ili odbojna |\n| jakost | vrlo slaba | puno jača |\n\nElektrična sila između protona i elektrona oko 10³⁹ puta je jača od gravitacijske. Gravitacija je ipak važna za planete jer su veliki objekti električki neutralni.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Coulomb's law",
+              "url": "https://en.wikipedia.org/wiki/Coulomb%27s_law"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što se događa s dva negativna naboja?",
+          "odgovori": [
+            "Privlače se",
+            "Odbijaju se",
+            "Ništa",
+            "Postanu neutralni"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Istoimeni naboji se odbijaju."
+        },
+        {
+          "pitanje": "Koje se čestice premještaju pri elektriziranju?",
+          "odgovori": [
+            "Protoni",
+            "Neutroni",
+            "Elektroni",
+            "Jezgre"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Premještaju se samo elektroni."
+        },
+        {
+          "pitanje": "Kako se mijenja električna sila kad se udaljenost utrostruči?",
+          "odgovori": [
+            "3 puta manja",
+            "9 puta manja",
+            "3 puta veća",
+            "Ne mijenja se"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sila je obrnuto proporcionalna kvadratu udaljenosti."
+        },
+        {
+          "pitanje": "Balon protrljan o kosu postane negativan. Što je postala kosa?",
+          "odgovori": [
+            "Negativna",
+            "Pozitivna",
+            "Neutralna",
+            "Magnetična"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kosa je izgubila elektrone pa je pozitivna."
+        }
+      ]
+    },
+    {
+      "naslov": "Električno polje i napon",
+      "lekcije": [
+        {
+          "id": "polje",
+          "naslov": "Električno polje, napon i kondenzator",
+          "minuta": 10,
+          "sadrzaj": "## Električno polje\n\nOko svakog naboja je **električno polje**: prostor u kojem na drugi naboj djeluje sila.\n\n> **E = F / q**, jedinica N/C ili V/m\n\nPolje prikazujemo **silnicama**: izlaze iz pozitivnog naboja i ulaze u negativni. Gušće silnice znače jače polje.\n\nPolje točkastog naboja: **E = k · Q / r²**\n\n## Napon\n\n**Napon** (razlika potencijala) U između dviju točaka je rad po jedinici naboja potreban da se naboj prenese iz jedne točke u drugu.\n\n> **U = W / q**, jedinica **volt (V)**\n\nU **homogenom** polju (između dviju paralelnih ploča):\n\n> **E = U / d**\n\n**Primjer:** ploče razmaknute 2 cm, napon 100 V. E = 100 / 0,02 = **5000 V/m**\n\n## Kondenzator\n\n**Kondenzator** sprema naboj i energiju. Najjednostavniji je **pločasti**: dvije vodljive ploče s izolatorom između.\n\n> **C = Q / U**, jedinica **farad (F)**\n\n==Kapacitet je veći što su ploče veće i bliže, i ako je između njih dobar izolator (dielektrik).==\n\nKondenzatori su u svim elektroničkim uređajima, bljeskalici fotoaparata (brzo oslobađanje energije) i defibrilatoru.\n\n## Munja\n\nOblaci se trenjem kapljica i kristala leda nabijaju. Kad napon između oblaka i tla postane golem (stotine milijuna volti), zrak se probije i nastaje **munja**. Zagrijani zrak naglo se širi i stvara **grom**.\n\n**Gromobran** je šiljasti vodič spojen sa zemljom: munju sigurno odvodi u tlo. Za vrijeme oluje automobil je siguran jer metalna karoserija naboj vodi oko putnika (Faradayev kavez).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Electric field",
+              "url": "https://en.wikipedia.org/wiki/Electric_field"
+            },
+            {
+              "naziv": "Wikipedia (en): Capacitor",
+              "url": "https://en.wikipedia.org/wiki/Capacitor"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Odakle izlaze silnice električnog polja?",
+          "odgovori": [
+            "Iz negativnog naboja",
+            "Iz pozitivnog naboja",
+            "Iz neutrona",
+            "Iz magneta"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Silnice izlaze iz pozitivnog i ulaze u negativni naboj."
+        },
+        {
+          "pitanje": "Ploče su razmaknute 5 cm, napon je 200 V. Kolika je jakost polja?",
+          "odgovori": [
+            "40 V/m",
+            "4000 V/m",
+            "1000 V/m",
+            "10 V/m"
+          ],
+          "tocno": 1,
+          "objasnjenje": "E = 200 / 0,05 = 4000 V/m."
+        },
+        {
+          "pitanje": "Što sprema kondenzator?",
+          "odgovori": [
+            "Magnetsko polje",
+            "Naboj i energiju",
+            "Struju u žici",
+            "Toplinu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kondenzator sprema naboj i energiju."
+        },
+        {
+          "pitanje": "Zašto je automobil siguran za vrijeme udara munje?",
+          "odgovori": [
+            "Gume izoliraju",
+            "Metalna karoserija vodi naboj oko putnika",
+            "Auto je težak",
+            "Munja ne pogađa aute"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Karoserija djeluje kao Faradayev kavez."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
