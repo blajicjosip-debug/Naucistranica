@@ -1,0 +1,197 @@
+{
+  "tema": "evolucija",
+  "naslov": "Evolucija",
+  "podnaslov": "Darwin, prirodna selekcija, dokazi evolucije i podrijetlo čovjeka, s krapinskim pračovjekom.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Evolucija nije \"samo teorija\" u svakodnevnom smislu riječi. U znanosti teorija je dobro provjereno objašnjenje koje podupire ogroman broj dokaza.",
+  "kljucneRijeci": [
+    "evolucija",
+    "darwin",
+    "prirodna selekcija",
+    "prilagodba",
+    "vrste",
+    "fosili",
+    "podrijetlo covjeka",
+    "podrijetlo čovjeka",
+    "krapinski pracovjek",
+    "krapinski pračovjek",
+    "neandertalac",
+    "homo sapiens",
+    "biologija",
+    "mutacije"
+  ],
+  "moduli": [
+    {
+      "naslov": "Prirodna selekcija",
+      "lekcije": [
+        {
+          "id": "darwin",
+          "naslov": "Darwin i ideja evolucije",
+          "minuta": 8,
+          "sadrzaj": "**Evolucija** je promjena nasljednih osobina populacija živih bića kroz mnogo generacija. Iz zajedničkih predaka tako su nastale sve vrste koje danas postoje.\n\n## Charles Darwin\n\nEngleski prirodoslovac **Charles Darwin** (1809. – 1882.) pet je godina plovio oko svijeta na brodu **Beagle**. Na **Galapaškim otocima** primijetio je da zebe na različitim otocima imaju različite kljunove, prilagođene hrani koja je ondje dostupna.\n\nGodine **1859.** objavio je knjigu **\"O podrijetlu vrsta\"**. Istu ideju neovisno je razvio i **Alfred Russel Wallace**.\n\n## Prije Darwina\n\nFrancuz **Lamarck** mislio je da organizmi prenose osobine stečene tijekom života: žirafa isteže vrat da dohvati lišće, pa joj potomci imaju dulji vrat. ==Danas znamo da se stečene osobine (npr. mišići iz teretane) ne nasljeđuju.==\n\n> Darwin nije znao za gene i DNK. Mendelova pravila i kasnija genetika objasnili su kako se varijacije prenose, a to je savršeno potvrdilo njegovu teoriju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Evolucija",
+              "url": "https://hr.wikipedia.org/wiki/Evolucija"
+            },
+            {
+              "naziv": "Wikipedia (en): Charles Darwin",
+              "url": "https://en.wikipedia.org/wiki/Charles_Darwin"
+            }
+          ]
+        },
+        {
+          "id": "selekcija",
+          "naslov": "Kako radi prirodna selekcija",
+          "minuta": 10,
+          "sadrzaj": "Prirodna selekcija temelji se na četiri jednostavne činjenice:\n\n1. **Varijabilnost**: jedinke iste vrste se razlikuju (veličina, boja, brzina…).\n2. **Nasljeđivanje**: dio tih razlika prenosi se na potomke.\n3. **Prekomjerno razmnožavanje**: rađa se više potomaka nego što ih može preživjeti.\n4. **Borba za opstanak**: preživljavaju i razmnožavaju se češće one jedinke čije osobine bolje odgovaraju okolišu.\n\n==Zato se korisne osobine kroz generacije šire, a štetne nestaju.==\n\n## Primjer: brezin grbonoša\n\nU Engleskoj su ovi leptiri bili uglavnom svijetli, dobro skriveni na svijetloj kori breza. Tijekom industrijske revolucije čađa je potamnila drveće. Svijetle leptire ptice su lako uočavale, a tamni su se bolje skrivali. Za nekoliko desetljeća **tamni leptiri postali su većina**. Kad je zrak postao čišći, opet su prevladali svijetli.\n\n## Primjer: otpornost na antibiotike\n\nKad uzmeš antibiotik, većina bakterija ugine. Ako je nekoliko slučajno otpornih, one prežive i razmnože se. ==Zato antibiotik treba piti točno onoliko dugo koliko je propisano==, i nikad za virusne bolesti poput prehlade, gdje ne pomaže.\n\n## Odakle nove osobine\n\nNove varijacije nastaju **mutacijama** (slučajnim promjenama DNK) i **spolnim razmnožavanjem** (miješanjem gena roditelja). Mutacije su slučajne, ali selekcija nije: ona \"bira\" ono što funkcionira.\n\n> Evolucija nema cilj i ne \"želi\" ništa. Pojedinac se ne može evolucijski promijeniti; mijenjaju se populacije kroz generacije.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Natural selection",
+              "url": "https://en.wikipedia.org/wiki/Natural_selection"
+            },
+            {
+              "naziv": "Wikipedia (en): Peppered moth evolution",
+              "url": "https://en.wikipedia.org/wiki/Peppered_moth_evolution"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koju je knjigu Darwin objavio 1859.?",
+          "odgovori": [
+            "Podrijetlo čovjeka",
+            "O podrijetlu vrsta",
+            "Principia",
+            "Dvojna spirala"
+          ],
+          "tocno": 1,
+          "objasnjenje": "\"O podrijetlu vrsta\", 1859."
+        },
+        {
+          "pitanje": "Što od navedenog NIJE uvjet prirodne selekcije?",
+          "odgovori": [
+            "Varijabilnost jedinki",
+            "Nasljeđivanje osobina",
+            "Nasljeđivanje stečenih osobina",
+            "Više potomaka nego što može preživjeti"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Stečene osobine se ne nasljeđuju; to je bila Lamarckova zamisao."
+        },
+        {
+          "pitanje": "Zašto su bakterije sve otpornije na antibiotike?",
+          "odgovori": [
+            "Bakterije \"uče\" od antibiotika",
+            "Otporne bakterije prežive i razmnože se",
+            "Antibiotici slabe s vremenom",
+            "Zbog cjepiva"
+          ],
+          "tocno": 1,
+          "objasnjenje": "To je prirodna selekcija na djelu."
+        },
+        {
+          "pitanje": "Odakle nastaju nove varijacije?",
+          "odgovori": [
+            "Iz okoliša",
+            "Mutacijama i spolnim razmnožavanjem",
+            "Vježbanjem",
+            "Nikad ne nastaju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Mutacije i miješanje gena stvaraju raznolikost."
+        }
+      ]
+    },
+    {
+      "naslov": "Dokazi i čovjek",
+      "lekcije": [
+        {
+          "id": "dokazi",
+          "naslov": "Dokazi evolucije",
+          "minuta": 9,
+          "sadrzaj": "Evolucija je jedna od najbolje potkrijepljenih teorija u znanosti. Dokazi dolaze iz potpuno različitih područja i svi se slažu.\n\n## Fosili\n\nFosili su ostaci ili tragovi davnih organizama. Što su slojevi stijena dublji (stariji), to su organizmi jednostavniji. Pronađeni su i **prijelazni oblici**, npr. **Archaeopteryx**, s obilježjima i gmazova (zubi, rep) i ptica (perje, krila), te **Tiktaalik**, riba s \"nogama\".\n\n## Homologni organi\n\nRuka čovjeka, krilo šišmiša, peraja kita i noga mačke imaju **iste kosti** u istom rasporedu, iako služe različito. ==Isti plan građe upućuje na zajedničkog pretka.==\n\n## Zakržljali organi\n\nNeki organi više nemaju (punu) funkciju, ali su ostali kao trag predaka: ostaci zdjelice kod kitova, mišići za micanje uha kod čovjeka.\n\n## DNK\n\nŠto su dvije vrste srodnije, to im je DNK sličnija. Čovjek i čimpanza dijele oko **98 %** DNK. Genetski \"rodoslovno stablo\" složen iz DNK poklapa se sa stablom složenim prema fosilima i građi tijela.\n\n## Izravno opažanje\n\nEvoluciju vidimo i danas: bakterije otporne na antibiotike, kukci otporni na pesticide, promjene kljunova Darwinovih zeba nakon suša.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Evolution",
+              "url": "https://en.wikipedia.org/wiki/Evolution"
+            },
+            {
+              "naziv": "Wikipedia (en): Evidence of common descent",
+              "url": "https://en.wikipedia.org/wiki/Evidence_of_common_descent"
+            }
+          ]
+        },
+        {
+          "id": "covjek",
+          "naslov": "Podrijetlo čovjeka i krapinski pračovjek",
+          "minuta": 9,
+          "sadrzaj": "Čovjek **nije nastao od čimpanze**. ==Čovjek i čimpanza imaju zajedničkog pretka== koji je živio prije otprilike 6 do 7 milijuna godina. Od tada su se dvije loze razvijale odvojeno.\n\n## Važni koraci\n\n| Prije (približno) | Što se dogodilo |\n|---|---|\n| 6 do 7 mil. god. | razdvajanje loza čovjeka i čimpanze |\n| oko 3,2 mil. god. | **Australopithecus** (\"Lucy\") hoda uspravno |\n| oko 2 mil. god. | rod **Homo**, alati od kamena |\n| oko 1,9 mil. god. | **Homo erectus** napušta Afriku |\n| oko 300 000 god. | najstariji poznati **Homo sapiens** u Africi |\n\nNaša vrsta nastala je u **Africi** i odande se proširila po svijetu.\n\n## Krapinski pračovjek\n\nGodine **1899.** geolog **Dragutin Gorjanović-Kramberger** započeo je istraživanje nalazišta **Hušnjakovo brdo kod Krapine**. Pronašao je stotine kostiju **neandertalaca** starih oko 130 000 godina.\n\n==To je jedno od najbogatijih nalazišta neandertalaca na svijetu.== Danas se ondje nalazi **Muzej krapinskih neandertalaca**.\n\n## Neandertalci\n\nNeandertalci (**Homo neanderthalensis**) živjeli su u Europi i zapadnoj Aziji, izrađivali alate, koristili vatru i pokapali mrtve. Izumrli su prije otprilike 40 000 godina. Ljudi izvan Afrike i danas u svojoj DNK imaju oko **1 do 2 %** neandertalskih gena, jer su se naši preci s njima križali.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Human evolution",
+              "url": "https://en.wikipedia.org/wiki/Human_evolution"
+            },
+            {
+              "naziv": "Wikipedia (hr): Krapinski pračovjek",
+              "url": "https://hr.wikipedia.org/wiki/Krapinski_pra%C4%8Dovjek"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što su homologni organi?",
+          "odgovori": [
+            "Organi iste funkcije, različite građe",
+            "Organi iste osnovne građe, često različite funkcije",
+            "Zakržljali organi",
+            "Organi biljaka"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Isti plan građe upućuje na zajedničkog pretka."
+        },
+        {
+          "pitanje": "U kakvom su srodstvu čovjek i čimpanza?",
+          "odgovori": [
+            "Čovjek je nastao od čimpanze",
+            "Imaju zajedničkog pretka",
+            "Nisu u srodstvu",
+            "Čimpanza je nastala od čovjeka"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Loze su se razdvojile prije 6 do 7 milijuna godina."
+        },
+        {
+          "pitanje": "Tko je istraživao krapinsko nalazište?",
+          "odgovori": [
+            "Charles Darwin",
+            "Dragutin Gorjanović-Kramberger",
+            "Nikola Tesla",
+            "Ruđer Bošković"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Istraživanje je počelo 1899."
+        },
+        {
+          "pitanje": "Gdje je nastala vrsta Homo sapiens?",
+          "odgovori": [
+            "U Europi",
+            "U Aziji",
+            "U Africi",
+            "U Australiji"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Najstariji fosili Homo sapiensa su iz Afrike."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
