@@ -1,0 +1,199 @@
+{
+  "tema": "njemacki",
+  "inacica": "Osnovno",
+  "redoslijed": 1,
+  "naslov": "Njemački za početnike",
+  "podnaslov": "Rodovi i članovi, sprezanje glagola, red riječi i perfekt: temelji njemačke gramatike.",
+  "kategorija": "Njemački jezik",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 7,
+  "napomena": "Imenice uvijek uči zajedno s članom (der Tisch, die Lampe, das Buch). Rod u njemačkom često ne odgovara hrvatskom, pa se mora pamtiti.",
+  "kljucneRijeci": [
+    "njemacki",
+    "njemački",
+    "german",
+    "deutsch",
+    "njemački jezik",
+    "clanovi",
+    "članovi",
+    "der die das",
+    "sprezanje",
+    "perfekt",
+    "akuzativ",
+    "red rijeci",
+    "red riječi",
+    "gramatika"
+  ],
+  "moduli": [
+    {
+      "naslov": "Imenice i glagoli",
+      "lekcije": [
+        {
+          "id": "clanovi",
+          "naslov": "Der, die, das",
+          "minuta": 9,
+          "sadrzaj": "Njemački ima tri roda, kao hrvatski, i svaki ima svoj **određeni član**:\n\n| Rod | Član | Primjer |\n|---|---|---|\n| muški | **der** | der Tisch (stol) |\n| ženski | **die** | die Lampe (svjetiljka) |\n| srednji | **das** | das Buch (knjiga) |\n| množina (svi rodovi) | **die** | die Bücher (knjige) |\n\n==Rod u njemačkom često je drugačiji nego u hrvatskom:== die Sonne (sunce) je ženskog roda, der Mond (mjesec) muškog, a das Mädchen (djevojka) srednjeg.\n\n## Neodređeni član\n\n| Rod | Član |\n|---|---|\n| muški | **ein** Tisch |\n| ženski | **eine** Lampe |\n| srednji | **ein** Buch |\n\n## Trikovi za rod\n\n- **-ung, -heit, -keit, -schaft, -ion** → gotovo uvijek **die**: die Zeitung, die Freiheit, die Nation\n- **-chen, -lein** (umanjenice) → uvijek **das**: das Mädchen, das Brötchen\n- dani, mjeseci i godišnja doba → **der**: der Montag, der Mai, der Sommer\n\n## Velika slova\n\n==Sve imenice u njemačkom pišu se velikim početnim slovom==, ne samo imena: das Haus, der Hund, die Schule.",
+          "izvori": [
+            {
+              "naziv": "Goethe-Institut: Deutsch lernen",
+              "url": "https://www.goethe.de/de/spr.html"
+            },
+            {
+              "naziv": "Wikipedia (en): German grammar",
+              "url": "https://en.wikipedia.org/wiki/German_grammar"
+            }
+          ]
+        },
+        {
+          "id": "glagoli",
+          "naslov": "Sprezanje glagola u prezentu",
+          "minuta": 10,
+          "sadrzaj": "## Pravilni glagoli\n\nOd infinitiva makni **-en** i dodaj nastavak. Primjer **machen** (raditi):\n\n| Osoba | Nastavak | machen |\n|---|---|---|\n| ich (ja) | -e | ich mach**e** |\n| du (ti) | -st | du mach**st** |\n| er / sie / es (on, ona, ono) | -t | er mach**t** |\n| wir (mi) | -en | wir mach**en** |\n| ihr (vi) | -t | ihr mach**t** |\n| sie / Sie (oni / Vi) | -en | sie mach**en** |\n\n**Sie** s velikim S je oblik poštovanja (kao naše \"Vi\"): Wie heißen Sie? (Kako se zovete?)\n\n## sein i haben\n\nDva najvažnija glagola su nepravilna i treba ih znati napamet:\n\n| | sein (biti) | haben (imati) |\n|---|---|---|\n| ich | **bin** | habe |\n| du | **bist** | **hast** |\n| er/sie/es | **ist** | **hat** |\n| wir | sind | haben |\n| ihr | seid | habt |\n| sie/Sie | sind | haben |\n\n## Promjena samoglasnika\n\nNeki glagoli u 2. i 3. licu jednine mijenjaju samoglasnik:\n\n- fahren (voziti): du **fährst**, er **fährt**\n- sprechen (govoriti): du **sprichst**, er **spricht**\n- lesen (čitati): du **liest**, er **liest**\n\n> ==Ich bin Ana. Ich habe einen Bruder. Er spricht Deutsch.== Već s ova tri glagola možeš reći puno o sebi.",
+          "izvori": [
+            {
+              "naziv": "Goethe-Institut: Deutsch lernen",
+              "url": "https://www.goethe.de/de/spr.html"
+            },
+            {
+              "naziv": "DW: Learn German",
+              "url": "https://learngerman.dw.com/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je član imenice \"Zeitung\" (novine)?",
+          "odgovori": [
+            "der",
+            "die",
+            "das",
+            "den"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Imenice na -ung su ženskog roda."
+        },
+        {
+          "pitanje": "Kako glasi \"ti si\" na njemačkom?",
+          "odgovori": [
+            "du bin",
+            "du bist",
+            "du ist",
+            "du seid"
+          ],
+          "tocno": 1,
+          "objasnjenje": "sein: du bist."
+        },
+        {
+          "pitanje": "Koji je oblik točan: \"er ___\" (fahren)?",
+          "odgovori": [
+            "fahrt",
+            "fährt",
+            "fahren",
+            "fährst"
+          ],
+          "tocno": 1,
+          "objasnjenje": "fahren mijenja a u ä: er fährt."
+        },
+        {
+          "pitanje": "Koje riječi se u njemačkom pišu velikim slovom?",
+          "odgovori": [
+            "Samo imena",
+            "Sve imenice",
+            "Samo glagoli",
+            "Samo prva riječ"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sve imenice pišu se velikim početnim slovom."
+        }
+      ]
+    },
+    {
+      "naslov": "Rečenica",
+      "lekcije": [
+        {
+          "id": "red",
+          "naslov": "Red riječi i akuzativ",
+          "minuta": 10,
+          "sadrzaj": "## Glagol na drugom mjestu\n\n==U izjavnoj rečenici glagol je uvijek na DRUGOM mjestu.== Prvo mjesto može zauzeti subjekt ili nešto drugo, ali glagol ostaje drugi.\n\n| 1. | 2. (glagol) | ostalo |\n|---|---|---|\n| Ich | **spiele** | heute Fußball. |\n| Heute | **spiele** | ich Fußball. |\n\nPrimijeti: kad rečenica počne s \"Heute\", subjekt \"ich\" ide **iza** glagola.\n\n## Pitanja\n\n- **da/ne pitanje**: glagol na prvo mjesto. **Spielst** du Fußball?\n- **s upitnom riječi**: upitna riječ, pa glagol. Was **machst** du? Wo **wohnst** du?\n\n| Upitna riječ | Značenje |\n|---|---|\n| wer | tko |\n| was | što |\n| wo | gdje |\n| wann | kada |\n| warum | zašto |\n| wie | kako |\n\n## Akuzativ\n\nAkuzativ (koga? što?) je padež za izravni objekt. ==Mijenja se samo muški rod:==\n\n| | Nominativ | Akuzativ |\n|---|---|---|\n| muški | der / ein | **den / einen** |\n| ženski | die / eine | die / eine |\n| srednji | das / ein | das / ein |\n\n- **Der** Hund ist groß. (Pas je velik.)\n- Ich sehe **den** Hund. (Vidim psa.)\n- Ich habe **einen** Bruder. (Imam brata.)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): German grammar",
+              "url": "https://en.wikipedia.org/wiki/German_grammar"
+            },
+            {
+              "naziv": "DW: Learn German",
+              "url": "https://learngerman.dw.com/"
+            }
+          ]
+        },
+        {
+          "id": "perfekt",
+          "naslov": "Perfekt: govorimo o prošlosti",
+          "minuta": 10,
+          "sadrzaj": "U razgovoru se o prošlosti najčešće govori **perfektom**.\n\n> **haben ili sein + Partizip II** (na kraju rečenice)\n\n- Ich **habe** Pizza **gegessen**. (Jeo sam pizzu.)\n- Wir **sind** nach Berlin **gefahren**. (Putovali smo u Berlin.)\n\n==Pomoćni glagol je na drugom mjestu, a particip na samom kraju rečenice.==\n\n## Kako nastaje Partizip II\n\n**Pravilni glagoli:** ge- + osnova + -t\n\n- machen → **gemacht**\n- spielen → **gespielt**\n- kaufen → **gekauft**\n\n**Nepravilni glagoli:** ge- + (često promijenjena) osnova + -en, uče se napamet\n\n- essen → **gegessen**\n- sehen → **gesehen**\n- fahren → **gefahren**\n- gehen → **gegangen**\n\n## haben ili sein?\n\n- **sein** uz glagole kretanja i promjene stanja: gehen, fahren, kommen, fliegen, aufstehen, te **sein** i **bleiben**\n- **haben** uz gotovo sve ostale glagole\n\n- Ich **bin** nach Hause **gegangen**.\n- Ich **habe** ein Buch **gelesen**.\n\n> Za prvu ruku dovoljno je zapamtiti: kretanje s mjesta na mjesto ide sa **sein**, sve ostalo s **haben**.",
+          "izvori": [
+            {
+              "naziv": "Goethe-Institut: Deutsch lernen",
+              "url": "https://www.goethe.de/de/spr.html"
+            },
+            {
+              "naziv": "Wikipedia (en): German grammar",
+              "url": "https://en.wikipedia.org/wiki/German_grammar"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je red riječi točan?",
+          "odgovori": [
+            "Heute ich spiele Fußball.",
+            "Heute spiele ich Fußball.",
+            "Spiele heute ich Fußball.",
+            "Ich heute spiele Fußball."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Glagol mora biti na drugom mjestu."
+        },
+        {
+          "pitanje": "Odaberi točno: \"Ich sehe ___ Mann.\"",
+          "odgovori": [
+            "der",
+            "den",
+            "dem",
+            "die"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Muški rod u akuzativu: den."
+        },
+        {
+          "pitanje": "Kako glasi Partizip II od \"spielen\"?",
+          "odgovori": [
+            "gespielen",
+            "gespielt",
+            "spielte",
+            "spielt"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pravilni glagol: ge- + spiel + -t."
+        },
+        {
+          "pitanje": "Odaberi točno: \"Wir ___ nach Split gefahren.\"",
+          "odgovori": [
+            "haben",
+            "sind",
+            "sein",
+            "hat"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Glagoli kretanja tvore perfekt sa sein."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}

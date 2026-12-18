@@ -26,6 +26,7 @@ const POZNATE: Record<string, number> = {
   "osobne financije": 1,
   informatika: 1,
   ekonomija: 2,
+  "njemački jezik": 7,
   geografija: 6,
 };
 
