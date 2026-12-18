@@ -1,0 +1,198 @@
+{
+  "tema": "zivcani-sustav-i-osjetila",
+  "naslov": "Živčani sustav i osjetila",
+  "podnaslov": "Neuron i živčani impuls, mozak i leđna moždina, refleksi, oko i uho.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Crtaj! Neuron, refleksni luk, oko i uho najbolje se pamte kad ih sam nacrtaš i označiš dijelove.",
+  "kljucneRijeci": [
+    "živčani sustav",
+    "zivcani sustav",
+    "neuron",
+    "mozak",
+    "leđna moždina",
+    "ledna mozdina",
+    "refleks",
+    "sinapsa",
+    "oko",
+    "uho",
+    "osjetila",
+    "živčani impuls",
+    "biologija",
+    "mrežnica",
+    "pužnica"
+  ],
+  "moduli": [
+    {
+      "naslov": "Građa i rad živčanog sustava",
+      "lekcije": [
+        {
+          "id": "neuron",
+          "naslov": "Neuron i živčani impuls",
+          "minuta": 9,
+          "sadrzaj": "Živčani sustav upravlja tijelom: prima podražaje, obrađuje ih i šalje naredbe mišićima i žlijezdama.\n\n## Neuron\n\nOsnovna stanica živčanog sustava je **neuron** (živčana stanica).\n\n| Dio | Uloga |\n|---|---|\n| **dendriti** | kratki ogranci, primaju signale |\n| **tijelo stanice** | sadrži jezgru |\n| **akson (neurit)** | dugi produžetak, odvodi signal dalje |\n| **mijelinska ovojnica** | izolira akson i ubrzava signal |\n| **završeci aksona** | prenose signal na sljedeću stanicu |\n\n==Signal u neuronu uvijek ide u jednom smjeru: dendriti → tijelo → akson.==\n\n## Živčani impuls\n\nImpuls je **električni** signal: kratka promjena napona na membrani neurona (akcijski potencijal). Kroz mijelinizirane aksone putuje i do oko 100 m/s.\n\n## Sinapsa\n\nNeuroni se ne dodiruju. Između njih je uski prostor, **sinapsa**. Kad impuls stigne do kraja aksona, otpuštaju se kemijske tvari, **neurotransmiteri**, koje prijeđu procjep i pobude sljedeću stanicu.\n\n> Signal je dakle u neuronu električni, a u sinapsi kemijski. Mnogi lijekovi i droge djeluju upravo na sinapse.\n\n## Tri vrste neurona\n\n| Vrsta | Smjer |\n|---|---|\n| **osjetni** | od osjetila prema mozgu i leđnoj moždini |\n| **međuneuroni** | povezuju neurone unutar mozga i moždine |\n| **motorički** | od mozga i moždine prema mišićima |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Neuron",
+              "url": "https://en.wikipedia.org/wiki/Neuron"
+            },
+            {
+              "naziv": "Wikipedia (en): Synapse",
+              "url": "https://en.wikipedia.org/wiki/Synapse"
+            }
+          ]
+        },
+        {
+          "id": "mozak",
+          "naslov": "Mozak, leđna moždina i refleksi",
+          "minuta": 10,
+          "sadrzaj": "## Podjela\n\n| Dio | Sastoji se od |\n|---|---|\n| **središnji živčani sustav** | mozak i leđna moždina |\n| **periferni živčani sustav** | živci koji idu po cijelom tijelu |\n\nMozak štiti lubanja, a leđnu moždinu kralježnica.\n\n## Dijelovi mozga\n\n| Dio | Uloga |\n|---|---|\n| **veliki mozak** | mišljenje, pamćenje, govor, svjesni pokreti, obrada osjeta |\n| **mali mozak** | ravnoteža i usklađenost pokreta |\n| **moždano deblo** | disanje, rad srca, gutanje (rad koji ne kontroliramo svjesno) |\n\nKora velikog mozga podijeljena je na dvije polutke. ==Lijeva polutka upravlja desnom stranom tijela, a desna lijevom.==\n\n## Refleks\n\n**Refleks** je brza, nesvjesna reakcija na podražaj. Kad dodirneš vruću ploču, ruku makneš prije nego što osjetiš bol.\n\nPut signala zove se **refleksni luk**:\n\n1. receptor u koži primi podražaj\n2. osjetni neuron vodi signal do leđne moždine\n3. međuneuron u moždini prebaci signal\n4. motorički neuron vodi naredbu mišiću\n5. mišić se stegne\n\nMozak se u tom luku zaobilazi, zato je refleks tako brz. Poznat primjer je **refleks koljena** koji liječnik provjerava čekićem.\n\n## Autonomni živčani sustav\n\nUpravlja unutarnjim organima bez naše volje:\n\n- **simpatikus** priprema tijelo za \"bori se ili bježi\": ubrzava srce, širi zjenice\n- **parasimpatikus** smiruje: usporava srce, potiče probavu",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Nervous system",
+              "url": "https://en.wikipedia.org/wiki/Nervous_system"
+            },
+            {
+              "naziv": "Wikipedia (en): Reflex arc",
+              "url": "https://en.wikipedia.org/wiki/Reflex_arc"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji dio neurona odvodi signal od tijela stanice?",
+          "odgovori": [
+            "Dendrit",
+            "Akson",
+            "Jezgra",
+            "Sinapsa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Akson vodi signal dalje, dendriti ga primaju."
+        },
+        {
+          "pitanje": "Kako se signal prenosi kroz sinapsu?",
+          "odgovori": [
+            "Električno",
+            "Kemijski, neurotransmiterima",
+            "Krvlju",
+            "Zvukom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "U sinapsi se otpuštaju neurotransmiteri."
+        },
+        {
+          "pitanje": "Koji dio mozga je zadužen za ravnotežu?",
+          "odgovori": [
+            "Veliki mozak",
+            "Moždano deblo",
+            "Mali mozak",
+            "Leđna moždina"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Mali mozak usklađuje pokrete i ravnotežu."
+        },
+        {
+          "pitanje": "Zašto je refleks tako brz?",
+          "odgovori": [
+            "Signal ne ide kroz veliki mozak",
+            "Neuroni su kraći",
+            "Krv nosi signal",
+            "Mišići su jači"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Refleksni luk se zatvara u leđnoj moždini."
+        }
+      ]
+    },
+    {
+      "naslov": "Osjetila",
+      "lekcije": [
+        {
+          "id": "oko",
+          "naslov": "Oko i vid",
+          "minuta": 8,
+          "sadrzaj": "Oko pretvara svjetlost u živčane impulse.\n\n## Put svjetlosti kroz oko\n\n| Dio | Uloga |\n|---|---|\n| **rožnica** | prozirni prednji dio, lomi svjetlost |\n| **šarenica** | obojeni dio, mijenja veličinu zjenice |\n| **zjenica** | otvor kroz koji ulazi svjetlost |\n| **leća** | izoštrava sliku (mijenja oblik) |\n| **staklasto tijelo** | prozirna masa koja ispunjava oko |\n| **mrežnica** | sloj s osjetnim stanicama na stražnjoj strani |\n| **vidni živac** | vodi signal u mozak |\n\nNa mrežnici je slika **obrnuta i umanjena**. Mozak je okreće pa vidimo uspravno.\n\n## Štapići i čunjići\n\n| Stanice | Služe za |\n|---|---|\n| **štapići** | vid pri slabom svjetlu, crno-bijelo |\n| **čunjići** | boje i oštar vid, trebaju više svjetla |\n\n==Zato u mraku ne razlikujemo boje: tada rade uglavnom štapići.==\n\nMjesto gdje vidni živac izlazi iz oka nema osjetnih stanica: to je **slijepa pjega**.\n\n## Greške vida\n\n| Greška | Problem | Ispravlja se |\n|---|---|---|\n| **kratkovidnost** | slabo vidi daleko | rastresnom (konkavnom) lećom |\n| **dalekovidnost** | slabo vidi blizu | sabirnom (konveksnom) lećom |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Sense",
+              "url": "https://en.wikipedia.org/wiki/Sense"
+            },
+            {
+              "naziv": "Wikipedia (en): Human eye",
+              "url": "https://en.wikipedia.org/wiki/Human_eye"
+            }
+          ]
+        },
+        {
+          "id": "uho",
+          "naslov": "Uho, sluh i ravnoteža te ostala osjetila",
+          "minuta": 8,
+          "sadrzaj": "## Uho\n\n| Dio | Sadrži | Uloga |\n|---|---|---|\n| **vanjsko uho** | uška, zvukovod | skuplja zvuk |\n| **srednje uho** | bubnjić, slušne koščice (čekić, nakovanj, stremen) | prenosi i pojačava titraje |\n| **unutarnje uho** | pužnica, polukružni kanali | sluh i ravnoteža |\n\nPut zvuka: zvuk zatitra **bubnjić** → koščice prenose titraje → u **pužnici** osjetne stanice s dlačicama pretvaraju titraje u impulse → slušni živac → mozak.\n\n==Stremen je najmanja kost u ljudskom tijelu.==\n\n## Ravnoteža\n\nU unutarnjem uhu su i **polukružni kanali** ispunjeni tekućinom. Kad okreneš glavu, tekućina se pomakne i podraži osjetne stanice. Kad se dugo vrtiš pa staneš, tekućina se još giba, zato ti se vrti u glavi.\n\n## Ostala osjetila\n\n| Osjetilo | Organ | Prima |\n|---|---|---|\n| **okus** | okusni pupoljci na jeziku | slatko, slano, kiselo, gorko, umami |\n| **njuh** | njušne stanice u nosu | mirise (tvari u zraku) |\n| **opip** | receptori u koži | dodir, pritisak, toplinu, hladnoću, bol |\n\n> Okus hrane velikim je dijelom zapravo njuh. Zato hrana \"nema okusa\" kad imaš začepljen nos.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Sense",
+              "url": "https://en.wikipedia.org/wiki/Sense"
+            },
+            {
+              "naziv": "Wikipedia (en): Ear",
+              "url": "https://en.wikipedia.org/wiki/Ear"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Gdje se nalaze osjetne stanice za vid?",
+          "odgovori": [
+            "U leći",
+            "U rožnici",
+            "U mrežnici",
+            "U šarenici"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Štapići i čunjići su u mrežnici."
+        },
+        {
+          "pitanje": "Koje stanice omogućuju raspoznavanje boja?",
+          "odgovori": [
+            "Štapići",
+            "Čunjići",
+            "Neuroni kože",
+            "Dlačice pužnice"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Čunjići služe za boje i oštar vid."
+        },
+        {
+          "pitanje": "Što je u srednjem uhu?",
+          "odgovori": [
+            "Pužnica",
+            "Bubnjić i slušne koščice",
+            "Polukružni kanali",
+            "Uška"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Srednje uho čine bubnjić i koščice."
+        },
+        {
+          "pitanje": "Kojom se lećom ispravlja kratkovidnost?",
+          "odgovori": [
+            "Sabirnom",
+            "Rastresnom",
+            "Ravnim staklom",
+            "Ne ispravlja se"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kratkovidnost se ispravlja rastresnom (konkavnom) lećom."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
