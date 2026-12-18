@@ -1,0 +1,263 @@
+{
+  "tema": "python",
+  "inacica": "Osnovno",
+  "redoslijed": 1,
+  "naslov": "Python za početnike",
+  "podnaslov": "Prvi koraci u programiranju: varijable, uvjeti, petlje, liste i funkcije.",
+  "kategorija": "Programiranje",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 7,
+  "napomena": "Programiranje se uči pisanjem koda, ne čitanjem. Uz svaku lekciju prepiši primjere i mijenjaj ih dok ne vidiš što se događa. Da postaneš stvarno dobar programer, treba ti 1 do 2 godine redovite vježbe, a ovo je prvi korak.",
+  "kljucneRijeci": [
+    "python",
+    "programiranje",
+    "kodiranje",
+    "coding",
+    "programski jezik",
+    "informatika",
+    "varijable",
+    "petlje",
+    "liste",
+    "funkcije",
+    "for petlja",
+    "if",
+    "pocetnici",
+    "početnici"
+  ],
+  "moduli": [
+    {
+      "naslov": "Prvi koraci",
+      "lekcije": [
+        {
+          "id": "uvod",
+          "naslov": "Što je Python i kako početi",
+          "minuta": 7,
+          "sadrzaj": "**Python** je jedan od najpopularnijih programskih jezika na svijetu. Koristi se za web stranice, analizu podataka, umjetnu inteligenciju, automatizaciju i igre. Popularan je i u školama jer se ==čita gotovo kao engleski==.\n\n## Gdje pisati kod\n\nNajlakše je bez ikakve instalacije, u pregledniku:\n\n- **Google Colab** (colab.research.google.com), treba Google račun\n- bilo koja stranica s \"online Python\" urednikom\n\nZa ozbiljniji rad instaliraj Python s **python.org** i urednik poput **VS Code** ili **Thonny** (zgodan za početnike).\n\n## Prvi program\n\n```python\nprint(\"Bok, svijete!\")\n```\n\nIspis:\n\n```\nBok, svijete!\n```\n\n`print()` ispisuje ono što mu daš u zagradi. Tekst mora biti u navodnicima.\n\n## Komentari\n\nSve iza znaka `#` Python preskače. Komentare pišeš za sebe i druge ljude:\n\n```python\n# Ovo je komentar\nprint(\"Ovo se ispisuje\")  # i ovo je komentar\n```\n\n> Greške su normalne. Kad Python javi grešku (crveni tekst), pročitaj zadnji redak: obično točno kaže što ne valja i u kojem retku.",
+          "izvori": [
+            {
+              "naziv": "Python dokumentacija: The Python Tutorial",
+              "url": "https://docs.python.org/3/tutorial/"
+            },
+            {
+              "naziv": "Python.org",
+              "url": "https://www.python.org/"
+            }
+          ]
+        },
+        {
+          "id": "varijable",
+          "naslov": "Varijable i tipovi podataka",
+          "minuta": 10,
+          "sadrzaj": "**Varijabla** je \"kutija\" s imenom u koju spremaš vrijednost.\n\n```python\nime = \"Ana\"\ngodine = 16\nvisina = 1.68\nucenica = True\n```\n\nZnak `=` ne znači \"jednako\", nego ==**spremi vrijednost s desna u varijablu s lijeva**==.\n\n## Osnovni tipovi\n\n| Tip | Naziv | Primjer |\n|---|---|---|\n| `int` | cijeli broj | `16`, `-3` |\n| `float` | decimalni broj | `1.68` (točka, ne zarez!) |\n| `str` | tekst (string) | `\"Ana\"` |\n| `bool` | istina / laž | `True`, `False` |\n\n## Računanje\n\n```python\nprint(7 + 2)   # 9\nprint(7 / 2)   # 3.5  dijeljenje\nprint(7 // 2)  # 3    cjelobrojno dijeljenje\nprint(7 % 2)   # 1    ostatak\nprint(2 ** 10) # 1024 potencija\n```\n\n## Tekst i brojevi\n\n```python\nprint(\"3\" + \"4\")            # 34  (spaja tekst!)\nprint(int(\"3\") + int(\"4\"))  # 7\n```\n\n`int()` pretvara tekst u broj, a `str()` broj u tekst.\n\n## f-stringovi\n\nNajljepši način da složiš tekst s varijablama:\n\n```python\nime = \"Ana\"\nprint(f\"Bok, {ime}!\")   # Bok, Ana!\n```\n\n## Unos od korisnika\n\n```python\nime = input(\"Kako se zoveš? \")\ngodine = int(input(\"Koliko imaš godina? \"))\nprint(f\"{ime}, za 10 godina imat ćeš {godine + 10}.\")\n```\n\n> `input()` uvijek vraća tekst. Ako trebaš broj, omotaj ga u `int()`.",
+          "izvori": [
+            {
+              "naziv": "Python dokumentacija: The Python Tutorial",
+              "url": "https://docs.python.org/3/tutorial/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što ispisuje print(7 // 2)?",
+          "odgovori": [
+            "3.5",
+            "3",
+            "1",
+            "4"
+          ],
+          "tocno": 1,
+          "objasnjenje": "// je cjelobrojno dijeljenje."
+        },
+        {
+          "pitanje": "Što ispisuje print(\"5\" + \"5\")?",
+          "odgovori": [
+            "10",
+            "55",
+            "\"5\"+\"5\"",
+            "Greška"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Spajanje dvaju tekstova daje \"55\"."
+        },
+        {
+          "pitanje": "Kojeg je tipa vrijednost 3.14?",
+          "odgovori": [
+            "int",
+            "str",
+            "float",
+            "bool"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Decimalni broj je float."
+        },
+        {
+          "pitanje": "Što vraća funkcija input()?",
+          "odgovori": [
+            "Uvijek broj",
+            "Uvijek tekst (str)",
+            "True ili False",
+            "Ništa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "input() vraća tekst, pa ga za računanje treba pretvoriti s int()."
+        }
+      ]
+    },
+    {
+      "naslov": "Odluke i ponavljanje",
+      "lekcije": [
+        {
+          "id": "uvjeti",
+          "naslov": "Uvjeti: if, elif, else",
+          "minuta": 9,
+          "sadrzaj": "Program često mora donijeti odluku. Za to služi `if`.\n\n```python\nbodovi = 78\n\nif bodovi >= 90:\n    print(\"Odličan (5)\")\nelif bodovi >= 75:\n    print(\"Vrlo dobar (4)\")\nelif bodovi >= 60:\n    print(\"Dobar (3)\")\nelse:\n    print(\"Treba još vježbati\")\n```\n\nIspis: `Vrlo dobar (4)`\n\n## Uvlačenje je obavezno\n\n==Python po uvlačenju (4 razmaka) zna koje naredbe pripadaju uvjetu.== Iza `if`, `elif` i `else` uvijek ide dvotočka `:`.\n\n## Usporedbe\n\n| Operator | Značenje |\n|---|---|\n| `==` | jednako |\n| `!=` | različito |\n| `<`, `>` | manje, veće |\n| `<=`, `>=` | manje ili jednako, veće ili jednako |\n\nPazi: `=` sprema vrijednost, a `==` uspoređuje.\n\n## and, or, not\n\n```python\ngodine = 17\nima_dozvolu = False\n\nif godine >= 18 and ima_dozvolu:\n    print(\"Možeš voziti\")\nelse:\n    print(\"Ne možeš voziti\")\n```\n\n- `and`: oba uvjeta moraju biti istinita\n- `or`: dovoljan je jedan\n- `not`: okreće istinu u laž\n\n> Python provjerava uvjete redom i izvrši samo prvi koji je istinit. Zato kod ocjena počinjemo od najviše.",
+          "izvori": [
+            {
+              "naziv": "Python dokumentacija: The Python Tutorial",
+              "url": "https://docs.python.org/3/tutorial/"
+            }
+          ]
+        },
+        {
+          "id": "petlje",
+          "naslov": "Petlje: for i while",
+          "minuta": 10,
+          "sadrzaj": "Petlja ponavlja kod. Umjesto da 100 puta napišeš `print`, napišeš ga jednom.\n\n## for petlja\n\n```python\nfor i in range(1, 6):\n    print(i)\n```\n\nIspisuje brojeve od 1 do 5. ==`range(1, 6)` ide od 1 do 5: zadnji broj nije uključen.==\n\n| Poziv | Brojevi |\n|---|---|\n| `range(5)` | 0, 1, 2, 3, 4 |\n| `range(1, 6)` | 1, 2, 3, 4, 5 |\n| `range(0, 10, 2)` | 0, 2, 4, 6, 8 |\n\n**Primjer:** zbroj brojeva od 1 do 100\n\n```python\nzbroj = 0\nfor i in range(1, 101):\n    zbroj = zbroj + i\nprint(zbroj)   # 5050\n```\n\n## while petlja\n\nPonavlja **dok je uvjet istinit**. Koristi se kad ne znaš unaprijed koliko puta.\n\n```python\nlozinka = \"\"\nwhile lozinka != \"tajna\":\n    lozinka = input(\"Lozinka: \")\nprint(\"Ušao si!\")\n```\n\n## break\n\n`break` odmah prekida petlju:\n\n```python\nfor i in range(1, 100):\n    if i * i > 50:\n        print(i)   # 8\n        break\n```\n\n> Pazi na beskonačnu petlju: ako uvjet u `while` nikad ne postane lažan, program se vrti zauvijek. Zaustavi ga s Ctrl + C.",
+          "izvori": [
+            {
+              "naziv": "Python dokumentacija: The Python Tutorial",
+              "url": "https://docs.python.org/3/tutorial/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koje brojeve daje range(2, 5)?",
+          "odgovori": [
+            "2, 3, 4, 5",
+            "2, 3, 4",
+            "3, 4, 5",
+            "0, 1, 2, 3, 4"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zadnji broj (5) nije uključen."
+        },
+        {
+          "pitanje": "Što je razlika između = i ==?",
+          "odgovori": [
+            "Nema razlike",
+            "= sprema vrijednost, == uspoređuje",
+            "== sprema vrijednost, = uspoređuje",
+            "== se koristi samo za tekst"
+          ],
+          "tocno": 1,
+          "objasnjenje": "= je pridruživanje, == usporedba."
+        },
+        {
+          "pitanje": "Što ispisuje kod: x = 5; if x > 3 and x < 4: print(\"A\") else: print(\"B\")",
+          "odgovori": [
+            "A",
+            "B",
+            "AB",
+            "Ništa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "x < 4 nije istina, pa and daje False i ispisuje se B."
+        },
+        {
+          "pitanje": "Kada se koristi while umjesto for?",
+          "odgovori": [
+            "Kad ne znamo unaprijed koliko puta ponoviti",
+            "Kad radimo s listama",
+            "Nikad",
+            "Samo za brojanje do 10"
+          ],
+          "tocno": 0,
+          "objasnjenje": "while ponavlja dok je uvjet istinit, broj ponavljanja ne mora biti poznat."
+        }
+      ]
+    },
+    {
+      "naslov": "Liste i funkcije",
+      "lekcije": [
+        {
+          "id": "liste",
+          "naslov": "Liste i rječnici",
+          "minuta": 10,
+          "sadrzaj": "## Liste\n\nLista sprema više vrijednosti, redom.\n\n```python\nocjene = [5, 3, 8]\nocjene.append(1)       # dodaj na kraj\nprint(ocjene)          # [5, 3, 8, 1]\nprint(len(ocjene))     # 4   broj elemenata\nprint(ocjene[0])       # 5   prvi element\nprint(ocjene[-1])      # 1   zadnji element\nprint(sorted(ocjene))  # [1, 3, 5, 8]\nprint(sum(ocjene))     # 17\n```\n\n==Brojanje u listi počinje od 0, a ne od 1.== Prvi element je `ocjene[0]`.\n\n## Prolazak kroz listu\n\n```python\npredmeti = [\"matematika\", \"fizika\", \"kemija\"]\nfor p in predmeti:\n    print(f\"Danas učim {p}\")\n```\n\n## Rječnici\n\nRječnik sprema parove **ključ: vrijednost**. Umjesto broja, vrijednost tražiš po imenu.\n\n```python\nocjene = {\"matematika\": 4, \"hrvatski\": 5}\nprint(ocjene[\"hrvatski\"])      # 5\nocjene[\"fizika\"] = 3           # dodaj novi par\n\nfor predmet, ocjena in ocjene.items():\n    print(predmet, ocjena)\n```\n\n| Lista | Rječnik |\n|---|---|\n| `[ ]` | `{ }` |\n| pristup po rednom broju | pristup po ključu |\n| popis stvari redom | \"imenik\" s parovima |\n\n> Kad je odgovor na pitanje \"koji po redu?\", koristi listu. Kad je \"čiji?\" ili \"koji?\", rječnik.",
+          "izvori": [
+            {
+              "naziv": "Python dokumentacija: The Python Tutorial",
+              "url": "https://docs.python.org/3/tutorial/"
+            }
+          ]
+        },
+        {
+          "id": "funkcije",
+          "naslov": "Funkcije",
+          "minuta": 10,
+          "sadrzaj": "**Funkcija** je komad koda s imenom koji možeš pozvati kad god ti treba. Već si koristio gotove funkcije: `print()`, `len()`, `input()`. Sad pišeš svoje.\n\n```python\ndef pozdrav(ime):\n    print(f\"Bok, {ime}!\")\n\npozdrav(\"Ana\")    # Bok, Ana!\npozdrav(\"Marko\")  # Bok, Marko!\n```\n\n- `def` znači \"definiraj funkciju\"\n- `ime` je **parametar**, vrijednost koju funkcija prima\n- tijelo funkcije je uvučeno\n\n## return: funkcija vraća rezultat\n\n```python\ndef prosjek(lista):\n    return sum(lista) / len(lista)\n\nmoj = prosjek([4, 5, 3, 4])\nprint(moj)   # 4.0\n```\n\n==`print` samo prikazuje vrijednost, a `return` je vraća da je možeš dalje koristiti.==\n\n## Zašto funkcije\n\n- **ne ponavljaš se**: kod napišeš jednom, koristiš sto puta\n- **lakše čitanje**: `prosjek(ocjene)` jasnije je od formule usred koda\n- **lakše ispravljanje**: grešku popraviš na jednom mjestu\n\n## Mali projekt\n\nSpoji sve naučeno:\n\n```python\ndef ocjena(bodovi):\n    if bodovi >= 90: return 5\n    if bodovi >= 75: return 4\n    if bodovi >= 60: return 3\n    if bodovi >= 50: return 2\n    return 1\n\nrezultati = {\"Ana\": 92, \"Ivan\": 67, \"Petra\": 81}\nfor ime, b in rezultati.items():\n    print(f\"{ime}: {ocjena(b)}\")\n```\n\n> Sljedeći korak: napravi vlastiti mali program, npr. kviz, kalkulator ili igru pogađanja brojeva. Ništa ne uči programiranje kao vlastiti projekt.",
+          "izvori": [
+            {
+              "naziv": "Python dokumentacija: The Python Tutorial",
+              "url": "https://docs.python.org/3/tutorial/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što ispisuje: v = [10, 20, 30]; print(v[1])",
+          "odgovori": [
+            "10",
+            "20",
+            "30",
+            "Greška"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Brojanje počinje od 0, pa je v[1] drugi element."
+        },
+        {
+          "pitanje": "Kako dohvatiti zadnji element liste v?",
+          "odgovori": [
+            "v[0]",
+            "v[last]",
+            "v[-1]",
+            "v[len]"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Negativni indeksi broje od kraja."
+        },
+        {
+          "pitanje": "Koja je razlika između print i return u funkciji?",
+          "odgovori": [
+            "Nema razlike",
+            "return vraća vrijednost za daljnje korištenje",
+            "print vraća vrijednost",
+            "return ispisuje na ekran"
+          ],
+          "tocno": 1,
+          "objasnjenje": "return vraća rezultat pozivatelju, print ga samo prikazuje."
+        },
+        {
+          "pitanje": "Što ispisuje: d = {\"a\": 1, \"b\": 2}; print(d[\"b\"])",
+          "odgovori": [
+            "1",
+            "2",
+            "b",
+            "Greška"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Vrijednost pod ključem \"b\" je 2."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
