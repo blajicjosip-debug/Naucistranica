@@ -1,0 +1,195 @@
+{
+  "tema": "kemijske-reakcije-i-redoks",
+  "naslov": "Kemijske reakcije i redoks",
+  "podnaslov": "Izjednačavanje jednadžbi, vrste reakcija, oksidacijski brojevi, oksidacija i redukcija.",
+  "kategorija": "Kemija",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Kod izjednačavanja uvijek prebroji atome svakog elementa lijevo i desno. Mijenjaš samo koeficijente ispred formula, nikad indekse.",
+  "kljucneRijeci": [
+    "kemijske reakcije",
+    "kemijska jednadžba",
+    "izjednačavanje",
+    "redoks",
+    "oksidacija",
+    "redukcija",
+    "oksidacijski broj",
+    "sinteza",
+    "analiza",
+    "egzotermna",
+    "endotermna",
+    "kemija",
+    "matura",
+    "oksidans",
+    "reducens"
+  ],
+  "moduli": [
+    {
+      "naslov": "Kemijske jednadžbe",
+      "lekcije": [
+        {
+          "id": "jednadzbe",
+          "naslov": "Izjednačavanje kemijskih jednadžbi",
+          "minuta": 9,
+          "sadrzaj": "U kemijskoj reakciji atomi se ne stvaraju niti nestaju, samo se drukčije povezuju. To je **zakon očuvanja mase** (Lavoisier).\n\n==Broj atoma svakog elementa mora biti jednak na lijevoj i desnoj strani jednadžbe.==\n\n## Pravila\n\n- **reaktanti** su lijevo, **produkti** desno\n- mijenjaš samo **koeficijente** (brojeve ispred formula)\n- **indekse** u formulama nikad ne mijenjaš: H₂O ostaje H₂O\n\n## Primjer 1: nastanak vode\n\nH₂ + O₂ → H₂O\n\nLijevo su 2 atoma O, desno 1. Stavi 2 ispred H₂O:\n\nH₂ + O₂ → 2 H₂O\n\nSad je desno 4 atoma H, lijevo 2. Stavi 2 ispred H₂:\n\n**2 H₂ + O₂ → 2 H₂O** ✓\n\n## Primjer 2: gorenje metana\n\nCH₄ + O₂ → CO₂ + H₂O\n\n1. C: 1 lijevo, 1 desno ✓\n2. H: 4 lijevo, pa ispred vode 2: CH₄ + O₂ → CO₂ + 2 H₂O\n3. O: desno 2 + 2 = 4, pa lijevo 2 O₂\n\n**CH₄ + 2 O₂ → CO₂ + 2 H₂O** ✓\n\n> Savjet: kisik i vodik izjednačavaj na kraju, jer se obično pojavljuju u više spojeva.\n\n## Oznake stanja\n\n(s) čvrsto, (l) tekuće, (g) plinovito, (aq) otopljeno u vodi\n\nZn(s) + 2 HCl(aq) → ZnCl₂(aq) + H₂(g)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Chemical reaction",
+              "url": "https://en.wikipedia.org/wiki/Chemical_reaction"
+            },
+            {
+              "naziv": "Wikipedia (en): Chemical equation",
+              "url": "https://en.wikipedia.org/wiki/Chemical_equation"
+            }
+          ]
+        },
+        {
+          "id": "vrste",
+          "naslov": "Vrste kemijskih reakcija",
+          "minuta": 8,
+          "sadrzaj": "| Vrsta | Shema | Primjer |\n|---|---|---|\n| **sinteza** (spajanje) | A + B → AB | 2 Mg + O₂ → 2 MgO |\n| **analiza** (rastavljanje) | AB → A + B | 2 H₂O → 2 H₂ + O₂ (elektroliza) |\n| **jednostruka zamjena** | A + BC → AC + B | Zn + CuSO₄ → ZnSO₄ + Cu |\n| **dvostruka zamjena** | AB + CD → AD + CB | AgNO₃ + NaCl → AgCl↓ + NaNO₃ |\n| **neutralizacija** | kiselina + baza → sol + voda | HCl + NaOH → NaCl + H₂O |\n| **gorenje** | tvar + O₂ → oksidi | C + O₂ → CO₂ |\n\nStrelica ↓ označava **talog**, a ↑ plin koji izlazi.\n\n## Energija u reakcijama\n\n| | Egzotermna | Endotermna |\n|---|---|---|\n| energija | **oslobađa se** | **troši se** |\n| okolina | zagrijava se | hladi se |\n| primjeri | gorenje, neutralizacija, disanje | fotosinteza, elektroliza, otapanje amonijeva nitrata |\n\n==Egzo = van (toplina izlazi), endo = unutra (toplina ulazi).==\n\n## Brzina reakcije\n\nReakcija je brža ako:\n\n- je temperatura viša\n- je koncentracija veća\n- je tvar usitnjena (veća dodirna površina)\n- je prisutan **katalizator** (ubrzava reakciju, a sam se ne troši)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Chemical reaction",
+              "url": "https://en.wikipedia.org/wiki/Chemical_reaction"
+            },
+            {
+              "naziv": "Wikipedia (en): Exothermic reaction",
+              "url": "https://en.wikipedia.org/wiki/Exothermic_reaction"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što se smije mijenjati pri izjednačavanju jednadžbe?",
+          "odgovori": [
+            "Indekse",
+            "Koeficijente",
+            "Formule",
+            "Strelicu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Mijenjaju se samo koeficijenti ispred formula."
+        },
+        {
+          "pitanje": "Kako glasi izjednačena jednadžba nastanka vode?",
+          "odgovori": [
+            "H₂ + O₂ → H₂O",
+            "2 H₂ + O₂ → 2 H₂O",
+            "H₂ + O → H₂O",
+            "H₂ + O₂ → H₂O₂"
+          ],
+          "tocno": 1,
+          "objasnjenje": "2 H₂ + O₂ → 2 H₂O."
+        },
+        {
+          "pitanje": "Koja je vrsta reakcija Zn + CuSO₄ → ZnSO₄ + Cu?",
+          "odgovori": [
+            "Sinteza",
+            "Analiza",
+            "Jednostruka zamjena",
+            "Neutralizacija"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Cink zamjenjuje bakar u spoju."
+        },
+        {
+          "pitanje": "Što radi katalizator?",
+          "odgovori": [
+            "Usporava reakciju",
+            "Ubrzava reakciju i ne troši se",
+            "Postaje produkt",
+            "Hladi smjesu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Katalizator ubrzava reakciju, a na kraju ostaje nepromijenjen."
+        }
+      ]
+    },
+    {
+      "naslov": "Redoks reakcije",
+      "lekcije": [
+        {
+          "id": "oksbroj",
+          "naslov": "Oksidacijski broj",
+          "minuta": 8,
+          "sadrzaj": "**Oksidacijski broj** je naboj koji bi atom imao kad bi sve veze bile ionske. Pomaže pratiti kamo idu elektroni.\n\n## Pravila\n\n| Pravilo | Primjer |\n|---|---|\n| element u elementarnom stanju ima 0 | Fe, O₂, H₂, Na: 0 |\n| jednoatomni ion: oksidacijski broj = naboj | Na⁺: +1, Cl⁻: −1 |\n| kisik u spojevima uglavnom −2 | H₂O, CO₂ |\n| vodik u spojevima uglavnom +1 | HCl, H₂O |\n| alkalijski metali (1. skupina) +1, zemnoalkalijski (2.) +2 | NaCl, MgO |\n| ==zbroj u spoju je 0, a u ionu jednak naboju iona== | H₂O: 2·(+1) + (−2) = 0 |\n\nIznimke: u peroksidima (H₂O₂) kisik je −1, a u metalnim hidridima (NaH) vodik je −1.\n\n## Primjeri računanja\n\n**H₂SO₄:** 2·(+1) + x + 4·(−2) = 0, pa je **S = +6**\n\n**KMnO₄:** +1 + x + 4·(−2) = 0, pa je **Mn = +7**\n\n**SO₄²⁻:** x + 4·(−2) = −2, pa je **S = +6**\n\n**NH₃:** x + 3·(+1) = 0, pa je **N = −3**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Oxidation state",
+              "url": "https://en.wikipedia.org/wiki/Oxidation_state"
+            }
+          ]
+        },
+        {
+          "id": "redoks",
+          "naslov": "Oksidacija i redukcija",
+          "minuta": 9,
+          "sadrzaj": "U **redoks** reakcijama elektroni prelaze s jedne tvari na drugu.\n\n| | Oksidacija | Redukcija |\n|---|---|---|\n| elektroni | **otpuštaju se** | **primaju se** |\n| oksidacijski broj | **raste** | **pada** |\n\n==Pamtilica: OIL RIG (Oxidation Is Loss, Reduction Is Gain), ili oksidacija je otpuštanje elektrona.==\n\nOksidacija i redukcija uvijek idu **zajedno**: koliko elektrona jedna tvar otpusti, toliko druga primi.\n\n## Primjer: cink i bakrov sulfat\n\nZn + Cu²⁺ → Zn²⁺ + Cu\n\n| Tvar | Promjena | Što se događa |\n|---|---|---|\n| Zn | 0 → +2 | **oksidira se**, otpušta 2 e⁻ |\n| Cu²⁺ | +2 → 0 | **reducira se**, prima 2 e⁻ |\n\nPolureakcije:\n\n- oksidacija: Zn → Zn²⁺ + 2 e⁻\n- redukcija: Cu²⁺ + 2 e⁻ → Cu\n\n## Oksidans i reducens\n\n| Pojam | Što radi | Sam se |\n|---|---|---|\n| **oksidans** (oksidacijsko sredstvo) | oksidira drugu tvar | **reducira** |\n| **reducens** (redukcijsko sredstvo) | reducira drugu tvar | **oksidira** |\n\nU primjeru je Cu²⁺ oksidans, a Zn reducens.\n\n## Redoks oko nas\n\n- **hrđanje** željeza: željezo se oksidira kisikom\n- **gorenje**: gorivo se oksidira\n- **baterije**: redoks reakcija daje struju\n- **stanično disanje i fotosinteza**\n- izbjeljivači i dezinficijensi su oksidansi",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Redox",
+              "url": "https://en.wikipedia.org/wiki/Redox"
+            },
+            {
+              "naziv": "Wikipedia (en): Oxidizing agent",
+              "url": "https://en.wikipedia.org/wiki/Oxidizing_agent"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je oksidacijski broj sumpora u H₂SO₄?",
+          "odgovori": [
+            "+4",
+            "+6",
+            "−2",
+            "+2"
+          ],
+          "tocno": 1,
+          "objasnjenje": "2 + x − 8 = 0, x = +6."
+        },
+        {
+          "pitanje": "Što se događa pri oksidaciji?",
+          "odgovori": [
+            "Tvar prima elektrone",
+            "Tvar otpušta elektrone",
+            "Tvar prima protone",
+            "Ništa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Oksidacija je otpuštanje elektrona."
+        },
+        {
+          "pitanje": "U reakciji Zn + Cu²⁺ → Zn²⁺ + Cu, što je oksidans?",
+          "odgovori": [
+            "Zn",
+            "Cu²⁺",
+            "Zn²⁺",
+            "Cu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Cu²⁺ prima elektrone i oksidira cink."
+        },
+        {
+          "pitanje": "Koliki je oksidacijski broj kisika u O₂?",
+          "odgovori": [
+            "−2",
+            "0",
+            "+2",
+            "−1"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Element u elementarnom stanju ima oksidacijski broj 0."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
