@@ -1,0 +1,183 @@
+{
+  "tema": "industrijska-revolucija",
+  "naslov": "Industrijska revolucija",
+  "podnaslov": "Parni stroj, tvornice i željeznica, radničko pitanje i ideologije 19. stoljeća, druga industrijska revolucija.",
+  "kategorija": "Povijest",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Za svaki izum zapamti tko i kada, ali još važnije: što je promijenio u životu ljudi. Na ispitu se često pitaju posljedice.",
+  "kljucneRijeci": [
+    "industrijska revolucija",
+    "parni stroj",
+    "james watt",
+    "tvornice",
+    "željeznica",
+    "zeljeznica",
+    "radnička klasa",
+    "marx",
+    "liberalizam",
+    "socijalizam",
+    "urbanizacija",
+    "druga industrijska revolucija",
+    "povijest",
+    "19. stoljeće",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Prva industrijska revolucija",
+      "lekcije": [
+        {
+          "id": "pocetak",
+          "naslov": "Zašto Britanija i parni stroj",
+          "minuta": 9,
+          "sadrzaj": "**Industrijska revolucija** je prijelaz s ručne proizvodnje na **strojnu**, u tvornicama. Počela je u **Velikoj Britaniji** sredinom **18. stoljeća** (oko 1760.), a u 19. stoljeću proširila se Europom i Amerikom.\n\n==Industrijska revolucija promijenila je svakodnevni život više nego ijedan događaj od početka poljoprivrede.==\n\n## Zašto baš Britanija?\n\n| Uvjet | Objašnjenje |\n|---|---|\n| sirovine | mnogo **ugljena** i **željezne rudače** |\n| kapital | bogatstvo od trgovine i kolonija |\n| radna snaga | **agrarna revolucija** i ograđivanje zemlje otjerali su seljake u gradove |\n| tržište | kolonije su kupovale britansku robu |\n| politika | stabilna vlast, zaštita vlasništva, poduzetnički duh |\n| promet | rijeke, kanali, more |\n\n## Tekstilna industrija\n\nPrva se mehanizirala proizvodnja **pamučnog tkanja**: leteći čunak (John Kay, 1733.), predilica *spinning jenny* (James Hargreaves, oko 1765.), mehanički tkalački stan (Edmund Cartwright, 1785.).\n\n## Parni stroj\n\nUsavršeni **parni stroj Jamesa Watta** (patent 1769.) bio je pokretač revolucije. Tvornice više nisu morale biti uz rijeke (vodeničko kolo), nego su mogle nicati bilo gdje, uz ugljen.\n\n## Promet\n\n| Izum | Tko | Godina |\n|---|---|---|\n| parobrod | Robert Fulton | 1807. |\n| parna lokomotiva | George Stephenson | 1814.; pruga Liverpool – Manchester 1830. |\n\nŽeljeznica je skratila putovanja s dana na sate i otvorila nova tržišta.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Industrial Revolution",
+              "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+            },
+            {
+              "naziv": "Wikipedia (en): Watt steam engine",
+              "url": "https://en.wikipedia.org/wiki/Watt_steam_engine"
+            }
+          ]
+        },
+        {
+          "id": "drustvo",
+          "naslov": "Društvo: gradovi, radnici i nove ideje",
+          "minuta": 10,
+          "sadrzaj": "## Urbanizacija\n\nLjudi su masovno selili sa sela u gradove, gdje su bile tvornice. Manchester je od malog mjesta postao velegrad. Gradovi su rasli brže nego što se gradila kanalizacija i voda: stanovi su bili prenapučeni, a česte su bile epidemije kolere.\n\n## Nove klase\n\n| Klasa | Tko |\n|---|---|\n| **buržoazija** (građanstvo) | vlasnici tvornica, bankari, trgovci |\n| **proletarijat** (radnička klasa) | tvornički radnici koji imaju samo svoj rad |\n\n## Radničko pitanje\n\n- radni dan 12 do 16 sati, i za djecu\n- niske plaće, opasni strojevi, bez osiguranja\n- ==dječji rad bio je uobičajen, djeca su radila u rudnicima i tvornicama==\n\nRadnici se počinju organizirati:\n\n- **ludisti** (1811. – 1816.) razbijaju strojeve jer im oduzimaju posao\n- nastaju **sindikati** (radnička udruženja)\n- **čartisti** u Britaniji traže opće pravo glasa za muškarce\n- postupno se donose zakoni: ograničenje dječjeg rada, kraći radni dan\n\n## Ideologije 19. stoljeća\n\n| Ideologija | Glavna ideja |\n|---|---|\n| **liberalizam** | slobodno tržište, osobne slobode, ograničena vlast države (Adam Smith) |\n| **socijalizam** | društveno vlasništvo, jednakost, zaštita radnika |\n| **komunizam** | Marx i Engels, *Komunistički manifest* (1848.): klasna borba, revolucija radnika |\n| **konzervativizam** | čuvanje tradicije, crkve i monarhije |\n| **nacionalizam** | narod ima pravo na vlastitu državu |\n\nKao odgovor na radničko pitanje Crkva je 1891. izdala encikliku *Rerum novarum*, temelj kršćanskog socijalnog nauka.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Industrial Revolution",
+              "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+            },
+            {
+              "naziv": "Wikipedia (en): The Communist Manifesto",
+              "url": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "U kojoj je zemlji počela industrijska revolucija?",
+          "odgovori": [
+            "Francuskoj",
+            "Njemačkoj",
+            "Velikoj Britaniji",
+            "SAD-u"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Počela je u Britaniji oko 1760."
+        },
+        {
+          "pitanje": "Tko je usavršio parni stroj?",
+          "odgovori": [
+            "George Stephenson",
+            "James Watt",
+            "Thomas Edison",
+            "Robert Fulton"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Watt je patentirao svoj parni stroj 1769."
+        },
+        {
+          "pitanje": "Tko su bili ludisti?",
+          "odgovori": [
+            "Vlasnici tvornica",
+            "Radnici koji su razbijali strojeve",
+            "Izumitelji",
+            "Političari"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ludisti su razbijali strojeve koji su im oduzimali posao."
+        },
+        {
+          "pitanje": "Koje je godine objavljen Komunistički manifest?",
+          "odgovori": [
+            "1789.",
+            "1848.",
+            "1871.",
+            "1917."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Marx i Engels objavili su ga 1848."
+        }
+      ]
+    },
+    {
+      "naslov": "Druga industrijska revolucija",
+      "lekcije": [
+        {
+          "id": "druga",
+          "naslov": "Struja, čelik i nafta",
+          "minuta": 8,
+          "sadrzaj": "U drugoj polovici 19. stoljeća (otprilike 1870. – 1914.) počinje **druga industrijska revolucija**. Vodeće zemlje postaju **Njemačka** i **SAD**.\n\n| Područje | Izumi i otkrića |\n|---|---|\n| **čelik** | Bessemerov postupak omogućio je jeftin čelik za pruge, mostove, nebodere |\n| **elektrika** | žarulja (Edison, 1879.), elektrane, izmjenična struja (**Nikola Tesla**) |\n| **nafta i motori** | motor s unutarnjim izgaranjem, automobil (Benz, 1886.), dizelski motor |\n| **komunikacije** | telegraf, telefon (Bell, 1876.), radio |\n| **kemija** | umjetna gnojiva, boje, lijekovi |\n\n## Nikola Tesla\n\n**Nikola Tesla** (1856. – 1943.), rođen u Smiljanu kraj Gospića, razvio je sustav **izmjenične struje** i indukcijski motor. Na njegovim izumima temelji se današnja raspodjela električne energije. Po njemu je nazvana jedinica za magnetsku indukciju, **tesla** (T).\n\n## Masovna proizvodnja\n\nHenry Ford je 1913. uveo **pokretnu traku** u proizvodnji automobila. Model T postao je dovoljno jeftin za obične ljude.\n\n==Masovna proizvodnja na traci učinila je proizvode jeftinijima, ali rad monotonijim.==\n\n## Posljedice\n\n- nagli rast stanovništva i gradova\n- jačanje **imperijalizma**: industrijske sile se otimaju za kolonije zbog sirovina i tržišta\n- suparništvo velikih sila, jedan od uzroka Prvog svjetskog rata\n- početak zagađenja okoliša koje traje do danas\n\n## Hrvatska\n\nIndustrijalizacija u Hrvatsku stiže kasnije. Važni su bili željeznica (Zidani Most – Zagreb – Sisak 1862., Rijeka 1873.), riječka luka i industrija (rafinerija, tvornica torpeda), te drvna industrija u Slavoniji.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Second Industrial Revolution",
+              "url": "https://en.wikipedia.org/wiki/Second_Industrial_Revolution"
+            },
+            {
+              "naziv": "Wikipedia (en): Nikola Tesla",
+              "url": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koje su zemlje predvodile drugu industrijsku revoluciju?",
+          "odgovori": [
+            "Britanija i Francuska",
+            "Njemačka i SAD",
+            "Rusija i Japan",
+            "Italija i Španjolska"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Njemačka i SAD postaju vodeće industrijske sile."
+        },
+        {
+          "pitanje": "Po čemu je poznat Nikola Tesla?",
+          "odgovori": [
+            "Parnom stroju",
+            "Sustavu izmjenične struje",
+            "Telefonu",
+            "Pokretnoj traci"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Tesla je razvio sustav izmjenične struje."
+        },
+        {
+          "pitanje": "Tko je uveo pokretnu traku 1913.?",
+          "odgovori": [
+            "Henry Ford",
+            "Karl Benz",
+            "Thomas Edison",
+            "James Watt"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Ford je uveo pokretnu traku u proizvodnju automobila."
+        },
+        {
+          "pitanje": "Kako je industrijalizacija utjecala na imperijalizam?",
+          "odgovori": [
+            "Smanjila ga je",
+            "Sile su tražile kolonije zbog sirovina i tržišta",
+            "Nije bilo veze",
+            "Kolonije su postale neovisne"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Industriji su trebale sirovine i tržišta."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
