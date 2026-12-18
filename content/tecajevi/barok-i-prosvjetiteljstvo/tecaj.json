@@ -1,0 +1,185 @@
+{
+  "tema": "barok-i-prosvjetiteljstvo",
+  "naslov": "Barok i prosvjetiteljstvo u hrvatskoj književnosti",
+  "podnaslov": "Gundulić (Dubravka, Osman, Suze sina razmetnoga), Zrinski i Frankopan, Kačić Miošić i Reljković.",
+  "kategorija": "Hrvatski jezik",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Barok = raskoš, kontrasti i prolaznost (sve je ništavno osim Boga). Prosvjetiteljstvo = razum i pouka naroda. Kad prepoznaš tu razliku, lakše smjestiš svaki ulomak.",
+  "kljucneRijeci": [
+    "barok",
+    "prosvjetiteljstvo",
+    "gundulić",
+    "gundulic",
+    "osman",
+    "dubravka",
+    "suze sina razmetnoga",
+    "zrinski",
+    "frankopan",
+    "kačić",
+    "kacic",
+    "razgovor ugodni",
+    "reljković",
+    "reljkovic",
+    "satir",
+    "lektira",
+    "matura",
+    "književnost"
+  ],
+  "moduli": [
+    {
+      "naslov": "Barok",
+      "lekcije": [
+        {
+          "id": "obiljezja",
+          "naslov": "Obilježja baroka",
+          "minuta": 7,
+          "sadrzaj": "**Barok** je razdoblje u umjetnosti i književnosti od kraja 16. do sredine 18. stoljeća. Povezan je s **katoličkom obnovom**, pa je u središtu ponovno vjera.\n\n==Glavna barokna misao: zemaljski život je prolazan i ništavan, a trajna je samo vječnost (Bog).==\n\n| Obilježje | Značenje |\n|---|---|\n| **kontrasti** | svjetlo i tama, život i smrt, grijeh i pokajanje |\n| **prolaznost** | sve zemaljsko je kratkotrajno (*vanitas*) |\n| **raskoš izraza** | gomilanje slika, metafora, antiteza, hiperbola |\n| **religioznost** | pokajničke teme, nauk Crkve |\n| **pobuda emocija** | djelo želi dirnuti, uzbuditi |\n\n## Hrvatski barok\n\nSredište je ponovno **Dubrovnik**, a uz njega djeluju pisci u sjevernoj Hrvatskoj i Slavoniji. Velika tema je i **borba protiv Turaka**: Europa je u to vrijeme zaustavila osmanska osvajanja (bitka kod Hotina 1621., opsada Beča 1683.).\n\n## Pisci izvan Dubrovnika\n\n- **Petar Zrinski** preveo je na hrvatski ep svog brata Nikole Zrinskog *Adrijanskoga mora sirena* (1660.), o obrani Sigeta 1566.\n- **Fran Krsto Frankopan** pisao je ljubavnu i rodoljubnu liriku (*Gartlic za čas kratiti*)\n\nZrinski i Frankopan pogubljeni su **1671.** u Bečkom Novom Mjestu nakon neuspjele urote protiv bečkog dvora.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Baroque literature",
+              "url": "https://en.wikipedia.org/wiki/Baroque_literature"
+            },
+            {
+              "naziv": "Wikipedia (en): Magnate conspiracy",
+              "url": "https://en.wikipedia.org/wiki/Magnate_conspiracy"
+            }
+          ]
+        },
+        {
+          "id": "gundulic",
+          "naslov": "Ivan Gundulić",
+          "minuta": 10,
+          "sadrzaj": "**Ivan Gundulić** (1589. – 1638.), dubrovački plemić, najveći je pjesnik hrvatskog baroka.\n\n## Suze sina razmetnoga (1622.)\n\nReligiozna poema u tri plača (*Sagriješenje*, *Spoznanje*, *Skrušenje*) prema biblijskoj prispodobi o rasipnom sinu. Sin je spiskao očevo imanje, pokaje se i vrati ocu.\n\n==Tema: grijeh, pokajanje i milost Božja; svijet je prolazan i varljiv.==\n\n## Dubravka (1628.)\n\n**Pastirska igra** (drama). Na svetkovini u Dubravi pastir Miljenko i pastirica Dubravka trebaju se vjenčati, ali bogati, ružni Grdan potkupljuje suca da Dubravku dobije on. Na kraju se nepravda ispravlja i Dubravka se udaje za Miljenka.\n\nDubrava je alegorija **Dubrovnika**, a djelo završava slavnom **Himnom slobodi**:\n\n> *O lijepa, o draga, o slatka slobodo…*\n\nStihovi su uklesani na ulazu u tvrđavu Lovrijenac i postali su simbol Dubrovnika.\n\n## Osman\n\nNajvažniji hrvatski barokni **ep**, u dvadeset pjevanja (14. i 15. su izgubljeni).\n\n| Obilježje | Osman |\n|---|---|\n| povijesna podloga | **bitka kod Hotina 1621.**, u kojoj su Poljaci pobijedili Turke |\n| glavni lik | mladi sultan **Osman II.** koji je nakon poraza ubijen u pobuni janjičara |\n| junaci | poljski kraljević Vladislav, Osmanov sluga Ali-paša |\n| ideja | prolaznost moći i slave; nada u pobjedu kršćana nad Turcima |\n\nEp počinje stihovima o **kolu sreće**:\n\n> *Kolo od sreće uokoli*\n> *vrteći se ne pristaje:*\n> *tko bi gori, eto je doli,*\n> *a tko doli, gori ustaje.*\n\nSmisao: sudbina se okreće, nitko ne ostaje zauvijek na vrhu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Ivan Gundulić",
+              "url": "https://hr.wikipedia.org/wiki/Ivan_Gunduli%C4%87"
+            },
+            {
+              "naziv": "Wikipedia (hr): Osman (ep)",
+              "url": "https://hr.wikipedia.org/wiki/Osman_(ep)"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je glavna barokna misao?",
+          "odgovori": [
+            "Čovjek je mjera svih stvari",
+            "Zemaljski život je prolazan",
+            "Razum je najvažniji",
+            "Priroda je savršena"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Barok naglašava prolaznost i ništavnost zemaljskog."
+        },
+        {
+          "pitanje": "Kojim završava Gundulićeva Dubravka?",
+          "odgovori": [
+            "Molitvom",
+            "Himnom slobodi",
+            "Smrću Grdana",
+            "Bitkom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Himna slobodi: O lijepa, o draga, o slatka slobodo."
+        },
+        {
+          "pitanje": "Koja je povijesna podloga Osmana?",
+          "odgovori": [
+            "Bitka kod Sigeta",
+            "Bitka kod Hotina 1621.",
+            "Opsada Beča",
+            "Pad Carigrada"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ep govori o bitci kod Hotina i sultanu Osmanu II."
+        },
+        {
+          "pitanje": "Koje su godine pogubljeni Zrinski i Frankopan?",
+          "odgovori": [
+            "1566.",
+            "1621.",
+            "1671.",
+            "1683."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Pogubljeni su 1671. u Bečkom Novom Mjestu."
+        }
+      ]
+    },
+    {
+      "naslov": "Prosvjetiteljstvo",
+      "lekcije": [
+        {
+          "id": "prosvjetiteljstvo",
+          "naslov": "Kačić Miošić i Reljković",
+          "minuta": 9,
+          "sadrzaj": "**Prosvjetiteljstvo** (18. stoljeće) vjeruje u **razum** i znanje. Književnost treba **poučiti i odgojiti** narod, pa je jednostavna i razumljiva.\n\n==Prosvjetiteljski pisci pisali su za puk: jednostavnim jezikom, s jasnom poukom.==\n\n## Andrija Kačić Miošić (1704. – 1760.)\n\nFranjevac iz Makarskog primorja.\n\n**Razgovor ugodni naroda slovinskoga** (1756.) je zbirka pjesama u prozi i stihu o povijesti južnih Slavena, od Aleksandra Velikog do Kačićeva vremena.\n\n- pjesme pisane u **desetercu**, po uzoru na narodne pjesme\n- opjevani junaci, kraljevi i borbe protiv Turaka\n- ==bila je najčitanija hrvatska knjiga 18. i 19. stoljeća, zvana i \"pjesmarica\"==\n\nDjelo je jačalo svijest o zajedničkoj prošlosti i ugledalo se na narodnu poeziju.\n\n## Matija Antun Reljković (1732. – 1798.)\n\nSlavonac, časnik koji je u Sedmogodišnjem ratu bio zarobljen u Pruskoj. Kad je vidio uređena njemačka sela, usporedio ih je sa zaostalom Slavonijom.\n\n**Satir iliti divji čovik** (1762.) je poučni spjev:\n\n- **Satir** (šumsko biće iz mitologije) kori Slavonce zbog lijenosti, praznovjerja, pijanstva, loše poljoprivrede i loših običaja\n- **Slavonac** se brani i ističe slavnu prošlost\n- Reljković savjetuje: bolje obrađivanje zemlje, školovanje, rad\n\nPisan je u dvanaestercu, jednostavnim jezikom, kao pravo prosvjetiteljsko djelo.\n\n## Usporedba\n\n| | Barok | Prosvjetiteljstvo |\n|---|---|---|\n| razdoblje | 17. i rano 18. st. | 18. st. |\n| ključna vrijednost | vjera, prolaznost | razum, pouka |\n| stil | raskošan, slikovit | jednostavan, jasan |\n| predstavnici | Gundulić, Zrinski, Frankopan | Kačić Miošić, Reljković |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Andrija Kačić Miošić",
+              "url": "https://hr.wikipedia.org/wiki/Andrija_Ka%C4%8Di%C4%87_Mio%C5%A1i%C4%87"
+            },
+            {
+              "naziv": "Wikipedia (hr): Matija Antun Reljković",
+              "url": "https://hr.wikipedia.org/wiki/Matija_Antun_Reljkovi%C4%87"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je glavni cilj prosvjetiteljske književnosti?",
+          "odgovori": [
+            "Zabaviti plemstvo",
+            "Poučiti i odgojiti narod",
+            "Opisati prolaznost",
+            "Slaviti rat"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prosvjetiteljstvo želi pouku naroda."
+        },
+        {
+          "pitanje": "Tko je napisao 'Razgovor ugodni naroda slovinskoga'?",
+          "odgovori": [
+            "Reljković",
+            "Gundulić",
+            "Kačić Miošić",
+            "Zrinski"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Andrija Kačić Miošić, 1756."
+        },
+        {
+          "pitanje": "Koga Satir kori u Reljkovićevu djelu?",
+          "odgovori": [
+            "Turke",
+            "Slavonce",
+            "Dubrovčane",
+            "Nijemce"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Satir kori Slavonce zbog lošeg života."
+        },
+        {
+          "pitanje": "U kojem je stihu pisan Razgovor ugodni?",
+          "odgovori": [
+            "Dvanaestercu",
+            "Desetercu",
+            "Sonetu",
+            "Slobodnom stihu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kačić se ugledao na narodni deseterac."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
