@@ -1,0 +1,198 @@
+{
+  "tema": "sql-i-baze-podataka",
+  "naslov": "SQL i baze podataka",
+  "podnaslov": "Tablice, ključevi i relacije; SELECT, WHERE, ORDER BY, GROUP BY i JOIN na primjeru školske baze.",
+  "kategorija": "Informatika",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 2,
+  "napomena": "SQL se uči pisanjem upita. Otvori besplatni online SQLite editor (ili DB Browser for SQLite), napravi tablicu iz lekcije i isprobaj svaki upit.",
+  "kljucneRijeci": [
+    "sql",
+    "baze podataka",
+    "baza podataka",
+    "select",
+    "where",
+    "join",
+    "group by",
+    "primarni ključ",
+    "strani ključ",
+    "relacijska baza",
+    "tablica",
+    "upit",
+    "informatika",
+    "sqlite",
+    "mysql"
+  ],
+  "moduli": [
+    {
+      "naslov": "Relacijske baze",
+      "lekcije": [
+        {
+          "id": "baze",
+          "naslov": "Tablice, ključevi i relacije",
+          "minuta": 9,
+          "sadrzaj": "**Baza podataka** je organizirana zbirka podataka. Najčešće su **relacijske** baze, u kojima su podaci u **tablicama** povezanima ključevima.\n\n| Pojam | Značenje |\n|---|---|\n| **tablica** | skup podataka o jednoj vrsti stvari (učenici, predmeti) |\n| **redak** (zapis) | jedan učenik |\n| **stupac** (atribut) | jedno svojstvo: ime, razred |\n| **primarni ključ** | stupac koji jednoznačno određuje redak (npr. id) |\n| **strani ključ** | stupac koji pokazuje na primarni ključ druge tablice |\n\n## Primjer: školska baza\n\nTablica **ucenici**:\n\n| id | ime | razred | prosjek |\n|---|---|---|---|\n| 1 | Ana | 3a | 4.8 |\n| 2 | Marko | 3b | 3.9 |\n| 3 | Ivana | 3a | 4.2 |\n| 4 | Luka | 3b | 2.9 |\n\nTablica **ocjene**:\n\n| ucenik_id | predmet | ocjena |\n|---|---|---|\n| 1 | Matematika | 5 |\n| 1 | Fizika | 4 |\n| 2 | Matematika | 3 |\n| 3 | Matematika | 4 |\n\n==ucenik_id je strani ključ: pokazuje na id u tablici ucenici. Tako povezujemo tablice bez ponavljanja podataka.==\n\n## Zašto ne jedna velika tablica?\n\nKad bismo uz svaku ocjenu ponovno pisali ime i razred učenika, podaci bi se ponavljali, a promjena razreda zahtijevala bi izmjenu u mnogo redaka. Razdvajanje u povezane tablice zove se **normalizacija**.\n\n## Stvaranje tablice\n\n```sql\nCREATE TABLE ucenici (\n  id INTEGER PRIMARY KEY,\n  ime TEXT,\n  razred TEXT,\n  prosjek REAL\n);\n\nINSERT INTO ucenici VALUES (1, 'Ana', '3a', 4.8);\n```",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Relational database",
+              "url": "https://en.wikipedia.org/wiki/Relational_database"
+            },
+            {
+              "naziv": "SQLite: dokumentacija jezika SQL",
+              "url": "https://www.sqlite.org/lang.html"
+            }
+          ]
+        },
+        {
+          "id": "select",
+          "naslov": "SELECT, WHERE i ORDER BY",
+          "minuta": 9,
+          "sadrzaj": "**SQL** (Structured Query Language) je jezik za rad s relacijskim bazama. Najvažnija naredba je **SELECT**: dohvaća podatke.\n\n## Osnovni oblik\n\n```sql\nSELECT stupci\nFROM tablica\nWHERE uvjet\nORDER BY stupac;\n```\n\n## Primjeri\n\nSvi stupci svih učenika:\n\n```sql\nSELECT * FROM ucenici;\n```\n\nSamo imena i prosjeci učenika s prosjekom barem 4, od najboljeg:\n\n```sql\nSELECT ime, prosjek\nFROM ucenici\nWHERE prosjek >= 4\nORDER BY prosjek DESC;\n```\n\nRezultat: Ana 4.8, Ivana 4.2.\n\n## Uvjeti u WHERE\n\n| Operator | Primjer |\n|---|---|\n| =, <>, <, >, <=, >= | `razred = '3a'` |\n| AND, OR, NOT | `razred = '3a' AND prosjek > 4` |\n| BETWEEN | `prosjek BETWEEN 3 AND 4` |\n| IN | `razred IN ('3a', '3b')` |\n| LIKE | `ime LIKE 'A%'` (počinje s A) |\n| IS NULL | `prosjek IS NULL` (nema vrijednosti) |\n\n==Tekst se piše u jednostrukim navodnicima: 'Ana'. Brojevi bez navodnika.==\n\n## Ostale naredbe\n\n```sql\nUPDATE ucenici SET prosjek = 4.0 WHERE id = 4;\nDELETE FROM ucenici WHERE id = 4;\n```\n\n> Pazi: UPDATE ili DELETE bez WHERE mijenja ili briše **sve** retke u tablici.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): SQL",
+              "url": "https://en.wikipedia.org/wiki/SQL"
+            },
+            {
+              "naziv": "SQLite: dokumentacija jezika SQL",
+              "url": "https://www.sqlite.org/lang.html"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je primarni ključ?",
+          "odgovori": [
+            "Najvažniji stupac po veličini",
+            "Stupac koji jednoznačno određuje redak",
+            "Lozinka baze",
+            "Prvi redak tablice"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Primarni ključ jednoznačno identificira redak."
+        },
+        {
+          "pitanje": "Kako dohvatiti sve stupce tablice ucenici?",
+          "odgovori": [
+            "GET ALL ucenici",
+            "SELECT * FROM ucenici;",
+            "SHOW ucenici",
+            "SELECT ucenici;"
+          ],
+          "tocno": 1,
+          "objasnjenje": "SELECT * dohvaća sve stupce."
+        },
+        {
+          "pitanje": "Kako sortirati od najvećeg prema najmanjem?",
+          "odgovori": [
+            "ORDER BY prosjek ASC",
+            "ORDER BY prosjek DESC",
+            "SORT prosjek DOWN",
+            "GROUP BY prosjek"
+          ],
+          "tocno": 1,
+          "objasnjenje": "DESC znači silazno."
+        },
+        {
+          "pitanje": "Što radi DELETE FROM ucenici; bez WHERE?",
+          "odgovori": [
+            "Ništa",
+            "Briše prvi redak",
+            "Briše sve retke",
+            "Briše tablicu i bazu"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Bez uvjeta brišu se svi retci."
+        }
+      ]
+    },
+    {
+      "naslov": "Grupiranje i spajanje",
+      "lekcije": [
+        {
+          "id": "group",
+          "naslov": "Agregatne funkcije i GROUP BY",
+          "minuta": 8,
+          "sadrzaj": "**Agregatne funkcije** računaju jednu vrijednost iz više redaka.\n\n| Funkcija | Računa |\n|---|---|\n| `COUNT(*)` | broj redaka |\n| `SUM(x)` | zbroj |\n| `AVG(x)` | prosjek |\n| `MIN(x)`, `MAX(x)` | najmanju i najveću vrijednost |\n\n```sql\nSELECT COUNT(*) FROM ucenici;\n```\n\nRezultat: 4.\n\n## GROUP BY\n\n==GROUP BY dijeli retke u skupine i agregatnu funkciju računa za svaku skupinu posebno.==\n\nBroj učenika i prosjek po razredu:\n\n```sql\nSELECT razred, COUNT(*), ROUND(AVG(prosjek), 2)\nFROM ucenici\nGROUP BY razred;\n```\n\n| razred | COUNT(*) | prosjek |\n|---|---|---|\n| 3a | 2 | 4.5 |\n| 3b | 2 | 3.4 |\n\n## HAVING\n\nWHERE filtrira retke **prije** grupiranja, a **HAVING** filtrira **skupine** nakon grupiranja.\n\n```sql\nSELECT razred, AVG(prosjek)\nFROM ucenici\nGROUP BY razred\nHAVING AVG(prosjek) > 4;\n```\n\nRezultat: samo 3a.\n\n## Redoslijed dijelova upita\n\nSELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): SQL",
+              "url": "https://en.wikipedia.org/wiki/SQL"
+            },
+            {
+              "naziv": "Wikipedia (en): Aggregate function",
+              "url": "https://en.wikipedia.org/wiki/Aggregate_function"
+            }
+          ]
+        },
+        {
+          "id": "join",
+          "naslov": "JOIN: spajanje tablica",
+          "minuta": 9,
+          "sadrzaj": "**JOIN** spaja retke iz dviju tablica prema zajedničkom stupcu.\n\n## INNER JOIN\n\nVraća samo retke koji imaju par u obje tablice.\n\n```sql\nSELECT u.ime, o.predmet, o.ocjena\nFROM ucenici u\nJOIN ocjene o ON u.id = o.ucenik_id;\n```\n\n| ime | predmet | ocjena |\n|---|---|---|\n| Ana | Matematika | 5 |\n| Ana | Fizika | 4 |\n| Marko | Matematika | 3 |\n| Ivana | Matematika | 4 |\n\nLuka se ne pojavljuje jer nema nijednu ocjenu. **u** i **o** su kratki nadimci (aliasi) za tablice.\n\n## LEFT JOIN\n\n==LEFT JOIN vraća sve retke lijeve tablice, i one bez para. Gdje para nema, stupci desne tablice su NULL.==\n\nBroj ocjena po učeniku, uključujući one bez ocjena:\n\n```sql\nSELECT u.ime, COUNT(o.ocjena)\nFROM ucenici u\nLEFT JOIN ocjene o ON u.id = o.ucenik_id\nGROUP BY u.ime;\n```\n\n| ime | broj ocjena |\n|---|---|\n| Ana | 2 |\n| Ivana | 1 |\n| Luka | 0 |\n| Marko | 1 |\n\n## Vrste spajanja\n\n| JOIN | Vraća |\n|---|---|\n| **INNER JOIN** | samo parove koji postoje u obje tablice |\n| **LEFT JOIN** | sve iz lijeve + parove iz desne |\n| **RIGHT JOIN** | sve iz desne + parove iz lijeve |\n| **FULL OUTER JOIN** | sve iz obje tablice |\n\n> Najčešća greška: zaboraviti uvjet ON. Tada se svaki redak spaja sa svakim, i dobiješ ogroman, besmislen rezultat (kartezijev produkt).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): SQL",
+              "url": "https://en.wikipedia.org/wiki/SQL"
+            },
+            {
+              "naziv": "Wikipedia (en): Join (SQL)",
+              "url": "https://en.wikipedia.org/wiki/Join_(SQL)"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja funkcija vraća broj redaka?",
+          "odgovori": [
+            "SUM",
+            "COUNT",
+            "AVG",
+            "MAX"
+          ],
+          "tocno": 1,
+          "objasnjenje": "COUNT broji retke."
+        },
+        {
+          "pitanje": "Koja je razlika između WHERE i HAVING?",
+          "odgovori": [
+            "Nema razlike",
+            "WHERE filtrira retke prije grupiranja, HAVING skupine nakon",
+            "HAVING je brži",
+            "WHERE radi samo s tekstom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "HAVING filtrira grupe."
+        },
+        {
+          "pitanje": "Koji JOIN vraća i učenike bez ocjena?",
+          "odgovori": [
+            "INNER JOIN",
+            "LEFT JOIN (ucenici lijevo)",
+            "Nijedan",
+            "CROSS JOIN"
+          ],
+          "tocno": 1,
+          "objasnjenje": "LEFT JOIN zadržava sve retke lijeve tablice."
+        },
+        {
+          "pitanje": "Što se dogodi ako izostaviš ON kod spajanja?",
+          "odgovori": [
+            "Greška uvijek",
+            "Svaki redak se spaja sa svakim",
+            "Spoji se po id automatski",
+            "Vrati se prazno"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Nastaje kartezijev produkt."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
