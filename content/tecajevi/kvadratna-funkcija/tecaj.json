@@ -1,0 +1,164 @@
+{
+  "tema": "kvadratna-funkcija",
+  "naslov": "Kvadratna funkcija",
+  "podnaslov": "Parabola, tjeme, nultočke i kako kvadratnom funkcijom riješiti zadatke s maksimumom i minimumom.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Ovaj tečaj se nastavlja na tečaj Kvadratna jednadžba: nultočke funkcije su rješenja jednadžbe ax² + bx + c = 0.",
+  "kljucneRijeci": [
+    "kvadratna funkcija",
+    "parabola",
+    "tjeme",
+    "tjeme parabole",
+    "nultocke",
+    "nultočke",
+    "graf",
+    "ekstrem",
+    "maksimum",
+    "minimum",
+    "matematika",
+    "2. razred",
+    "f(x)=ax²+bx+c"
+  ],
+  "moduli": [
+    {
+      "naslov": "Parabola",
+      "lekcije": [
+        {
+          "id": "graf",
+          "naslov": "Graf kvadratne funkcije",
+          "minuta": 9,
+          "sadrzaj": "**Kvadratna funkcija** je funkcija oblika\n\n> **f(x) = ax² + bx + c**,  a ≠ 0\n\nNjezin graf je **parabola**.\n\n## Uloga broja a\n\n| a | Parabola |\n|---|---|\n| a > 0 | ==otvorena prema gore (∪), ima najmanju vrijednost== |\n| a < 0 | otvorena prema dolje (∩), ima najveću vrijednost |\n| \\|a\\| velik | uska, strma parabola |\n| \\|a\\| malen | široka parabola |\n\n## Najjednostavnija parabola: f(x) = x²\n\n| x | −2 | −1 | 0 | 1 | 2 |\n|---|---|---|---|---|---|\n| f(x) | 4 | 1 | 0 | 1 | 4 |\n\nParabola je **simetrična**: lijeva i desna strana su zrcalne. Os simetrije prolazi kroz **tjeme**, najnižu (ili najvišu) točku.\n\n## Uloga broja c\n\n**c** je mjesto gdje parabola siječe os y, u točki **(0, c)**, jer je f(0) = c.\n\n## Pomicanje parabole\n\n- f(x) = x² + 3: parabola x² pomaknuta **3 gore**\n- f(x) = (x − 2)²: pomaknuta **2 udesno** (pazi: minus znači desno!)\n- f(x) = (x − 2)² + 3: pomaknuta 2 udesno i 3 gore, tjeme je u **(2, 3)**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kvadratna funkcija",
+              "url": "https://hr.wikipedia.org/wiki/Kvadratna_funkcija"
+            },
+            {
+              "naziv": "Wikipedia (en): Quadratic function",
+              "url": "https://en.wikipedia.org/wiki/Quadratic_function"
+            }
+          ]
+        },
+        {
+          "id": "tjeme",
+          "naslov": "Tjeme i nultočke",
+          "minuta": 10,
+          "sadrzaj": "## Tjeme\n\nTjeme T(x₀, y₀) računa se formulama:\n\n> **x₀ = −b / (2a)**    **y₀ = f(x₀)**\n\n(ili y₀ = (4ac − b²) / (4a))\n\n## Nultočke\n\nNultočke su mjesta gdje parabola siječe os x, tj. rješenja jednadžbe **ax² + bx + c = 0**. Računaju se formulom iz tečaja Kvadratna jednadžba.\n\n==Broj nultočaka ovisi o diskriminanti D = b² − 4ac:==\n\n| D | Nultočke | Parabola |\n|---|---|---|\n| D > 0 | dvije | siječe os x |\n| D = 0 | jedna | dira os x u tjemenu |\n| D < 0 | nema | ne dira os x |\n\n## Primjer: f(x) = x² − 4x + 3\n\n1. **Otvor:** a = 1 > 0, prema gore\n2. **Sjecište s osi y:** (0, 3)\n3. **Tjeme:** x₀ = 4 / 2 = 2, y₀ = 4 − 8 + 3 = −1, pa je **T(2, −1)**\n4. **Nultočke:** x² − 4x + 3 = 0, pa je **x = 1 i x = 3**\n\nPrimijeti da je tjeme točno na sredini između nultočaka: (1 + 3) / 2 = 2. To vrijedi uvijek.\n\n## Rast i pad\n\nZa a > 0 funkcija **pada** lijevo od tjemena, a **raste** desno od njega. Za a < 0 obrnuto.\n\n> Za skicu grafa dovoljni su otvor, tjeme, nultočke i sjecište s osi y. Ucrtaj ih i spoji glatkom krivuljom.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Quadratic function",
+              "url": "https://en.wikipedia.org/wiki/Quadratic_function"
+            },
+            {
+              "naziv": "Wikipedia (en): Vertex (curve)",
+              "url": "https://en.wikipedia.org/wiki/Vertex_(curve)"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kamo je otvorena parabola f(x) = −2x² + 3x + 1?",
+          "odgovori": [
+            "Prema gore",
+            "Prema dolje",
+            "Udesno",
+            "Ulijevo"
+          ],
+          "tocno": 1,
+          "objasnjenje": "a = −2 < 0."
+        },
+        {
+          "pitanje": "Gdje parabola f(x) = x² + 5x − 7 siječe os y?",
+          "odgovori": [
+            "(0, 5)",
+            "(0, −7)",
+            "(−7, 0)",
+            "(0, 1)"
+          ],
+          "tocno": 1,
+          "objasnjenje": "f(0) = c = −7."
+        },
+        {
+          "pitanje": "Koliko je x-koordinata tjemena za f(x) = x² − 6x + 1?",
+          "odgovori": [
+            "−3",
+            "3",
+            "6",
+            "−6"
+          ],
+          "tocno": 1,
+          "objasnjenje": "x₀ = 6 / 2 = 3."
+        },
+        {
+          "pitanje": "Ako je D < 0, parabola:",
+          "odgovori": [
+            "ima dvije nultočke",
+            "dira os x",
+            "ne siječe os x",
+            "prolazi ishodištem"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Negativna diskriminanta: nema realnih nultočaka."
+        }
+      ]
+    },
+    {
+      "naslov": "Primjena",
+      "lekcije": [
+        {
+          "id": "ekstremi",
+          "naslov": "Zadaci s maksimumom i minimumom",
+          "minuta": 10,
+          "sadrzaj": "Budući da tjeme daje najveću ili najmanju vrijednost funkcije, kvadratna funkcija rješava puno praktičnih zadataka.\n\n==Ključ: postavi funkciju, nađi tjeme. x-koordinata tjemena daje \"gdje\", a y-koordinata \"koliko\".==\n\n## Primjer 1: najveća površina\n\nImaš 40 m ograde i želiš ograditi pravokutni vrt što veće površine. Kolike trebaju biti stranice?\n\n- opseg: 2x + 2y = 40, pa je y = 20 − x\n- površina: P(x) = x(20 − x) = **−x² + 20x**\n- a = −1 < 0, tjeme je maksimum: x₀ = −20 / (−2) = **10**\n- y = 20 − 10 = 10, P = **100 m²**\n\nNajveću površinu daje **kvadrat** 10 × 10 m.\n\n## Primjer 2: let lopte\n\nVisina lopte bačene uvis dana je s h(t) = 20t − 5t² (u metrima, t u sekundama). Kada je lopta najviša i koliko visoko?\n\n- t₀ = −20 / (2 · (−5)) = **2 s**\n- h(2) = 40 − 20 = **20 m**\n\nKada pada na tlo? h(t) = 0: t(20 − 5t) = 0, pa je t = 0 (izbačaj) ili **t = 4 s**.\n\n## Primjer 3: najveći prihod\n\nKino prodaje 200 ulaznica po 10 €. Svako poskupljenje od 1 € smanji prodaju za 10 ulaznica. Koja cijena daje najveći prihod?\n\n- x = broj poskupljenja, prihod: R(x) = (10 + x)(200 − 10x) = −10x² + 100x + 2000\n- x₀ = −100 / (−20) = **5**\n- cijena 15 €, prodano 150 ulaznica, prihod **2250 €** (umjesto 2000 €)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Quadratic function",
+              "url": "https://en.wikipedia.org/wiki/Quadratic_function"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kolika je najveća vrijednost funkcije f(x) = −x² + 4x?",
+          "odgovori": [
+            "2",
+            "4",
+            "0",
+            "−4"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Tjeme x₀ = 2, f(2) = −4 + 8 = 4."
+        },
+        {
+          "pitanje": "Imaš 20 m ograde za pravokutnik. Kolika je najveća moguća površina?",
+          "odgovori": [
+            "20 m²",
+            "25 m²",
+            "100 m²",
+            "50 m²"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kvadrat 5 × 5 m daje 25 m²."
+        },
+        {
+          "pitanje": "Lopta: h(t) = 30t − 5t². Kada je najviša?",
+          "odgovori": [
+            "t = 3 s",
+            "t = 6 s",
+            "t = 5 s",
+            "t = 30 s"
+          ],
+          "tocno": 0,
+          "objasnjenje": "t₀ = −30 / (−10) = 3 s."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
