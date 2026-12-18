@@ -1,0 +1,198 @@
+{
+  "tema": "uvod-u-psihologiju",
+  "naslov": "Uvod u psihologiju",
+  "podnaslov": "Što je psihologija, učenje uvjetovanjem, pamćenje i zaboravljanje, motivacija i razvoj prema Piagetu.",
+  "kategorija": "Psihologija",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Za svaki pojam smisli primjer iz vlastitog života (kad si bio klasično uvjetovan, što ti je u kratkoročnom pamćenju upravo sada). Psihologija se tako najbolje pamti.",
+  "kljucneRijeci": [
+    "psihologija",
+    "učenje",
+    "ucenje",
+    "pamćenje",
+    "pamcenje",
+    "zaboravljanje",
+    "klasično uvjetovanje",
+    "pavlov",
+    "skinner",
+    "maslow",
+    "motivacija",
+    "piaget",
+    "kognitivni razvoj",
+    "matura",
+    "ebbinghaus"
+  ],
+  "moduli": [
+    {
+      "naslov": "Psihologija i učenje",
+      "lekcije": [
+        {
+          "id": "sto-je",
+          "naslov": "Što je psihologija",
+          "minuta": 7,
+          "sadrzaj": "**Psihologija** je znanost o doživljavanju i ponašanju. Proučava kako opažamo, mislimo, pamtimo, osjećamo, učimo i djelujemo.\n\nKao samostalna znanost počinje **1879.**, kad je **Wilhelm Wundt** u Leipzigu osnovao prvi psihologijski laboratorij.\n\n==Psihologija nije nagađanje o ljudima: ona do zaključaka dolazi znanstvenim metodama.==\n\n## Metode\n\n| Metoda | Kako | Prednost / nedostatak |\n|---|---|---|\n| **eksperiment** | mijenja se jedna varijabla i prati učinak | jedina otkriva uzrok i posljedicu |\n| **opažanje** | sustavno promatranje ponašanja | prirodno, ali bez kontrole |\n| **anketa i upitnik** | ljudi odgovaraju na pitanja | puno podataka, ali ljudi ne odgovaraju uvijek iskreno |\n| **korelacijska studija** | traži se povezanost dviju pojava | ne dokazuje uzročnost |\n| **studija slučaja** | detaljno se proučava jedna osoba | dubinski, ali teško poopćiti |\n\n## Glavni pravci\n\n| Pravac | Naglasak | Predstavnici |\n|---|---|---|\n| **psihoanaliza** | nesvjesno, rano djetinjstvo | Sigmund Freud |\n| **biheviorizam** | samo vidljivo ponašanje i učenje | Watson, Skinner |\n| **humanistička psihologija** | slobodna volja, osobni rast | Maslow, Rogers |\n| **kognitivna psihologija** | mišljenje, pamćenje, obrada informacija | Ulric Neisser, Jean Piaget |\n| **biološka psihologija** | mozak, živčani sustav, hormoni | Roger Sperry |\n\nPsiholog nije isto što i **psihijatar**: psihijatar je liječnik i može propisivati lijekove.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Psychology",
+              "url": "https://en.wikipedia.org/wiki/Psychology"
+            },
+            {
+              "naziv": "Wikipedia (en): Wilhelm Wundt",
+              "url": "https://en.wikipedia.org/wiki/Wilhelm_Wundt"
+            }
+          ]
+        },
+        {
+          "id": "ucenje",
+          "naslov": "Učenje uvjetovanjem",
+          "minuta": 9,
+          "sadrzaj": "**Učenje** je relativno trajna promjena ponašanja nastala iskustvom.\n\n## Klasično uvjetovanje (Pavlov)\n\nRuski fiziolog **Ivan Pavlov** primijetio je da psima curi slina i prije nego dobiju hranu, čim čuju korake laboranta.\n\n| Korak | Što se događa |\n|---|---|\n| prije | hrana (bezuvjetni podražaj) → slinjenje (bezuvjetna reakcija) |\n| učenje | zvono + hrana, više puta zaredom |\n| poslije | samo zvono (uvjetni podražaj) → slinjenje (uvjetna reakcija) |\n\n==Kod klasičnog uvjetovanja povezuju se dva podražaja: neutralni podražaj počne izazivati istu reakciju kao i onaj prirodni.==\n\nPrimjer iz života: zvuk zubarske bušilice izaziva strah, a miris nekog jela ti izazove mučninu jer ti je jednom od njega pozlilo.\n\n## Operantno uvjetovanje (Skinner)\n\n**B. F. Skinner**: ponašanje ovisi o **posljedicama**.\n\n| Posljedica | Učinak | Primjer |\n|---|---|---|\n| **pozitivno potkrepljenje** | dodaje se nešto ugodno, ponašanje se pojačava | pohvala za dobru ocjenu |\n| **negativno potkrepljenje** | uklanja se nešto neugodno, ponašanje se pojačava | vežeš pojas da prestane pištanje |\n| **kazna** | ponašanje slabi | zabrana izlaska |\n\n> Negativno potkrepljenje **nije** kazna: i ono pojačava ponašanje.\n\n## Učenje po modelu (Bandura)\n\nUčimo i **promatrajući druge**. U pokusu s lutkom Bobo djeca koja su gledala odrasle kako udaraju lutku i sama su je češće udarala.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Classical conditioning",
+              "url": "https://en.wikipedia.org/wiki/Classical_conditioning"
+            },
+            {
+              "naziv": "Wikipedia (en): Operant conditioning",
+              "url": "https://en.wikipedia.org/wiki/Operant_conditioning"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Tko je osnovao prvi psihologijski laboratorij?",
+          "odgovori": [
+            "Freud",
+            "Wundt",
+            "Pavlov",
+            "Skinner"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Wundt, Leipzig, 1879."
+        },
+        {
+          "pitanje": "Koja metoda jedina može otkriti uzročno-posljedičnu vezu?",
+          "odgovori": [
+            "Anketa",
+            "Opažanje",
+            "Eksperiment",
+            "Studija slučaja"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Samo eksperiment kontrolira varijable."
+        },
+        {
+          "pitanje": "Što je u Pavlovljevu pokusu uvjetni podražaj?",
+          "odgovori": [
+            "Hrana",
+            "Slinjenje",
+            "Zvono",
+            "Pas"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Zvono je naučeni, uvjetni podražaj."
+        },
+        {
+          "pitanje": "Vežeš pojas da prestane pištanje. Što je to?",
+          "odgovori": [
+            "Kazna",
+            "Pozitivno potkrepljenje",
+            "Negativno potkrepljenje",
+            "Klasično uvjetovanje"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Uklanja se neugodno, ponašanje se pojačava."
+        }
+      ]
+    },
+    {
+      "naslov": "Pamćenje, motivacija i razvoj",
+      "lekcije": [
+        {
+          "id": "pamcenje",
+          "naslov": "Pamćenje i zaboravljanje",
+          "minuta": 9,
+          "sadrzaj": "## Tri vrste pamćenja\n\n| Pamćenje | Trajanje | Kapacitet |\n|---|---|---|\n| **senzorno** | djelić sekunde do par sekundi | velik |\n| **kratkoročno (radno)** | oko 20 do 30 sekundi bez ponavljanja | malen, oko **7 ± 2** jedinice |\n| **dugoročno** | minute do cijeli život | praktički neograničen |\n\nInformacija iz osjetila prelazi u kratkoročno pamćenje ako na nju obratimo **pažnju**, a u dugoročno ako je **ponavljamo i povezujemo** s onim što znamo.\n\n==Grupiranje (npr. broj mobitela 091 234 5678 umjesto 0912345678) pomaže kratkoročnom pamćenju da obuhvati više.==\n\n## Krivulja zaboravljanja\n\n**Hermann Ebbinghaus** učio je besmislene slogove i mjerio koliko pamti. Otkrio je da se **najviše zaboravlja odmah nakon učenja**, a poslije zaboravljanje usporava.\n\n## Zašto zaboravljamo\n\n| Uzrok | Objašnjenje |\n|---|---|\n| **blijeđenje** | trag pamćenja slabi s vremenom ako se ne koristi |\n| **interferencija** | jedno gradivo ometa drugo (slični predmeti učeni zaredom) |\n| **neuspjeh dosjećanja** | informacija je tu, ali ne možemo do nje (\"na vrhu jezika\") |\n| **motivirano zaboravljanje** | potiskivanje neugodnih sjećanja |\n\n## Kako bolje pamtiti\n\n- **raspoređeno ponavljanje**: ponavljaj nakon dan, tri dana, tjedan\n- **prisjećanje**: ispituj sam sebe umjesto ponovnog čitanja\n- **razumijevanje**: povezano gradivo pamti se bolje od napamet naučenog\n- **san**: tijekom spavanja učvršćuje se pamćenje",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Memory",
+              "url": "https://en.wikipedia.org/wiki/Memory"
+            },
+            {
+              "naziv": "Wikipedia (en): Forgetting curve",
+              "url": "https://en.wikipedia.org/wiki/Forgetting_curve"
+            }
+          ]
+        },
+        {
+          "id": "motivacija",
+          "naslov": "Motivacija i kognitivni razvoj",
+          "minuta": 9,
+          "sadrzaj": "## Maslowljeva hijerarhija potreba\n\n**Abraham Maslow** složio je potrebe u piramidu, od osnovnih prema višima:\n\n| Razina | Potrebe |\n|---|---|\n| 5. | **samoaktualizacija**: ostvariti svoje potencijale |\n| 4. | **poštovanje**: uspjeh, priznanje, samopoštovanje |\n| 3. | **pripadanje i ljubav**: prijatelji, obitelj |\n| 2. | **sigurnost**: zaštita, stabilnost |\n| 1. | **fiziološke**: hrana, voda, san |\n\n==Prema Maslowu, više potrebe postaju važne tek kad su niže barem donekle zadovoljene.==\n\n## Unutarnja i vanjska motivacija\n\n| | Unutarnja | Vanjska |\n|---|---|---|\n| izvor | zanimanje, zadovoljstvo samom aktivnošću | nagrade, ocjene, kazne |\n| primjer | čitaš jer te zanima | učiš samo za ocjenu |\n| trajnost | obično dugotrajnija | prestaje kad prestane nagrada |\n\n## Kognitivni razvoj prema Piagetu\n\nŠvicarski psiholog **Jean Piaget** opisao je četiri stadija razvoja mišljenja:\n\n| Stadij | Dob (približno) | Obilježje |\n|---|---|---|\n| **senzomotorički** | 0 – 2 god. | upoznaje svijet osjetilima i pokretom; stalnost predmeta |\n| **predoperacijski** | 2 – 7 god. | govor i simboli; egocentrizam |\n| **konkretne operacije** | 7 – 11 god. | logično mišljenje o konkretnim stvarima; konzervacija |\n| **formalne operacije** | od 11 god. | apstraktno mišljenje, hipoteze |\n\n**Konzervacija**: dijete razumije da se količina vode ne mijenja kad je preliješ u višu, užu čašu. Mlađe dijete misli da je u višoj čaši više vode.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Maslow's hierarchy of needs",
+              "url": "https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs"
+            },
+            {
+              "naziv": "Wikipedia (en): Piaget's theory of cognitive development",
+              "url": "https://en.wikipedia.org/wiki/Piaget%27s_theory_of_cognitive_development"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je kapacitet kratkoročnog pamćenja?",
+          "odgovori": [
+            "Neograničen",
+            "Oko 7 ± 2 jedinice",
+            "Jedna jedinica",
+            "100 jedinica"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Miller: oko 7 ± 2 jedinice."
+        },
+        {
+          "pitanje": "Kada zaboravljamo najviše prema Ebbinghausu?",
+          "odgovori": [
+            "Nakon mjesec dana",
+            "Odmah nakon učenja",
+            "Nikad",
+            "Nakon godinu dana"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zaboravljanje je najbrže na početku."
+        },
+        {
+          "pitanje": "Što je na dnu Maslowljeve piramide?",
+          "odgovori": [
+            "Samoaktualizacija",
+            "Poštovanje",
+            "Fiziološke potrebe",
+            "Pripadanje"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Osnovne fiziološke potrebe su na dnu."
+        },
+        {
+          "pitanje": "U kojem Piagetovu stadiju počinje apstraktno mišljenje?",
+          "odgovori": [
+            "Senzomotoričkom",
+            "Predoperacijskom",
+            "Konkretnih operacija",
+            "Formalnih operacija"
+          ],
+          "tocno": 3,
+          "objasnjenje": "Formalne operacije, od oko 11. godine."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
