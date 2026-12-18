@@ -1,0 +1,162 @@
+{
+  "tema": "priprema-za-maturu",
+  "naslov": "Kako se pripremiti za državnu maturu",
+  "podnaslov": "Plan učenja, rad s ispitnim katalozima i starim ispitima, upravljanje stresom i dan ispita.",
+  "kategorija": "Vještine učenja",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Pravila mature (predmeti, razine, rokovi, bodovanje) mogu se mijenjati. Za sve službene podatke uvijek provjeri stranice NCVVO-a i Postani student.",
+  "kljucneRijeci": [
+    "matura",
+    "drzavna matura",
+    "državna matura",
+    "priprema za maturu",
+    "ispitni katalog",
+    "ncvvo",
+    "upis na fakultet",
+    "postani student",
+    "ucenje",
+    "učenje",
+    "plan ucenja",
+    "plan učenja",
+    "stres",
+    "ispit"
+  ],
+  "moduli": [
+    {
+      "naslov": "Plan",
+      "lekcije": [
+        {
+          "id": "osnove",
+          "naslov": "Kako je matura složena",
+          "minuta": 7,
+          "sadrzaj": "Državna matura je ispit kojim završavaš gimnaziju (a mogu je polagati i učenici strukovnih škola) i preko kojeg se **upisuješ na fakultet**.\n\n## Dijelovi\n\n- **obvezni dio**: hrvatski jezik, matematika i strani jezik\n- **izborni dio**: predmeti koje odabereš sam, najčešće prema zahtjevima fakulteta\n\nObvezni predmeti mogu se polagati na **višoj (A)** ili **osnovnoj (B)** razini.\n\n## Prvo odredi cilj\n\n==Prije nego počneš učiti, pogledaj što traži fakultet koji želiš upisati.==\n\n- koje predmete i na kojoj razini?\n- koliko bodova nosi matura, a koliko ocjene iz škole?\n- ima li dodatnih provjera (npr. prijamni ispiti ili provjere sposobnosti)?\n\nTo piše na stranici **Postani student** i na stranicama fakulteta. Tako znaš gdje uložiti najviše truda.\n\n## Ispitni katalog\n\nZa svaki predmet NCVVO objavljuje **ispitni katalog**: točan popis gradiva, vrste zadataka i bodovanje. ==Katalog je tvoj ugovor s ispitom: što nije u katalogu, ne dolazi na ispit.==",
+          "izvori": [
+            {
+              "naziv": "NCVVO: Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            },
+            {
+              "naziv": "Postani student",
+              "url": "https://www.postani-student.hr/"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "naslov": "Plan učenja",
+          "minuta": 9,
+          "sadrzaj": "## Kada početi\n\nZa predmete koji ti idu dovoljno je nekoliko mjeseci ozbiljne pripreme. Za predmete koji ti ne idu ili za višu razinu, počni što ranije, idealno još u trećem razredu.\n\n## Napravi plan unatrag\n\n1. Upiši datume ispita.\n2. Podijeli gradivo iz kataloga na cjeline.\n3. Rasporedi cjeline po tjednima, **od ispita prema danas**.\n4. ==Zadnja 3 do 4 tjedna ostavi samo za ponavljanje i rješavanje starih ispita.==\n\n## Tjedni ritam\n\n| Dan | Što |\n|---|---|\n| pon – pet | 1 do 2 sata: nova cjelina + zadaci |\n| subota | jedan stari ispit ili njegov dio, na vrijeme |\n| nedjelja | odmor ili lagano ponavljanje grešaka |\n\n## Mijenjaj predmete\n\nUmjesto da cijeli dan učiš samo matematiku, kombiniraj: sat matematike, sat engleskog. To je **interleaving**, a istraživanja pokazuju da poboljšava dugoročno pamćenje.\n\n## Bilježnica grešaka\n\nSvaki zadatak koji riješiš krivo zapiši: zadatak, svoju grešku i točan postupak. Pred ispit prelistaj samo tu bilježnicu. ==Tvoje greške su tvoj najvrjedniji materijal za učenje.==\n\n> Više o tehnikama učenja (aktivno prisjećanje, ponavljanje s razmacima) nađi u tečaju Kako učiti pametnije.",
+          "izvori": [
+            {
+              "naziv": "NCVVO: Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji su predmeti obvezni na državnoj maturi?",
+          "odgovori": [
+            "Hrvatski, matematika i strani jezik",
+            "Hrvatski, povijest i biologija",
+            "Samo hrvatski",
+            "Matematika i fizika"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Obvezni dio čine hrvatski, matematika i strani jezik."
+        },
+        {
+          "pitanje": "Što je ispitni katalog?",
+          "odgovori": [
+            "Popis škola",
+            "Službeni popis gradiva, vrsta zadataka i bodovanja za predmet",
+            "Udžbenik",
+            "Raspored ispita"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Katalog točno određuje što dolazi na ispit."
+        },
+        {
+          "pitanje": "Čemu služi bilježnica grešaka?",
+          "odgovori": [
+            "Za ocjene",
+            "Za zapisivanje krivo riješenih zadataka i točnog postupka",
+            "Za crtanje",
+            "Za raspored"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ponavljanje vlastitih grešaka najviše pomaže."
+        }
+      ]
+    },
+    {
+      "naslov": "Vježba i ispit",
+      "lekcije": [
+        {
+          "id": "stari-ispiti",
+          "naslov": "Rad sa starim ispitima",
+          "minuta": 8,
+          "sadrzaj": "Na stranicama NCVVO-a objavljeni su **ispiti iz prijašnjih godina** s rješenjima. To je najbolji materijal za pripremu.\n\n## Kako ih koristiti\n\n1. **Prvo uči gradivo**, a ispite koristi za provjeru. Rješavanje ispita bez znanja samo frustrira.\n2. Kad si spreman, riješi ispit **u stvarnim uvjetima**: na vrijeme, bez mobitela, bez gledanja rješenja.\n3. **Ispravi** po službenim rješenjima i bodovnim uputama.\n4. Svaku grešku analiziraj: je li to bilo neznanje, nepažnja ili manjak vremena?\n\n| Vrsta greške | Što napraviti |\n|---|---|\n| neznanje | vrati se na to gradivo |\n| nepažnja | uvedi provjeru na kraju, čitaj zadatak do kraja |\n| manjak vremena | vježbaj brzinu, preskači teške zadatke pa se vrati |\n\n## Upravljanje vremenom na ispitu\n\n- prvo prođi cijeli ispit i riješi ono što znaš\n- ==ne zapinji predugo na jednom zadatku==; označi ga i vrati se\n- ostavi zadnjih 10 minuta za provjeru i prepisivanje u list za odgovore\n\n> Pazi na upute: gdje se upisuju odgovori, čime se piše i kako se ispravlja. Bodovi se mogu izgubiti i zbog krivog upisa.",
+          "izvori": [
+            {
+              "naziv": "NCVVO: Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            }
+          ]
+        },
+        {
+          "id": "stres",
+          "naslov": "Stres, san i dan ispita",
+          "minuta": 7,
+          "sadrzaj": "Malo treme je korisno: izoštrava pažnju. Previše stresa blokira.\n\n## U tjednima prije\n\n- **spavaj 8 do 9 sati**: u snu se učvršćuje ono što si naučio\n- **kreći se**: šetnja, trening ili bicikl smanjuju stres\n- **ne uspoređuj se** s drugima i ne čitaj panične poruke u grupama\n- nemoj učiti cijelu noć prije ispita; umor košta više bodova nego što zadnji sati učenja donesu\n\n## Dan prije\n\n- lagano ponavljanje, bez novog gradiva\n- pripremi sve što trebaš: osobnu iskaznicu, pribor (prema uputama za taj ispit), vodu\n- provjeri gdje je ispit i kada trebaš doći\n\n## Na dan ispita\n\n- doručkuj\n- dođi na vrijeme, bez žurbe\n- ako te uhvati panika: ==polako udahni 4 sekunde, zadrži, izdahni 6 sekundi==, nekoliko puta. Dugi izdah smiruje tijelo.\n- počni sa zadatkom koji znaš, to vraća samopouzdanje\n\n## Nakon ispita\n\nNe analiziraj odgovore s drugima ispred dvorane. Gotovo je, a energiju čuvaj za sljedeći ispit.\n\n> Ako se stres pretvori u stalnu tjeskobu, nesanicu ili osjećaj da ne možeš funkcionirati, razgovaraj s nekim: roditeljima, razrednikom ili školskim psihologom. To nije slabost.",
+          "izvori": [
+            {
+              "naziv": "NCVVO: Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kada je najbolje početi rješavati cijele stare ispite?",
+          "odgovori": [
+            "Prvi dan pripreme",
+            "Nakon što naučiš gradivo, kao provjeru",
+            "Nikad",
+            "Noć prije ispita"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ispiti služe za provjeru i uvježbavanje."
+        },
+        {
+          "pitanje": "Što napraviti sa zadatkom na kojem zapneš?",
+          "odgovori": [
+            "Ne ići dalje dok ga ne riješiš",
+            "Označiti ga i vratiti se kasnije",
+            "Predati ispit",
+            "Prepisati od susjeda"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ne gubi vrijeme, prvo riješi ono što znaš."
+        },
+        {
+          "pitanje": "Što je najbolje napraviti noć prije ispita?",
+          "odgovori": [
+            "Učiti cijelu noć",
+            "Lagano ponoviti i dobro se naspavati",
+            "Naučiti novo gradivo",
+            "Izaći van"
+          ],
+          "tocno": 1,
+          "objasnjenje": "San učvršćuje naučeno."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
