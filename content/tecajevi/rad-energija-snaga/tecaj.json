@@ -1,0 +1,189 @@
+{
+  "tema": "rad-energija-snaga",
+  "naslov": "Rad, energija i snaga",
+  "podnaslov": "Kinetička i potencijalna energija, zakon očuvanja energije, snaga i korisnost.",
+  "kategorija": "Fizika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Zakon očuvanja energije je \"glavni ključ\" fizike: mnogi zadaci koji izgledaju teško s formulama gibanja rješavaju se u dva retka preko energije.",
+  "kljucneRijeci": [
+    "rad",
+    "energija",
+    "snaga",
+    "kineticka energija",
+    "kinetička energija",
+    "potencijalna energija",
+    "zakon ocuvanja energije",
+    "zakon očuvanja energije",
+    "dzul",
+    "džul",
+    "vat",
+    "korisnost",
+    "fizika",
+    "mehanika"
+  ],
+  "moduli": [
+    {
+      "naslov": "Rad i energija",
+      "lekcije": [
+        {
+          "id": "rad",
+          "naslov": "Mehanički rad",
+          "minuta": 8,
+          "sadrzaj": "U fizici **rad** obavlja sila kad pomakne tijelo.\n\n> **W = F · s**\n\n- **W**: rad, u **džulima (J)**\n- **F**: sila (N)\n- **s**: put u smjeru sile (m)\n\n1 J je rad koji obavi sila od 1 N na putu od 1 m.\n\n## Primjer\n\nGuraš kolica silom 50 N na putu od 20 m: W = 50 · 20 = **1000 J**\n\n## Kada sila NE obavlja rad\n\n==Rad se obavlja samo ako se tijelo pomakne u smjeru sile.==\n\n- držiš tešku torbu i stojiš: umaraš se, ali u fizikalnom smislu **ne obavljaš rad** (nema pomaka)\n- nosiš torbu vodoravno: sila ruke djeluje prema gore, a pomak je vodoravan, pa ruka ne obavlja rad na torbi\n\n## Podizanje tereta\n\nDa podigneš tijelo mase m na visinu h, moraš svladati težinu:\n\n> **W = m · g · h**\n\nPodizanje vreće od 50 kg na visinu 3 m: W = 50 · 10 · 3 = **1500 J**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Work (physics)",
+              "url": "https://en.wikipedia.org/wiki/Work_(physics)"
+            }
+          ]
+        },
+        {
+          "id": "oblici",
+          "naslov": "Kinetička i potencijalna energija",
+          "minuta": 9,
+          "sadrzaj": "**Energija** je sposobnost obavljanja rada. Mjeri se također u **džulima**.\n\n## Kinetička energija\n\nEnergija koju tijelo ima zbog **gibanja**:\n\n> **E_k = m · v² / 2**\n\nAuto mase 1000 kg vozi 20 m/s (72 km/h):\n\nE_k = 1000 · 400 / 2 = **200 000 J** (200 kJ)\n\n==Brzina je na kvadratu: dvostruko brže znači četiri puta više energije.== Zato su sudari pri velikim brzinama toliko razorni.\n\n## Gravitacijska potencijalna energija\n\nEnergija koju tijelo ima zbog **položaja**, visine:\n\n> **E_p = m · g · h**\n\nKnjiga od 1 kg na polici visokoj 2 m: E_p = 1 · 10 · 2 = **20 J**\n\nVisina se mjeri od neke odabrane razine (pod, tlo), pa je važno reći od čega mjerimo.\n\n## Elastična potencijalna energija\n\nIma je napeta opruga, rastegnuta guma ili napet luk. Kad se otpuste, ta energija prelazi u gibanje.\n\n## Drugi oblici energije\n\ntoplinska, kemijska (hrana, gorivo, baterije), električna, svjetlosna, nuklearna\n\n> Energetska vrijednost hrane često se piše u kilokalorijama: 1 kcal ≈ 4,2 kJ.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Energija",
+              "url": "https://hr.wikipedia.org/wiki/Energija"
+            },
+            {
+              "naziv": "Wikipedia (en): Kinetic energy",
+              "url": "https://en.wikipedia.org/wiki/Kinetic_energy"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki rad obavi sila 20 N na putu 5 m?",
+          "odgovori": [
+            "4 J",
+            "25 J",
+            "100 J",
+            "15 J"
+          ],
+          "tocno": 2,
+          "objasnjenje": "W = 20 · 5 = 100 J."
+        },
+        {
+          "pitanje": "Obavljaš li rad dok stojiš i držiš torbu?",
+          "odgovori": [
+            "Da, jer se umaram",
+            "Ne, jer nema pomaka",
+            "Da, ako je torba teška",
+            "Samo ako je dulje od minute"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bez pomaka nema rada."
+        },
+        {
+          "pitanje": "Kolika je kinetička energija tijela mase 2 kg koje se giba brzinom 3 m/s?",
+          "odgovori": [
+            "6 J",
+            "9 J",
+            "18 J",
+            "3 J"
+          ],
+          "tocno": 1,
+          "objasnjenje": "E_k = 2 · 9 / 2 = 9 J."
+        },
+        {
+          "pitanje": "Ako se brzina tijela udvostruči, kinetička energija postaje:",
+          "odgovori": [
+            "Dvostruko veća",
+            "Četiri puta veća",
+            "Ista",
+            "Upola manja"
+          ],
+          "tocno": 1,
+          "objasnjenje": "E_k ovisi o kvadratu brzine."
+        }
+      ]
+    },
+    {
+      "naslov": "Očuvanje energije i snaga",
+      "lekcije": [
+        {
+          "id": "ocuvanje",
+          "naslov": "Zakon očuvanja energije",
+          "minuta": 10,
+          "sadrzaj": "> **Energija ne nastaje niti nestaje, nego samo prelazi iz jednog oblika u drugi.**\n\nTo je jedan od najvažnijih zakona prirode.\n\n## Primjer: pad lopte\n\nLopta od 2 kg pada s visine 5 m (g = 10 m/s², bez otpora zraka).\n\n- na vrhu: E_p = 2 · 10 · 5 = 100 J, E_k = 0\n- na pola puta: E_p = 50 J, E_k = 50 J\n- pri tlu: E_p = 0, ==E_k = 100 J==\n\nBrzina pri tlu: 100 = 2 · v² / 2, pa je v² = 100, **v = 10 m/s**\n\nPrimijeti: masa se pokrati, pa vrijedi općenito **v = √(2gh)**.\n\n## Njihalo i tobogan\n\nNjihalo stalno pretvara potencijalnu energiju u kinetičku i natrag. Isto vrijedi za ljuljačku i vlakić na toboganu: zato prvi brijeg tobogana mora biti najviši.\n\n## A trenje?\n\nU stvarnosti se dio energije zbog **trenja i otpora zraka** pretvara u **toplinu**. Energija nije nestala, samo je prešla u oblik koji više ne možemo iskoristiti. Zato se ljuljačka bez guranja postupno zaustavi.\n\n> Nema stroja koji radi zauvijek bez dovođenja energije (perpetuum mobile). To bi prekršilo zakon očuvanja energije.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Conservation of energy",
+              "url": "https://en.wikipedia.org/wiki/Conservation_of_energy"
+            }
+          ]
+        },
+        {
+          "id": "snaga",
+          "naslov": "Snaga i korisnost",
+          "minuta": 8,
+          "sadrzaj": "## Snaga\n\n**Snaga** pokazuje koliko se brzo obavlja rad.\n\n> **P = W / t**\n\nJedinica je **vat (W)**: 1 W = 1 J/s.\n\nDvoje ljudi popne se istim stepenicama. Isti su rad obavili, ali onaj koji je bio brži imao je **veću snagu**.\n\n**Primjer:** vreću od 50 kg podigneš 3 m za 5 s.\n\nW = 1500 J, P = 1500 / 5 = **300 W**\n\n## Konjska snaga\n\nSnaga automobila često se izražava u **konjskim snagama (KS)**: 1 KS ≈ 736 W. Auto od 100 KS ima oko 74 kW.\n\n## Korisnost\n\nNijedan stroj ne pretvara svu energiju u koristan rad. **Korisnost** (η, \"eta\") pokazuje koliki dio je iskorišten:\n\n> **η = korisna energija / uložena energija**\n\n| Uređaj | Korisnost (približno) |\n|---|---|\n| električni motor | 85 do 95 % |\n| benzinski motor automobila | 20 do 35 % |\n| stara žarulja sa žarnom niti | oko 5 % (ostalo je toplina) |\n| LED žarulja | znatno više od stare žarulje |\n\n==Ostatak energije gotovo uvijek odlazi u toplinu.== Zato se motor i stara žarulja jako zagriju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Power (physics)",
+              "url": "https://en.wikipedia.org/wiki/Power_(physics)"
+            },
+            {
+              "naziv": "Wikipedia (en): Energy conversion efficiency",
+              "url": "https://en.wikipedia.org/wiki/Energy_conversion_efficiency"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Tijelo pada s visine 20 m. Kolika mu je brzina pri tlu (g = 10 m/s², bez otpora)?",
+          "odgovori": [
+            "10 m/s",
+            "20 m/s",
+            "200 m/s",
+            "40 m/s"
+          ],
+          "tocno": 1,
+          "objasnjenje": "v = √(2 · 10 · 20) = √400 = 20 m/s."
+        },
+        {
+          "pitanje": "Kamo \"nestaje\" energija ljuljačke koja se zaustavi?",
+          "odgovori": [
+            "Nestaje",
+            "Pretvara se u toplinu zbog trenja i otpora zraka",
+            "Vraća se u Zemlju",
+            "Pretvara se u masu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Energija prelazi u toplinu."
+        },
+        {
+          "pitanje": "Motor obavi 6000 J rada za 20 s. Kolika je snaga?",
+          "odgovori": [
+            "300 W",
+            "120 000 W",
+            "3 W",
+            "6020 W"
+          ],
+          "tocno": 0,
+          "objasnjenje": "P = 6000 / 20 = 300 W."
+        },
+        {
+          "pitanje": "Uređaj od 100 J uložene energije da 25 J korisne. Kolika je korisnost?",
+          "odgovori": [
+            "25 %",
+            "75 %",
+            "4 %",
+            "125 %"
+          ],
+          "tocno": 0,
+          "objasnjenje": "η = 25 / 100 = 25 %."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
