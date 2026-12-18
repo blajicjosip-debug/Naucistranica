@@ -1,0 +1,189 @@
+{
+  "tema": "aritmeticki-i-geometrijski-niz",
+  "naslov": "Aritmetički i geometrijski niz",
+  "podnaslov": "Opći član, zbroj prvih n članova, složeni kamatni račun i beskonačni geometrijski red.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Prvi korak svakog zadatka: odredi je li niz aritmetički (ista razlika) ili geometrijski (isti količnik). Onda zapiši a₁ i d ili q.",
+  "kljucneRijeci": [
+    "nizovi",
+    "niz",
+    "aritmetički niz",
+    "aritmeticki niz",
+    "geometrijski niz",
+    "opći član",
+    "razlika niza",
+    "količnik",
+    "zbroj niza",
+    "geometrijski red",
+    "kamata",
+    "složeni kamatni račun",
+    "matematika",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Aritmetički niz",
+      "lekcije": [
+        {
+          "id": "aritmeticki",
+          "naslov": "Aritmetički niz i opći član",
+          "minuta": 8,
+          "sadrzaj": "**Niz** je popis brojeva poredanih određenim redom: a₁, a₂, a₃, … Broj aₙ zove se **n-ti član**.\n\n## Aritmetički niz\n\nNiz je **aritmetički** ako je razlika svaka dva susjedna člana ista. Ta se razlika zove **razlika niza** d.\n\n> **d = aₙ₊₁ − aₙ**\n\nPrimjeri:\n\n| Niz | d |\n|---|---|\n| 3, 7, 11, 15, … | 4 |\n| 10, 8, 6, 4, … | −2 |\n| 5, 5, 5, … | 0 |\n\n## Opći član\n\n> **aₙ = a₁ + (n − 1) · d**\n\n**Primjer:** niz 3, 7, 11, … Koliki je 10. član?\n\na₁₀ = 3 + 9 · 4 = **39**\n\n## Svojstvo srednjeg člana\n\n==Svaki član aritmetičkog niza aritmetička je sredina svojih susjeda:== aₙ = (aₙ₋₁ + aₙ₊₁) / 2.\n\nAko su x − 1, 5, 2x + 3 uzastopni članovi, onda je 5 = (x − 1 + 2x + 3) / 2, pa 10 = 3x + 2 i **x = 8/3**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Arithmetic progression",
+              "url": "https://en.wikipedia.org/wiki/Arithmetic_progression"
+            }
+          ]
+        },
+        {
+          "id": "zbroj-ar",
+          "naslov": "Zbroj aritmetičkog niza",
+          "minuta": 8,
+          "sadrzaj": "## Gaussova dosjetka\n\nPriča kaže da je mali Gauss u školi morao zbrojiti brojeve od 1 do 100. Primijetio je da su parovi 1 + 100, 2 + 99, 3 + 98… svi jednaki 101. Takvih parova je 50, pa je zbroj 50 · 101 = **5050**.\n\n## Formula\n\n> **Sₙ = n · (a₁ + aₙ) / 2**\n\nili, kad ne znaš zadnji član:\n\n> **Sₙ = n · (2a₁ + (n − 1)d) / 2**\n\n**Primjer:** zbroj prvih 10 članova niza 3, 7, 11, …\n\nS₁₀ = 10 · (2 · 3 + 9 · 4) / 2 = 10 · 42 / 2 = **210**\n\n## Primjer iz života\n\nŠtediš 10 € prvi tjedan i svaki tjedan 2 € više. Koliko si uštedio nakon 20 tjedana?\n\na₁ = 10, d = 2, n = 20\n\nS₂₀ = 20 · (20 + 19 · 2) / 2 = 20 · 58 / 2 = **580 €**\n\n==Kod zadataka s tekstom zapiši a₁, d i n prije bilo kakvog računa.==",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Arithmetic progression",
+              "url": "https://en.wikipedia.org/wiki/Arithmetic_progression"
+            },
+            {
+              "naziv": "Wikipedia (en): Carl Friedrich Gauss",
+              "url": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kolika je razlika niza 20, 17, 14, 11, …?",
+          "odgovori": [
+            "3",
+            "−3",
+            "17",
+            "−17"
+          ],
+          "tocno": 1,
+          "objasnjenje": "17 − 20 = −3."
+        },
+        {
+          "pitanje": "Koliki je 10. član niza 3, 7, 11, …?",
+          "odgovori": [
+            "39",
+            "43",
+            "40",
+            "35"
+          ],
+          "tocno": 0,
+          "objasnjenje": "a₁₀ = 3 + 9 · 4 = 39."
+        },
+        {
+          "pitanje": "Koliki je zbroj brojeva od 1 do 100?",
+          "odgovori": [
+            "5000",
+            "5050",
+            "10100",
+            "4950"
+          ],
+          "tocno": 1,
+          "objasnjenje": "50 parova po 101 = 5050."
+        },
+        {
+          "pitanje": "Koliki je zbroj prvih 10 članova niza 3, 7, 11, …?",
+          "odgovori": [
+            "390",
+            "210",
+            "420",
+            "200"
+          ],
+          "tocno": 1,
+          "objasnjenje": "S₁₀ = 10 · (6 + 36) / 2 = 210."
+        }
+      ]
+    },
+    {
+      "naslov": "Geometrijski niz",
+      "lekcije": [
+        {
+          "id": "geometrijski",
+          "naslov": "Geometrijski niz i zbroj",
+          "minuta": 9,
+          "sadrzaj": "Niz je **geometrijski** ako je **količnik** svaka dva susjedna člana isti. Taj se broj zove **količnik niza** q.\n\n> **q = aₙ₊₁ / aₙ**\n\n| Niz | q |\n|---|---|\n| 2, 6, 18, 54, … | 3 |\n| 80, 40, 20, 10, … | 1/2 |\n| 1, −2, 4, −8, … | −2 |\n\n## Opći član\n\n> **aₙ = a₁ · qⁿ⁻¹**\n\n**Primjer:** u nizu 2, 6, 18, … šesti član je a₆ = 2 · 3⁵ = 2 · 243 = **486**.\n\n## Zbroj prvih n članova\n\n> **Sₙ = a₁ · (qⁿ − 1) / (q − 1)**, za q ≠ 1\n\nS₆ = 2 · (3⁶ − 1) / (3 − 1) = 2 · 728 / 2 = **728**\n\n## Svojstvo srednjeg člana\n\n==Kvadrat člana jednak je umnošku susjeda: aₙ² = aₙ₋₁ · aₙ₊₁.== Član je geometrijska sredina susjeda.\n\n## Eksponencijalni rast\n\nGeometrijski niz raste vrlo brzo. Legenda o šahu: na prvo polje 1 zrno riže, na drugo 2, na treće 4… Na 64. polju bilo bi 2⁶³ zrna, više riže nego što je čovječanstvo ikad proizvelo.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Geometric progression",
+              "url": "https://en.wikipedia.org/wiki/Geometric_progression"
+            }
+          ]
+        },
+        {
+          "id": "kamate",
+          "naslov": "Kamate i beskonačni red",
+          "minuta": 8,
+          "sadrzaj": "## Složeni kamatni račun\n\nUložiš glavnicu C₀ uz godišnju kamatnu stopu p %. Svake godine iznos se pomnoži s istim brojem r = 1 + p/100, pa iznosi čine **geometrijski niz**.\n\n> **Cₙ = C₀ · (1 + p/100)ⁿ**\n\n**Primjer:** 1000 € uz 5 % godišnje, nakon 3 godine:\n\nC₃ = 1000 · 1,05³ = **1157,63 €**\n\n==Kamata na kamatu je razlog zašto se rano štedjeti isplati, a dug koji se ne vraća brzo raste.==\n\n## Beskonačni geometrijski red\n\nAko je |q| < 1, članovi se smanjuju prema nuli, pa zbroj **svih** članova postaje konačan broj:\n\n> **S = a₁ / (1 − q)**, za |q| < 1\n\n**Primjer:** 8 + 4 + 2 + 1 + 0,5 + … = 8 / (1 − 0,5) = **16**\n\n## Periodični decimalni brojevi\n\n0,333… = 0,3 + 0,03 + 0,003 + … To je red s a₁ = 0,3 i q = 0,1:\n\nS = 0,3 / 0,9 = **1/3**\n\nNa isti način pokazuje se i da je 0,999… = 0,9 / 0,9 = 1.\n\n| Formula | Vrijedi za |\n|---|---|\n| Sₙ = a₁(qⁿ − 1)/(q − 1) | konačan zbroj, q ≠ 1 |\n| S = a₁/(1 − q) | beskonačan red, \\|q\\| < 1 |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Geometric progression",
+              "url": "https://en.wikipedia.org/wiki/Geometric_progression"
+            },
+            {
+              "naziv": "Wikipedia (en): Compound interest",
+              "url": "https://en.wikipedia.org/wiki/Compound_interest"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je količnik niza 80, 40, 20, …?",
+          "odgovori": [
+            "2",
+            "−40",
+            "1/2",
+            "20"
+          ],
+          "tocno": 2,
+          "objasnjenje": "40 / 80 = 1/2."
+        },
+        {
+          "pitanje": "Koliki je 6. član niza 2, 6, 18, …?",
+          "odgovori": [
+            "162",
+            "486",
+            "1458",
+            "108"
+          ],
+          "tocno": 1,
+          "objasnjenje": "a₆ = 2 · 3⁵ = 486."
+        },
+        {
+          "pitanje": "Koliko je 1000 € uz 5 % godišnje nakon 3 godine?",
+          "odgovori": [
+            "1150 €",
+            "1157,63 €",
+            "1500 €",
+            "1105 €"
+          ],
+          "tocno": 1,
+          "objasnjenje": "1000 · 1,05³ = 1157,63 €."
+        },
+        {
+          "pitanje": "Koliki je zbroj reda 8 + 4 + 2 + 1 + …?",
+          "odgovori": [
+            "15",
+            "16",
+            "Beskonačno",
+            "12"
+          ],
+          "tocno": 1,
+          "objasnjenje": "S = 8 / (1 − 1/2) = 16."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
