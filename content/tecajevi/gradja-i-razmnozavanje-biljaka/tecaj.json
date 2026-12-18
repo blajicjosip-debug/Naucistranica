@@ -1,0 +1,197 @@
+{
+  "tema": "gradja-i-razmnozavanje-biljaka",
+  "naslov": "Građa i razmnožavanje biljaka",
+  "podnaslov": "Korijen, stabljika i list, cvijet, oprašivanje i oplodnja, plod i sjemenka te skupine biljaka.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Uzmi pravi cvijet (npr. tulipan ili ljiljan), rastavi ga i pronađi svaki dio iz lekcije. Pamtit ćeš puno bolje nego sa slike.",
+  "kljucneRijeci": [
+    "biljke",
+    "građa biljke",
+    "gradja biljke",
+    "korijen",
+    "stabljika",
+    "list",
+    "cvijet",
+    "oprašivanje",
+    "oprasivanje",
+    "oplodnja",
+    "plod",
+    "sjemenka",
+    "kritosjemenjače",
+    "golosjemenjače",
+    "paprati",
+    "mahovine",
+    "biologija",
+    "puči"
+  ],
+  "moduli": [
+    {
+      "naslov": "Organi biljke",
+      "lekcije": [
+        {
+          "id": "organi",
+          "naslov": "Korijen, stabljika i list",
+          "minuta": 9,
+          "sadrzaj": "Biljka ima tri **vegetativna** organa (služe za život i rast) i **generativne** organe (služe za razmnožavanje: cvijet, plod, sjemenka).\n\n## Korijen\n\n- učvršćuje biljku u tlu\n- **upija vodu i mineralne tvari** preko korijenovih dlačica\n- može spremati hranu (mrkva, repa)\n\n| Vrsta | Izgled | Primjer |\n|---|---|---|\n| **glavni (srčani) korijen** | jedan debeli s bočnim ograncima | maslačak, mrkva, hrast |\n| **čupavi korijen** | mnogo tankih jednakih korijena | trave, pšenica, kukuruz |\n\n## Stabljika\n\n- nosi listove, cvjetove i plodove\n- **provodi tvari**: vodu i minerale od korijena prema listovima (**ksilem**, drvo) i hranu od listova prema ostatku biljke (**floem**, likovina)\n- zeljasta (mekana) ili drvenasta\n\nDrveće svake godine stvara novi sloj drva. Po **godovima** se može odrediti starost stabla.\n\n## List\n\n==List je organ u kojem se odvija fotosinteza.==\n\n| Dio lista | Uloga |\n|---|---|\n| **plojka** | široki plosnati dio, hvata svjetlost |\n| **žile** | provode vodu i hranu, učvršćuju list |\n| **peteljka** | spaja list sa stabljikom |\n| **puči** | otvori na donjoj strani; izmjena plinova (CO₂ ulazi, O₂ izlazi) i isparavanje vode |\n\nIsparavanje vode kroz puči (**transpiracija**) \"vuče\" vodu od korijena prema gore.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Plant",
+              "url": "https://en.wikipedia.org/wiki/Plant"
+            },
+            {
+              "naziv": "Wikipedia (en): Leaf",
+              "url": "https://en.wikipedia.org/wiki/Leaf"
+            }
+          ]
+        },
+        {
+          "id": "cvijet",
+          "naslov": "Cvijet",
+          "minuta": 8,
+          "sadrzaj": "**Cvijet** je organ za spolno razmnožavanje kritosjemenjača.\n\n| Dio | Uloga |\n|---|---|\n| **čaška** (lapovi) | zelena, štiti pup |\n| **vjenčić** (latice) | obojen, mirisan, privlači kukce |\n| **prašnici** | **muški** dio: prašnica s peludom na prašničkoj niti |\n| **tučak** | **ženski** dio: njuška, vrat i plodnica s **sjemenim zametcima** |\n\n==Prašnici su muški dio cvijeta (pelud), a tučak ženski (sjemeni zametci u plodnici).==\n\nVećina cvjetova je **dvospolna**: imaju i prašnike i tučak. Kod nekih biljaka cvjetovi su jednospolni (kukuruz ima muške metlice na vrhu i ženske klipove niže).\n\n## Cvat\n\nMnogo malih cvjetova skupljenih zajedno čini **cvat**. Suncokret i tratinčica zapravo nisu jedan cvijet, nego stotine sitnih cvjetića u glavici.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Flower",
+              "url": "https://en.wikipedia.org/wiki/Flower"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Gdje se odvija fotosinteza?",
+          "odgovori": [
+            "U korijenu",
+            "Uglavnom u listu",
+            "U cvijetu",
+            "U sjemenki"
+          ],
+          "tocno": 1,
+          "objasnjenje": "List je glavni organ fotosinteze."
+        },
+        {
+          "pitanje": "Čemu služe puči?",
+          "odgovori": [
+            "Upijanju vode iz tla",
+            "Izmjeni plinova i isparavanju vode",
+            "Privlačenju kukaca",
+            "Spremanju hrane"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kroz puči ulazi CO₂, a izlaze O₂ i vodena para."
+        },
+        {
+          "pitanje": "Koji je dio cvijeta muški?",
+          "odgovori": [
+            "Tučak",
+            "Prašnici",
+            "Čaška",
+            "Plodnica"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prašnici stvaraju pelud."
+        },
+        {
+          "pitanje": "Kakav korijen imaju trave?",
+          "odgovori": [
+            "Glavni korijen",
+            "Čupavi korijen",
+            "Zračni korijen",
+            "Nemaju korijen"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Trave imaju čupavi korijen."
+        }
+      ]
+    },
+    {
+      "naslov": "Razmnožavanje i skupine biljaka",
+      "lekcije": [
+        {
+          "id": "oprasivanje",
+          "naslov": "Oprašivanje, oplodnja i plod",
+          "minuta": 9,
+          "sadrzaj": "## Oprašivanje\n\n**Oprašivanje** je prijenos peluda s prašnika na njušku tučka.\n\n| Način | Obilježja cvijeta | Primjer |\n|---|---|---|\n| **kukcima** | krupne šarene latice, miris, nektar | jabuka, ruža, suncokret |\n| **vjetrom** | sitni neugledni cvjetovi, puno lakog peluda | trave, kukuruz, lijeska, bor |\n\n==Pčele su ključne za oprašivanje: o njima ovisi velik dio voća i povrća koje jedemo.==\n\n**Samooprašivanje**: pelud pada na tučak istog cvijeta. **Stranooprašivanje**: pelud dolazi s druge biljke, pa potomci imaju raznolikija svojstva.\n\n## Oplodnja\n\nPeludno zrno na njušci proklije i kroz vrat tučka izraste **peludna cijev** do sjemenog zametka. Muška spolna stanica spaja se sa ženskom jajnom stanicom. To je **oplodnja**.\n\n## Plod i sjemenka\n\nNakon oplodnje:\n\n- **sjemeni zametak** razvija se u **sjemenku**\n- **plodnica** se razvija u **plod**\n\nSjemenka sadrži **klicu** (buduću biljku) i zalihu hrane.\n\n## Rasprostranjivanje sjemenki\n\n| Način | Primjer |\n|---|---|\n| vjetar | maslačak (padobrančići), javor (krilca) |\n| životinje | jagode i trešnje (pojedu ih ptice), čičak (zakvači se za krzno) |\n| voda | kokosov orah |\n| sama biljka | grah i grašak (mahune pucaju) |\n\n## Nespolno razmnožavanje\n\nNova biljka nastaje iz dijela biljke: krumpir iz gomolja, jagoda iz vriježa, tulipan iz lukovice, ruža iz reznice. Potomci su genetički isti kao roditelj.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Pollination",
+              "url": "https://en.wikipedia.org/wiki/Pollination"
+            },
+            {
+              "naziv": "Wikipedia (en): Seed dispersal",
+              "url": "https://en.wikipedia.org/wiki/Seed_dispersal"
+            }
+          ]
+        },
+        {
+          "id": "skupine",
+          "naslov": "Skupine biljaka",
+          "minuta": 7,
+          "sadrzaj": "| Skupina | Provodne žile | Sjemenke | Cvijet | Primjer |\n|---|---|---|---|---|\n| **mahovine** | nemaju | nemaju, spore | nemaju | mahovina na kamenu |\n| **paprati** | imaju | nemaju, spore | nemaju | bujad, preslica |\n| **golosjemenjače** | imaju | imaju, gole (u češeru) | nemaju pravi cvijet | bor, jela, smreka, čempres |\n| **kritosjemenjače** | imaju | imaju, skrivene u plodu | imaju | jabuka, ruža, pšenica, hrast |\n\n==Kritosjemenjače su najbrojnija skupina biljaka: imaju cvijet i plod koji štiti sjemenke.==\n\n## Mahovine i paprati\n\nŽive na vlažnim mjestima jer im voda treba za oplodnju. Razmnožavaju se **sporama**, sitnim stanicama koje raznosi vjetar. Na donjoj strani lista paprati vide se smeđe nakupine spora.\n\n## Golosjemenjače\n\nUglavnom **četinjače**: listovi su iglice, većina je zimzelena. Sjemenke leže **gole** na ljuskama češera.\n\n## Kritosjemenjače\n\nDijele se na dvije skupine:\n\n| | Jednosupnice | Dvosupnice |\n|---|---|---|\n| supke u sjemenki | jedna | dvije |\n| žile u listu | usporedne | mrežaste |\n| korijen | čupav | glavni |\n| primjeri | trave, žitarice, ljiljan, tulipan | grah, ruža, hrast, suncokret |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Plant",
+              "url": "https://en.wikipedia.org/wiki/Plant"
+            },
+            {
+              "naziv": "Wikipedia (en): Flowering plant",
+              "url": "https://en.wikipedia.org/wiki/Flowering_plant"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je oprašivanje?",
+          "odgovori": [
+            "Spajanje spolnih stanica",
+            "Prijenos peluda na njušku tučka",
+            "Klijanje sjemenke",
+            "Opadanje lišća"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Oprašivanje je prijenos peluda."
+        },
+        {
+          "pitanje": "U što se razvija plodnica nakon oplodnje?",
+          "odgovori": [
+            "U sjemenku",
+            "U plod",
+            "U cvijet",
+            "U list"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Plodnica postaje plod, a sjemeni zametak sjemenka."
+        },
+        {
+          "pitanje": "Kako se razmnožavaju paprati?",
+          "odgovori": [
+            "Sjemenkama",
+            "Sporama",
+            "Plodovima",
+            "Češerima"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Paprati i mahovine razmnožavaju se sporama."
+        },
+        {
+          "pitanje": "Koja je biljka golosjemenjača?",
+          "odgovori": [
+            "Jabuka",
+            "Bor",
+            "Ruža",
+            "Pšenica"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bor ima gole sjemenke u češeru."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
