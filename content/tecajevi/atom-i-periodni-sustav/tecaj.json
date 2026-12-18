@@ -1,0 +1,199 @@
+{
+  "tema": "atom-i-periodni-sustav",
+  "naslov": "Građa atoma i periodni sustav",
+  "podnaslov": "Protoni, neutroni i elektroni, izotopi i kako čitati periodni sustav elemenata.",
+  "kategorija": "Kemija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Periodni sustav nije tablica za bubanje nego karta: kad znaš gdje je element, znaš i kako se ponaša. Ne uči sve elemente napamet, nauči čitati raspored.",
+  "kljucneRijeci": [
+    "atom",
+    "periodni sustav",
+    "periodni sustav elemenata",
+    "proton",
+    "neutron",
+    "elektron",
+    "izotop",
+    "atomski broj",
+    "maseni broj",
+    "elektronska konfiguracija",
+    "valentni elektroni",
+    "kemija",
+    "mendeljejev",
+    "skupina",
+    "perioda",
+    "ioni"
+  ],
+  "moduli": [
+    {
+      "naslov": "Građa atoma",
+      "lekcije": [
+        {
+          "id": "cestice",
+          "naslov": "Protoni, neutroni i elektroni",
+          "minuta": 9,
+          "sadrzaj": "Sve tvari građene su od **atoma**. Atom ima dva dijela:\n\n- **jezgru** u sredini, sitnu i vrlo tešku\n- **elektronski omotač** oko nje, golem i gotovo prazan\n\n## Tri čestice\n\n| Čestica | Naboj | Masa | Gdje |\n|---|---|---|---|\n| **proton** (p⁺) | +1 | ≈ 1 u | jezgra |\n| **neutron** (n⁰) | 0 | ≈ 1 u | jezgra |\n| **elektron** (e⁻) | −1 | ≈ 1/1836 u | omotač |\n\n==Atom je električki neutralan: ima jednako protona i elektrona.==\n\n## Atomski i maseni broj\n\n- **atomski (protonski) broj Z**: broj protona. ==On određuje o kojem je elementu riječ.== Svaki atom sa 6 protona je ugljik.\n- **maseni (nukleonski) broj A**: broj protona + neutrona\n\n> **broj neutrona = A − Z**\n\n**Primjer:** natrij, Z = 11, A = 23\n\n- protona: 11\n- elektrona: 11\n- neutrona: 23 − 11 = **12**\n\n## Koliko je atom prazan\n\nKad bi jezgra bila veličine zrna graška u sredini nogometnog stadiona, elektroni bi bili negdje na tribinama. Sve između je prazno.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Atom",
+              "url": "https://hr.wikipedia.org/wiki/Atom"
+            },
+            {
+              "naziv": "Wikipedia (en): Atom",
+              "url": "https://en.wikipedia.org/wiki/Atom"
+            }
+          ]
+        },
+        {
+          "id": "izotopi",
+          "naslov": "Izotopi i ioni",
+          "minuta": 8,
+          "sadrzaj": "## Izotopi\n\n**Izotopi** su atomi istog elementa (isti broj protona) s **različitim brojem neutrona**.\n\n| Izotop | Protoni | Neutroni |\n|---|---|---|\n| ugljik-12 (¹²C) | 6 | 6 |\n| ugljik-14 (¹⁴C) | 6 | 8 |\n\nKemijski se ponašaju gotovo jednako, ali imaju različitu masu. Neki su **radioaktivni**: ugljik-14 se raspada i koristi se za određivanje starosti fosila (radiougljično datiranje).\n\nZato relativna atomska masa u periodnom sustavu nije cijeli broj: npr. klor ima 35,5 jer je to prosjek izotopa ³⁵Cl i ³⁷Cl.\n\n## Ioni\n\n**Ion** je atom koji je primio ili otpustio elektrone, pa više nije neutralan.\n\n- **kation** (pozitivan): otpustio je elektrone. Na → **Na⁺** + e⁻\n- **anion** (negativan): primio je elektrone. Cl + e⁻ → **Cl⁻**\n\n==Kod nastanka iona mijenja se samo broj elektrona, nikad broj protona.== Kad bi se promijenio broj protona, nastao bi drugi element.\n\n> Kuhinjska sol (NaCl) građena je od iona Na⁺ i Cl⁻ koji se privlače jer imaju suprotne naboje.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Isotope",
+              "url": "https://en.wikipedia.org/wiki/Isotope"
+            },
+            {
+              "naziv": "Wikipedia (en): Ion",
+              "url": "https://en.wikipedia.org/wiki/Ion"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što određuje o kojem je elementu riječ?",
+          "odgovori": [
+            "Broj neutrona",
+            "Broj protona",
+            "Masa atoma",
+            "Broj elektrona u iona"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Atomski broj Z (broj protona) određuje element."
+        },
+        {
+          "pitanje": "Koliko neutrona ima atom s Z = 17 i A = 35?",
+          "odgovori": [
+            "17",
+            "18",
+            "35",
+            "52"
+          ],
+          "tocno": 1,
+          "objasnjenje": "35 − 17 = 18."
+        },
+        {
+          "pitanje": "Po čemu se razlikuju izotopi istog elementa?",
+          "odgovori": [
+            "Po broju protona",
+            "Po broju neutrona",
+            "Po broju elektrona",
+            "Po naboju jezgre"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Izotopi imaju isti broj protona, a različit broj neutrona."
+        },
+        {
+          "pitanje": "Što je kation?",
+          "odgovori": [
+            "Atom koji je primio elektrone",
+            "Atom koji je otpustio elektrone",
+            "Atom bez neutrona",
+            "Neutralni atom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Otpuštanjem elektrona atom postaje pozitivan."
+        }
+      ]
+    },
+    {
+      "naslov": "Periodni sustav",
+      "lekcije": [
+        {
+          "id": "raspored",
+          "naslov": "Kako je složen periodni sustav",
+          "minuta": 10,
+          "sadrzaj": "Periodni sustav je 1869. složio ruski kemičar **Dmitrij Mendeljejev**. Ostavio je prazna mjesta za elemente koji tada još nisu bili otkriveni i predvidio njihova svojstva. Kad su otkriveni, predviđanja su se pokazala točnima.\n\n## Elementi su poredani po atomskom broju\n\nSvaki sljedeći element ima jedan proton više.\n\n## Periode i skupine\n\n- **periode** su retci (ima ih 7). Broj periode = broj elektronskih ljuski.\n- **skupine** su stupci (ima ih 18). ==Elementi u istoj skupini imaju sličnu kemiju== jer imaju jednak broj elektrona u vanjskoj ljusci.\n\n## Važne skupine\n\n| Skupina | Naziv | Primjeri | Svojstva |\n|---|---|---|---|\n| 1 | alkalijski metali | Li, Na, K | vrlo reaktivni, burno reagiraju s vodom |\n| 2 | zemnoalkalijski metali | Mg, Ca | reaktivni |\n| 17 | halogeni elementi | F, Cl, Br, I | reaktivni nemetali |\n| 18 | plemeniti plinovi | He, Ne, Ar | gotovo ne reagiraju |\n\n## Metali i nemetali\n\n- **metali** su lijevo i u sredini (većina elemenata): sjajni, vode struju i toplinu\n- **nemetali** su gore desno: C, N, O, S, halogeni, plemeniti plinovi\n- između njih su **polumetali** (npr. Si, B)\n\n> Vodik je u 1. skupini, ali nije metal. Ima jedan elektron poput alkalijskih metala, pa stoji iznad njih.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Periodni sustav elemenata",
+              "url": "https://hr.wikipedia.org/wiki/Periodni_sustav_elemenata"
+            },
+            {
+              "naziv": "Wikipedia (en): Periodic table",
+              "url": "https://en.wikipedia.org/wiki/Periodic_table"
+            }
+          ]
+        },
+        {
+          "id": "elektroni",
+          "naslov": "Elektronske ljuske i valentni elektroni",
+          "minuta": 9,
+          "sadrzaj": "Elektroni su u omotaču raspoređeni u **ljuske** (energijske razine). U pojednostavljenom modelu za prvih 20 elemenata:\n\n- 1. ljuska prima najviše **2** elektrona\n- 2. ljuska najviše **8**\n- 3. ljuska (za prvih 20 elemenata) **8**\n\n## Primjeri\n\n| Element | Z | Raspored |\n|---|---|---|\n| H | 1 | 1 |\n| C | 6 | 2, 4 |\n| O | 8 | 2, 6 |\n| Na | 11 | 2, 8, 1 |\n| Cl | 17 | 2, 8, 7 |\n| Ar | 18 | 2, 8, 8 |\n\n## Valentni elektroni\n\n**Valentni elektroni** su elektroni u vanjskoj ljusci. Oni sudjeluju u kemijskim reakcijama.\n\nZa glavne skupine: broj valentnih elektrona = zadnja znamenka broja skupine (1. skupina: 1, 2. skupina: 2, 13. skupina: 3 … 17. skupina: 7).\n\n## Pravilo okteta\n\n==Atomi teže tome da u vanjskoj ljusci imaju 8 elektrona, kao plemeniti plinovi.==\n\n- natrij (2, 8, **1**) lako **otpusti** 1 elektron i postaje Na⁺\n- klor (2, 8, **7**) lako **primi** 1 elektron i postaje Cl⁻\n\nZato natrij i klor tako burno reagiraju i stvaraju sol.\n\n## Trendovi\n\n- **polumjer atoma** raste prema dolje u skupini, a smanjuje se slijeva nadesno u periodi\n- **elektronegativnost** (koliko atom privlači elektrone) raste prema gore desno; najveću ima **fluor**\n\n> Plemeniti plinovi već imaju pun oktet, zato gotovo ne reagiraju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Periodic table",
+              "url": "https://en.wikipedia.org/wiki/Periodic_table"
+            },
+            {
+              "naziv": "Wikipedia (en): Valence electron",
+              "url": "https://en.wikipedia.org/wiki/Valence_electron"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što imaju zajedničko elementi u istoj skupini?",
+          "odgovori": [
+            "Isti broj ljuski",
+            "Isti broj valentnih elektrona",
+            "Istu masu",
+            "Isti broj neutrona"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zato imaju slična kemijska svojstva."
+        },
+        {
+          "pitanje": "Kako su raspoređeni elektroni u atomu kisika (Z = 8)?",
+          "odgovori": [
+            "2, 6",
+            "8",
+            "2, 8",
+            "6, 2"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Prva ljuska 2, druga 6."
+        },
+        {
+          "pitanje": "Koja skupina sadrži plemenite plinove?",
+          "odgovori": [
+            "1.",
+            "2.",
+            "17.",
+            "18."
+          ],
+          "tocno": 3,
+          "objasnjenje": "18. skupina: He, Ne, Ar…"
+        },
+        {
+          "pitanje": "Zašto natrij lako postaje Na⁺?",
+          "odgovori": [
+            "Ima 7 valentnih elektrona",
+            "Otpuštanjem jednog elektrona dobiva pun oktet",
+            "Prima elektron",
+            "Nema elektrona"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Raspored 2, 8, 1: otpuštanjem jednog elektrona vanjska ljuska postaje puna."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
