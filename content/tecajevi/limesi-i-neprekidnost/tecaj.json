@@ -1,0 +1,183 @@
+{
+  "tema": "limesi-i-neprekidnost",
+  "naslov": "Limesi i neprekidnost",
+  "podnaslov": "Limes niza i funkcije, neodređeni oblici, važni limesi, asimptote i neprekidnost. Uvod u derivacije.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola",
+    "fakultet",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Prije svakog limesa uvrsti broj. Ako dobiješ konkretan broj, gotov si. Ako dobiješ 0/0 ili ∞/∞, tek tada primjenjuješ trikove iz lekcija.",
+  "kljucneRijeci": [
+    "limes",
+    "limesi",
+    "granična vrijednost",
+    "granicna vrijednost",
+    "neprekidnost",
+    "asimptota",
+    "neodređeni oblik",
+    "limes niza",
+    "limes funkcije",
+    "beskonačno",
+    "matematika",
+    "matematika 1",
+    "fakultet",
+    "matura",
+    "broj e"
+  ],
+  "moduli": [
+    {
+      "naslov": "Limes niza",
+      "lekcije": [
+        {
+          "id": "niz",
+          "naslov": "Što je limes",
+          "minuta": 8,
+          "sadrzaj": "**Limes** (granična vrijednost) opisuje vrijednost kojoj se nešto **približava**, čak i ako je nikad ne dosegne.\n\nNiz aₙ = 1/n: 1, 1/2, 1/3, 1/4, … članovi su sve bliže nuli.\n\n> **lim (n→∞) 1/n = 0**\n\n==Niz koji ima limes zove se **konvergentan**. Niz koji nema konačan limes je **divergentan**.==\n\n| Niz | Ponašanje | Limes |\n|---|---|---|\n| 1/n | teži nuli | 0 |\n| (n + 1)/n | teži jedinici | 1 |\n| n² | raste bez granice | ∞ (divergira) |\n| (−1)ⁿ | skače između −1 i 1 | ne postoji |\n\n## Racionalni izrazi s n → ∞\n\nPodijeli brojnik i nazivnik **najvećom potencijom** od n u nazivniku.\n\nlim (2n + 1) / (n + 3) = lim (2 + 1/n) / (1 + 3/n) = 2/1 = **2**\n\n## Brzo pravilo za kvocijent polinoma (n → ∞)\n\n| Stupnjevi | Limes |\n|---|---|\n| brojnik < nazivnik | 0 |\n| brojnik = nazivnik | omjer vodećih koeficijenata |\n| brojnik > nazivnik | ±∞ |\n\nlim (3n² + 1) / (2n² − n) = **3/2**\n\n## Broj e\n\n> **lim (n→∞) (1 + 1/n)ⁿ = e ≈ 2,71828**\n\nBroj e je baza prirodnog logaritma i javlja se u složenom kamatnom računu i rastu populacija.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Limit of a sequence",
+              "url": "https://en.wikipedia.org/wiki/Limit_of_a_sequence"
+            },
+            {
+              "naziv": "Wikipedia (en): E (mathematical constant)",
+              "url": "https://en.wikipedia.org/wiki/E_(mathematical_constant)"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je lim (n→∞) 5/n?",
+          "odgovori": [
+            "5",
+            "0",
+            "∞",
+            "1"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Brojnik je stalan, nazivnik raste, pa izraz teži nuli."
+        },
+        {
+          "pitanje": "Koliko je lim (n→∞) (4n² + 1)/(2n² + 7)?",
+          "odgovori": [
+            "4",
+            "2",
+            "0",
+            "∞"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Isti stupanj: 4/2 = 2."
+        },
+        {
+          "pitanje": "Kako se zove niz koji ima konačan limes?",
+          "odgovori": [
+            "Divergentan",
+            "Konvergentan",
+            "Periodičan",
+            "Neodređen"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Konvergentan niz ima limes."
+        },
+        {
+          "pitanje": "Čemu teži (1 + 1/n)ⁿ?",
+          "odgovori": [
+            "1",
+            "2",
+            "e",
+            "∞"
+          ],
+          "tocno": 2,
+          "objasnjenje": "To je definicija broja e."
+        }
+      ]
+    },
+    {
+      "naslov": "Limes funkcije i neprekidnost",
+      "lekcije": [
+        {
+          "id": "funkcija",
+          "naslov": "Limes funkcije i neodređeni oblici",
+          "minuta": 10,
+          "sadrzaj": "**lim (x→a) f(x) = L** znači: kad se x približava broju a, vrijednosti f(x) približavaju se broju L.\n\n==Za limes nije važno koliko je f(a), nego što se događa **blizu** a.==\n\n## Korak 1: uvrsti\n\nlim (x→3) (x² + 1) = 9 + 1 = **10**\n\n## Neodređeni oblik 0/0: faktoriziraj i skrati\n\nlim (x→2) (x² − 4) / (x − 2)\n\nUvrštavanje daje 0/0. Faktoriziraj brojnik:\n\n(x − 2)(x + 2) / (x − 2) = x + 2\n\nlim (x→2) (x + 2) = **4**\n\nIsto: lim (x→−3) (x² − 9)/(x + 3) = lim (x − 3) = **−6**\n\n## Oblik ∞/∞ (x → ∞)\n\nKao kod nizova: podijeli najvećom potencijom.\n\nlim (x→∞) (3x² + 1)/(2x² − x) = **3/2**\n\n## Neodređeni oblici\n\n0/0, ∞/∞, ∞ − ∞, 0 · ∞, 1^∞\n\nZa njih nema gotovog odgovora: treba preoblikovati izraz (faktorizacija, racionalizacija, dijeljenje), a na fakultetu i **L'Hôpitalovo pravilo**.\n\n## Važan limes\n\n> **lim (x→0) sin x / x = 1**\n\n## Jednostrani limesi\n\nlim (x→0⁺) 1/x = +∞, a lim (x→0⁻) 1/x = −∞\n\nAko se lijevi i desni limes razlikuju, limes u toj točki **ne postoji**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Limit of a function",
+              "url": "https://en.wikipedia.org/wiki/Limit_of_a_function"
+            },
+            {
+              "naziv": "Wikipedia (en): Indeterminate form",
+              "url": "https://en.wikipedia.org/wiki/Indeterminate_form"
+            }
+          ]
+        },
+        {
+          "id": "neprekidnost",
+          "naslov": "Neprekidnost i asimptote",
+          "minuta": 8,
+          "sadrzaj": "## Neprekidnost\n\nFunkcija je **neprekidna** u točki a ako:\n\n1. f(a) postoji\n2. lim (x→a) f(x) postoji\n3. ==lim (x→a) f(x) = f(a)==\n\nIntuitivno: graf se može nacrtati **bez podizanja olovke**.\n\nNeprekidne su na svojoj domeni: polinomi, eksponencijalne i logaritamske funkcije, sin i cos, racionalne funkcije (osim gdje je nazivnik 0).\n\n**Primjer prekida:** f(x) = 1/x nije definirana u 0, graf ima \"skok u beskonačnost\".\n\n## Asimptote\n\n**Asimptota** je pravac kojem se graf neograničeno približava.\n\n| Vrsta | Kako se traži | Primjer za f(x) = (2x + 1)/(x − 3) |\n|---|---|---|\n| **vertikalna** x = a | nazivnik je 0, a brojnik nije | x = 3 |\n| **horizontalna** y = b | b = lim (x→±∞) f(x) | y = 2 |\n| **kosa** y = kx + l | kad je stupanj brojnika za 1 veći od nazivnika | nema je |\n\n## Zašto je limes važan\n\nLimes je temelj cijele **matematičke analize**:\n\n- **derivacija** je limes omjera promjene: f′(x) = lim (h→0) (f(x + h) − f(x)) / h\n- **integral** je limes zbroja sve tanjih pravokutnika\n\n> Nakon ovog tečaja prirodan je nastavak tečaj o derivacijama.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Continuous function",
+              "url": "https://en.wikipedia.org/wiki/Continuous_function"
+            },
+            {
+              "naziv": "Wikipedia (en): Asymptote",
+              "url": "https://en.wikipedia.org/wiki/Asymptote"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je lim (x→2) (x² − 4)/(x − 2)?",
+          "odgovori": [
+            "0",
+            "Ne postoji",
+            "4",
+            "2"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Skrati na x + 2 i uvrsti: 4."
+        },
+        {
+          "pitanje": "Koliko je lim (x→0) sin x / x?",
+          "odgovori": [
+            "0",
+            "1",
+            "∞",
+            "Ne postoji"
+          ],
+          "tocno": 1,
+          "objasnjenje": "To je poznati važni limes."
+        },
+        {
+          "pitanje": "Gdje je vertikalna asimptota funkcije (x + 1)/(x − 5)?",
+          "odgovori": [
+            "x = −1",
+            "x = 5",
+            "y = 1",
+            "Nema je"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Nazivnik je 0 za x = 5."
+        },
+        {
+          "pitanje": "Koja je horizontalna asimptota funkcije (6x + 1)/(2x − 3)?",
+          "odgovori": [
+            "y = 6",
+            "y = 3",
+            "y = 0",
+            "y = −1/3"
+          ],
+          "tocno": 1,
+          "objasnjenje": "lim = 6/2 = 3."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
