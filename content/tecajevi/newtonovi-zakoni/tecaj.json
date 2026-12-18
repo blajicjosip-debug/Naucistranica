@@ -1,0 +1,249 @@
+{
+  "tema": "newtonovi-zakoni",
+  "naslov": "Newtonovi zakoni",
+  "podnaslov": "Sila, masa i gibanje: tri zakona na kojima stoji cijela klasična mehanika.",
+  "kategorija": "Fizika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Kod svakog zadatka prvo nacrtaj tijelo i sve sile koje na njega djeluju (strelice). Pola zadataka iz dinamike riješi se već samim crtežom.",
+  "kljucneRijeci": [
+    "newton",
+    "newtonovi zakoni",
+    "sila",
+    "masa",
+    "akceleracija",
+    "ubrzanje",
+    "inercija",
+    "trenje",
+    "tromost",
+    "fizika",
+    "dinamika",
+    "akcija reakcija",
+    "F=ma"
+  ],
+  "moduli": [
+    {
+      "naslov": "Sila i tromost",
+      "lekcije": [
+        {
+          "id": "sila",
+          "naslov": "Što je sila",
+          "minuta": 7,
+          "sadrzaj": "**Sila** je djelovanje jednog tijela na drugo koje može promijeniti gibanje ili oblik tijela. Guraš ormar, Zemlja privlači jabuku, magnet privlači čavao: sve su to sile.\n\n## Sila ima smjer\n\nSila je **vektor**: osim iznosa ima i smjer. Zato je crtamo strelicom. Dvije sile od 10 N mogu se zbrojiti u 20 N (isti smjer), 0 N (suprotni smjer) ili bilo što između.\n\n==Rezultantna (ukupna) sila je zbroj svih sila na tijelo, uzimajući u obzir smjerove.==\n\n## Mjerna jedinica\n\nSilu mjerimo u **njutnima (N)**. Otprilike: jabuka od 100 g na dlanu pritišće silom od oko **1 N**.\n\n## Najčešće sile\n\n| Sila | Oznaka | Smjer |\n|---|---|---|\n| Težina (gravitacija) | G = m · g | prema dolje |\n| Sila podloge (normalna) | N | okomito od podloge |\n| Trenje | F_tr | suprotno gibanju |\n| Napetost užeta | T | duž užeta |\n\n> g ≈ 9,81 m/s² (u zadacima često 10 m/s²). Tijelo mase 50 kg ima težinu oko 490 N.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Newtonovi zakoni gibanja",
+              "url": "https://hr.wikipedia.org/wiki/Newtonovi_zakoni_gibanja"
+            }
+          ]
+        },
+        {
+          "id": "prvi",
+          "naslov": "Prvi zakon: zakon tromosti",
+          "minuta": 8,
+          "sadrzaj": "> **Tijelo miruje ili se giba jednoliko po pravcu sve dok ga neka sila ne prisili da to stanje promijeni.**\n\nSvojstvo tijela da se \"opire\" promjeni gibanja zove se **tromost** ili **inercija**.\n\n## Primjeri iz života\n\n- Autobus naglo zakoči, a ti poletiš naprijed. Tvoje tijelo se htjelo nastaviti gibati.\n- Povučeš stolnjak brzo, a posuđe ostane na stolu.\n- Lopta se na glatkom ledu kotrlja jako dugo.\n\n## Zabluda koju treba razbiti\n\nStari Grci (Aristotel) mislili su da je za gibanje **potrebna** sila. Ali ==za stalnu brzinu ne treba nikakva rezultantna sila, sila je potrebna samo za PROMJENU brzine.== Auto na autocesti mora gurati motorom samo zato što ga trenje i otpor zraka usporavaju. Kad bi njih nestalo, išao bi zauvijek.\n\n## Masa je mjera tromosti\n\nŠto je masa veća, to je teže promijeniti gibanje. Prazna kolica u dućanu lako pokreneš, puna puno teže.\n\n> Ako je rezultantna sila nula, tijelo je u ravnoteži: ili miruje ili ide stalnom brzinom. Oba su slučaja \"ista\" za fiziku.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Newtonovi zakoni gibanja",
+              "url": "https://hr.wikipedia.org/wiki/Newtonovi_zakoni_gibanja"
+            },
+            {
+              "naziv": "Wikipedia (en): Newton's laws of motion",
+              "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "U kojoj se jedinici mjeri sila?",
+          "odgovori": [
+            "Kilogram",
+            "Njutn",
+            "Džul",
+            "Vat"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sila se mjeri u njutnima (N)."
+        },
+        {
+          "pitanje": "Što će se dogoditi s tijelom koje se giba, a rezultantna sila na njega je nula?",
+          "odgovori": [
+            "Zaustavit će se",
+            "Ubrzavat će",
+            "Nastavit će se gibati stalnom brzinom po pravcu",
+            "Krenut će unatrag"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Prvi Newtonov zakon: bez rezultantne sile nema promjene gibanja."
+        },
+        {
+          "pitanje": "Zašto pri naglom kočenju autobusa putnici polete naprijed?",
+          "odgovori": [
+            "Zbog tromosti njihovih tijela",
+            "Zato što ih autobus gura",
+            "Zbog gravitacije",
+            "Zbog otpora zraka"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Tijelo nastavlja gibanje kojim se gibalo: to je tromost."
+        }
+      ]
+    },
+    {
+      "naslov": "Drugi i treći zakon",
+      "lekcije": [
+        {
+          "id": "drugi",
+          "naslov": "Drugi zakon: F = m · a",
+          "minuta": 10,
+          "sadrzaj": "Drugi zakon kaže koliko se gibanje promijeni:\n\n> **F = m · a**\n\n- **F**: rezultantna sila (N)\n- **m**: masa tijela (kg)\n- **a**: akceleracija, tj. ubrzanje (m/s²)\n\n==Akceleracija je to veća što je sila veća, a to manja što je masa veća.== Smjer akceleracije je isti kao smjer rezultantne sile.\n\n## Primjer 1\n\nNa kolica mase 20 kg djeluje sila 60 N. Kolika je akceleracija?\n\na = F / m = 60 / 20 = **3 m/s²**\n\n## Primjer 2: više sila\n\nGuraš sanduk mase 40 kg silom 200 N, a trenje ga koči silom 80 N.\n\n1. Rezultantna sila: 200 − 80 = 120 N\n2. a = 120 / 40 = **3 m/s²**\n\n## Primjer 3: slobodan pad\n\nNa tijelo djeluje samo težina G = m · g. Uvrštavanjem: m · a = m · g, pa je **a = g**. Zato sva tijela (bez otpora zraka) padaju jednako brzo, bez obzira na masu. Astronaut na Mjesecu pustio je čekić i pero i pali su istovremeno.\n\n## Definicija njutna\n\nIz F = m · a slijedi: **1 N = 1 kg · m/s²**. To je sila koja tijelu mase 1 kg daje akceleraciju 1 m/s².\n\n> Česta greška: u F = m · a uvrstiti samo jednu silu umjesto rezultantne. Uvijek prvo zbroji sve sile.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Newtonovi zakoni gibanja",
+              "url": "https://hr.wikipedia.org/wiki/Newtonovi_zakoni_gibanja"
+            },
+            {
+              "naziv": "Wikipedia (en): Newton's laws of motion",
+              "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+            }
+          ]
+        },
+        {
+          "id": "treci",
+          "naslov": "Treći zakon: akcija i reakcija",
+          "minuta": 8,
+          "sadrzaj": "> **Kad tijelo A djeluje silom na tijelo B, tijelo B djeluje na A silom jednakog iznosa i suprotnog smjera.**\n\nSile se uvijek javljaju **u paru**.\n\n## Primjeri\n\n- Guraš zid, zid gura tebe. Zato se na koturaljkama otkotrljaš unatrag.\n- Raketa izbacuje plinove prema dolje, plinovi guraju raketu prema gore.\n- Plivač gura vodu unatrag, voda gura njega naprijed.\n- Puška pri pucnju \"udari\" u rame (trzaj).\n\n## Zašto se onda išta giba?\n\nAko su sile jednake i suprotne, zar se ne poništavaju? **Ne**, jer ==sile akcije i reakcije djeluju na DVA RAZLIČITA tijela.== Poništavati se mogu samo sile koje djeluju na isto tijelo.\n\n## Velika i mala masa\n\nZemlja te privlači silom 600 N, a ti privlačiš Zemlju silom od točno 600 N. Ali po drugom zakonu (a = F / m) tvoja akceleracija je velika, a Zemljina zanemarivo mala jer joj je masa ogromna.\n\n> Kad se sudare kamion i komarac, sile su jednake! Komarac \"gubi\" zbog male mase, koja daje ogromnu akceleraciju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Newtonovi zakoni gibanja",
+              "url": "https://hr.wikipedia.org/wiki/Newtonovi_zakoni_gibanja"
+            },
+            {
+              "naziv": "Wikipedia (en): Newton's laws of motion",
+              "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Na tijelo mase 5 kg djeluje rezultantna sila 20 N. Kolika je akceleracija?",
+          "odgovori": [
+            "100 m/s²",
+            "4 m/s²",
+            "0,25 m/s²",
+            "15 m/s²"
+          ],
+          "tocno": 1,
+          "objasnjenje": "a = F / m = 20 / 5 = 4 m/s²."
+        },
+        {
+          "pitanje": "Sanduk mase 10 kg guraš silom 50 N, a trenje je 30 N. Kolika je akceleracija?",
+          "odgovori": [
+            "5 m/s²",
+            "8 m/s²",
+            "2 m/s²",
+            "3 m/s²"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Rezultantna sila 50 − 30 = 20 N, a = 20 / 10 = 2 m/s²."
+        },
+        {
+          "pitanje": "Zašto se sile akcije i reakcije ne poništavaju?",
+          "odgovori": [
+            "Jer nisu jednake",
+            "Jer djeluju na različita tijela",
+            "Jer djeluju u istom smjeru",
+            "Ipak se poništavaju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Poništavaju se samo sile na isto tijelo, a akcija i reakcija djeluju na dva različita tijela."
+        },
+        {
+          "pitanje": "Koji zakon objašnjava let rakete?",
+          "odgovori": [
+            "Prvi",
+            "Drugi",
+            "Treći",
+            "Zakon gravitacije"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Raketa gura plinove, plinovi guraju raketu: akcija i reakcija."
+        }
+      ]
+    },
+    {
+      "naslov": "Trenje i zadaci",
+      "lekcije": [
+        {
+          "id": "trenje",
+          "naslov": "Trenje",
+          "minuta": 8,
+          "sadrzaj": "**Trenje** je sila koja se suprotstavlja klizanju jedne površine po drugoj.\n\n## Formula\n\n> **F_tr = μ · N**\n\n- **μ** (mi): faktor trenja, ovisi o materijalima (nema jedinicu)\n- **N**: sila kojom podloga djeluje na tijelo. Na vodoravnoj podlozi bez drugih okomitih sila N = G = m · g.\n\n| Materijali | μ (približno) |\n|---|---|\n| guma na suhom asfaltu | 0,7 do 0,8 |\n| guma na mokrom asfaltu | 0,4 do 0,5 |\n| drvo po drvu | 0,3 |\n| čelik po ledu | 0,02 |\n\n## Primjer\n\nSanduk mase 30 kg klizi po podu, μ = 0,3, g = 10 m/s².\n\n- N = m · g = 300 N\n- F_tr = 0,3 · 300 = **90 N**\n\n## Trenje nije samo \"loše\"\n\nBez trenja ne bismo mogli hodati (stopala bi proklizavala), auto ne bi mogao ni krenuti ni zakočiti, čvorovi bi se odvezali. ==Trenje nam istovremeno smeta i treba.==\n\n> Zato je kočni put na mokroj cesti dulji: manji μ znači manju silu trenja, pa manju usporavajuću akceleraciju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Trenje",
+              "url": "https://hr.wikipedia.org/wiki/Trenje"
+            },
+            {
+              "naziv": "Wikipedia (en): Friction",
+              "url": "https://en.wikipedia.org/wiki/Friction"
+            }
+          ]
+        },
+        {
+          "id": "postupak",
+          "naslov": "Kako riješiti zadatak iz dinamike",
+          "minuta": 9,
+          "sadrzaj": "Gotovo svaki zadatak iz dinamike rješava se istim receptom.\n\n## Recept u 5 koraka\n\n1. **Nacrtaj tijelo** kao kvadratić ili točku.\n2. **Ucrtaj sve sile** strelicama: težina, podloga, trenje, vučna sila, napetost.\n3. **Odaberi smjer** gibanja kao pozitivan.\n4. **Rezultantna sila**: sile u smjeru gibanja s plusom, suprotne s minusom.\n5. **Uvrsti u F = m · a** i riješi.\n\n## Primjer\n\nKonj vuče saonice mase 200 kg silom 600 N po snijegu. μ = 0,1, g = 10 m/s². Kolika je akceleracija?\n\n- Težina: G = 200 · 10 = 2000 N, pa je N = 2000 N\n- Trenje: F_tr = 0,1 · 2000 = 200 N\n- Rezultantna: 600 − 200 = 400 N\n- a = 400 / 200 = **2 m/s²**\n\n## Primjer: stalna brzina\n\nKolikom silom treba vući te saonice da idu **stalnom** brzinom?\n\nStalna brzina znači a = 0, pa rezultantna sila mora biti 0. Vučna sila = trenje = **200 N**.\n\n==Ključ: \"stalna brzina\" ili \"miruje\" u zadatku uvijek znači da je rezultantna sila nula.==\n\n> Provjeri jedinice na kraju: N / kg = m/s². Ako ti ispadne nešto drugo, negdje je greška.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Newtonovi zakoni gibanja",
+              "url": "https://hr.wikipedia.org/wiki/Newtonovi_zakoni_gibanja"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Sanduk mase 20 kg klizi po podu, μ = 0,5, g = 10 m/s². Kolika je sila trenja?",
+          "odgovori": [
+            "10 N",
+            "100 N",
+            "40 N",
+            "200 N"
+          ],
+          "tocno": 1,
+          "objasnjenje": "F_tr = μ · m · g = 0,5 · 20 · 10 = 100 N."
+        },
+        {
+          "pitanje": "Što u zadatku znači \"tijelo se giba stalnom brzinom\"?",
+          "odgovori": [
+            "Akceleracija je g",
+            "Rezultantna sila je nula",
+            "Nema trenja",
+            "Sila je jednaka težini"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Stalna brzina znači a = 0, pa po F = m · a rezultantna sila mora biti 0."
+        },
+        {
+          "pitanje": "Zašto je kočni put dulji na mokroj cesti?",
+          "odgovori": [
+            "Auto je teži",
+            "Faktor trenja je manji",
+            "Gravitacija je manja",
+            "Motor je slabiji"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Manji μ znači manju silu trenja, pa auto sporije usporava."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
