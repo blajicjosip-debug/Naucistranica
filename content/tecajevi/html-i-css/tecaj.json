@@ -1,0 +1,187 @@
+{
+  "tema": "html-i-css",
+  "naslov": "HTML i CSS: prva web stranica",
+  "podnaslov": "Kako je građena web stranica: HTML za sadržaj, CSS za izgled i kako napraviti svoju prvu stranicu.",
+  "kategorija": "Informatika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 4,
+  "napomena": "Za ovaj tečaj trebaš samo preglednik i bilo koji uređivač teksta (npr. VS Code). Napravi datoteku index.html, otvori je dvoklikom i mijenjaj kod dok gledaš što se događa.",
+  "kljucneRijeci": [
+    "html",
+    "css",
+    "web stranica",
+    "web",
+    "izrada web stranice",
+    "frontend",
+    "tagovi",
+    "oznake",
+    "informatika",
+    "programiranje",
+    "web dizajn",
+    "flexbox"
+  ],
+  "moduli": [
+    {
+      "naslov": "HTML",
+      "lekcije": [
+        {
+          "id": "struktura",
+          "naslov": "Građa HTML dokumenta",
+          "minuta": 9,
+          "sadrzaj": "**HTML** (HyperText Markup Language) opisuje **sadržaj i strukturu** stranice: što je naslov, što odlomak, gdje je slika. ==HTML nije programski jezik nego jezik za označavanje.==\n\n## Oznake (tagovi)\n\nSadržaj se omata oznakama u šiljastim zagradama:\n\n```html\n<p>Ovo je odlomak.</p>\n```\n\n- `<p>` je **početna**, a `</p>` **završna** oznaka\n- sve zajedno je **element**\n\n## Osnovni kostur\n\n```html\n<!DOCTYPE html>\n<html lang=\"hr\">\n  <head>\n    <meta charset=\"UTF-8\">\n    <title>Moja prva stranica</title>\n  </head>\n  <body>\n    <h1>Bok, svijete!</h1>\n    <p>Ovo je moja prva web stranica.</p>\n  </body>\n</html>\n```\n\n| Dio | Uloga |\n|---|---|\n| `<!DOCTYPE html>` | kaže pregledniku da je ovo HTML5 |\n| `<head>` | podaci o stranici (naslov kartice, kodna stranica) |\n| `<body>` | sve što se vidi na stranici |\n\n`<meta charset=\"UTF-8\">` je važan za nas: bez njega se č, ć, ž, š i đ mogu prikazati kao čudni znakovi.\n\n> Spremi ovo kao **index.html** i otvori u pregledniku. Upravo si napravio web stranicu!",
+          "izvori": [
+            {
+              "naziv": "MDN: HTML basics",
+              "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content"
+            },
+            {
+              "naziv": "MDN Web Docs: HTML",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+            }
+          ]
+        },
+        {
+          "id": "elementi",
+          "naslov": "Najvažniji elementi",
+          "minuta": 10,
+          "sadrzaj": "## Naslovi i tekst\n\n```html\n<h1>Glavni naslov</h1>\n<h2>Podnaslov</h2>\n<p>Odlomak s <strong>podebljanim</strong> i <em>kosim</em> tekstom.</p>\n```\n\nNaslova ima šest razina, od `<h1>` do `<h6>`. ==Na stranici bi trebao biti samo jedan `<h1>`.==\n\n## Poveznice\n\n```html\n<a href=\"https://hr.wikipedia.org\">Otvori Wikipediju</a>\n```\n\n`href` je **atribut**: dodatni podatak o elementu, upisan u početnu oznaku.\n\n## Slike\n\n```html\n<img src=\"macka.jpg\" alt=\"Siva mačka spava na kauču\">\n```\n\n`<img>` nema završnu oznaku. **alt** je opis slike za slijepe korisnike i za slučaj da se slika ne učita. Uvijek ga napiši.\n\n## Popisi\n\n```html\n<ul>\n  <li>mlijeko</li>\n  <li>kruh</li>\n</ul>\n```\n\n`<ul>` je popis s točkama, `<ol>` numerirani popis, a `<li>` stavka.\n\n## Spremnici za raspored\n\n| Element | Značenje |\n|---|---|\n| `<header>` | zaglavlje |\n| `<nav>` | navigacija |\n| `<main>` | glavni sadržaj |\n| `<section>` | cjelina sadržaja |\n| `<footer>` | podnožje |\n| `<div>` | opći spremnik bez posebnog značenja |\n\n> Koristi element prema **značenju**, a ne prema izgledu. Izgled se rješava CSS-om.",
+          "izvori": [
+            {
+              "naziv": "MDN Web Docs: HTML",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što opisuje HTML?",
+          "odgovori": [
+            "Izgled stranice",
+            "Sadržaj i strukturu stranice",
+            "Bazu podataka",
+            "Animacije"
+          ],
+          "tocno": 1,
+          "objasnjenje": "HTML opisuje sadržaj i strukturu, a CSS izgled."
+        },
+        {
+          "pitanje": "Koji element stvara poveznicu?",
+          "odgovori": [
+            "<link>",
+            "<a>",
+            "<href>",
+            "<p>"
+          ],
+          "tocno": 1,
+          "objasnjenje": "<a href=\"…\"> je poveznica."
+        },
+        {
+          "pitanje": "Čemu služi atribut alt kod slike?",
+          "odgovori": [
+            "Određuje veličinu",
+            "Opisuje sliku ako se ne vidi ili za čitače zaslona",
+            "Mijenja boju",
+            "Nema svrhe"
+          ],
+          "tocno": 1,
+          "objasnjenje": "alt je tekstni opis slike."
+        },
+        {
+          "pitanje": "Što radi <meta charset=\"UTF-8\">?",
+          "odgovori": [
+            "Ubrzava stranicu",
+            "Omogućuje ispravan prikaz znakova poput č i ć",
+            "Dodaje naslov",
+            "Učitava CSS"
+          ],
+          "tocno": 1,
+          "objasnjenje": "UTF-8 kodiranje prikazuje sve znakove."
+        }
+      ]
+    },
+    {
+      "naslov": "CSS",
+      "lekcije": [
+        {
+          "id": "css",
+          "naslov": "Osnove CSS-a",
+          "minuta": 10,
+          "sadrzaj": "**CSS** (Cascading Style Sheets) određuje **izgled**: boje, fontove, razmake, raspored.\n\n## Pravilo\n\n```css\nh1 {\n  color: navy;\n  font-size: 32px;\n}\n```\n\n- `h1` je **selektor**: na što se pravilo odnosi\n- `color: navy;` je **deklaracija**: svojstvo i vrijednost\n\n## Kako povezati CSS\n\nNajbolje u zasebnoj datoteci, npr. **stil.css**, povezanoj u `<head>`:\n\n```html\n<link rel=\"stylesheet\" href=\"stil.css\">\n```\n\n## Selektori\n\n| Selektor | Primjer | Odnosi se na |\n|---|---|---|\n| element | `p` | sve odlomke |\n| klasa | `.istaknuto` | elemente s `class=\"istaknuto\"` |\n| id | `#glavni` | element s `id=\"glavni\"` |\n\n==Klase su najkorisnije: istu klasu možeš dati mnogim elementima.==\n\n## Najčešća svojstva\n\n```css\n.kartica {\n  background: #f5f5f5;     /* boja pozadine */\n  color: #222;             /* boja teksta */\n  font-family: Arial, sans-serif;\n  padding: 16px;           /* unutarnji razmak */\n  margin: 12px 0;          /* vanjski razmak */\n  border: 1px solid #ddd;  /* rub */\n  border-radius: 8px;      /* zaobljeni kutovi */\n}\n```\n\n## Model kutije\n\nSvaki element je **kutija**: sadržaj, oko njega **padding** (unutarnji razmak), pa **border** (rub), pa **margin** (vanjski razmak do drugih elemenata).",
+          "izvori": [
+            {
+              "naziv": "MDN Web Docs: CSS",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+            }
+          ]
+        },
+        {
+          "id": "raspored",
+          "naslov": "Raspored s Flexboxom",
+          "minuta": 9,
+          "sadrzaj": "Kako staviti elemente jedan do drugoga? Najlakše s **Flexboxom**.\n\n```css\n.izbornik {\n  display: flex;\n  gap: 16px;\n  justify-content: center;\n  align-items: center;\n}\n```\n\n```html\n<nav class=\"izbornik\">\n  <a href=\"/\">Početna</a>\n  <a href=\"/o-meni\">O meni</a>\n  <a href=\"/kontakt\">Kontakt</a>\n</nav>\n```\n\n| Svojstvo | Što radi |\n|---|---|\n| `display: flex` | djeca se slažu u red |\n| `gap` | razmak između djece |\n| `justify-content` | raspored po glavnoj osi (center, space-between…) |\n| `align-items` | poravnanje po poprečnoj osi |\n| `flex-direction: column` | slaže u stupac umjesto u red |\n\n## Prilagodba mobitelu\n\nVećina ljudi stranice gleda na mobitelu. Dvije stvari su obavezne:\n\n1. u `<head>` dodaj:\n\n```html\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n```\n\n2. koristi **media query** da promijeniš raspored na uskim ekranima:\n\n```css\n@media (max-width: 600px) {\n  .izbornik { flex-direction: column; }\n}\n```\n\n==Bez viewport oznake mobitel prikaže stranicu sitno, kao da je ekran računala.==\n\n## Što dalje\n\nKad savladaš HTML i CSS, sljedeći korak je **JavaScript**, koji stranici dodaje ponašanje: klikove, animacije, podatke s interneta.\n\n> Projekt za vježbu: napravi svoju \"osobnu\" stranicu s naslovom, fotografijom, kratkim opisom, popisom hobija i poveznicama.",
+          "izvori": [
+            {
+              "naziv": "MDN Web Docs: CSS",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+            },
+            {
+              "naziv": "MDN: Flexbox",
+              "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kako se u CSS-u označava klasa \"gumb\"?",
+          "odgovori": [
+            "#gumb",
+            "gumb",
+            "*gumb",
+            ".gumb"
+          ],
+          "tocno": 3,
+          "objasnjenje": "Klase počinju točkom."
+        },
+        {
+          "pitanje": "Što je padding?",
+          "odgovori": [
+            "Vanjski razmak",
+            "Unutarnji razmak između sadržaja i ruba",
+            "Debljina ruba",
+            "Boja pozadine"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Padding je unutarnji razmak."
+        },
+        {
+          "pitanje": "Koje svojstvo slaže djecu elementa u red?",
+          "odgovori": [
+            "display: flex",
+            "position: row",
+            "float: list",
+            "align: row"
+          ],
+          "tocno": 0,
+          "objasnjenje": "display: flex pretvara element u flex spremnik."
+        },
+        {
+          "pitanje": "Što se dogodi bez viewport meta oznake na mobitelu?",
+          "odgovori": [
+            "Ništa",
+            "Stranica se prikaže sitno, kao na računalu",
+            "Stranica se ne učita",
+            "Nestanu slike"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Mobitel tada simulira široki ekran."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
