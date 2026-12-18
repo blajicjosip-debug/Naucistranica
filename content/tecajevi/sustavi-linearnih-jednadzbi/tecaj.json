@@ -1,0 +1,160 @@
+{
+  "tema": "sustavi-linearnih-jednadzbi",
+  "naslov": "Sustavi linearnih jednadžbi",
+  "podnaslov": "Dvije jednadžbe, dvije nepoznanice: metoda supstitucije, suprotnih koeficijenata i problemski zadaci.",
+  "kategorija": "Matematika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Svako rješenje provjeri uvrštavanjem u OBJE jednadžbe. Traje 30 sekundi i hvata gotovo sve greške.",
+  "kljucneRijeci": [
+    "sustav jednadzbi",
+    "sustav jednadžbi",
+    "sustavi linearnih jednadzbi",
+    "sustavi linearnih jednadžbi",
+    "dvije nepoznanice",
+    "metoda supstitucije",
+    "metoda suprotnih koeficijenata",
+    "jednadzbe",
+    "jednadžbe",
+    "matematika",
+    "8. razred",
+    "problemski zadaci"
+  ],
+  "moduli": [
+    {
+      "naslov": "Metode rješavanja",
+      "lekcije": [
+        {
+          "id": "supstitucija",
+          "naslov": "Metoda supstitucije",
+          "minuta": 9,
+          "sadrzaj": "**Sustav** su dvije (ili više) jednadžbi koje moraju vrijediti **istovremeno**. Rješenje je par brojeva (x, y) koji zadovoljava obje.\n\n## Ideja\n\n==Iz jedne jednadžbe izrazi jednu nepoznanicu i uvrsti je u drugu.== Tako dobiješ jednu jednadžbu s jednom nepoznanicom.\n\n## Primjer\n\nx + y = 10\n2x − y = 5\n\n1. Iz prve: **y = 10 − x**\n2. Uvrsti u drugu: 2x − (10 − x) = 5\n3. Riješi: 2x − 10 + x = 5, pa 3x = 15, **x = 5**\n4. Vrati se: y = 10 − 5 = **5**\n\n**Rješenje: (5, 5)**\n\n**Provjera:** 5 + 5 = 10 ✓, 2 · 5 − 5 = 5 ✓\n\n## Kada je ova metoda zgodna\n\nKad je u nekoj jednadžbi nepoznanica **bez koeficijenta** (x ili y \"sam\"), lako ga je izraziti.\n\n> Pazi na zagrade kod uvrštavanja: −(10 − x) = −10 + x. Zaboravljen minus ispred zagrade najčešća je greška.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Sustav linearnih jednadžbi",
+              "url": "https://hr.wikipedia.org/wiki/Sustav_linearnih_jednad%C5%BEbi"
+            },
+            {
+              "naziv": "Wikipedia (en): System of linear equations",
+              "url": "https://en.wikipedia.org/wiki/System_of_linear_equations"
+            }
+          ]
+        },
+        {
+          "id": "suprotni",
+          "naslov": "Metoda suprotnih koeficijenata",
+          "minuta": 9,
+          "sadrzaj": "## Ideja\n\n==Pomnoži jednadžbe tako da uz jednu nepoznanicu dobiješ suprotne brojeve, pa ih zbroji.== Ta nepoznanica tada nestane.\n\n## Primjer 1\n\n3x + 2y = 16\n5x − 2y = 16\n\nUz y već stoje +2 i −2. Zbroji jednadžbe:\n\n8x = 32, pa je **x = 4**\n\nUvrsti u prvu: 12 + 2y = 16, pa je **y = 2**\n\n**Rješenje: (4, 2)**\n\n## Primjer 2\n\n2x + 3y = 12\n3x + 2y = 13\n\nDa se ukloni x: prvu pomnoži s 3, drugu s −2:\n\n6x + 9y = 36\n−6x − 4y = −26\n\nZbroji: 5y = 10, pa je **y = 2**\n\nUvrsti: 2x + 6 = 12, pa je **x = 3**\n\n**Rješenje: (3, 2)**. Provjera u drugoj: 9 + 4 = 13 ✓\n\n## Broj rješenja\n\n| Što se dogodi u računu | Značenje | Grafički |\n|---|---|---|\n| dobiješ x i y | jedno rješenje | pravci se sijeku |\n| dobiješ npr. 0 = 5 | nema rješenja | pravci su paralelni |\n| dobiješ 0 = 0 | beskonačno rješenja | pravci se podudaraju |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): System of linear equations",
+              "url": "https://en.wikipedia.org/wiki/System_of_linear_equations"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Riješi: x + y = 7, x − y = 1",
+          "odgovori": [
+            "(4, 3)",
+            "(3, 4)",
+            "(5, 2)",
+            "(6, 1)"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Zbroj: 2x = 8, x = 4, y = 3."
+        },
+        {
+          "pitanje": "Riješi: y = 2x, x + y = 9",
+          "odgovori": [
+            "(3, 6)",
+            "(6, 3)",
+            "(2, 7)",
+            "(4, 5)"
+          ],
+          "tocno": 0,
+          "objasnjenje": "x + 2x = 9, x = 3, y = 6."
+        },
+        {
+          "pitanje": "Što znači ako u računu dobiješ 0 = 4?",
+          "odgovori": [
+            "Rješenje je 0",
+            "Sustav nema rješenja",
+            "Beskonačno rješenja",
+            "x = 4"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kontradikcija: pravci su paralelni."
+        },
+        {
+          "pitanje": "Kojom metodom je najlakše riješiti 2x + y = 5, 3x − y = 10?",
+          "odgovori": [
+            "Supstitucijom jer y nema koeficijent",
+            "Suprotnim koeficijentima jer su uz y +1 i −1",
+            "Obje su jednako dobre",
+            "Ne može se riješiti"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Obje metode ovdje rade brzo; rješenje je (3, −1)."
+        }
+      ]
+    },
+    {
+      "naslov": "Problemski zadaci",
+      "lekcije": [
+        {
+          "id": "problemi",
+          "naslov": "Od teksta do sustava",
+          "minuta": 10,
+          "sadrzaj": "Najteži dio nije račun nego **prevođenje teksta u jednadžbe**.\n\n## Postupak\n\n1. Označi nepoznanice: \"neka je x = …, y = …\"\n2. Iz teksta napiši **dvije** jednadžbe.\n3. Riješi sustav.\n4. ==Provjeri ima li rješenje smisla== (broj ljudi ne može biti negativan ili 2,5).\n5. Odgovori rečenicom.\n\n## Primjer 1: ulaznice\n\nU kino je ušlo 120 ljudi. Ulaznica za odrasle stoji 8 €, za djecu 5 €. Ukupno je naplaćeno 780 €. Koliko je bilo odraslih, a koliko djece?\n\n- x = broj odraslih, y = broj djece\n- x + y = 120\n- 8x + 5y = 780\n\nIz prve y = 120 − x, uvrsti: 8x + 600 − 5x = 780, pa 3x = 180, **x = 60**, **y = 60**.\n\n**Odgovor:** bilo je 60 odraslih i 60 djece. Provjera: 480 + 300 = 780 ✓\n\n## Primjer 2: godine\n\nOtac je 4 puta stariji od sina. Za 20 godina bit će dvostruko stariji. Koliko im je godina?\n\n- o = 4s\n- o + 20 = 2(s + 20)\n\nUvrsti: 4s + 20 = 2s + 40, pa 2s = 20, **s = 10**, **o = 40**.\n\n## Primjer 3: smjese\n\nTreba 10 L soka s 30 % voća, a imaš sokove s 20 % i 50 %. Koliko kojeg?\n\n- x + y = 10\n- 0,2x + 0,5y = 0,3 · 10 = 3\n\nIz prve x = 10 − y: 2 − 0,2y + 0,5y = 3, pa 0,3y = 1, y ≈ **3,33 L** (50 %), x ≈ **6,67 L** (20 %).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): System of linear equations",
+              "url": "https://en.wikipedia.org/wiki/System_of_linear_equations"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Zbroj dvaju brojeva je 30, a razlika 6. Koji su to brojevi?",
+          "odgovori": [
+            "18 i 12",
+            "20 i 10",
+            "16 i 14",
+            "24 i 6"
+          ],
+          "tocno": 0,
+          "objasnjenje": "x + y = 30, x − y = 6: x = 18, y = 12."
+        },
+        {
+          "pitanje": "U dvorištu su kokoši i zečevi: ukupno 10 glava i 28 nogu. Koliko je zečeva?",
+          "odgovori": [
+            "4",
+            "6",
+            "3",
+            "5"
+          ],
+          "tocno": 0,
+          "objasnjenje": "k + z = 10, 2k + 4z = 28: z = 4."
+        },
+        {
+          "pitanje": "Što je prvi korak u problemskom zadatku?",
+          "odgovori": [
+            "Odmah računati",
+            "Označiti nepoznanice",
+            "Pogađati rješenje",
+            "Nacrtati graf"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prvo jasno označi što je x, a što y."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
