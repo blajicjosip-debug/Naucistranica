@@ -1,0 +1,201 @@
+{
+  "tema": "humanizam-i-renesansa-u-hrvatskoj",
+  "naslov": "Humanizam i renesansa u hrvatskoj književnosti",
+  "podnaslov": "Marulić, Držić, Hektorović, Lucić i Zoranić: zlatno doba hrvatske književnosti u 15. i 16. stoljeću.",
+  "kategorija": "Hrvatski jezik",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Na maturi se često traži da prepoznaš pisca po ulomku. Zapamti po jedan prepoznatljiv detalj: Judita i Holoferno, Dundo Maroje i Pomet, Ribanje i Paskoj i Nikola.",
+  "kljucneRijeci": [
+    "renesansa",
+    "humanizam",
+    "marulić",
+    "marulic",
+    "judita",
+    "držić",
+    "drzic",
+    "dundo maroje",
+    "hektorović",
+    "hektorovic",
+    "ribanje i ribarsko prigovaranje",
+    "lucić",
+    "zoranić",
+    "planine",
+    "petrarkizam",
+    "lektira",
+    "matura",
+    "književnost"
+  ],
+  "moduli": [
+    {
+      "naslov": "Humanizam i Marulić",
+      "lekcije": [
+        {
+          "id": "obiljezja",
+          "naslov": "Humanizam i renesansa: obilježja",
+          "minuta": 8,
+          "sadrzaj": "**Humanizam** (15. st.) i **renesansa** (15. i 16. st.) nastali su u Italiji. Renesansa znači \"preporod\", a misli se na preporod antičke kulture.\n\n==U središtu više nije samo Bog, nego čovjek: njegove sposobnosti, ljepota i znanje.==\n\n| Pojam | Značenje |\n|---|---|\n| **humanizam** | proučavanje antičkih pisaca, pisanje na latinskom |\n| **renesansa** | umjetnost i književnost na narodnim jezicima, ideal skladnog čovjeka |\n| **petrarkizam** | ljubavna lirika po uzoru na Petrarku: idealizirana, nedostižna dragana |\n\n## Hrvatski humanisti (pisali latinski)\n\n- **Ivan Česmički** (Janus Pannonius): pjesnik, epigrami\n- **Juraj Šižgorić**: prva tiskana zbirka latinskih pjesama hrvatskog pisca (1477.)\n- **Marko Marulić** pisao je i latinski i hrvatski\n\n## Središta hrvatske renesanse\n\n| Središte | Pisci |\n|---|---|\n| **Split** | Marko Marulić |\n| **Hvar** | Hanibal Lucić, Petar Hektorović |\n| **Zadar** | Petar Zoranić |\n| **Dubrovnik** | Šiško Menčetić, Džore Držić, Marin Držić, Mavro Vetranović |\n\nNajstariji zbornik hrvatske petrarkističke lirike je **Ranjinin zbornik** (1507.), u kojem su pjesme Menčetića i Džore Držića.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Croatian literature",
+              "url": "https://en.wikipedia.org/wiki/Croatian_literature"
+            },
+            {
+              "naziv": "Wikipedia (en): Renaissance humanism",
+              "url": "https://en.wikipedia.org/wiki/Renaissance_humanism"
+            }
+          ]
+        },
+        {
+          "id": "marulic",
+          "naslov": "Marko Marulić i Judita",
+          "minuta": 9,
+          "sadrzaj": "**Marko Marulić** (1450. – 1524.), Splićanin, zove se **\"otac hrvatske književnosti\"**.\n\n## Judita\n\nEp **Judita** napisan je **1501.**, a tiskan **1521.** u Veneciji. To je ==prvo umjetničko djelo tiskano na hrvatskom jeziku== (na čakavštini).\n\n| Obilježje | Judita |\n|---|---|\n| vrsta | ep u šest pjevanja |\n| stih | dvostruko rimovani dvanaesterac |\n| izvor | biblijska knjiga o Juditi |\n| uzor | antički epovi (Vergilije) |\n\n### Radnja\n\nAsirski vojskovođa **Holoferno** opsjeda židovski grad **Betuliju**. Grad je pred predajom zbog žeđi. Mlada udovica **Judita** uz Božju pomoć ode u neprijateljski tabor, opije Holoferna i **odrubi mu glavu**. Asirci bez vođe bježe, a grad je spašen.\n\n### Smisao\n\nMarulić u posveti kaže da je ep napisao da ga razumiju oni koji ne znaju latinski. U pozadini je **turska opasnost**: Holoferno predstavlja Turke koji prijete hrvatskim krajevima, a Judita pokazuje da se uz vjeru i hrabrost može pobijediti jačeg.\n\n## Ostala djela\n\n- **Molitva suprotiva Turkom**: pjesma protiv turske opasnosti\n- **Suzana**: ep o čednoj Suzani\n- latinska djela (npr. *De institutione bene vivendi*) prevođena su i čitana po cijeloj Europi",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Marko Marulić",
+              "url": "https://hr.wikipedia.org/wiki/Marko_Maruli%C4%87"
+            },
+            {
+              "naziv": "Wikipedia (en): Judita",
+              "url": "https://en.wikipedia.org/wiki/Judita"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je u središtu renesanse?",
+          "odgovori": [
+            "Samo Bog",
+            "Čovjek i njegove sposobnosti",
+            "Vojska",
+            "Priroda bez ljudi"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Renesansa stavlja čovjeka u središte."
+        },
+        {
+          "pitanje": "Koje je godine Judita tiskana?",
+          "odgovori": [
+            "1501.",
+            "1521.",
+            "1483.",
+            "1556."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Napisana 1501., tiskana 1521. u Veneciji."
+        },
+        {
+          "pitanje": "Koga Judita ubija?",
+          "odgovori": [
+            "Pometa",
+            "Holoferna",
+            "Marula",
+            "Nikolu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Judita odrubljuje glavu Holofernu."
+        },
+        {
+          "pitanje": "Kako se zove najstariji zbornik hrvatske petrarkističke lirike?",
+          "odgovori": [
+            "Ranjinin zbornik",
+            "Misal kneza Novaka",
+            "Planine",
+            "Robinja"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Ranjinin zbornik iz 1507."
+        }
+      ]
+    },
+    {
+      "naslov": "Renesansni pisci",
+      "lekcije": [
+        {
+          "id": "drzic",
+          "naslov": "Marin Držić",
+          "minuta": 9,
+          "sadrzaj": "**Marin Držić** (oko 1508. – 1567.), Dubrovčanin, najveći je hrvatski komediograf.\n\n## Dundo Maroje\n\nKomedija **Dundo Maroje** izvedena je oko **1551.**, napisana u **prozi**.\n\n### Radnja\n\nBogati dubrovački trgovac **Maroje** poslao je sina **Mara** u Italiju s 5000 dukata da trguje. Maro je sve potrošio na kurtizanu **Lauru** u Rimu. Otac dolazi u Rim da spasi novac.\n\n| Lik | Tko je |\n|---|---|\n| **Dundo Maroje** | škrti otac koji grčevito čuva novac |\n| **Maro** | rasipni sin |\n| **Pomet** | sluga, najpametniji lik u djelu |\n| **Laura** | kurtizana |\n| **Petrunjela** | sluškinja |\n| **Bokčilo** | Marojev sluga |\n\n==Pomet je najvažniji lik: sluga koji se prilagođava svakoj situaciji i živi po pravilu \"tko zna bolje, ima bolje\".==\n\nU **prologu** Dugi Nos govori o ljudima \"nazbilj\" (pametnima) i ljudima \"nahvao\" (ispraznima). Djelo kritizira škrtost, rasipnost i licemjerje.\n\n## Ostala djela\n\n| Djelo | Vrsta |\n|---|---|\n| **Novela od Stanca** | farsa: dubrovački mladići se šale sa seljakom Stancem |\n| **Skup** | komedija o škrcu Skupu (po Plautu) |\n| **Tirena** | pastirska igra |\n| **Hekuba** | tragedija |\n\nDržić je pisao i urotnička pisma Medicima protiv dubrovačke vlastele, a umro je u Veneciji.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Marin Držić",
+              "url": "https://hr.wikipedia.org/wiki/Marin_Dr%C5%BEi%C4%87"
+            },
+            {
+              "naziv": "Wikipedia (en): Marin Držić",
+              "url": "https://en.wikipedia.org/wiki/Marin_Dr%C5%BEi%C4%87"
+            }
+          ]
+        },
+        {
+          "id": "ostali",
+          "naslov": "Hektorović, Lucić i Zoranić",
+          "minuta": 8,
+          "sadrzaj": "## Petar Hektorović (1487. – 1572.)\n\n**Ribanje i ribarsko prigovaranje** (1556.): putopisna poslanica o tri dana ribarenja s dvojicom ribara, **Paskojem** i **Nikolom**, plovidbom od Starigrada na Hvaru do Šolte i natrag.\n\n- spjevano u dvostruko rimovanom dvanaestercu\n- ribari razgovaraju o mudrosti, pričaju zagonetke i pjevaju\n- ==u djelu su zapisane i notne bugarštice, među prvim zapisima hrvatske narodne pjesme==\n\n## Hanibal Lucić (oko 1485. – 1553.)\n\n**Robinja**: prva hrvatska svjetovna drama. Ban Derenčin oslobađa iz ropstva Turkinju koja je zapravo kći hrvatskog bana. Lucić je pisao i ljubavne pjesme (*Jur nijedna na svit vila*).\n\n## Petar Zoranić (1508. – prije 1569.)\n\n**Planine** (napisane 1536., tiskane 1569.): ==prvi hrvatski roman==, pastoralni roman.\n\nPripovjedač, zaljubljeni pastir, putuje planinama oko Zadra da se izliječi od ljubavi. Na putu susreće vile i pastire. U djelu je i domoljubna alegorija: vila **Hrvatica** tuži se nad propašću domovine pred Turcima.\n\n## Pregled\n\n| Pisac | Djelo | Važnost |\n|---|---|---|\n| Marulić | Judita (1521.) | prvo tiskano umjetničko djelo na hrvatskom |\n| Lucić | Robinja | prva hrvatska svjetovna drama |\n| Zoranić | Planine | prvi hrvatski roman |\n| Hektorović | Ribanje i ribarsko prigovaranje | ribarska ekloga, zapisi narodnih pjesama |\n| Držić | Dundo Maroje | vrhunac renesansne komedije |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Croatian literature",
+              "url": "https://en.wikipedia.org/wiki/Croatian_literature"
+            },
+            {
+              "naziv": "Wikipedia (en): Petar Hektorović",
+              "url": "https://en.wikipedia.org/wiki/Petar_Hektorovi%C4%87"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Tko je najpametniji lik u Dundu Maroju?",
+          "odgovori": [
+            "Maro",
+            "Pomet",
+            "Dundo Maroje",
+            "Bokčilo"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pomet je sluga koji se snalazi u svakoj situaciji."
+        },
+        {
+          "pitanje": "Kako se zovu ribari u Hektorovićevu djelu?",
+          "odgovori": [
+            "Paskoj i Nikola",
+            "Pomet i Bokčilo",
+            "Maro i Maroje",
+            "Stanac i Miho"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Ribari su Paskoj i Nikola."
+        },
+        {
+          "pitanje": "Koje je djelo prvi hrvatski roman?",
+          "odgovori": [
+            "Judita",
+            "Robinja",
+            "Planine",
+            "Dundo Maroje"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Zoranićeve Planine su prvi hrvatski roman."
+        },
+        {
+          "pitanje": "Tko je napisao Robinju?",
+          "odgovori": [
+            "Hanibal Lucić",
+            "Petar Zoranić",
+            "Marin Držić",
+            "Šiško Menčetić"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Robinja je Lucićeva drama."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
