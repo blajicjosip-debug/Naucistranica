@@ -1,0 +1,182 @@
+{
+  "tema": "ustav-i-vlast-u-hrvatskoj",
+  "naslov": "Ustav i vlast u Hrvatskoj",
+  "podnaslov": "Dioba vlasti, Sabor, Vlada, Predsjednik i sudovi, izbori, lokalna samouprava i Hrvatska u EU.",
+  "kategorija": "Politika i gospodarstvo",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 1,
+  "napomena": "Napravi si tablicu: tko bira koga i na koliko godina. Sabor 4, Predsjednik 5, ustavni suci 8. To se najčešće pita.",
+  "kljucneRijeci": [
+    "ustav",
+    "vlast",
+    "sabor",
+    "vlada",
+    "predsjednik",
+    "ustavni sud",
+    "dioba vlasti",
+    "izbori",
+    "politika i gospodarstvo",
+    "pig",
+    "demokracija",
+    "županija",
+    "zupanija",
+    "europska unija",
+    "građanski odgoj"
+  ],
+  "moduli": [
+    {
+      "naslov": "Ustav i dioba vlasti",
+      "lekcije": [
+        {
+          "id": "ustav",
+          "naslov": "Ustav i temeljne vrijednosti",
+          "minuta": 8,
+          "sadrzaj": "**Ustav** je najviši pravni akt države. Svi ostali zakoni moraju biti u skladu s njim.\n\nUstav Republike Hrvatske donesen je **22. prosinca 1990.** Zbog datuma se zove i **Božićni ustav**.\n\n## Temeljne vrijednosti\n\nPrema Ustavu, najviše vrednote ustavnog poretka su, među ostalim: **sloboda, jednakost, nacionalna ravnopravnost, mir, socijalna pravda, poštivanje prava čovjeka, nepovredivost vlasništva, očuvanje prirode, vladavina prava i demokratski višestranački sustav**.\n\n==Hrvatska je, prema Ustavu, jedinstvena i nedjeljiva demokratska i socijalna država, a vlast proizlazi iz naroda.==\n\n## Što još Ustav određuje\n\n- grb, zastavu i himnu (*Lijepa naša domovino*)\n- glavni grad: **Zagreb**\n- službeni jezik i pismo: **hrvatski jezik i latinično pismo**\n- prava i slobode građana: pravo na život, slobodu govora, vjeroispovijesti, okupljanja, pravo na obrazovanje…\n\n## Važni datumi\n\n| Datum | Događaj |\n|---|---|\n| 30. svibnja 1990. | konstituiran prvi višestranački Sabor (danas **Dan državnosti**) |\n| 22. prosinca 1990. | donesen Ustav |\n| 25. lipnja 1991. | odluka o samostalnosti |\n| 8. listopada 1991. | raskid svih državnopravnih veza s Jugoslavijom |\n| 15. siječnja 1992. | međunarodno priznanje država EU |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Constitution of Croatia",
+              "url": "https://en.wikipedia.org/wiki/Constitution_of_Croatia"
+            },
+            {
+              "naziv": "Ustavni sud Republike Hrvatske",
+              "url": "https://www.usud.hr/"
+            }
+          ]
+        },
+        {
+          "id": "dioba",
+          "naslov": "Dioba vlasti",
+          "minuta": 9,
+          "sadrzaj": "Da nitko ne bi imao svu moć, vlast je podijeljena na tri grane koje se međusobno nadziru. Ideju je razradio francuski filozof **Montesquieu** (18. st.).\n\n| Vlast | Tko | Što radi |\n|---|---|---|\n| **zakonodavna** | **Hrvatski sabor** | donosi zakone i proračun |\n| **izvršna** | **Vlada** (i dijelom Predsjednik) | provodi zakone, upravlja državom |\n| **sudbena** | **sudovi** | sude prema zakonima, neovisni su |\n\n==Dioba vlasti sprječava zlouporabu moći: svaka grana ograničava druge dvije.==\n\n## Hrvatski sabor\n\n- predstavničko tijelo građana, **jednodoman** (jedan dom)\n- Ustav propisuje najmanje 100, a najviše 160 zastupnika; trenutno ih je **151**\n- zastupnici se biraju na **4 godine**\n- donosi zakone, državni proračun, odlučuje o ratu i miru, nadzire Vladu\n\n## Vlada\n\n- **predsjednik Vlade** (premijer) i ministri\n- mandatar je osoba koja ima potporu većine u Saboru\n- Sabor Vladi daje **povjerenje** i može joj ga izglasati nepovjerenje\n- predlaže zakone i proračun, vodi unutarnju i vanjsku politiku\n\n## Predsjednik Republike\n\n- biraju ga građani neposredno, na **5 godina**, najviše dva puta\n- predstavlja državu u zemlji i inozemstvu\n- **vrhovni zapovjednik** oružanih snaga\n- raspisuje izbore, surađuje s Vladom u vanjskoj politici\n\n## Sudbena vlast\n\n- najviši sud: **Vrhovni sud**\n- **Ustavni sud** (13 sudaca, mandat 8 godina) ocjenjuje jesu li zakoni u skladu s Ustavom i štiti ustavna prava građana",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Politics of Croatia",
+              "url": "https://en.wikipedia.org/wiki/Politics_of_Croatia"
+            },
+            {
+              "naziv": "Hrvatski sabor",
+              "url": "https://www.sabor.hr/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kada je donesen Ustav Republike Hrvatske?",
+          "odgovori": [
+            "30. svibnja 1990.",
+            "22. prosinca 1990.",
+            "25. lipnja 1991.",
+            "15. siječnja 1992."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Božićni ustav, 22. prosinca 1990."
+        },
+        {
+          "pitanje": "Tko donosi zakone?",
+          "odgovori": [
+            "Vlada",
+            "Predsjednik",
+            "Hrvatski sabor",
+            "Ustavni sud"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Sabor je zakonodavna vlast."
+        },
+        {
+          "pitanje": "Na koliko se godina bira predsjednik Republike?",
+          "odgovori": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Predsjednik se bira na 5 godina, najviše dva puta."
+        },
+        {
+          "pitanje": "Tko ocjenjuje jesu li zakoni u skladu s Ustavom?",
+          "odgovori": [
+            "Vrhovni sud",
+            "Ustavni sud",
+            "Sabor",
+            "Vlada"
+          ],
+          "tocno": 1,
+          "objasnjenje": "To je zadaća Ustavnog suda."
+        }
+      ]
+    },
+    {
+      "naslov": "Izbori i samouprava",
+      "lekcije": [
+        {
+          "id": "izbori",
+          "naslov": "Izbori, lokalna samouprava i EU",
+          "minuta": 9,
+          "sadrzaj": "## Izbori\n\nPravo glasa imaju hrvatski državljani s navršenih **18 godina**. Izbori su opći, jednaki, neposredni i tajni.\n\n| Izbori | Za | Mandat |\n|---|---|---|\n| **parlamentarni** | zastupnike u Saboru | 4 godine |\n| **predsjednički** | predsjednika Republike | 5 godina |\n| **lokalni** | načelnike, gradonačelnike, župane i vijeća | 4 godine |\n| **europski** | zastupnike u Europskom parlamentu | 5 godina |\n\n**Parlamentarni izbori:** Hrvatska je podijeljena na 10 izbornih jedinica u kojima se bira po 14 zastupnika. Posebno se biraju zastupnici dijaspore i **nacionalnih manjina** (8 mjesta). Mjesta se dijele razmjerno glasovima, a lista mora prijeći prag od **5 %** u izbornoj jedinici.\n\n**Predsjednički izbori:** ako nitko ne dobije više od polovice glasova u prvom krugu, za dva tjedna je drugi krug između dvaju najboljih kandidata.\n\n## Referendum\n\nGrađani mogu i izravno odlučivati na **referendumu**. Primjeri: 1991. referendum o samostalnosti, 2012. referendum o ulasku u Europsku uniju.\n\n## Lokalna i područna samouprava\n\n| Razina | Broj | Čelnik |\n|---|---|---|\n| **županije** | 20 + Grad Zagreb (koji ima status županije) | župan |\n| **gradovi** | 128 | gradonačelnik |\n| **općine** | 428 | općinski načelnik |\n\n==Lokalna samouprava brine o stvarima bliskim građanima: vrtići, komunalije, lokalne ceste, prostorno uređenje.==\n\n## Hrvatska u međunarodnoj zajednici\n\n| Organizacija | Članica od |\n|---|---|\n| Ujedinjeni narodi | 1992. |\n| Vijeće Europe | 1996. |\n| NATO | 2009. |\n| **Europska unija** | **1. srpnja 2013.** |\n| euro i schengenski prostor | 1. siječnja 2023. |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Politics of Croatia",
+              "url": "https://en.wikipedia.org/wiki/Politics_of_Croatia"
+            },
+            {
+              "naziv": "Wikipedia (en): Counties of Croatia",
+              "url": "https://en.wikipedia.org/wiki/Counties_of_Croatia"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "S koliko godina se stječe pravo glasa?",
+          "odgovori": [
+            "16",
+            "18",
+            "21",
+            "Ovisi o izborima"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pravo glasa imaju državljani s navršenih 18 godina."
+        },
+        {
+          "pitanje": "Koliko županija ima Hrvatska (uz Grad Zagreb)?",
+          "odgovori": [
+            "15",
+            "20",
+            "21",
+            "25"
+          ],
+          "tocno": 1,
+          "objasnjenje": "20 županija i Grad Zagreb."
+        },
+        {
+          "pitanje": "Kada je Hrvatska ušla u Europsku uniju?",
+          "odgovori": [
+            "1. siječnja 2009.",
+            "1. srpnja 2013.",
+            "1. siječnja 2023.",
+            "15. siječnja 1992."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Hrvatska je članica EU od 1. srpnja 2013."
+        },
+        {
+          "pitanje": "Koliki je izborni prag na parlamentarnim izborima?",
+          "odgovori": [
+            "3 %",
+            "5 %",
+            "10 %",
+            "Nema praga"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prag je 5 % u izbornoj jedinici."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
