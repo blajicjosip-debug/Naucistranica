@@ -1,0 +1,195 @@
+{
+  "tema": "krvozilni-sustav",
+  "naslov": "Krvožilni sustav",
+  "podnaslov": "Srce, krvne žile i krv: kako krv kruži tijelom i kako čuvati srce.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Nacrtaj srce i dva krvna optjecaja sa strelicama, plavom bojom krv bez kisika, a crvenom krv bogatu kisikom. Kad to nacrtaš po sjećanju, znaš gradivo.",
+  "kljucneRijeci": [
+    "krvozilni sustav",
+    "krvožilni sustav",
+    "srce",
+    "krv",
+    "arterije",
+    "vene",
+    "kapilare",
+    "krvni optjecaj",
+    "eritrociti",
+    "leukociti",
+    "trombociti",
+    "krvni tlak",
+    "puls",
+    "biologija",
+    "čovjek",
+    "covjek"
+  ],
+  "moduli": [
+    {
+      "naslov": "Srce i krvne žile",
+      "lekcije": [
+        {
+          "id": "srce",
+          "naslov": "Građa i rad srca",
+          "minuta": 9,
+          "sadrzaj": "**Srce** je mišićna pumpa veličine šake. U mirovanju kuca 60 do 100 puta u minuti, a ==u jednom danu oko 100 000 puta.==\n\n## Četiri šupljine\n\n| Šupljina | Što radi |\n|---|---|\n| **desna pretklijetka** (atrij) | prima krv bez kisika iz tijela |\n| **desna klijetka** (ventrikul) | šalje tu krv u pluća |\n| **lijeva pretklijetka** | prima krv bogatu kisikom iz pluća |\n| **lijeva klijetka** | šalje krv u cijelo tijelo |\n\nLijeva i desna strana srca su potpuno odvojene **pregradom**, pa se krv s kisikom i bez kisika ne miješa.\n\n==Lijeva klijetka ima najdeblju stijenku== jer mora potisnuti krv kroz cijelo tijelo.\n\n## Zalisci\n\nIzmeđu pretklijetki i klijetki te na izlazu iz klijetki nalaze se **zalisci**. Oni rade kao ventili: propuštaju krv samo u jednom smjeru. Zvuk \"tup-tup\" koji čuješ stetoskopom je zatvaranje zalistaka.\n\n## Srčani ciklus\n\n- **sistola**: srce se steže i istiskuje krv\n- **dijastola**: srce se opušta i puni krvlju\n\n> Srce ima vlastiti \"generator\" impulsa (sinusni čvor), pa kuca i bez naredbe mozga. Živčani sustav samo ubrzava ili usporava rad.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Krvožilni sustav",
+              "url": "https://hr.wikipedia.org/wiki/Krvo%C5%BEilni_sustav"
+            },
+            {
+              "naziv": "Wikipedia (en): Heart",
+              "url": "https://en.wikipedia.org/wiki/Heart"
+            }
+          ]
+        },
+        {
+          "id": "optjecaj",
+          "naslov": "Krvne žile i dva optjecaja",
+          "minuta": 9,
+          "sadrzaj": "## Tri vrste krvnih žila\n\n| Žila | Smjer | Građa |\n|---|---|---|\n| **arterije** | ==**od** srca== | debele, elastične stijenke, visok tlak |\n| **vene** | **prema** srcu | tanje stijenke, imaju zaliske |\n| **kapilare** | povezuju arterije i vene | stijenka debela samo jednu stanicu |\n\nU **kapilarama** se odvija izmjena: kisik i hranjive tvari prelaze iz krvi u stanice, a CO₂ i otpadne tvari iz stanica u krv.\n\nVene u nogama imaju **zaliske** koji sprječavaju da krv teče natrag prema dolje. Pomaže i rad mišića: hodanje \"pumpa\" krv prema srcu.\n\n## Dva krvna optjecaja\n\n**Mali (plućni) optjecaj**\n\ndesna klijetka → plućna arterija → pluća (krv prima O₂, otpušta CO₂) → plućne vene → lijeva pretklijetka\n\n**Veliki (tjelesni) optjecaj**\n\nlijeva klijetka → aorta → arterije → kapilare u tkivima → vene → šuplje vene → desna pretklijetka\n\n## Zamka na testovima\n\n==Plućna arterija nosi krv BEZ kisika, a plućne vene krv S kisikom.== Ime žile ovisi o smjeru (od srca ili prema srcu), a ne o tome nosi li kisik.\n\n> **Aorta** je najveća arterija u tijelu, promjera oko 2,5 cm.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Circulatory system",
+              "url": "https://en.wikipedia.org/wiki/Circulatory_system"
+            },
+            {
+              "naziv": "Wikipedia (en): Pulmonary circulation",
+              "url": "https://en.wikipedia.org/wiki/Pulmonary_circulation"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja šupljina srca šalje krv u cijelo tijelo?",
+          "odgovori": [
+            "Desna pretklijetka",
+            "Desna klijetka",
+            "Lijeva pretklijetka",
+            "Lijeva klijetka"
+          ],
+          "tocno": 3,
+          "objasnjenje": "Lijeva klijetka potiskuje krv u aortu."
+        },
+        {
+          "pitanje": "Kamo vode arterije?",
+          "odgovori": [
+            "Prema srcu",
+            "Od srca",
+            "Samo u pluća",
+            "Samo u mozak"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Arterije vode krv od srca."
+        },
+        {
+          "pitanje": "Kakvu krv nosi plućna arterija?",
+          "odgovori": [
+            "Bogatu kisikom",
+            "Bez kisika (bogatu CO₂)",
+            "Bez krvnih stanica",
+            "Samo plazmu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Desna klijetka šalje krv bez kisika u pluća."
+        },
+        {
+          "pitanje": "Gdje se odvija izmjena tvari između krvi i stanica?",
+          "odgovori": [
+            "U arterijama",
+            "U venama",
+            "U kapilarama",
+            "U srcu"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Kapilare imaju vrlo tanku stijenku."
+        }
+      ]
+    },
+    {
+      "naslov": "Krv i zdravlje",
+      "lekcije": [
+        {
+          "id": "krv",
+          "naslov": "Sastav krvi",
+          "minuta": 8,
+          "sadrzaj": "Odrastao čovjek ima oko **5 litara** krvi.\n\n## Sastav\n\n| Dio | Udio | Uloga |\n|---|---|---|\n| **krvna plazma** | ≈ 55 % | tekućina, prenosi hranjive tvari, hormone, CO₂ |\n| **eritrociti** (crvena krvna zrnca) | većina stanica | prenose kisik |\n| **leukociti** (bijela krvna zrnca) | malo | obrana od mikroorganizama |\n| **trombociti** (krvne pločice) | malo | zgrušavanje krvi |\n\n## Eritrociti\n\nSadrže **hemoglobin**, protein sa željezom koji veže kisik. ==Hemoglobin daje krvi crvenu boju.== Zreli eritrociti čovjeka nemaju jezgru, pa imaju više mjesta za hemoglobin. Žive oko 120 dana.\n\nManjak željeza ili eritrocita uzrokuje **anemiju**: umor, bljedilo, zaduhu.\n\n## Leukociti\n\nPrepoznaju i uništavaju bakterije, viruse i strane tvari. Neki ih \"gutaju\", a neki stvaraju **protutijela**. Povećan broj leukocita u nalazu često znači upalu.\n\n## Trombociti\n\nKad se ozlijediš, trombociti se lijepe na mjesto ozljede i pokreću **zgrušavanje**. Nastaje ugrušak koji zatvara ranu.\n\n> Krvne stanice nastaju u **crvenoj koštanoj srži**, u kostima poput prsne kosti, kralježaka i zdjelice.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Blood",
+              "url": "https://en.wikipedia.org/wiki/Blood"
+            }
+          ]
+        },
+        {
+          "id": "zdravlje",
+          "naslov": "Tlak, puls i zdravo srce",
+          "minuta": 8,
+          "sadrzaj": "## Krvni tlak\n\nTlak se izražava dvama brojevima, npr. **120/80 mmHg**:\n\n- **gornji (sistolički)**: tlak kad se srce steže\n- **donji (dijastolički)**: tlak kad se srce opušta\n\nPrevisok tlak (**hipertenzija**) dugo ne boli, ali oštećuje krvne žile, srce, bubrege i mozak. Zato se zove \"tihi ubojica\".\n\n## Puls\n\nPuls je val tlaka u arterijama pri svakom otkucaju. Opipaš ga na zapešću ili vratu. Broji otkucaje 15 sekundi i pomnoži s 4.\n\nU mirovanju odrasla osoba ima puls oko **60 do 100** otkucaja u minuti, a sportaši često i manje, jer im je srce snažnije.\n\n## Bolesti srca i krvnih žila\n\nBolesti srca i krvnih žila među vodećim su uzrocima smrti u Hrvatskoj i svijetu. Najčešće počinju **aterosklerozom**: na stijenkama arterija nakuplja se masni plak, žila se sužava i može se začepiti.\n\n- začepljenje žile u srcu → **srčani udar (infarkt)**\n- začepljenje ili pucanje žile u mozgu → **moždani udar**\n\n## Kako čuvati srce\n\n==Na većinu čimbenika rizika možeš sam utjecati.==\n\n- redovita **tjelesna aktivnost** (barem 150 minuta umjerene aktivnosti tjedno za odrasle)\n- **nepušenje**\n- prehrana s puno povrća, voća i cjelovitih žitarica, a manje soli i prerađene hrane\n- dovoljno sna i manje stresa\n\n> Znakovi moždanog udara: spuštena polovica lica, slabost ruke, nejasan govor. Tada odmah zovi **112** ili **194**, jer svaka minuta je važna.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Circulatory system",
+              "url": "https://en.wikipedia.org/wiki/Circulatory_system"
+            },
+            {
+              "naziv": "Wikipedia (en): Cardiovascular disease",
+              "url": "https://en.wikipedia.org/wiki/Cardiovascular_disease"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja krvna stanica prenosi kisik?",
+          "odgovori": [
+            "Leukocit",
+            "Trombocit",
+            "Eritrocit",
+            "Plazma"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Eritrociti sadrže hemoglobin koji veže kisik."
+        },
+        {
+          "pitanje": "Čemu služe trombociti?",
+          "odgovori": [
+            "Prijenosu kisika",
+            "Zgrušavanju krvi",
+            "Obrani od bakterija",
+            "Prijenosu hormona"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Trombociti pokreću zgrušavanje."
+        },
+        {
+          "pitanje": "Što znači gornji broj u tlaku 120/80?",
+          "odgovori": [
+            "Tlak pri opuštanju srca",
+            "Tlak pri stezanju srca",
+            "Puls",
+            "Broj eritrocita"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Gornji, sistolički tlak, mjeri se kad se srce steže."
+        },
+        {
+          "pitanje": "Gdje nastaju krvne stanice?",
+          "odgovori": [
+            "U srcu",
+            "U jetri",
+            "U crvenoj koštanoj srži",
+            "U plućima"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Krvne stanice stvara crvena koštana srž."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
