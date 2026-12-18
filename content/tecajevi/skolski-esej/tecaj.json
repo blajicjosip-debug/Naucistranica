@@ -1,0 +1,173 @@
+{
+  "tema": "skolski-esej",
+  "naslov": "Kako napisati školski esej",
+  "podnaslov": "Uvod, teza, razrada i zaključak: kako napisati esej o književnom djelu koji ima smisla i dobre bodove.",
+  "kategorija": "Hrvatski jezik",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Točne upute za esej na državnoj maturi (vrste eseja, broj riječi, bodovanje) svake godine objavljuje NCVVO u ispitnom katalogu. Ovaj tečaj uči vještinu pisanja, a za pravila ispita provjeri aktualni katalog.",
+  "kljucneRijeci": [
+    "esej",
+    "skolski esej",
+    "školski esej",
+    "matura",
+    "drzavna matura",
+    "državna matura",
+    "hrvatski",
+    "interpretacija",
+    "teza",
+    "argument",
+    "lektira",
+    "pisanje",
+    "usporedni esej",
+    "interpretativni esej"
+  ],
+  "moduli": [
+    {
+      "naslov": "Prije pisanja",
+      "lekcije": [
+        {
+          "id": "sto-je",
+          "naslov": "Što se od eseja traži",
+          "minuta": 8,
+          "sadrzaj": "**Školski esej** je kraći tekst u kojem ==iznosiš i obrazlažeš svoje tumačenje== nekog književnog djela ili teme. Nije prepričavanje sadržaja i nije nabrajanje svega što znaš o piscu.\n\n## Što ocjenjivači gledaju\n\nOpćenito se eseji ocjenjuju po nekoliko područja:\n\n| Područje | Pitanje |\n|---|---|\n| **sadržaj** | odgovaraš li na zadatak? jesu li tvrdnje točne i potkrijepljene? |\n| **struktura** | ima li tekst uvod, razradu i zaključak? jesu li odlomci povezani? |\n| **jezik** | pravopis, gramatika, rječnik, stil |\n\n## Najčešće greške\n\n- **prepričavanje radnje** umjesto tumačenja\n- **ne odgovara se na zadana pitanja** ili smjernice\n- izmišljanje ili brkanje činjenica o djelu\n- predugačak uvod o životu pisca\n- nepovezani odlomci, \"skakanje\" s teme na temu\n\n## Čitaj zadatak dvaput\n\nZadatak često sadrži **polazni tekst** (ulomak) i **smjernice** (pitanja na koja trebaš odgovoriti). ==Smjernice su tvoj plan eseja.== Podcrtaj ključne riječi i provjeri na kraju jesi li se dotaknuo svake.\n\n> Prepričavanje je najčešći razlog lošeg rezultata. Pretpostavi da je čitatelj pročitao djelo, a ti mu objašnjavaš što ono znači.",
+          "izvori": [
+            {
+              "naziv": "NCVVO: Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            },
+            {
+              "naziv": "Wikipedia (en): Essay",
+              "url": "https://en.wikipedia.org/wiki/Essay"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "naslov": "Plan i teza",
+          "minuta": 9,
+          "sadrzaj": "## Teza\n\n**Teza** je glavna tvrdnja tvog eseja: ono što misliš i dokazuješ. Treba biti jasna i dovoljno konkretna.\n\n| Preopćenito | Dobra teza |\n|---|---|\n| Kafka je napisao zanimljivu priču. | Preobrazba Gregora Samse u kukca prikazuje kako obitelj odbacuje člana koji više ne donosi korist. |\n| Ljubav je važna u Romeu i Juliji. | Ljubav Romea i Julije propada ponajviše zbog mržnje njihovih obitelji, a ne zbog njihove vlastite brzopletosti. |\n\n==Teza je obećanje čitatelju, a ostatak eseja ga ispunjava.==\n\n## Plan u 5 minuta\n\nPrije pisanja na pomoćnom papiru napravi kostur:\n\n1. **Teza** u jednoj rečenici\n2. **3 argumenta** koji je podupiru\n3. uz svaki argument: **primjer ili citat** iz djela\n4. **zaključna misao**\n\nPet minuta planiranja uštedi petnaest minuta lutanja i precrtavanja.\n\n## Argument i dokaz\n\nSvaki argument ima tri dijela:\n\n- **tvrdnja**: što kažeš\n- **dokaz**: primjer, događaj ili citat iz djela\n- **objašnjenje**: kako taj dokaz podupire tvrdnju\n\nObjašnjenje je dio koji učenici najčešće preskaču, a upravo on pokazuje da razumiješ djelo.",
+          "izvori": [
+            {
+              "naziv": "NCVVO: Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je glavna greška u školskom eseju?",
+          "odgovori": [
+            "Korištenje citata",
+            "Prepričavanje radnje umjesto tumačenja",
+            "Jasna teza",
+            "Kratak uvod"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Esej tumači djelo, a ne prepričava ga."
+        },
+        {
+          "pitanje": "Što je teza?",
+          "odgovori": [
+            "Sažetak radnje",
+            "Glavna tvrdnja koju esej dokazuje",
+            "Životopis pisca",
+            "Popis likova"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Teza je središnja tvrdnja eseja."
+        },
+        {
+          "pitanje": "Čemu služe smjernice u zadatku?",
+          "odgovori": [
+            "Nisu važne",
+            "One su plan eseja i treba odgovoriti na sve",
+            "Samo za višu razinu",
+            "Za ocjenjivače"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Smjernice pokazuju što esej mora obuhvatiti."
+        }
+      ]
+    },
+    {
+      "naslov": "Pisanje",
+      "lekcije": [
+        {
+          "id": "struktura",
+          "naslov": "Uvod, razrada, zaključak",
+          "minuta": 10,
+          "sadrzaj": "## Uvod (oko 10 % teksta)\n\nUvod uvodi čitatelja u temu i iznosi **tezu**. Može početi:\n\n- smještanjem djela u kontekst (razdoblje, pravac) u **jednoj do dvije** rečenice\n- pitanjem ili mišlju povezanom s temom\n\n==Uvod završi tezom.== Ne piši cijeli životopis autora.\n\n## Razrada (oko 80 %)\n\nSvaki odlomak razrađuje **jedan argument**:\n\n1. **uvodna rečenica** odlomka kaže o čemu je odlomak\n2. dokaz iz djela (primjer ili kratak citat)\n3. objašnjenje i povezivanje s tezom\n\nZa ulomak (polazni tekst) **tumači konkretna mjesta**: što lik kaže ili radi, kakav je jezik, koji su stilski postupci i što oni otkrivaju.\n\n## Zaključak (oko 10 %)\n\n- ponovi tezu **drugim riječima**\n- ukratko poveži glavne argumente\n- možeš dodati širu misao: što djelo govori danas?\n\nU zaključku **nema novih argumenata**.\n\n## Povezivanje odlomaka\n\nOdlomci trebaju teći jedan iz drugoga. Pomažu izrazi:\n\n| Svrha | Izrazi |\n|---|---|\n| dodavanje | osim toga, nadalje, također |\n| suprotnost | međutim, s druge strane, ipak |\n| uzrok i posljedica | zbog toga, stoga, prema tome |\n| primjer | primjerice, to se vidi u… |\n| zaključak | dakle, naposljetku, sve to pokazuje… |",
+          "izvori": [
+            {
+              "naziv": "NCVVO: Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            }
+          ]
+        },
+        {
+          "id": "jezik",
+          "naslov": "Citati, stil i provjera",
+          "minuta": 8,
+          "sadrzaj": "## Citiranje\n\nKratki citati pokazuju da poznaješ tekst:\n\n- citat ide u **navodnike**: Hamlet se pita: „Biti ili ne biti?”\n- citiraj **kratko**, jednu rečenicu ili dio rečenice\n- ==svaki citat mora biti objašnjen==; citat bez komentara ne donosi ništa\n\n## Stil\n\n- piši u **sadašnjem vremenu** kad govoriš o radnji djela: \"Gregor se budi preobražen…\"\n- izbjegavaj razgovorne riječi (\"skroz\", \"fakat\", \"baš je kul\")\n- izbjegavaj prazne fraze (\"Ovo djelo je jako zanimljivo i poučno\")\n- koristi stručne pojmove kad su točni: pripovjedač, lirski subjekt, metafora, ironija, motiv\n\n## Česte jezične greške\n\n| Netočno | Točno |\n|---|---|\n| Pisac nam želi poručiti… (u svakom odlomku) | variraj: Djelo pokazuje…, Ulomak otkriva… |\n| Gregor se probudio i shvatio je… | Gregor se budi i shvaća… (sadašnje vrijeme) |\n| kad je on vidio da je on… | izbjegavaj gomilanje zamjenica |\n\n## Zadnjih 10 minuta\n\nOstavi vrijeme za provjeru:\n\n1. odgovara li esej na **sve smjernice**?\n2. postoji li jasna **teza** u uvodu?\n3. **pravopis**: č/ć, ije/je, zarezi, velika slova\n4. jesi li unutar zadanog **broja riječi**?\n\n> Vježbaj pisanjem na vrijeme: uzmi zadatak s prijašnjih ispita s NCVVO-ove stranice i napiši esej u zadanom roku.",
+          "izvori": [
+            {
+              "naziv": "NCVVO: Nacionalni centar za vanjsko vrednovanje obrazovanja",
+              "url": "https://www.ncvvo.hr/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Čime treba završiti uvod?",
+          "odgovori": [
+            "Životopisom pisca",
+            "Tezom",
+            "Citatom bez objašnjenja",
+            "Novim argumentom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uvod završava tezom."
+        },
+        {
+          "pitanje": "U kojem vremenu se obično piše o radnji djela?",
+          "odgovori": [
+            "Prošlom",
+            "Sadašnjem",
+            "Budućem",
+            "Nije važno"
+          ],
+          "tocno": 1,
+          "objasnjenje": "O radnji se piše u sadašnjem vremenu."
+        },
+        {
+          "pitanje": "Što treba napraviti nakon citata?",
+          "odgovori": [
+            "Ništa",
+            "Objasniti kako podupire tvrdnju",
+            "Odmah novi citat",
+            "Prepričati radnju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Citat bez objašnjenja ne donosi bodove."
+        },
+        {
+          "pitanje": "Što NE ide u zaključak?",
+          "odgovori": [
+            "Ponovljena teza drugim riječima",
+            "Novi argument",
+            "Povezivanje argumenata",
+            "Šira misao"
+          ],
+          "tocno": 1,
+          "objasnjenje": "U zaključku se ne uvode novi argumenti."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
