@@ -8,10 +8,8 @@ import Kviz from "@/components/Kviz";
 import PrijaviGresku from "@/components/PrijaviGresku";
 import { bojaKategorije } from "@/lib/boje";
 import { formatMinuta, stavke } from "@/lib/plan";
-import { posaljiPrijavu } from "@/lib/posalji";
-import { RAZINE, razina as podaciRazine } from "@/lib/razine";
 import remarkMarker from "@/lib/remark-marker";
-import type { RazinaId, Tecaj } from "@/lib/tipovi";
+import type { Tecaj } from "@/lib/tipovi";
 
 type Napredak = { zavrseno: string[]; trenutno?: string };
 
@@ -51,8 +49,15 @@ const Ikona = {
   ),
 };
 
-export default function TecajPregled({ tecaj, dostupneRazine }: { tecaj: Tecaj; dostupneRazine: RazinaId[] }) {
-  const kljuc = `sz:${tecaj.tema}:${tecaj.razina}`;
+export default function TecajPregled({
+  tecaj,
+  iduca,
+}: {
+  tecaj: Tecaj;
+  /** Sljedeća inačica iste teme (npr. iduća razina), za čestitku na kraju */
+  iduca?: { adresa: string; naziv: string };
+}) {
+  const kljuc = `sz:${tecaj.tema}:${tecaj.id}`;
   const [napredak, setNapredak] = useState<Napredak>({ zavrseno: [] });
   const [ucitano, setUcitano] = useState(false);
   const [otvoren, setOtvoren] = useState(false);
@@ -157,7 +162,8 @@ export default function TecajPregled({ tecaj, dostupneRazine }: { tecaj: Tecaj; 
             <div className="k-izbornik-brojke">
               <strong>{postotak}% dovršeno</strong>
               <span>
-                {zavrseno.size}/{sve.length} · {podaciRazine(tecaj.razina).naziv}
+                {zavrseno.size}/{sve.length}
+                {tecaj.inacica ? ` · ${tecaj.inacica}` : ""}
               </span>
             </div>
             <div className="k-traka-crta">
@@ -216,6 +222,7 @@ export default function TecajPregled({ tecaj, dostupneRazine }: { tecaj: Tecaj; 
       <section className="k-uvod">
         <p className="k-kategorija">
           {tecaj.kategorija}
+          {tecaj.inacica && <span className="k-inacica">{tecaj.inacica}</span>}
           {tecaj.serija && (
             <>
               {" · "}
@@ -226,8 +233,6 @@ export default function TecajPregled({ tecaj, dostupneRazine }: { tecaj: Tecaj; 
         </p>
         <h1>{tecaj.naslov}</h1>
         <p className="k-podnaslov">{tecaj.podnaslov}</p>
-
-        <Razine tecaj={tecaj} dostupne={dostupneRazine} />
 
         <ul className="k-meta">
           <li>
@@ -301,7 +306,7 @@ export default function TecajPregled({ tecaj, dostupneRazine }: { tecaj: Tecaj; 
                     Naučio sam, dalje <span aria-hidden="true">→</span>
                   </button>
                 )}
-                <PrijaviGresku tecaj={`${tecaj.tema}/${tecaj.razina}`} lekcija={lekcija.naslov} />
+                <PrijaviGresku tecaj={`${tecaj.tema}/${tecaj.id}`} lekcija={lekcija.naslov} />
               </div>
             </>
           ) : (
@@ -318,25 +323,22 @@ export default function TecajPregled({ tecaj, dostupneRazine }: { tecaj: Tecaj; 
                     Sljedeće poglavlje <span aria-hidden="true">→</span>
                   </button>
                 )}
-                <PrijaviGresku tecaj={`${tecaj.tema}/${tecaj.razina}`} lekcija={naziv} />
+                <PrijaviGresku tecaj={`${tecaj.tema}/${tecaj.id}`} lekcija={naziv} />
               </div>
             </>
           )}
 
           {postotak === 100 && (
             <div className="k-cestitka">
-              <p className="k-cestitka-naslov">Razina završena 🎓</p>
+              <p className="k-cestitka-naslov">Tečaj završen 🎓</p>
               <p>
                 Bravo! Za par dana ponovno prođi kvizove.
-                {(() => {
-                  const iduca = RAZINE[RAZINE.findIndex((r) => r.id === tecaj.razina) + 1];
-                  return iduca && dostupneRazine.includes(iduca.id) ? (
-                    <>
-                      {" "}
-                      Spreman si za <Link href={`/tecaj/${tecaj.tema}/${iduca.id}`}>razinu {iduca.naziv}</Link>.
-                    </>
-                  ) : null;
-                })()}
+                {iduca && (
+                  <>
+                    {" "}
+                    Sljedeće: <Link href={iduca.adresa}>{iduca.naziv}</Link>.
+                  </>
+                )}
               </p>
             </div>
           )}
@@ -346,63 +348,6 @@ export default function TecajPregled({ tecaj, dostupneRazine }: { tecaj: Tecaj; 
           Ažurirano {new Date(tecaj.azurirano).toLocaleDateString("hr-HR")} · Sadržaj je sažet iz navedenih izvora.
         </p>
       </main>
-    </div>
-  );
-}
-
-/** Izbor razine: Osnovno / Napredno / Stručno. Nepostojeće razine mogu se zatražiti. */
-function Razine({ tecaj, dostupne }: { tecaj: Tecaj; dostupne: RazinaId[] }) {
-  const [zatrazeno, setZatrazeno] = useState<RazinaId[]>([]);
-
-  async function zatrazi(id: RazinaId) {
-    setZatrazeno((z) => [...z, id]);
-    await posaljiPrijavu({ tip: "zahtjev", poruka: `${tecaj.naslov}: razina ${podaciRazine(id).naziv}` });
-  }
-
-  return (
-    <div className="k-razine" role="list" aria-label="Razina">
-      {RAZINE.map((r, i) => {
-        const aktivna = r.id === tecaj.razina;
-        const postoji = dostupne.includes(r.id);
-        const sadrzaj = (
-          <>
-            <span className="k-razina-stupci" aria-hidden="true">
-              {[0, 1, 2].map((s) => (
-                <span key={s} className={s <= i ? "pun" : ""} />
-              ))}
-            </span>
-            <span className="k-razina-tekst">
-              <strong>{r.naziv}</strong>
-              <span className="dugo">
-                {postoji ? r.opis : zatrazeno.includes(r.id) ? "Zabilježeno, hvala!" : "Uskoro · klikni da zatražiš"}
-              </span>
-              {!postoji && <span className="kratko">{zatrazeno.includes(r.id) ? "zatraženo ✓" : "uskoro"}</span>}
-            </span>
-          </>
-        );
-        return (
-          <div role="listitem" key={r.id} className="k-razina-mjesto">
-            {postoji ? (
-              <Link
-                href={`/tecaj/${tecaj.tema}/${r.id}`}
-                className={`k-razina ${aktivna ? "aktivna" : ""}`}
-                aria-current={aktivna ? "page" : undefined}
-              >
-                {sadrzaj}
-              </Link>
-            ) : (
-              <button
-                type="button"
-                className="k-razina k-razina-nema"
-                disabled={zatrazeno.includes(r.id)}
-                onClick={() => zatrazi(r.id)}
-              >
-                {sadrzaj}
-              </button>
-            )}
-          </div>
-        );
-      })}
     </div>
   );
 }

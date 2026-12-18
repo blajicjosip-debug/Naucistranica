@@ -1,7 +1,7 @@
 # Svemir znanja
 
 Stranica za učenje na hrvatskom, za učenike i studente. Upišeš što želiš naučiti i dobiješ
-tečaj u tri razine: Osnovno, Napredno i Stručno.
+tečaj. Teme mogu imati inačice (npr. razine Osnovno/Napredno/Stručno ili kategorije vozačkog).
 
 ## Pokretanje
 
@@ -17,11 +17,11 @@ npm run build      # produkcijski build (prvo pokreće provjeru)
 | Mjesto | Što je |
 |---|---|
 | `app/page.tsx` | Naslovna: svemir, Zemlja i tražilica |
-| `app/tecaj/[tema]/[razina]/` | Stranica tečaja (jedna razina teme) |
+| `app/tecaj/[tema]/` | Tečaj (ili preusmjeravanje na prvu inačicu) |
+| `app/tecaj/[tema]/[inacica]/` | Jedna inačica teme |
 | `components/Svemir.tsx` | Animacija zvijezda i Zemlje (canvas) |
-| `components/TecajPregled.tsx` | Traka s planom, izbor razine, lekcije, napredak |
-| `lib/razine.ts` | Popis razina (Osnovno, Napredno, Stručno) |
-| `content/tecajevi/<tema>/<razina>.json` | **Sadržaj.** Jedna razina teme je jedna datoteka |
+| `components/TecajPregled.tsx` | Traka s planom, lekcije, kvizovi, napredak |
+| `content/tecajevi/<tema>/*.json` | **Sadržaj.** Jedan tečaj (inačica teme) je jedna datoteka |
 | `app/api/prijava/` | "Prijavi grešku" i "Zatraži temu" → Supabase |
 | `supabase/schema.sql` | Tablica za prijave |
 

@@ -3,9 +3,8 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useId, useMemo, useState } from "react";
-import { formatMinuta, normaliziraj } from "@/lib/plan";
+import { adresa, formatMinuta, normaliziraj } from "@/lib/plan";
 import { posaljiPrijavu } from "@/lib/posalji";
-import { razina } from "@/lib/razine";
 import type { SazetakTeme } from "@/lib/tipovi";
 
 export default function Trazilica({ tecajevi }: { tecajevi: SazetakTeme[] }) {
@@ -97,14 +96,31 @@ export default function Trazilica({ tecajevi }: { tecajevi: SazetakTeme[] }) {
       {rezultati.length > 0 && (
         <ul className="rezultati" id={listaId} role="listbox">
           {rezultati.map((t, i) => (
-            <li key={t.tema} id={`${listaId}-${i}`} role="option" aria-selected={i === aktivan}>
-              <Link href={`/tecaj/${t.tema}`} className={i === aktivan ? "aktivan" : ""} onMouseEnter={() => setAktivan(i)}>
+            <li
+              key={t.tema}
+              id={`${listaId}-${i}`}
+              role="option"
+              aria-selected={i === aktivan}
+              className={`rez ${i === aktivan ? "aktivan" : ""}`}
+              onMouseEnter={() => setAktivan(i)}
+            >
+              <Link href={`/tecaj/${t.tema}`} className="rez-glavni">
                 <span className="rez-naslov">{t.naslov}</span>
                 <span className="rez-meta">
-                  {t.kategorija} · {t.razine.map((r) => razina(r.id).naziv).join(", ")} ·{" "}
-                  {formatMinuta(t.razine[0].minuta)}
+                  {t.kategorija}
+                  {t.inacice.length === 1 && <> · {formatMinuta(t.inacice[0].minuta)} čitanja</>}
                 </span>
               </Link>
+              {t.inacice.length > 1 && (
+                <div className="rez-inacice">
+                  {t.inacice.map((n) => (
+                    <Link key={n.id} href={adresa(t.tema, n.id, t.inacice.length)} className="rez-inacica">
+                      {n.naziv ?? n.id}
+                      <span>{formatMinuta(n.minuta)}</span>
+                    </Link>
+                  ))}
+                </div>
+              )}
             </li>
           ))}
         </ul>

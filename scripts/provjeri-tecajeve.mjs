@@ -4,7 +4,6 @@ import fs from "node:fs";
 import path from "node:path";
 
 const MAPA = path.join(process.cwd(), "content", "tecajevi");
-const RAZINE = ["osnovno", "napredno", "strucno"];
 let gresaka = 0;
 
 function greska(datoteka, poruka) {
@@ -18,7 +17,7 @@ for (const e of fs.readdirSync(MAPA, { withFileTypes: true })) {
     for (const f of fs.readdirSync(path.join(MAPA, e.name)))
       if (f.endsWith(".json")) datoteke.push(`${e.name}/${f}`);
   } else if (e.name.endsWith(".json")) {
-    greska(e.name, `mora biti u mapi teme, npr. content/tecajevi/<tema>/osnovno.json`);
+    greska(e.name, `mora biti u mapi teme, npr. content/tecajevi/<tema>/tecaj.json`);
   }
 }
 
@@ -34,12 +33,16 @@ for (const f of datoteke) {
   const g = (p) => greska(f, p);
   const [mapaTeme, datoteka] = f.split("/");
 
-  for (const k of ["tema", "razina", "naslov", "podnaslov", "kategorija", "azurirano"])
+  for (const k of ["tema", "naslov", "podnaslov", "kategorija", "azurirano"])
     if (typeof t[k] !== "string" || !t[k].trim()) g(`nedostaje "${k}"`);
   if (t.tema && !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(t.tema)) g(`tema "${t.tema}" smije imati samo mala slova bez kvačica, brojeve i crtice`);
   if (t.tema && t.tema !== mapaTeme) g(`"tema" je "${t.tema}", a mapa se zove "${mapaTeme}". Moraju biti isti.`);
-  if (!RAZINE.includes(t.razina)) g(`"razina" mora biti jedno od: ${RAZINE.join(", ")}`);
-  else if (datoteka !== `${t.razina}.json`) g(`datoteka bi se trebala zvati ${t.razina}.json`);
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*\.json$/.test(datoteka)) g(`ime datoteke smije imati samo mala slova bez kvačica, brojeve i crtice`);
+  const uTemi = datoteke.filter((d) => d.startsWith(`${mapaTeme}/`)).length;
+  if (uTemi > 1 && (typeof t.inacica !== "string" || !t.inacica.trim()))
+    g(`tema "${mapaTeme}" ima više tečajeva, pa svaki treba "inacica" (npr. "Osnovno" ili "B kategorija")`);
+  if (t.inacica !== undefined && typeof t.inacica !== "string") g(`"inacica" mora biti tekst`);
+  if (t.redoslijed !== undefined && !Number.isInteger(t.redoslijed)) g(`"redoslijed" mora biti cijeli broj`);
   if (!Number.isInteger(t.minDana) || t.minDana < 1) g(`"minDana" mora biti cijeli broj ≥ 1`);
   if (!Array.isArray(t.za)) g(`"za" mora biti popis`);
   if (!Array.isArray(t.kljucneRijeci)) g(`"kljucneRijeci" mora biti popis`);

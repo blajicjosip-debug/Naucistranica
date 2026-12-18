@@ -1,28 +1,38 @@
 # Kako dodati novi tečaj
 
-Svaka **tema** ima svoju mapu u `content/tecajevi/`, a svaka **razina** te teme je jedna datoteka:
+Svaka **tema** ima svoju mapu u `content/tecajevi/`. U njoj je jedan ili više tečajeva.
+
+**Tema bez inačica** (npr. nešto što ili znaš ili ne znaš) ima samo jednu datoteku:
 
 ```
-content/tecajevi/
-  vozacki-ispit/
-    osnovno.json      ← Osnovno: kreni od nule, bez predznanja
-    napredno.json     ← Napredno: imaš osnove, ideš dublje
-    strucno.json      ← Stručno: detalji i iznimke koje znaju profesionalci
+content/tecajevi/prva-pomoc/
+  tecaj.json
 ```
 
-Ne moraš odmah napraviti sve tri razine. Razine koje fale na stranici pišu "Uskoro", a
-ljudi ih mogu zatražiti klikom. Te zahtjeve vidiš u Supabaseu (`najtrazenije_teme`), pa znaš
-koju razinu sljedeću raditi.
+**Tema s inačicama** ima po jednu datoteku za svaku. Inačice mogu biti bilo što što ima smisla za tu temu:
 
-**Razine nisu ista stvar u više riječi.** Osnovno i Stručno imaju različito gradivo:
-osnovno objašnjava pojmove od nule, a stručno pretpostavlja da ih znaš i ide u detalje,
-iznimke i teže primjere.
+```
+content/tecajevi/python/            ← razine
+  osnovno.json     "inacica": "Osnovno",  "redoslijed": 1
+  napredno.json    "inacica": "Napredno", "redoslijed": 2
+  strucno.json     "inacica": "Stručno",  "redoslijed": 3
 
-## Postupak (svaki dan jedna razina)
+content/tecajevi/vozacki-ispit/     ← kategorije
+  b-kategorija.json   "inacica": "B kategorija", "redoslijed": 1
+  a-kategorija.json   "inacica": "A kategorija", "redoslijed": 2
+```
 
-1. Otvori Claude i zalijepi **prompt ispod**. Na kraju upiši temu i razinu.
-2. Claude vrati JSON. Spremi ga kao `content/tecajevi/<tema>/<razina>.json`.
-   Za novu razinu postojeće teme koristi **isti naziv teme** (mape) kao i ostale razine.
+U tražilici se ispod teme pojave gumbi za svaku inačicu. Na stranici tečaja piše samo mala oznaka
+(npr. "Osnovno"). Kad netko završi jednu inačicu, stranica mu predloži sljedeću po redoslijedu.
+
+Ime datoteke: mala slova bez kvačica, brojevi i crtice. Nije bitno kako se zove, ali neka bude
+jasno (npr. `b-kategorija.json`).
+
+## Postupak (svaki dan jedan tečaj)
+
+1. Otvori Claude i zalijepi **prompt ispod**. Na kraju upiši temu i, ako treba, inačicu.
+2. Claude vrati JSON. Spremi ga u `content/tecajevi/<tema>/` (npr. `tecaj.json` ili `osnovno.json`).
+   Za novu inačicu postojeće teme koristi **isti naziv teme** (mape).
 3. **Pročitaj ga.** Provjeri činjenice, posebno brojke, zakone i datume. Klikni na izvore.
 4. Pokreni `npm run provjeri`. Ako nešto ne valja u formatu, točno će ti reći što.
 5. Pokreni `npm run dev` i pogledaj tečaj na `http://localhost:3000`.
@@ -30,7 +40,7 @@ iznimke i teže primjere.
 
 ## Velike teme (programiranje, jezici…)
 
-Čak ni jedna razina ne može pokriti cijeli programski jezik. Podijeli razinu na dijelove
+Ni jedna inačica ne može pokriti cijeli programski jezik. Podijeli ga na dijelove
 od otprilike 2 do 6 sati čitanja, kao zasebne teme, i svakom dijelu dodaj `serija`:
 
 ```json
@@ -55,11 +65,12 @@ Kopiraj sve između crta:
 
 Napravi tečaj za hrvatsku stranicu za učenje "Svemir znanja" (publika: srednjoškolci i studenti u Hrvatskoj).
 
-Svaka tema ima tri razine, a ti sada radiš JEDNU:
-- "osnovno": za potpune početnike. Objasni svaki pojam od nule, puno svakodnevnih primjera, bez žargona.
-- "napredno": učenik zna osnove. Ne ponavljaj osnovne definicije, idi dublje: zašto stvari rade tako kako rade, teži primjeri, česte greške.
-- "strucno": za one koji žele znati sve. Detalji, iznimke, rubni slučajevi, stručni izrazi (objašnjeni), primjeri s ispita ili iz prakse.
-Gradivo razina se ne smije preklapati više nego što je nužno.
+Ako je zadana inačica, radiš SAMO nju:
+- Razina "Osnovno": za potpune početnike. Objasni svaki pojam od nule, puno svakodnevnih primjera, bez žargona.
+- Razina "Napredno": učenik zna osnove. Ne ponavljaj osnovne definicije, idi dublje: zašto stvari rade tako, teži primjeri, česte greške.
+- Razina "Stručno": detalji, iznimke, rubni slučajevi, stručni izrazi (objašnjeni), primjeri s ispita ili iz prakse.
+- Druge inačice (npr. "B kategorija" za vozački): pokrij samo ono što vrijedi za tu inačicu.
+Ako inačica nije zadana, napravi jedan cjeloviti tečaj i izostavi "inacica" i "redoslijed".
 
 Pravila za sadržaj:
 - Piši na standardnom hrvatskom jeziku (ne srpskom, ne bosanskom), jasno i prijateljski, obraćaj se učeniku s "ti".
@@ -69,7 +80,7 @@ Pravila za sadržaj:
 - Lekcija traje 5–15 minuta čitanja. Koristi Markdown: podnaslove (##), popise, tablice, citate (>) za savjete (prikazuju se kao okvir sa žaruljicom), **podebljano** za pojmove i primjere iz stvarnog života. Bez naslova lekcije na početku sadržaja (prikazuje se posebno).
 - U svakoj lekciji označi markerom 1–2 najvažnije rečenice ili misli, ovako: ==najvažnija misao== (prikazuje se kao žuti marker). Ne pretjeruj, inače marker gubi smisao.
 - Kratki odlomci (2–4 rečenice). Radije više podnaslova i popisa nego dugi zidovi teksta.
-- Svako poglavlje (modul) ima 2–4 lekcije i kviz od 3–5 pitanja s 4 ponuđena odgovora i objašnjenjem točnog odgovora. Pitanja moraju odgovarati razini.
+- Svako poglavlje (modul) ima 2–4 lekcije i kviz od 3–5 pitanja s 4 ponuđena odgovora i objašnjenjem točnog odgovora. Pitanja moraju odgovarati razini/inačici.
 - Ako je tema prevelika, napravi samo 1. dio od 2 do 6 sati čitanja, popuni "serija" i u "napomena" napiši realno koliko traje svladati cijelo područje.
 - "minDana" je najmanji broj dana na koji ima smisla rasporediti ovo gradivo da se stvarno nauči.
 
@@ -78,9 +89,10 @@ Vrati ISKLJUČIVO valjan JSON (bez teksta prije ili poslije) u ovom obliku:
 ```
 {
   "tema": "mala-slova-bez-kvacica-s-crticama",
-  "razina": "osnovno | napredno | strucno",
-  "naslov": "Naslov teme (isti za sve razine)",
-  "podnaslov": "Jedna rečenica što ćeš naučiti na OVOJ razini.",
+  "inacica": "npr. Osnovno ili B kategorija (izostavi ako nije zadana)",
+  "redoslijed": 1,
+  "naslov": "Naslov teme (isti za sve inačice)",
+  "podnaslov": "Jedna rečenica što ćeš naučiti u OVOM tečaju.",
   "kategorija": "npr. Matematika / Vozački / Programiranje / Vještine učenja",
   "za": ["srednja škola", "fakultet"],
   "minDana": 5,
@@ -116,7 +128,8 @@ Vrati ISKLJUČIVO valjan JSON (bez teksta prije ili poslije) u ovom obliku:
 ("serija" i "napomena" izostavi ako nisu potrebni. "tocno" je indeks točnog odgovora, počinje od 0. Rasporedi točne odgovore različito, ne uvijek na isto mjesto.)
 
 Tema: **[UPIŠI TEMU OVDJE]**
-Razina: **[osnovno / napredno / strucno]**
-(Ako već postoji neka razina ove teme, "tema" mora biti isti naziv: **[npr. vozacki-ispit]**)
+Inačica: **[npr. Osnovno / Napredno / Stručno / B kategorija, ili obriši ovaj red ako tema nema inačice]**
+Redoslijed: **[1, 2, 3…, ili obriši]**
+(Ako već postoji neka inačica ove teme, "tema" mora biti isti naziv: **[npr. vozacki-ispit]**)
 
 ---

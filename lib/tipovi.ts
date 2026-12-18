@@ -24,12 +24,19 @@ export type Modul = {
   kviz: PitanjeKviza[];
 };
 
-export type RazinaId = "osnovno" | "napredno" | "strucno";
-
-/** Jedna razina jedne teme = jedna datoteka content/tecajevi/<tema>/<razina>.json */
+/**
+ * Jedan tečaj = jedna datoteka content/tecajevi/<tema>/<id>.json.
+ * Tema može imati više inačica (npr. razine "Osnovno"/"Napredno" ili kategorije "B kategorija"),
+ * a može imati i samo jednu datoteku bez inačice.
+ */
 export type Tecaj = {
   tema: string;
-  razina: RazinaId;
+  /** Naziv inačice, npr. "Osnovno" ili "B kategorija". Izostavljeno ako tema ima samo jedan tečaj. */
+  inacica?: string;
+  /** Redoslijed inačica unutar teme (manji ide prvi) */
+  redoslijed?: number;
+  /** Ime datoteke bez .json; puni ga učitavač, ne piše se u JSON */
+  id: string;
   naslov: string;
   podnaslov: string;
   kategorija: string;
@@ -52,5 +59,5 @@ export type SazetakTeme = {
   podnaslov: string;
   kategorija: string;
   kljucneRijeci: string[];
-  razine: { id: RazinaId; minuta: number }[];
+  inacice: { id: string; naziv?: string; minuta: number }[];
 };

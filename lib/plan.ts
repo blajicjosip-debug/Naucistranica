@@ -42,3 +42,8 @@ export function normaliziraj(s: string): string {
     .replace(/[\u0300-\u036f]/g, "")
     .trim();
 }
+
+/** Poveznica na tečaj: tema s jednim tečajem nema dodatni dio adrese. */
+export function adresa(tema: string, id: string, brojInacica: number) {
+  return brojInacica > 1 ? `/tecaj/${tema}/${id}` : `/tecaj/${tema}`;
+}
