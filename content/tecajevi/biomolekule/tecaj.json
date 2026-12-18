@@ -1,0 +1,198 @@
+{
+  "tema": "biomolekule",
+  "naslov": "Biomolekule: ugljikohidrati, lipidi, proteini i nukleinske kiseline",
+  "podnaslov": "Od čega je građen život: šećeri, masti, bjelančevine, enzimi, DNA i RNA.",
+  "kategorija": "Kemija",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Za svaku skupinu zapamti tri stvari: gradivnu jedinicu (monomer), primjer i ulogu u tijelu. To je okosnica cijelog gradiva.",
+  "kljucneRijeci": [
+    "biomolekule",
+    "ugljikohidrati",
+    "šećeri",
+    "glukoza",
+    "škrob",
+    "celuloza",
+    "lipidi",
+    "masti",
+    "proteini",
+    "bjelančevine",
+    "aminokiseline",
+    "enzimi",
+    "dna",
+    "rna",
+    "nukleotidi",
+    "biokemija",
+    "kemija",
+    "biologija",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Ugljikohidrati i lipidi",
+      "lekcije": [
+        {
+          "id": "ugljikohidrati",
+          "naslov": "Ugljikohidrati",
+          "minuta": 9,
+          "sadrzaj": "**Biomolekule** su organski spojevi koji grade živa bića. Glavne skupine: ugljikohidrati, lipidi, proteini i nukleinske kiseline.\n\n**Ugljikohidrati** (šećeri) su građeni od C, H i O. Glavni su izvor **energije**.\n\n| Skupina | Građa | Primjeri |\n|---|---|---|\n| **monosaharidi** | jedna jedinica | **glukoza**, fruktoza (voće), galaktoza |\n| **disaharidi** | dvije jedinice | **saharoza** (kuhinjski šećer) = glukoza + fruktoza; **laktoza** (mlijeko) |\n| **polisaharidi** | dugi lanci glukoze | **škrob**, **glikogen**, **celuloza** |\n\nFormula glukoze: **C₆H₁₂O₆**.\n\n## Polisaharidi\n\n| Polisaharid | Gdje | Uloga |\n|---|---|---|\n| **škrob** | biljke (krumpir, žitarice) | zaliha energije u biljci |\n| **glikogen** | jetra i mišići životinja | zaliha energije u životinji |\n| **celuloza** | stanična stijenka biljaka | gradivna, čvrstoća |\n\n==Škrob, glikogen i celuloza svi su građeni od glukoze, ali su molekule povezane na različite načine, pa imaju različita svojstva.==\n\nČovjek ne može probaviti celulozu, ali ona je važna kao **prehrambena vlakna** za rad crijeva. Preživači je probavljaju uz pomoć bakterija.\n\n## Dokazne reakcije\n\n- **škrob + jod** → tamnoplava boja\n- glukoza daje pozitivnu **Fehlingovu** reakciju (crveni talog)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Carbohydrate",
+              "url": "https://en.wikipedia.org/wiki/Carbohydrate"
+            },
+            {
+              "naziv": "Wikipedia (en): Biomolecule",
+              "url": "https://en.wikipedia.org/wiki/Biomolecule"
+            }
+          ]
+        },
+        {
+          "id": "lipidi",
+          "naslov": "Lipidi",
+          "minuta": 7,
+          "sadrzaj": "**Lipidi** su tvari netopljive u vodi, a topljive u nepolarnim otapalima.\n\n| Vrsta | Građa / obilježje | Uloga |\n|---|---|---|\n| **masti i ulja** (triacilgliceroli) | glicerol + 3 masne kiseline | zaliha energije, toplinska izolacija |\n| **fosfolipidi** | glicerol + 2 masne kiseline + fosfatna skupina | grade **staničnu membranu** |\n| **steroidi** | četiri spojena prstena | kolesterol, spolni hormoni |\n| **voskovi** | dugolančane masne kiseline + alkoholi | zaštita (pčelinji vosak, prevlaka lišća) |\n\n==Masti daju oko dvostruko više energije po gramu nego ugljikohidrati i proteini (oko 37 kJ/g prema oko 17 kJ/g).==\n\n## Zasićene i nezasićene masne kiseline\n\n| | Zasićene | Nezasićene |\n|---|---|---|\n| veze | samo jednostruke C–C | jedna ili više dvostrukih C=C |\n| na sobnoj temperaturi | čvrste (**masti**) | tekuće (**ulja**) |\n| izvor | maslac, mast, meso | maslinovo ulje, riba, orašasti plodovi |\n\nNezasićene masti (osobito omega-3) zdravije su za srce od zasićenih.\n\n## Fosfolipidi i membrana\n\nFosfolipid ima **polarnu glavu** (voli vodu) i **nepolarne repove** (ne vole vodu). U vodi se slažu u **dvosloj**: glave prema van, repovi prema unutra. Tako nastaje stanična membrana.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Lipid",
+              "url": "https://en.wikipedia.org/wiki/Lipid"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kako se zove kuhinjski šećer?",
+          "odgovori": [
+            "Glukoza",
+            "Saharoza",
+            "Laktoza",
+            "Škrob"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Saharoza je disaharid glukoze i fruktoze."
+        },
+        {
+          "pitanje": "Koji polisaharid sprema energiju u jetri?",
+          "odgovori": [
+            "Škrob",
+            "Celuloza",
+            "Glikogen",
+            "Saharoza"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Životinje spremaju glukozu kao glikogen."
+        },
+        {
+          "pitanje": "Što grade fosfolipidi?",
+          "odgovori": [
+            "Kosti",
+            "Staničnu membranu",
+            "DNA",
+            "Enzime"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Fosfolipidni dvosloj gradi membranu."
+        },
+        {
+          "pitanje": "Kakve su nezasićene masne kiseline na sobnoj temperaturi?",
+          "odgovori": [
+            "Čvrste",
+            "Tekuće (ulja)",
+            "Plinovite",
+            "Kristalne"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Nezasićene masti su obično ulja."
+        }
+      ]
+    },
+    {
+      "naslov": "Proteini i nukleinske kiseline",
+      "lekcije": [
+        {
+          "id": "proteini",
+          "naslov": "Proteini i enzimi",
+          "minuta": 9,
+          "sadrzaj": "**Proteini** (bjelančevine) građeni su od **aminokiselina** povezanih **peptidnom vezom**. U ljudskim proteinima je 20 vrsta aminokiselina.\n\nNeke aminokiseline tijelo ne može samo napraviti, pa ih mora dobiti hranom: to su **esencijalne** aminokiseline.\n\n## Struktura\n\n| Razina | Opis |\n|---|---|\n| **primarna** | redoslijed aminokiselina u lancu |\n| **sekundarna** | lanac se uvija (α-zavojnica) ili nabire (β-ploča) |\n| **tercijarna** | cijeli lanac se smota u 3D oblik |\n| **kvaterna** | više lanaca zajedno (npr. hemoglobin) |\n\n==Oblik proteina određuje njegovu funkciju, a oblik ovisi o redoslijedu aminokiselina.==\n\n**Denaturacija**: visoka temperatura, kiseline ili alkohol razaraju oblik proteina, pa protein gubi funkciju. Kuhanje jajeta je denaturacija bjelanjka.\n\n## Uloge proteina\n\n| Uloga | Primjer |\n|---|---|\n| **enzimi** (ubrzavaju reakcije) | amilaza, pepsin |\n| gradivna | keratin (kosa, nokti), kolagen (koža, tetive) |\n| prijenos | hemoglobin prenosi kisik |\n| obrana | protutijela |\n| pokret | aktin i miozin u mišićima |\n| signalna | hormon inzulin |\n\n## Enzimi\n\nEnzimi su biološki **katalizatori**. Svaki enzim ima **aktivno mjesto** u koje pristaje samo određena tvar (supstrat), kao ključ u bravu. Rade najbolje pri određenoj temperaturi (u čovjeku oko 37 °C) i pH.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Protein",
+              "url": "https://en.wikipedia.org/wiki/Protein"
+            },
+            {
+              "naziv": "Wikipedia (en): Enzyme",
+              "url": "https://en.wikipedia.org/wiki/Enzyme"
+            }
+          ]
+        },
+        {
+          "id": "dna",
+          "naslov": "DNA i RNA",
+          "minuta": 8,
+          "sadrzaj": "**Nukleinske kiseline** nose nasljednu uputu. Građene su od **nukleotida**: šećer + fosfatna skupina + dušična baza.\n\n| | DNA | RNA |\n|---|---|---|\n| šećer | deoksiriboza | riboza |\n| lanci | **dva**, dvostruka uzvojnica | obično **jedan** |\n| baze | A, T, G, C | A, **U**, G, C |\n| gdje | jezgra (i mitohondriji) | jezgra i citoplazma |\n| uloga | trajno čuva genetsku uputu | prenosi uputu i sudjeluje u sintezi proteina |\n\n## Sparivanje baza\n\n==U DNA adenin se uvijek spaja s timinom (A–T), a gvanin s citozinom (G–C).== U RNA umjesto timina dolazi uracil (A–U).\n\nAko je jedan lanac **ATGCCA**, drugi je **TACGGT**.\n\nStrukturu dvostruke uzvojnice opisali su **Watson i Crick** 1953., uz ključne rendgenske snimke **Rosalind Franklin**.\n\n## Od gena do proteina\n\n| Korak | Gdje | Što se događa |\n|---|---|---|\n| **replikacija** | jezgra | DNA se udvostruči prije diobe stanice |\n| **transkripcija** | jezgra | s DNA se prepisuje mRNA |\n| **translacija** | ribosomi | prema mRNA slažu se aminokiseline u protein |\n\nTri baze (**kodon**) određuju jednu aminokiselinu.\n\n> DNA → RNA → protein: to je **središnja dogma** molekularne biologije.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Nucleic acid",
+              "url": "https://en.wikipedia.org/wiki/Nucleic_acid"
+            },
+            {
+              "naziv": "Wikipedia (en): DNA",
+              "url": "https://en.wikipedia.org/wiki/DNA"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Od čega su građeni proteini?",
+          "odgovori": [
+            "Glukoze",
+            "Aminokiselina",
+            "Nukleotida",
+            "Masnih kiselina"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Proteini su lanci aminokiselina."
+        },
+        {
+          "pitanje": "Što je denaturacija proteina?",
+          "odgovori": [
+            "Sinteza proteina",
+            "Gubitak oblika i funkcije",
+            "Razgradnja DNA",
+            "Stvaranje enzima"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Npr. kuhanje jajeta."
+        },
+        {
+          "pitanje": "Koja baza se u DNA spaja s adeninom?",
+          "odgovori": [
+            "Gvanin",
+            "Citozin",
+            "Timin",
+            "Uracil"
+          ],
+          "tocno": 2,
+          "objasnjenje": "A se spaja s T."
+        },
+        {
+          "pitanje": "Koja baza je u RNA umjesto timina?",
+          "odgovori": [
+            "Adenin",
+            "Uracil",
+            "Gvanin",
+            "Citozin"
+          ],
+          "tocno": 1,
+          "objasnjenje": "RNA ima uracil."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
