@@ -1,0 +1,192 @@
+{
+  "tema": "zivotopis-i-motivacijsko-pismo",
+  "naslov": "Životopis i motivacijsko pismo",
+  "podnaslov": "Kako napisati CV i motivacijsko pismo za studentski posao, praksu, stipendiju ili Erasmus.",
+  "kategorija": "Studiranje",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 1,
+  "napomena": "Za svaku prijavu prilagodi pismo i životopis. Isti generički tekst poslan na deset adresa rijetko prolazi.",
+  "kljucneRijeci": [
+    "životopis",
+    "zivotopis",
+    "cv",
+    "curriculum vitae",
+    "motivacijsko pismo",
+    "europass",
+    "posao",
+    "studentski posao",
+    "praksa",
+    "stipendija",
+    "erasmus",
+    "razgovor za posao",
+    "prijava"
+  ],
+  "moduli": [
+    {
+      "naslov": "Životopis",
+      "lekcije": [
+        {
+          "id": "cv",
+          "naslov": "Što ide u životopis",
+          "minuta": 9,
+          "sadrzaj": "**Životopis** (CV) je kratak pregled tvog obrazovanja, iskustva i vještina. Poslodavac ga u prosjeku pregleda vrlo brzo, pa mora biti pregledan.\n\n==Dobar studentski životopis stane na jednu stranicu.==\n\n## Dijelovi\n\n| Dio | Što napisati |\n|---|---|\n| **osobni podaci** | ime i prezime, e-mail, broj mobitela, grad |\n| **obrazovanje** | fakultet / škola, smjer, godine; prosjek ako je dobar |\n| **radno iskustvo** | studentski poslovi, prakse, volontiranje |\n| **vještine** | jezici (s razinom), računalni programi, vozačka dozvola |\n| **projekti i aktivnosti** | natjecanja, udruge, sport, osobni projekti |\n\n## Pravila\n\n- **obrnuti kronološki red**: najnovije prvo\n- kod iskustva piši **što si radio i postigao**, ne samo naziv posla\n- glagoli radnje: *organizirao, vodio, izradio, prodao, naučio*\n- konkretni brojevi: *\"vodio društvene mreže, broj pratitelja porastao s 300 na 1200\"*\n- profesionalna e-mail adresa: ime.prezime@…, ne *slatkica2007@…*\n\n## Što izostaviti\n\n| Ne treba | Zašto |\n|---|---|\n| OIB, adresa stanovanja | nije potrebno, štiti privatnost |\n| bračni status, vjera | nebitno za posao |\n| osnovna škola (ako si student) | previše staro |\n| \"hobiji: čitanje, druženje\" | ne govori ništa; napiši nešto konkretno ili izostavi |\n\n## Razine jezika\n\nKoristi **Zajednički europski referentni okvir**: A1, A2 (početnik), B1, B2 (samostalni korisnik), C1, C2 (napredni). *Engleski B2* je jasnije od *\"dobro znam engleski\"*.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Curriculum vitae",
+              "url": "https://en.wikipedia.org/wiki/Curriculum_vitae"
+            },
+            {
+              "naziv": "Europass",
+              "url": "https://europass.europa.eu/hr"
+            }
+          ]
+        },
+        {
+          "id": "format",
+          "naslov": "Izgled i Europass",
+          "minuta": 7,
+          "sadrzaj": "## Izgled\n\n- jedan pregledan font (npr. Calibri, Arial), veličina 10 do 12\n- jasni naslovi odjeljaka, dovoljno bijelog prostora\n- spremi kao **PDF**, da se oblikovanje ne pokvari\n- naziv datoteke: *Ime_Prezime_CV.pdf*\n\n==Pravopisna greška u životopisu ostavlja loš dojam. Daj nekome da ga pročita prije slanja.==\n\n## Fotografija\n\nU Hrvatskoj i većem dijelu Europe fotografija je uobičajena, ali nije obavezna. Ako je staviš, neka bude jednostavna i profesionalna, ne fotka s plaže ili zabave. U nekim zemljama (npr. Velika Britanija, SAD) fotografija se ne stavlja.\n\n## Europass\n\n**Europass** je besplatni alat Europske unije za izradu životopisa u jedinstvenom europskom formatu. Koristan je za Erasmus, stipendije i poslove u inozemstvu. Na stranici napraviš profil i izvezeš CV kao PDF.\n\n| Europass | Vlastiti dizajn |\n|---|---|\n| poznat i prihvaćen u EU | više se ističe |\n| siguran izbor za javne natječaje | bolji za kreativna zanimanja |\n| zna biti dugačak | lakše ga je skratiti na stranicu |\n\n## LinkedIn\n\nProfil na **LinkedInu** svojevrsni je javni životopis. Za studente je koristan za prakse i prve poslove. Podaci trebaju odgovarati onima u CV-u.",
+          "izvori": [
+            {
+              "naziv": "Europass",
+              "url": "https://europass.europa.eu/hr"
+            },
+            {
+              "naziv": "Wikipedia (en): Curriculum vitae",
+              "url": "https://en.wikipedia.org/wiki/Curriculum_vitae"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kojim se redom navodi iskustvo u životopisu?",
+          "odgovori": [
+            "Abecednim",
+            "Od najstarijeg",
+            "Od najnovijeg",
+            "Nasumično"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Obrnuti kronološki red: najnovije prvo."
+        },
+        {
+          "pitanje": "Što NE treba stavljati u životopis?",
+          "odgovori": [
+            "E-mail",
+            "OIB",
+            "Jezike",
+            "Radno iskustvo"
+          ],
+          "tocno": 1,
+          "objasnjenje": "OIB nije potreban i štiti privatnost."
+        },
+        {
+          "pitanje": "Kako je najbolje navesti znanje engleskog?",
+          "odgovori": [
+            "Dobro",
+            "Odlično, gledam filmove",
+            "Engleski B2",
+            "Osnove"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Razina po europskom okviru je jasna i usporediva."
+        },
+        {
+          "pitanje": "U kojem formatu je najbolje poslati životopis?",
+          "odgovori": [
+            "Fotografija s mobitela",
+            "PDF",
+            "Tekst u tijelu e-maila",
+            "Bilo kako"
+          ],
+          "tocno": 1,
+          "objasnjenje": "PDF čuva oblikovanje."
+        }
+      ]
+    },
+    {
+      "naslov": "Motivacijsko pismo i razgovor",
+      "lekcije": [
+        {
+          "id": "pismo",
+          "naslov": "Motivacijsko pismo",
+          "minuta": 9,
+          "sadrzaj": "**Motivacijsko pismo** objašnjava **zašto** se prijavljuješ i **zašto si baš ti** dobar izbor. Životopis kaže što si radio, a pismo pokazuje tko si.\n\n==Pismo se uvijek piše za točno određeni posao ili program, nikad općenito.==\n\n## Struktura (do jedne stranice)\n\n| Dio | Sadržaj |\n|---|---|\n| **pozdrav** | *Poštovana gospođo Horvat*, ili *Poštovani*, ako ne znaš ime |\n| **uvod** | za što se prijavljuješ i kako si saznao za natječaj |\n| **zašto ti** | 2 do 3 konkretna primjera vještina i iskustva povezanih s poslom |\n| **zašto oni** | što te privlači baš kod te tvrtke ili programa |\n| **zaključak** | spremnost na razgovor, zahvala |\n| **pozdrav** | *S poštovanjem*, ime i prezime |\n\n## Primjer uvoda\n\n> *Prijavljujem se za studentsku praksu u marketingu koju ste objavili na stranicama Studentskog centra. Kao studentica treće godine ekonomije, posebno me zanima digitalni marketing, kojim se bavim i u studentskoj udruzi.*\n\n## Savjeti\n\n- pokaži, nemoj samo tvrditi: umjesto *\"odgovoran sam\"* napiši primjer kad si bio odgovoran\n- istraži tvrtku ili program i spomeni nešto konkretno\n- ne prepisuj životopis, nego ga dopuni\n- kratke rečenice, bez fraza poput *\"oduvijek sam sanjao\"*\n\n## Za stipendije i Erasmus\n\nObjasni kako će ti program pomoći u studiju i budućoj karijeri, što ćeš donijeti natrag i zašto si odabrao baš to sveučilište ili zemlju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Cover letter",
+              "url": "https://en.wikipedia.org/wiki/Cover_letter"
+            }
+          ]
+        },
+        {
+          "id": "razgovor",
+          "naslov": "Razgovor za posao",
+          "minuta": 7,
+          "sadrzaj": "Kad te pozovu na razgovor, životopis je već prošao. Sad trebaš pokazati da si osoba koju žele u timu.\n\n## Priprema\n\n- istraži tvrtku: čime se bavi, koje su joj vrijednosti\n- ponovno pročitaj oglas i svoj životopis\n- pripremi odgovore na česta pitanja\n- pripremi 1 do 2 pitanja za njih\n- dođi 5 do 10 minuta ranije, odjeven uredno i primjereno poslu\n\n## Česta pitanja\n\n| Pitanje | Savjet |\n|---|---|\n| *Recite nešto o sebi.* | 1 do 2 minute: studij, iskustvo, zašto te zanima posao |\n| *Zašto želite raditi kod nas?* | konkretno o tvrtki, ne \"zbog plaće\" |\n| *Koje su vaše slabosti?* | stvarna slabost i kako na njoj radiš |\n| *Opišite situaciju kad ste riješili problem.* | metoda **STAR** |\n| *Imate li pitanja za nas?* | uvijek imaj barem jedno |\n\n## Metoda STAR\n\n==Za pitanja o iskustvu ispričaj kratku priču u četiri koraka:==\n\n| Slovo | Značenje |\n|---|---|\n| **S** (situacija) | gdje i kada |\n| **T** (zadatak) | što je trebalo napraviti |\n| **A** (akcija) | što si **ti** napravio |\n| **R** (rezultat) | kako je završilo, po mogućnosti s brojem |\n\n## Nakon razgovora\n\nIsti ili sljedeći dan možeš poslati kratak e-mail zahvale. Ako ne dobiješ posao, pristojno pitaj za povratnu informaciju: pomoći će ti sljedeći put.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Job interview",
+              "url": "https://en.wikipedia.org/wiki/Job_interview"
+            },
+            {
+              "naziv": "Wikipedia (en): Situation, task, action, result",
+              "url": "https://en.wikipedia.org/wiki/Situation,_task,_action,_result"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je glavna svrha motivacijskog pisma?",
+          "odgovori": [
+            "Ponoviti životopis",
+            "Objasniti zašto se prijavljuješ i zašto si dobar izbor",
+            "Navesti hobije",
+            "Pregovarati o plaći"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pismo objašnjava motivaciju i povezuje iskustvo s poslom."
+        },
+        {
+          "pitanje": "Što znači 'A' u metodi STAR?",
+          "odgovori": [
+            "Analiza",
+            "Akcija: što si ti napravio",
+            "Ambicija",
+            "Alternativa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Akcija je ono što si osobno napravio."
+        },
+        {
+          "pitanje": "Koliko dugo treba biti motivacijsko pismo?",
+          "odgovori": [
+            "5 stranica",
+            "Do jedne stranice",
+            "Jedna rečenica",
+            "Koliko god želiš"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Do jedne stranice."
+        },
+        {
+          "pitanje": "Kako odgovoriti na pitanje 'Imate li pitanja za nas?'",
+          "odgovori": [
+            "Ne, hvala",
+            "Kolika je plaća i kad je godišnji?",
+            "Postaviti pripremljeno pitanje o poslu ili timu",
+            "Pitati koliko još traje razgovor"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Pripremljeno pitanje pokazuje zanimanje."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
