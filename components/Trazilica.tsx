@@ -5,9 +5,10 @@ import { useRouter } from "next/navigation";
 import { useId, useMemo, useState } from "react";
 import { formatMinuta, normaliziraj } from "@/lib/plan";
 import { posaljiPrijavu } from "@/lib/posalji";
-import type { SazetakTecaja } from "@/lib/tipovi";
+import { razina } from "@/lib/razine";
+import type { SazetakTeme } from "@/lib/tipovi";
 
-export default function Trazilica({ tecajevi }: { tecajevi: SazetakTecaja[] }) {
+export default function Trazilica({ tecajevi }: { tecajevi: SazetakTeme[] }) {
   const router = useRouter();
   const listaId = useId();
   const [upit, setUpit] = useState("");
@@ -21,7 +22,7 @@ export default function Trazilica({ tecajevi }: { tecajevi: SazetakTecaja[] }) {
     return tecajevi
       .map((t) => {
         const tekst = normaliziraj(
-          [t.naslov, t.podnaslov, t.kategorija, t.serija?.naziv ?? "", ...t.kljucneRijeci].join(" "),
+          [t.naslov, t.podnaslov, t.kategorija, ...t.kljucneRijeci].join(" "),
         );
         const pogodaka = rijeci.filter((r) => tekst.includes(r)).length;
         const bonus = normaliziraj(t.naslov).includes(q) ? 2 : 0;
@@ -56,7 +57,7 @@ export default function Trazilica({ tecajevi }: { tecajevi: SazetakTecaja[] }) {
   function naSlanje(e: React.FormEvent) {
     e.preventDefault();
     const odabran = rezultati[aktivan];
-    if (odabran) router.push(`/tecaj/${odabran.slug}`);
+    if (odabran) router.push(`/tecaj/${odabran.tema}`);
   }
 
   async function zatrazi() {
@@ -96,12 +97,12 @@ export default function Trazilica({ tecajevi }: { tecajevi: SazetakTecaja[] }) {
       {rezultati.length > 0 && (
         <ul className="rezultati" id={listaId} role="listbox">
           {rezultati.map((t, i) => (
-            <li key={t.slug} id={`${listaId}-${i}`} role="option" aria-selected={i === aktivan}>
-              <Link href={`/tecaj/${t.slug}`} className={i === aktivan ? "aktivan" : ""} onMouseEnter={() => setAktivan(i)}>
+            <li key={t.tema} id={`${listaId}-${i}`} role="option" aria-selected={i === aktivan}>
+              <Link href={`/tecaj/${t.tema}`} className={i === aktivan ? "aktivan" : ""} onMouseEnter={() => setAktivan(i)}>
                 <span className="rez-naslov">{t.naslov}</span>
                 <span className="rez-meta">
-                  {t.kategorija} · {formatMinuta(t.ukupnoMinuta)} · min. {t.minDana}{" "}
-                  {t.minDana === 1 ? "dan" : "dana"}
+                  {t.kategorija} · {t.razine.map((r) => razina(r.id).naziv).join(", ")} ·{" "}
+                  {formatMinuta(t.razine[0].minuta)}
                 </span>
               </Link>
             </li>

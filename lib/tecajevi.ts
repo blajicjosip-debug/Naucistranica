@@ -1,39 +1,50 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { SazetakTecaja, Tecaj } from "./tipovi";
-import { MINUTA_KVIZ } from "./plan";
+import { ukupnoMinuta } from "./plan";
+import { ID_RAZINA } from "./razine";
+import type { RazinaId, SazetakTeme, Tecaj } from "./tipovi";
 
 const MAPA = path.join(process.cwd(), "content", "tecajevi");
 
+/** Sve razine svih tema. Struktura: content/tecajevi/<tema>/<razina>.json */
 export function sviTecajevi(): Tecaj[] {
-  return fs
-    .readdirSync(MAPA)
-    .filter((f) => f.endsWith(".json"))
-    .map((f) => JSON.parse(fs.readFileSync(path.join(MAPA, f), "utf8")) as Tecaj)
+  const out: Tecaj[] = [];
+  for (const tema of fs.readdirSync(MAPA, { withFileTypes: true })) {
+    if (!tema.isDirectory()) continue;
+    for (const f of fs.readdirSync(path.join(MAPA, tema.name))) {
+      if (f.endsWith(".json")) out.push(JSON.parse(fs.readFileSync(path.join(MAPA, tema.name, f), "utf8")));
+    }
+  }
+  return out;
+}
+
+const redRazine = (r: RazinaId) => ID_RAZINA.indexOf(r);
+
+export function razineTeme(tema: string): Tecaj[] {
+  return sviTecajevi()
+    .filter((t) => t.tema === tema)
+    .sort((a, b) => redRazine(a.razina) - redRazine(b.razina));
+}
+
+export function tecaj(tema: string, razina: string): Tecaj | undefined {
+  return razineTeme(tema).find((t) => t.razina === razina);
+}
+
+export function teme(): SazetakTeme[] {
+  const grupe = new Map<string, Tecaj[]>();
+  for (const t of sviTecajevi()) grupe.set(t.tema, [...(grupe.get(t.tema) ?? []), t]);
+  return [...grupe.values()]
+    .map((razine) => {
+      razine.sort((a, b) => redRazine(a.razina) - redRazine(b.razina));
+      const prva = razine[0];
+      return {
+        tema: prva.tema,
+        naslov: prva.naslov,
+        podnaslov: prva.podnaslov,
+        kategorija: prva.kategorija,
+        kljucneRijeci: [...new Set(razine.flatMap((r) => r.kljucneRijeci))],
+        razine: razine.map((r) => ({ id: r.razina, minuta: ukupnoMinuta(r) })),
+      };
+    })
     .sort((a, b) => a.naslov.localeCompare(b.naslov, "hr"));
-}
-
-export function tecaj(slug: string): Tecaj | undefined {
-  return sviTecajevi().find((t) => t.slug === slug);
-}
-
-export function ukupnoMinuta(t: Tecaj): number {
-  return t.moduli.reduce(
-    (s, m) => s + m.lekcije.reduce((x, l) => x + l.minuta, 0) + (m.kviz.length ? MINUTA_KVIZ : 0),
-    0,
-  );
-}
-
-export function sazeci(): SazetakTecaja[] {
-  return sviTecajevi().map((t) => ({
-    slug: t.slug,
-    naslov: t.naslov,
-    podnaslov: t.podnaslov,
-    kategorija: t.kategorija,
-    kljucneRijeci: t.kljucneRijeci,
-    tezina: t.tezina,
-    minDana: t.minDana,
-    serija: t.serija,
-    ukupnoMinuta: ukupnoMinuta(t),
-  }));
 }

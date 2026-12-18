@@ -4,16 +4,26 @@ import fs from "node:fs";
 import path from "node:path";
 
 const MAPA = path.join(process.cwd(), "content", "tecajevi");
-const TEZINE = ["početno", "srednje", "napredno"];
+const RAZINE = ["osnovno", "napredno", "strucno"];
 let gresaka = 0;
-const slugovi = new Set();
 
 function greska(datoteka, poruka) {
   gresaka++;
   console.error(`✗ ${datoteka}: ${poruka}`);
 }
 
-for (const f of fs.readdirSync(MAPA).filter((x) => x.endsWith(".json"))) {
+const datoteke = [];
+for (const e of fs.readdirSync(MAPA, { withFileTypes: true })) {
+  if (e.isDirectory()) {
+    for (const f of fs.readdirSync(path.join(MAPA, e.name)))
+      if (f.endsWith(".json")) datoteke.push(`${e.name}/${f}`);
+  } else if (e.name.endsWith(".json")) {
+    greska(e.name, `mora biti u mapi teme, npr. content/tecajevi/<tema>/osnovno.json`);
+  }
+}
+
+for (const f of datoteke) {
+  const prijeGresaka = gresaka;
   let t;
   try {
     t = JSON.parse(fs.readFileSync(path.join(MAPA, f), "utf8"));
@@ -22,14 +32,14 @@ for (const f of fs.readdirSync(MAPA).filter((x) => x.endsWith(".json"))) {
     continue;
   }
   const g = (p) => greska(f, p);
+  const [mapaTeme, datoteka] = f.split("/");
 
-  for (const k of ["slug", "naslov", "podnaslov", "kategorija", "azurirano"])
+  for (const k of ["tema", "razina", "naslov", "podnaslov", "kategorija", "azurirano"])
     if (typeof t[k] !== "string" || !t[k].trim()) g(`nedostaje "${k}"`);
-  if (t.slug && !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(t.slug)) g(`slug "${t.slug}" smije imati samo mala slova bez kvačica, brojeve i crtice`);
-  if (t.slug && f !== `${t.slug}.json`) g(`datoteka bi se trebala zvati ${t.slug}.json`);
-  if (slugovi.has(t.slug)) g(`slug "${t.slug}" se ponavlja`);
-  slugovi.add(t.slug);
-  if (!TEZINE.includes(t.tezina)) g(`"tezina" mora biti jedno od: ${TEZINE.join(", ")}`);
+  if (t.tema && !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(t.tema)) g(`tema "${t.tema}" smije imati samo mala slova bez kvačica, brojeve i crtice`);
+  if (t.tema && t.tema !== mapaTeme) g(`"tema" je "${t.tema}", a mapa se zove "${mapaTeme}". Moraju biti isti.`);
+  if (!RAZINE.includes(t.razina)) g(`"razina" mora biti jedno od: ${RAZINE.join(", ")}`);
+  else if (datoteka !== `${t.razina}.json`) g(`datoteka bi se trebala zvati ${t.razina}.json`);
   if (!Number.isInteger(t.minDana) || t.minDana < 1) g(`"minDana" mora biti cijeli broj ≥ 1`);
   if (!Array.isArray(t.za)) g(`"za" mora biti popis`);
   if (!Array.isArray(t.kljucneRijeci)) g(`"kljucneRijeci" mora biti popis`);
@@ -62,7 +72,7 @@ for (const f of fs.readdirSync(MAPA).filter((x) => x.endsWith(".json"))) {
     });
   });
 
-  if (!gresaka) console.log(`✓ ${f}`);
+  if (gresaka === prijeGresaka) console.log(`✓ ${f}`);
 }
 
 if (gresaka) {

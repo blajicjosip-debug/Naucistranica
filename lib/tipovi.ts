@@ -3,9 +3,9 @@ export type Izvor = { naziv: string; url: string };
 export type Lekcija = {
   id: string;
   naslov: string;
-  /** Procijenjeno vrijeme učenja u minutama */
+  /** Procijenjeno vrijeme čitanja u minutama */
   minuta: number;
-  /** Sadržaj lekcije u Markdownu */
+  /** Sadržaj lekcije u Markdownu (==tekst== = marker) */
   sadrzaj: string;
   izvori: Izvor[];
 };
@@ -24,17 +24,20 @@ export type Modul = {
   kviz: PitanjeKviza[];
 };
 
+export type RazinaId = "osnovno" | "napredno" | "strucno";
+
+/** Jedna razina jedne teme = jedna datoteka content/tecajevi/<tema>/<razina>.json */
 export type Tecaj = {
-  slug: string;
+  tema: string;
+  razina: RazinaId;
   naslov: string;
   podnaslov: string;
   kategorija: string;
   /** Kome je namijenjen, npr. ["srednja škola", "fakultet"] */
   za: string[];
-  tezina: "početno" | "srednje" | "napredno";
-  /** Minimalan broj dana, gradivo se nikad ne raspoređuje na manje od ovoga */
+  /** Preporučeni najmanji broj dana za ovo gradivo */
   minDana: number;
-  /** Realna očekivanja, npr. "Za samostalno programiranje treba 1–2 godine." */
+  /** Realna očekivanja i savjet */
   napomena?: string;
   /** Ako je tečaj dio veće cjeline (npr. Python 1. dio od 4) */
   serija?: { naziv: string; dio: number; ukupno?: number };
@@ -43,7 +46,11 @@ export type Tecaj = {
   moduli: Modul[];
 };
 
-export type SazetakTecaja = Pick<
-  Tecaj,
-  "slug" | "naslov" | "podnaslov" | "kategorija" | "kljucneRijeci" | "tezina" | "minDana" | "serija"
-> & { ukupnoMinuta: number };
+export type SazetakTeme = {
+  tema: string;
+  naslov: string;
+  podnaslov: string;
+  kategorija: string;
+  kljucneRijeci: string[];
+  razine: { id: RazinaId; minuta: number }[];
+};
