@@ -2,7 +2,8 @@ import { NextResponse } from "next/server";
 
 /**
  * Prima prijave grešaka i zahtjeve za nove teme te ih sprema u Supabase tablicu `prijave`.
- * Ako Supabase nije podešen (SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY), vraća 503.
+ * Koristi javni (publishable) ključ: pravila u bazi dopuštaju samo UPIS, ne i čitanje.
+ * Ako Supabase nije podešen (SUPABASE_URL / SUPABASE_KEY), vraća 503.
  */
 export async function POST(req: Request) {
   let tijelo: Record<string, unknown>;
@@ -29,7 +30,7 @@ export async function POST(req: Request) {
   };
 
   const url = process.env.SUPABASE_URL;
-  const kljuc = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const kljuc = process.env.SUPABASE_KEY;
   if (!url || !kljuc) {
     console.warn("[prijava] Supabase nije podešen, prijava nije spremljena:", red);
     return NextResponse.json(

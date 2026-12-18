@@ -32,8 +32,10 @@ pa računi nisu potrebni.
 
 ## Prijave grešaka i zahtjevi za teme
 
-Bez podešavanja stranica radi normalno, samo se prijave ne spremaju. Da se spremaju:
+Spremaju se u Supabase projekt **svemir-znanja** (Frankfurt), u tablicu `prijave`.
+Najtraženije teme vidiš u pogledu `najtrazenije_teme`. Oboje gledaš u Supabaseu pod Table Editor.
+Kad ispraviš grešku, stavi `rijeseno` na `true`.
 
-1. Napravi Supabase projekt i u SQL editoru pokreni `supabase/schema.sql`.
-2. U Vercelu (ili u `.env.local`) postavi `SUPABASE_URL` i `SUPABASE_SERVICE_ROLE_KEY`.
-3. Prijave čitaš u Supabaseu u tablici `prijave`. Najtraženije teme su u pogledu `najtrazenije_teme`.
+Na Vercelu su postavljene varijable `SUPABASE_URL` i `SUPABASE_KEY` (javni ključ). Za lokalni rad
+kopiraj `.env.example` u `.env.local` i upiši iste vrijednosti. Baza je podešena tako da javni ključ
+smije samo dodati prijavu, a ne i čitati tuđe.
