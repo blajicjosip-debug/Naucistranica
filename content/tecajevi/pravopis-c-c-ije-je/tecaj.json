@@ -1,0 +1,187 @@
+{
+  "tema": "pravopis-c-c-ije-je",
+  "naslov": "Č ili ć, ije ili je",
+  "podnaslov": "Dvije najčešće pravopisne dvojbe u hrvatskom, s pravilima koja zaista pomažu.",
+  "kategorija": "Hrvatski jezik",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Pravila pomažu, ali najviše pomaže čitanje. Kad nisi siguran, provjeri riječ u Hrvatskom pravopisu na pravopis.hr.",
+  "kljucneRijeci": [
+    "pravopis",
+    "č ili ć",
+    "c ili c",
+    "ije ili je",
+    "ije je",
+    "dugi jat",
+    "kratki jat",
+    "hrvatski",
+    "hrvatski jezik",
+    "matura",
+    "gramatika",
+    "pisanje"
+  ],
+  "moduli": [
+    {
+      "naslov": "Č ili ć",
+      "lekcije": [
+        {
+          "id": "izgovor",
+          "naslov": "Kako ih razlikovati",
+          "minuta": 7,
+          "sadrzaj": "U standardnom izgovoru **č** je \"tvrđi\" (usne malo isturene), a **ć** \"mekši\" (jezik bliže zubima). Problem je što u mnogim krajevima ljudi više ne razlikuju ta dva glasa u govoru, pa sluh ne pomaže.\n\nZato se oslanjamo na **pravila i srodne riječi**.\n\n## Trik sa srodnim riječima\n\n==Ako u srodnoj riječi na istom mjestu stoji **k** ili **c**, piše se **č**. Ako stoji **t**, piše se **ć**.==\n\n| Riječ | Srodna riječ | Zaključak |\n|---|---|---|\n| ruč**ica** | ru**k**a | č |\n| peč**em** | pe**k**ar | č |\n| zeč**ji** | ze**c** | č |\n| svijeć**a** | svije**t**liti | ć |\n| brać**a** | bra**t** | ć |\n| ljuć**i** | lju**t** | ć |\n\n> Ne uspijeva baš uvijek, ali pomaže u velikom broju riječi. Kad nema srodne riječi, uči se napamet.",
+          "izvori": [
+            {
+              "naziv": "Hrvatski pravopis (IHJJ)",
+              "url": "https://pravopis.hr/"
+            },
+            {
+              "naziv": "Wikipedia (hr): Hrvatski pravopis",
+              "url": "https://hr.wikipedia.org/wiki/Hrvatski_pravopis"
+            }
+          ]
+        },
+        {
+          "id": "pravila",
+          "naslov": "Pravila koja vrijede uvijek",
+          "minuta": 10,
+          "sadrzaj": "## Piše se Č\n\n**Kad č nastaje od k ili c.** To je najvažnije pravilo, a vrijedi u sklonidbi, sprezanju i tvorbi riječi:\n\n- vokativ: junak → ==juna**č**e==, momak → mom**č**e, stric → stri**č**e\n- glagoli: vikati → vi**č**em, plakati → pla**č**em, peku → pe**č**em\n- pridjevi: seljak → selja**č**ki, zec → ze**č**ji, ruka → ru**č**ni\n- stanovnici: Osijek → Osje**č**anin\n\n## Piše se Ć\n\n**Infinitiv na -ći**: i**ći**, do**ći**, re**ći**, pe**ći**, mo**ći**, vu**ći**.\n\n**Glagolski prilog sadašnji**: pjevaju**ći**, idu**ći**, gledaju**ći**.\n\n**Kad ć nastaje od t**:\n- komparativ: ljut → lju**ć**i, žut → žu**ć**i, krut → kru**ć**i\n- skupne imenice: brat → bra**ć**a, cvijet → cvije**ć**e\n- stanovnici: Split → Spli**ć**anin\n\n**Umanjenice na -ić**: konj → konj**ić**, brod → brod**ić**. Na -ić završava i većina hrvatskih prezimena.\n\n**Imenice na -oća**: samo**ća**, čisto**ća**.\n\n## Najčešće greške\n\n| Netočno | Točno |\n|---|---|\n| ič, doč | **ići, doći** |\n| iduči tjedan | **idući** tjedan |\n| kučni | **kućni** (kuća) |\n| ljuči | **ljući** (ljut) |\n| vićem | **vičem** (vikati) |\n\n> Infinitiv i glagolski prilog sadašnji su najčešće greške u školskim zadaćama. Obje vrste riječi uvijek završavaju na -ći.",
+          "izvori": [
+            {
+              "naziv": "Hrvatski pravopis (IHJJ)",
+              "url": "https://pravopis.hr/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je oblik točan?",
+          "odgovori": [
+            "doči",
+            "doći",
+            "doćii",
+            "dođi do"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Infinitivi na -ći pišu se s ć: doći, ići, reći."
+        },
+        {
+          "pitanje": "Kako glasi vokativ imenice junak?",
+          "odgovori": [
+            "junaće",
+            "junače",
+            "junaku",
+            "junak"
+          ],
+          "tocno": 1,
+          "objasnjenje": "U vokativu k prelazi u č: junače."
+        },
+        {
+          "pitanje": "Koji je glagolski prilog sadašnji napisan točno?",
+          "odgovori": [
+            "pjevajuči",
+            "pjevajući",
+            "pjevajuć",
+            "pjevajuci"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Glagolski prilog sadašnji završava na -ći."
+        },
+        {
+          "pitanje": "Zašto se piše ručica s č?",
+          "odgovori": [
+            "Jer je umanjenica",
+            "Jer je srodna riječ ruka (k)",
+            "Jer je ženskog roda",
+            "Nema pravila"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Srodna riječ ima k, a k se ispred -ica mijenja u č."
+        }
+      ]
+    },
+    {
+      "naslov": "Ije ili je",
+      "lekcije": [
+        {
+          "id": "jat",
+          "naslov": "Dugi i kratki jat",
+          "minuta": 9,
+          "sadrzaj": "U riječima poput **lijep, mlijeko, rijeka** i **mjesto, vjera, djeca** nekad je stajao isti stari glas, **jat** (ѣ). U hrvatskom standardu on se piše:\n\n- **ije** kad je slog **dug**: l**ije**p, r**ije**ka, sv**ije**t\n- **je** kad je slog **kratak**: m**je**sto, v**je**ra, d**je**ca\n\n==Jat nije u svakom \"je\". Riječ \"ljeto\" ima jat, a riječ \"jesen\" ga nema.==\n\n## Kako prepoznati jat\n\nUsporedi s ikavskim govorom, kakav se čuje u Dalmaciji:\n\n| Standard | Ikavski | Jat? |\n|---|---|---|\n| mlijeko | mliko | da |\n| vjera | vira | da |\n| bijel | bil | da |\n| jesen | jesen | **ne** |\n| jezero | jezero | **ne** |\n\nAko u ikavici na tom mjestu stoji **i**, ondje je jat. Dalmatincima je to velika prednost.\n\n## Isti korijen, različit zapis\n\nIsta riječ može imati ije u jednom obliku, a je u drugom, jer se slog u izvedenici ili u nekim padežima skrati:\n\n| Dugo (ije) | Kratko (je) |\n|---|---|\n| lijep | ljepota, ljepši |\n| bijel | bjelina |\n| mlijeko | mljekara |\n| cvijet | cvjetni |\n| rijeka | rječica |\n| dijete | djeca |\n| cijena | cjenik |\n\n> Zato nije dovoljno zapamtiti korijen. Treba osjetiti je li slog u toj riječi dug ili kratak, a za to najviše pomaže čitanje.",
+          "izvori": [
+            {
+              "naziv": "Hrvatski pravopis (IHJJ)",
+              "url": "https://pravopis.hr/"
+            },
+            {
+              "naziv": "Wikipedia (hr): Jat",
+              "url": "https://hr.wikipedia.org/wiki/Jat"
+            }
+          ]
+        },
+        {
+          "id": "pravila-jat",
+          "naslov": "Posebna pravila i česte greške",
+          "minuta": 9,
+          "sadrzaj": "## 1. Iza suglasnika + r kratki jat postaje e\n\n==Kad kratki jat dolazi iza skupine **suglasnik + r**, piše se samo **e**.==\n\n| Dugo (ije) | Kratko (e) |\n|---|---|\n| brijeg | br**e**žuljak |\n| grijeh | gr**e**ška |\n| vrijeme | vr**e**mena |\n\nDugi jat u toj skupini ostaje **ije**: brijeg, grijeh, vrijeme, strijela.\n\n## 2. prije- i pre-\n\nIsto pravilo dugoga i kratkoga sloga vrijedi i ovdje. U praksi su imenice često s dugim **prije-**, a srodni glagoli s kratkim **pre-**:\n\n| Imenica | Glagol |\n|---|---|\n| prijevod | prevoditi |\n| prijelaz | prelaziti |\n| prijedlog | predlagati |\n\nPosebno: **pre-** sa značenjem \"previše\" nema veze s jatom ni duljinom: prevelik, preskup.\n\n## 3. Česte greške\n\n| Netočno | Točno |\n|---|---|\n| uvjek | **uvijek** |\n| djete | **dijete** |\n| nevijerojatno | **nevjerojatno** |\n| vijetar | **vjetar** |\n| cijenik | **cjenik** |\n| prevod | **prijevod** |\n\n> Napravi si popis riječi u kojima najčešće griješiš i ponavljaj ga nekoliko dana zaredom. Kod pravopisa to radi bolje od bilo kojeg pravila.",
+          "izvori": [
+            {
+              "naziv": "Hrvatski pravopis (IHJJ)",
+              "url": "https://pravopis.hr/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je oblik točan?",
+          "odgovori": [
+            "uvjek",
+            "uvijek",
+            "uvijk",
+            "uviek"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uvijek se piše s dugim jatom: ije."
+        },
+        {
+          "pitanje": "Kako se piše umanjenica od rijeka?",
+          "odgovori": [
+            "rijekica",
+            "riječica",
+            "rječica",
+            "rjekica"
+          ],
+          "tocno": 2,
+          "objasnjenje": "U izvedenici se slog skraćuje: rječica."
+        },
+        {
+          "pitanje": "Koji je par imenica/glagol točan?",
+          "odgovori": [
+            "prevod / prijevoditi",
+            "prijevod / prevoditi",
+            "prijevod / prijevoditi",
+            "prevod / prevoditi"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Imenica ima dugo prije- (prijevod), a glagol kratko pre- (prevoditi)."
+        },
+        {
+          "pitanje": "Koja riječ NEMA jat?",
+          "odgovori": [
+            "mlijeko",
+            "vjera",
+            "jesen",
+            "lijep"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Jesen u ikavici glasi isto (jesen), dakle nema jata."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
