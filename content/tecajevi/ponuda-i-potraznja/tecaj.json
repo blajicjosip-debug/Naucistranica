@@ -1,0 +1,171 @@
+{
+  "tema": "ponuda-i-potraznja",
+  "naslov": "Ponuda i potražnja",
+  "podnaslov": "Kako tržište određuje cijene: zakon potražnje, zakon ponude, ravnoteža i što se događa kad se nešto promijeni.",
+  "kategorija": "Ekonomija",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 2,
+  "napomena": "Uz svaki primjer nacrtaj dvije krivulje i pomakni onu koja se mijenja. Ekonomija se najlakše razumije crtanjem.",
+  "kljucneRijeci": [
+    "ponuda",
+    "potraznja",
+    "potražnja",
+    "ponuda i potraznja",
+    "trziste",
+    "tržište",
+    "cijena",
+    "ravnoteza",
+    "ravnoteža",
+    "elasticnost",
+    "elastičnost",
+    "ekonomija",
+    "mikroekonomija",
+    "politika i gospodarstvo",
+    "ekonomski fakultet"
+  ],
+  "moduli": [
+    {
+      "naslov": "Dvije krivulje",
+      "lekcije": [
+        {
+          "id": "potraznja",
+          "naslov": "Potražnja",
+          "minuta": 8,
+          "sadrzaj": "**Potražnja** je količina proizvoda koju su kupci **voljni i sposobni** kupiti po različitim cijenama.\n\n## Zakon potražnje\n\n==Kad cijena raste, tražena količina pada (i obrnuto).==\n\nAko sendvič poskupi s 3 € na 6 €, kupit ćeš ih manje, a možda ćeš ponijeti hranu od kuće.\n\nNa grafu (cijena gore, količina desno) **krivulja potražnje pada** slijeva nadesno.\n\n## Pomak duž krivulje ili pomak krivulje?\n\nOvo je najvažnija razlika u cijelom tečaju.\n\n- **promjena cijene** samog proizvoda → kretanje **duž** krivulje\n- **promjena bilo čega drugog** → **pomak cijele** krivulje\n\n## Što pomiče potražnju\n\n| Čimbenik | Primjer | Potražnja |\n|---|---|---|\n| dohodak kupaca | plaće porastu | raste (krivulja udesno) |\n| cijena zamjenskog proizvoda | čaj poskupi | potražnja za kavom raste |\n| cijena komplementarnog proizvoda | pisači poskupe | potražnja za tintom pada |\n| ukusi i moda | proizvod postane popularan | raste |\n| očekivanja | očekuješ poskupljenje | raste sada |\n| broj kupaca | dolazak turista | raste |\n\n**Supstituti** (zamjenski proizvodi) zamjenjuju jedan drugoga: kava i čaj, autobus i vlak.\n**Komplementi** se koriste zajedno: auto i gorivo, mobitel i aplikacije.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Ponuda i potražnja",
+              "url": "https://hr.wikipedia.org/wiki/Ponuda_i_potra%C5%BEnja"
+            },
+            {
+              "naziv": "Wikipedia (en): Supply and demand",
+              "url": "https://en.wikipedia.org/wiki/Supply_and_demand"
+            }
+          ]
+        },
+        {
+          "id": "ponuda",
+          "naslov": "Ponuda i ravnoteža",
+          "minuta": 9,
+          "sadrzaj": "**Ponuda** je količina proizvoda koju su proizvođači voljni prodati po različitim cijenama.\n\n## Zakon ponude\n\n==Kad cijena raste, nuđena količina raste.== Viša cijena znači veću zaradu, pa se proizvođačima isplati proizvoditi više.\n\n**Krivulja ponude raste** slijeva nadesno.\n\n## Što pomiče ponudu\n\n| Čimbenik | Ponuda |\n|---|---|\n| poskupljenje sirovina, energije, rada | pada (krivulja ulijevo) |\n| bolja tehnologija | raste (udesno) |\n| porezi na proizvodnju | pada |\n| subvencije | raste |\n| vremenske prilike (poljoprivreda) | suša: pada |\n\n## Ravnoteža\n\nTamo gdje se krivulje sijeku nalazi se **ravnotežna cijena**: količina koju kupci žele kupiti jednaka je količini koju proizvođači žele prodati.\n\n- cijena **iznad** ravnoteže → **višak** (proizvodi ostaju neprodani, prodavači snižavaju cijenu)\n- cijena **ispod** ravnoteže → **manjak** (redovi, rasprodano, cijena raste)\n\n==Tržište se samo \"gura\" prema ravnoteži.==\n\n> Kada država odredi najvišu dopuštenu cijenu ispod ravnoteže, nastaje manjak. Kada odredi najnižu cijenu iznad ravnoteže, nastaje višak.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Supply and demand",
+              "url": "https://en.wikipedia.org/wiki/Supply_and_demand"
+            },
+            {
+              "naziv": "Wikipedia (en): Economic equilibrium",
+              "url": "https://en.wikipedia.org/wiki/Economic_equilibrium"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Prema zakonu potražnje, kad cijena raste:",
+          "odgovori": [
+            "Tražena količina raste",
+            "Tražena količina pada",
+            "Ništa se ne mijenja",
+            "Ponuda pada"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Viša cijena, manja tražena količina."
+        },
+        {
+          "pitanje": "Čaj poskupi. Što se događa s potražnjom za kavom?",
+          "odgovori": [
+            "Pada",
+            "Raste",
+            "Ne mijenja se",
+            "Kava poskupi pa potražnja pada"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kava je supstitut za čaj."
+        },
+        {
+          "pitanje": "Što nastaje kad je cijena ispod ravnotežne?",
+          "odgovori": [
+            "Višak",
+            "Manjak",
+            "Ravnoteža",
+            "Inflacija"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kupci traže više nego što se nudi."
+        },
+        {
+          "pitanje": "Što pomiče krivulju ponude udesno (povećava ponudu)?",
+          "odgovori": [
+            "Poskupljenje sirovina",
+            "Nova, jeftinija tehnologija",
+            "Viši porezi",
+            "Suša"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Jeftinija proizvodnja povećava ponudu."
+        }
+      ]
+    },
+    {
+      "naslov": "Primjena",
+      "lekcije": [
+        {
+          "id": "primjeri",
+          "naslov": "Analiza promjena na tržištu",
+          "minuta": 9,
+          "sadrzaj": "Kad se nešto dogodi na tržištu, postupak je uvijek isti:\n\n1. Utječe li događaj na **ponudu** ili na **potražnju**?\n2. Pomiče li krivulju **udesno** (raste) ili **ulijevo** (pada)?\n3. Što se događa s **ravnotežnom cijenom i količinom**?\n\n## Četiri osnovna slučaja\n\n| Promjena | Cijena | Količina |\n|---|---|---|\n| potražnja raste | ↑ | ↑ |\n| potražnja pada | ↓ | ↓ |\n| ponuda raste | ↓ | ↑ |\n| ponuda pada | ↑ | ↓ |\n\n## Primjeri\n\n**Ljeto na Jadranu:** dolazi više turista → potražnja za smještajem raste → **cijene apartmana i količina noćenja rastu**.\n\n**Dobra godina za masline:** velika berba → ponuda ulja raste → **cijena ulja pada**, a prodaje se više.\n\n**Poskupljenje energije:** proizvodnja je skuplja → ponuda pada → ==cijene rastu, a proizvede se manje==. To se dogodilo s mnogim proizvodima u Europi 2022.\n\n## Elastičnost (ukratko)\n\n**Elastičnost** pokazuje koliko snažno kupci reagiraju na promjenu cijene.\n\n- **neelastična** potražnja: kupci malo reagiraju (lijekovi, struja, kruh)\n- **elastična**: kupci jako reagiraju (izlasci, putovanja, robne marke)\n\nZato država često oporezuje gorivo, alkohol i cigarete: potražnja za njima je slabo elastična, pa porez donosi puno prihoda.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Supply and demand",
+              "url": "https://en.wikipedia.org/wiki/Supply_and_demand"
+            },
+            {
+              "naziv": "Wikipedia (en): Price elasticity of demand",
+              "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_demand"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kakav je učinak rasta potražnje na ravnotežnu cijenu?",
+          "odgovori": [
+            "Cijena pada",
+            "Cijena raste",
+            "Cijena ostaje ista",
+            "Ovisi o porezima"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Potražnja raste: cijena i količina rastu."
+        },
+        {
+          "pitanje": "Odlična berba jabuka. Što se događa s cijenom jabuka?",
+          "odgovori": [
+            "Raste",
+            "Pada",
+            "Ne mijenja se",
+            "Država je odredi"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ponuda raste, pa cijena pada."
+        },
+        {
+          "pitanje": "Za koji proizvod je potražnja najmanje elastična?",
+          "odgovori": [
+            "Izlazak u kino",
+            "Inzulin za dijabetičare",
+            "Skupe tenisice",
+            "Putovanje u Pariz"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Lijekovi su nužni, pa kupci malo reagiraju na cijenu."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
