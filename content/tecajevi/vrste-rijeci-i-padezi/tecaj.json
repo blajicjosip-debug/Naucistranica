@@ -1,0 +1,189 @@
+{
+  "tema": "vrste-rijeci-i-padezi",
+  "naslov": "Vrste riječi i padeži",
+  "podnaslov": "Deset vrsta riječi i sedam padeža hrvatskog jezika, s pitanjima i trikovima za prepoznavanje.",
+  "kategorija": "Hrvatski jezik",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Najbrži put do sigurnosti: svaki dan uzmi jednu rečenicu iz knjige i odredi vrstu svake riječi i padež svake imenice.",
+  "kljucneRijeci": [
+    "vrste rijeci",
+    "vrste riječi",
+    "padezi",
+    "padeži",
+    "imenice",
+    "pridjevi",
+    "glagoli",
+    "zamjenice",
+    "prilozi",
+    "prijedlozi",
+    "veznici",
+    "sklonidba",
+    "nominativ",
+    "genitiv",
+    "dativ",
+    "akuzativ",
+    "hrvatski",
+    "gramatika"
+  ],
+  "moduli": [
+    {
+      "naslov": "Vrste riječi",
+      "lekcije": [
+        {
+          "id": "promjenjive",
+          "naslov": "Promjenjive vrste riječi",
+          "minuta": 10,
+          "sadrzaj": "Hrvatski ima **deset vrsta riječi**. Pet ih je **promjenjivih**: mijenjaju oblik (kuća, kuće, kući…).\n\n| Vrsta | Što znači | Pitanje | Primjeri |\n|---|---|---|---|\n| **imenice** | bića, stvari, pojave | tko? što? | Ana, stol, ljubav |\n| **pridjevi** | osobine imenica | kakav? čiji? koji? | lijep, mamin, drveni |\n| **zamjenice** | zamjenjuju imenice i pridjeve | | ja, ti, moj, taj, tko |\n| **brojevi** | količina, redoslijed | koliko? koji po redu? | dva, pet, prvi |\n| **glagoli** | radnja, stanje, zbivanje | što radi? | trčati, spavati, kišiti |\n\n## Imenice, pridjevi, zamjenice i brojevi se sklanjaju\n\nMijenjaju se po **padežima**, broju (jednina, množina) i rodu:\n\n- ovaj lijepi grad, ovoga lijepoga grada, ovim lijepim gradovima\n\n## Glagoli se sprežu\n\nMijenjaju se po **licu, broju i vremenu**:\n\n- ja čitam, ti čitaš, oni čitaju\n- čitao sam, čitat ću\n\n==Imenica kaže TKO ili ŠTO, pridjev KAKAV, a glagol ŠTO RADI.== Ta tri pitanja riješe većinu riječi u rečenici.\n\n## Vrste zamjenica\n\n| Vrsta | Primjeri |\n|---|---|\n| osobne | ja, ti, on, mi, vi, oni |\n| posvojne | moj, tvoj, njegov, naš |\n| povratna | sebe, se; povratno-posvojna: svoj |\n| pokazne | ovaj, taj, onaj |\n| upitne | tko, što, koji, čiji |\n| neodređene | netko, nešto, svatko, nitko |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Gramatika hrvatskoga jezika",
+              "url": "https://hr.wikipedia.org/wiki/Gramatika_hrvatskoga_jezika"
+            }
+          ]
+        },
+        {
+          "id": "nepromjenjive",
+          "naslov": "Nepromjenjive vrste riječi",
+          "minuta": 9,
+          "sadrzaj": "Pet vrsta riječi **ne mijenja oblik**.\n\n| Vrsta | Što radi | Primjeri |\n|---|---|---|\n| **prilozi** | pobliže određuju glagol (gdje, kada, kako) | ovdje, sutra, brzo, vrlo |\n| **prijedlozi** | stoje uz imenicu i pokazuju odnos | u, na, s, iz, prema, bez |\n| **veznici** | povezuju riječi i rečenice | i, a, ali, ili, jer, da, kad |\n| **usklici** | izražavaju osjećaje i zvukove | joj, au, ha, bum |\n| **čestice** | daju rečenici nijansu | li, ne, zar, baš, samo |\n\n## Prilozi\n\nOdgovaraju na pitanja **gdje? kada? kako? koliko?**\n\n- Danas (kada?) brzo (kako?) trčim gore (gdje?).\n\n## Pridjev ili prilog?\n\n==Pridjev opisuje imenicu, a prilog glagol.==\n\n- On je **brz** trkač. (kakav trkač? → pridjev)\n- On trči **brzo**. (kako trči? → prilog)\n\n## Prijedlog ili prilog?\n\n- Stojim **ispred** kuće. (uz imenicu → prijedlog)\n- Stojim **ispred**. (sam, uz glagol → prilog)\n\n## Prijedlog ili veznik?\n\nPrijedlog stoji uz imenicu ili zamjenicu, a veznik povezuje cijele dijelove:\n\n- Idem **s** Anom. (prijedlog)\n- Ana **i** ja idemo. (veznik)\n\n> Ista riječ može biti različita vrsta, ovisno o ulozi u rečenici. Uvijek gledaj što riječ radi, a ne samo kako izgleda.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Gramatika hrvatskoga jezika",
+              "url": "https://hr.wikipedia.org/wiki/Gramatika_hrvatskoga_jezika"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je vrsta riječi \"brzo\" u rečenici: Pas brzo trči?",
+          "odgovori": [
+            "Pridjev",
+            "Prilog",
+            "Glagol",
+            "Imenica"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Odgovara na pitanje kako trči? i određuje glagol."
+        },
+        {
+          "pitanje": "Koja vrsta riječi NIJE promjenjiva?",
+          "odgovori": [
+            "Zamjenica",
+            "Broj",
+            "Veznik",
+            "Pridjev"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Veznici ne mijenjaju oblik."
+        },
+        {
+          "pitanje": "Koja je vrsta riječi \"njegov\"?",
+          "odgovori": [
+            "Osobna zamjenica",
+            "Posvojna zamjenica",
+            "Pridjev",
+            "Prilog"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Njegov je posvojna zamjenica: čiji?"
+        },
+        {
+          "pitanje": "U rečenici \"Knjiga je na stolu\", \"na\" je:",
+          "odgovori": [
+            "Veznik",
+            "Prilog",
+            "Prijedlog",
+            "Čestica"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Na stoji uz imenicu stolu i pokazuje odnos."
+        }
+      ]
+    },
+    {
+      "naslov": "Padeži",
+      "lekcije": [
+        {
+          "id": "padezi",
+          "naslov": "Sedam padeža",
+          "minuta": 10,
+          "sadrzaj": "**Padeži** su oblici imenica (i pridjeva, zamjenica, brojeva) kojima pokazujemo njihovu ulogu u rečenici.\n\n| Padež | Pitanje | Primjer |\n|---|---|---|\n| **N**ominativ | tko? što? | Ovo je **Ana**. |\n| **G**enitiv | koga? čega? | Nema **Ane**. |\n| **D**ativ | komu? čemu? | Dajem **Ani**. |\n| **A**kuzativ | koga? što? | Vidim **Anu**. |\n| **V**okativ | dozivanje | **Ana**! |\n| **L**okativ | o komu? o čemu? | Govorim o **Ani**. |\n| **I**nstrumental | s kim? čim? | Idem s **Anom**. |\n\n==Kratica za pamćenje redoslijeda: N, G, D, A, V, L, I.== Mnogi pamte rečenicu \"**N**ema **G**otovo **D**ana **A** da **V**rijeme **L**ijepo **I**de\".\n\n## Kako odrediti padež\n\nPostavi pitanje iz rečenice:\n\n- Čitam **knjigu**. → čitam što? → **akuzativ**\n- Pišem **olovkom**. → pišem čim? → **instrumental**\n- Sjedim na **stolici**. → na kome? na čemu? → **lokativ**\n\n## Nominativ ili akuzativ?\n\nZa stvari (neživo) pitanje \"što?\" ima i nominativ i akuzativ. Trik: zamijeni stvar živim bićem.\n\n- **Stol** je velik. → **Pas** je velik. (tko? → nominativ)\n- Vidim **stol**. → Vidim **psa**. (koga? → akuzativ)\n\n> Lokativ se uvijek koristi s prijedlogom (u, na, o, po, pri), pa ga zato zovemo i \"mjesni padež\".",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Padež",
+              "url": "https://hr.wikipedia.org/wiki/Pade%C5%BE"
+            }
+          ]
+        },
+        {
+          "id": "sklonidba",
+          "naslov": "Sklonidba imenica i česte greške",
+          "minuta": 9,
+          "sadrzaj": "## Tri vrste sklonidbe\n\nImenice se sklanjaju prema završetku u genitivu jednine.\n\n| Vrsta | Genitiv jednine | Primjeri |\n|---|---|---|\n| **a-sklonidba** | -a | grad – grada, selo – sela |\n| **e-sklonidba** | -e | žena – žene, kuća – kuće |\n| **i-sklonidba** | -i | stvar – stvari, ljubav – ljubavi |\n\n## Primjer: imenica \"grad\"\n\n| Padež | Jednina | Množina |\n|---|---|---|\n| N | grad | gradovi |\n| G | grada | gradova |\n| D | gradu | gradovima |\n| A | grad | gradove |\n| V | grade | gradovi |\n| L | (u) gradu | (u) gradovima |\n| I | gradom | gradovima |\n\n## Česte greške\n\n| Netočno | Točno | Zašto |\n|---|---|---|\n| Idem kod frizera. | Idem **frizeru**. | kretanje prema osobi: dativ bez \"kod\" |\n| Pišem sa olovkom. | Pišem **olovkom**. | sredstvo je instrumental bez prijedloga |\n| Idem s autom. | Idem **autom**. | sredstvo, ne društvo |\n| Razgovaram sa njim. | Razgovaram **s njim**. | \"sa\" samo ispred s, š, z, ž i uz \"mnom\" |\n\n==Sredstvo (čim?) je instrumental BEZ prijedloga, a društvo (s kim?) instrumental SA prijedlogom \"s\".==\n\n> \"Kod\" znači \"u blizini ili u nečijem prostoru\": Bio sam kod frizera (mirovanje). Za kretanje kaže se: Idem frizeru.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Padež",
+              "url": "https://hr.wikipedia.org/wiki/Pade%C5%BE"
+            },
+            {
+              "naziv": "Wikipedia (hr): Sklonidba",
+              "url": "https://hr.wikipedia.org/wiki/Sklonidba"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "U kojem je padežu riječ \"loptom\" u rečenici: Igram se loptom?",
+          "odgovori": [
+            "Lokativ",
+            "Instrumental",
+            "Dativ",
+            "Genitiv"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Čim se igram? → instrumental."
+        },
+        {
+          "pitanje": "Koje je pitanje za dativ?",
+          "odgovori": [
+            "Koga? Čega?",
+            "Komu? Čemu?",
+            "S kim? Čim?",
+            "O komu? O čemu?"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Dativ: komu? čemu?"
+        },
+        {
+          "pitanje": "Koja je rečenica točna?",
+          "odgovori": [
+            "Pišem sa olovkom.",
+            "Pišem olovkom.",
+            "Pišem u olovci.",
+            "Pišem olovki."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sredstvo je instrumental bez prijedloga."
+        },
+        {
+          "pitanje": "U rečenici \"Vidim psa\", \"psa\" je u:",
+          "odgovori": [
+            "Nominativu",
+            "Genitivu",
+            "Akuzativu",
+            "Vokativu"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Vidim koga? → akuzativ."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
