@@ -1,0 +1,188 @@
+{
+  "tema": "kemijske-veze",
+  "naslov": "Kemijske veze",
+  "podnaslov": "Ionska, kovalentna i metalna veza te međumolekulske sile: zašto se atomi spajaju i kako to određuje svojstva tvari.",
+  "kategorija": "Kemija",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Prije ovog tečaja dobro je znati valentne elektrone i pravilo okteta (tečaj Građa atoma i periodni sustav).",
+  "kljucneRijeci": [
+    "kemijske veze",
+    "kemijska veza",
+    "ionska veza",
+    "kovalentna veza",
+    "metalna veza",
+    "elektronegativnost",
+    "polarna",
+    "nepolarna",
+    "vodikova veza",
+    "molekula",
+    "lewisova struktura",
+    "kemija",
+    "2. razred"
+  ],
+  "moduli": [
+    {
+      "naslov": "Vrste veza",
+      "lekcije": [
+        {
+          "id": "zasto",
+          "naslov": "Zašto se atomi povezuju",
+          "minuta": 7,
+          "sadrzaj": "Atomi se povezuju da bi postigli **stabilniji** raspored elektrona, najčešće ==pun vanjski sloj od 8 elektrona (oktet)==, kao plemeniti plinovi.\n\nTo mogu postići na tri načina:\n\n| Način | Veza | Između |\n|---|---|---|\n| prijenos elektrona | **ionska** | metal i nemetal |\n| dijeljenje elektrona | **kovalentna** | nemetal i nemetal |\n| \"more\" slobodnih elektrona | **metalna** | metal i metal |\n\n## Elektronegativnost\n\n**Elektronegativnost** je sposobnost atoma da privlači elektrone u vezi. Raste prema gore desno u periodnom sustavu; najveću ima **fluor** (4,0), zatim kisik (3,5).\n\nRazlika elektronegativnosti (ΔEN) govori kakva je veza:\n\n| ΔEN (približno) | Veza |\n|---|---|\n| 0 do 0,4 | nepolarna kovalentna |\n| 0,4 do 1,7 | polarna kovalentna |\n| više od 1,7 | ionska |\n\n> Granice nisu oštre. To su smjernice, a prava veza je često \"između\".",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kemijska veza",
+              "url": "https://hr.wikipedia.org/wiki/Kemijska_veza"
+            },
+            {
+              "naziv": "Wikipedia (en): Electronegativity",
+              "url": "https://en.wikipedia.org/wiki/Electronegativity"
+            }
+          ]
+        },
+        {
+          "id": "ionska",
+          "naslov": "Ionska veza",
+          "minuta": 8,
+          "sadrzaj": "Kod **ionske veze** jedan atom (metal) **predaje** elektrone drugom (nemetalu).\n\n## Primjer: NaCl\n\n- natrij (2, 8, **1**) otpusti 1 elektron → **Na⁺**\n- klor (2, 8, **7**) primi taj elektron → **Cl⁻**\n- suprotni naboji se privlače: nastaje **ionska veza**\n\n==Ionska veza je elektrostatsko privlačenje pozitivnih i negativnih iona.==\n\n## Ionski kristal\n\nIonski spojevi ne stvaraju zasebne molekule nego **kristalnu rešetku**: svaki Na⁺ okružen je sa šest Cl⁻, i obrnuto. Formula NaCl samo pokazuje omjer iona 1 : 1.\n\n## Formule ionskih spojeva\n\nUkupni naboj mora biti nula:\n\n| Ioni | Spoj |\n|---|---|\n| Na⁺ i Cl⁻ | NaCl |\n| Mg²⁺ i Cl⁻ | MgCl₂ |\n| Ca²⁺ i O²⁻ | CaO |\n| Al³⁺ i O²⁻ | Al₂O₃ |\n\n## Svojstva ionskih spojeva\n\n- **visoko talište** (NaCl se tali na 801 °C)\n- tvrdi, ali **krhki**\n- u čvrstom stanju **ne vode struju**, a otopljeni ili rastaljeni **vode** jer se ioni mogu gibati\n- mnogi su topljivi u vodi",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kemijska veza",
+              "url": "https://hr.wikipedia.org/wiki/Kemijska_veza"
+            },
+            {
+              "naziv": "Wikipedia (en): Ionic bonding",
+              "url": "https://en.wikipedia.org/wiki/Ionic_bonding"
+            }
+          ]
+        },
+        {
+          "id": "kovalentna",
+          "naslov": "Kovalentna i metalna veza",
+          "minuta": 10,
+          "sadrzaj": "## Kovalentna veza\n\nKod **kovalentne veze** atomi nemetala **dijele** elektronske parove. Zajednički par pripada objema atomima, pa oba \"broje\" te elektrone u svoj oktet.\n\n| Molekula | Veza |\n|---|---|\n| H₂ | H–H (jednostruka, 1 par) |\n| O₂ | O=O (dvostruka, 2 para) |\n| N₂ | N≡N (trostruka, 3 para) |\n\n## Polarna i nepolarna\n\n- **nepolarna**: atomi jednako privlače elektrone (H₂, Cl₂, O₂)\n- **polarna**: jedan atom jače privlači elektrone, pa je na njemu djelomično negativan naboj (δ−), a na drugom djelomično pozitivan (δ+)\n\n==Voda je polarna molekula==: kisik jače privlači elektrone od vodika. Zbog toga i zbog svog savijenog oblika voda ima \"pozitivni\" i \"negativni\" kraj.\n\n## Svojstva kovalentnih spojeva\n\n- uglavnom **niska tališta i vrelišta** (mnogi su plinovi ili tekućine)\n- **ne vode struju**\n- iznimke su kovalentne **kristalne mreže** poput dijamanta, koje su izuzetno tvrde\n\n## Metalna veza\n\nU metalima atomi otpuštaju valentne elektrone u zajedničko ==„more elektrona”== koje se slobodno giba između pozitivnih iona.\n\nZato metali:\n\n- **vode struju i toplinu** (slobodni elektroni)\n- su **kovki i rastezljivi** (slojevi iona mogu kliziti bez pucanja veze)\n- imaju **metalni sjaj**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Chemical bond",
+              "url": "https://en.wikipedia.org/wiki/Chemical_bond"
+            },
+            {
+              "naziv": "Wikipedia (en): Covalent bond",
+              "url": "https://en.wikipedia.org/wiki/Covalent_bond"
+            },
+            {
+              "naziv": "Wikipedia (en): Metallic bonding",
+              "url": "https://en.wikipedia.org/wiki/Metallic_bonding"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kakva je veza u NaCl?",
+          "odgovori": [
+            "Kovalentna",
+            "Ionska",
+            "Metalna",
+            "Vodikova"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Metal (Na) predaje elektron nemetalu (Cl)."
+        },
+        {
+          "pitanje": "Koja je formula spoja iona Mg²⁺ i Cl⁻?",
+          "odgovori": [
+            "MgCl",
+            "Mg₂Cl",
+            "MgCl₂",
+            "Mg₂Cl₃"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Za naboj nula trebaju dva Cl⁻ na jedan Mg²⁺."
+        },
+        {
+          "pitanje": "Kakva je veza u molekuli O₂?",
+          "odgovori": [
+            "Jednostruka polarna",
+            "Dvostruka nepolarna",
+            "Ionska",
+            "Trostruka"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Dva jednaka atoma dijele dva para elektrona."
+        },
+        {
+          "pitanje": "Zašto metali vode struju?",
+          "odgovori": [
+            "Imaju ione u otopini",
+            "Imaju slobodne elektrone",
+            "Imaju polarne molekule",
+            "Nemaju elektrone"
+          ],
+          "tocno": 1,
+          "objasnjenje": "More slobodnih elektrona prenosi naboj."
+        }
+      ]
+    },
+    {
+      "naslov": "Između molekula",
+      "lekcije": [
+        {
+          "id": "medumolekulske",
+          "naslov": "Međumolekulske sile i vodikova veza",
+          "minuta": 9,
+          "sadrzaj": "Kemijske veze drže atome **unutar** molekule. Između **različitih** molekula djeluju slabije **međumolekulske sile**. One određuju talište, vrelište i topljivost.\n\n## Vrste (od najslabije do najjače)\n\n| Sila | Gdje djeluje |\n|---|---|\n| **Londonove (disperzne) sile** | između svih molekula, i nepolarnih |\n| **dipol–dipol** | između polarnih molekula |\n| **vodikova veza** | kad je H vezan na F, O ili N |\n\n## Vodikova veza\n\n==Vodikova veza je posebno jaka privlačnost između vodika vezanog na vrlo elektronegativan atom (F, O, N) i slobodnog elektronskog para susjedne molekule.==\n\nVodikove veze objašnjavaju neobična svojstva vode:\n\n- **visoko vrelište** (100 °C) za tako malu molekulu; slične molekule bez vodikovih veza su plinovi\n- **led pluta**: u ledu vodikove veze slažu molekule u rahlu rešetku, pa je led rjeđi od vode\n- velika **površinska napetost**: neki kukci mogu hodati po vodi\n\nVodikove veze drže zajedno i dvije niti **DNK**.\n\n## Slično se otapa u sličnom\n\n- polarne tvari otapaju se u polarnim otapalima: **šećer i sol u vodi**\n- nepolarne u nepolarnim: **masnoće u benzinu**\n- ==ulje i voda se ne miješaju== jer je voda polarna, a ulje nepolarno\n\n> Zato se masna mrlja ne skida samom vodom: deterdžent ima polarni i nepolarni kraj, pa povezuje vodu i masnoću.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Chemical bond",
+              "url": "https://en.wikipedia.org/wiki/Chemical_bond"
+            },
+            {
+              "naziv": "Wikipedia (en): Hydrogen bond",
+              "url": "https://en.wikipedia.org/wiki/Hydrogen_bond"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Između kojih atoma nastaje vodikova veza?",
+          "odgovori": [
+            "H vezan na C",
+            "H vezan na F, O ili N",
+            "Bilo koja dva atoma",
+            "Samo između metala"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Vodik mora biti vezan na vrlo elektronegativan atom."
+        },
+        {
+          "pitanje": "Zašto led pluta na vodi?",
+          "odgovori": [
+            "Led je teži",
+            "U ledu vodikove veze stvaraju rahlu rešetku manje gustoće",
+            "Led sadrži zrak",
+            "Led je nepolaran"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Led je rjeđi od tekuće vode."
+        },
+        {
+          "pitanje": "Zašto se ulje ne miješa s vodom?",
+          "odgovori": [
+            "Ulje je teže",
+            "Voda je polarna, a ulje nepolarno",
+            "Ulje je ionski spoj",
+            "Voda je nepolarna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Slično se otapa u sličnom."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
