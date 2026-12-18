@@ -1,0 +1,199 @@
+{
+  "tema": "binarni-brojevi-i-logicki-sklopovi",
+  "naslov": "Binarni brojevi i logički sklopovi",
+  "podnaslov": "Brojevni sustavi, pretvorbe, bit i bajt, logičke operacije I, ILI, NE i tablice istinitosti.",
+  "kategorija": "Informatika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Napiši si niz potencija broja 2: 1, 2, 4, 8, 16, 32, 64, 128. S njim pretvaraš u binarni sustav napamet.",
+  "kljucneRijeci": [
+    "binarni brojevi",
+    "binarni sustav",
+    "dekadski",
+    "heksadekadski",
+    "bit",
+    "bajt",
+    "byte",
+    "pretvorba",
+    "logički sklopovi",
+    "logicki sklopovi",
+    "tablica istinitosti",
+    "and",
+    "or",
+    "not",
+    "informatika",
+    "booleova algebra"
+  ],
+  "moduli": [
+    {
+      "naslov": "Brojevni sustavi",
+      "lekcije": [
+        {
+          "id": "sustavi",
+          "naslov": "Dekadski i binarni sustav",
+          "minuta": 9,
+          "sadrzaj": "## Dekadski sustav\n\nSvakodnevno koristimo **dekadski** sustav s bazom 10 i znamenkama 0 do 9. Vrijednost znamenke ovisi o mjestu:\n\n345 = 3·100 + 4·10 + 5·1 = 3·10² + 4·10¹ + 5·10⁰\n\n## Binarni sustav\n\nRačunala koriste **binarni** sustav s bazom 2 i samo dvije znamenke, **0 i 1**. Razlog: elektronički sklop ima dva stanja (ima struje / nema struje).\n\nMjesta imaju vrijednosti potencija broja 2:\n\n| 2⁷ | 2⁶ | 2⁵ | 2⁴ | 2³ | 2² | 2¹ | 2⁰ |\n|---|---|---|---|---|---|---|---|\n| 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |\n\n## Binarno → dekadsko\n\nZbroji vrijednosti mjesta na kojima je 1:\n\n101101₂ = 32 + 8 + 4 + 1 = **45**\n\n## Dekadsko → binarno\n\n**Metoda dijeljenja s 2:** dijeli s 2 i zapisuj ostatke, a zatim ih pročitaj **odozdo prema gore**.\n\n| Dijeljenje | Rezultat | Ostatak |\n|---|---|---|\n| 13 : 2 | 6 | 1 |\n| 6 : 2 | 3 | 0 |\n| 3 : 2 | 1 | 1 |\n| 1 : 2 | 0 | 1 |\n\n==Ostatke čitaš odozdo: 13 = 1101₂.==\n\n## Zbrajanje\n\n0 + 0 = 0, 0 + 1 = 1, 1 + 1 = 10 (pišeš 0, pamtiš 1)\n\n```\n  1011   (11)\n+ 0110   (6)\n------\n 10001   (17)\n```",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Binary number",
+              "url": "https://en.wikipedia.org/wiki/Binary_number"
+            },
+            {
+              "naziv": "Wikipedia (en): Positional notation",
+              "url": "https://en.wikipedia.org/wiki/Positional_notation"
+            }
+          ]
+        },
+        {
+          "id": "bajt",
+          "naslov": "Bit, bajt i heksadekadski sustav",
+          "minuta": 8,
+          "sadrzaj": "## Bit i bajt\n\n- **bit** (binary digit) je jedna binarna znamenka, 0 ili 1: najmanja jedinica informacije\n- **bajt** (byte, B) je **8 bitova**\n\nJednim bajtom možeš zapisati 2⁸ = **256** različitih vrijednosti (0 do 255).\n\n==n bitova daje 2ⁿ različitih kombinacija.==\n\n## Veće jedinice\n\n| Jedinica | Približno |\n|---|---|\n| kilobajt (kB) | 1000 bajtova |\n| megabajt (MB) | 1000 kB |\n| gigabajt (GB) | 1000 MB |\n| terabajt (TB) | 1000 GB |\n\n> Strogo uzevši, kB = 1000 B, a KiB (kibibajt) = 1024 B. Operacijski sustavi ponekad prikazuju 1024, zato disk od \"1 TB\" u računalu pokazuje manje.\n\nBrzina interneta mjeri se u **bitovima** u sekundi (Mbit/s), a veličina datoteka u **bajtovima**. Veza od 100 Mbit/s skida najviše oko 12,5 MB u sekundi.\n\n## Heksadekadski sustav\n\nBaza 16, znamenke 0 – 9 i A – F (A = 10, B = 11, … F = 15). Jedna heksadekadska znamenka zamjenjuje **4 bita**, pa se binarni zapisi kraće pišu.\n\n| Binarno | Heksa | Dekadski |\n|---|---|---|\n| 1111 | F | 15 |\n| 0010 1111 | 2F | 47 |\n| 1111 1111 | FF | 255 |\n\nPrimjena: boje na webu (#FF0000 je crvena: R = 255, G = 0, B = 0), memorijske adrese.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Byte",
+              "url": "https://en.wikipedia.org/wiki/Byte"
+            },
+            {
+              "naziv": "Wikipedia (en): Hexadecimal",
+              "url": "https://en.wikipedia.org/wiki/Hexadecimal"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je 101101₂ u dekadskom sustavu?",
+          "odgovori": [
+            "45",
+            "37",
+            "55",
+            "90"
+          ],
+          "tocno": 0,
+          "objasnjenje": "32 + 8 + 4 + 1 = 45."
+        },
+        {
+          "pitanje": "Koliko je 13 u binarnom sustavu?",
+          "odgovori": [
+            "1011",
+            "1101",
+            "1110",
+            "1001"
+          ],
+          "tocno": 1,
+          "objasnjenje": "13 = 8 + 4 + 1 = 1101₂."
+        },
+        {
+          "pitanje": "Koliko različitih vrijednosti stane u jedan bajt?",
+          "odgovori": [
+            "8",
+            "16",
+            "256",
+            "1024"
+          ],
+          "tocno": 2,
+          "objasnjenje": "2⁸ = 256."
+        },
+        {
+          "pitanje": "Koliko je FF₁₆ u dekadskom sustavu?",
+          "odgovori": [
+            "15",
+            "255",
+            "256",
+            "16"
+          ],
+          "tocno": 1,
+          "objasnjenje": "FF = 15 · 16 + 15 = 255."
+        }
+      ]
+    },
+    {
+      "naslov": "Logika u računalu",
+      "lekcije": [
+        {
+          "id": "logika",
+          "naslov": "Logičke operacije i tablice istinitosti",
+          "minuta": 9,
+          "sadrzaj": "U logici izjava može biti **istinita (1)** ili **lažna (0)**. Računalo sve odluke donosi kombiniranjem takvih vrijednosti. To je **Booleova algebra**.\n\n## Tri osnovne operacije\n\n**NE (NOT), negacija:** obrće vrijednost.\n\n| A | NE A |\n|---|---|\n| 0 | 1 |\n| 1 | 0 |\n\n**I (AND), konjunkcija:** istinito samo ako su **oba** istinita.\n\n| A | B | A I B |\n|---|---|---|\n| 0 | 0 | 0 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |\n\n**ILI (OR), disjunkcija:** istinito ako je **barem jedan** istinit.\n\n| A | B | A ILI B |\n|---|---|---|\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 1 |\n\n==I traži oba, ILI traži barem jedan.==\n\n## Primjer iz života\n\n\"Ići ću na izlet ako je **sunčano I** imam vremena.\" → treba oba.\n\"Dobit ćeš peticu ako **riješiš zadatak ILI** napišeš seminar.\" → dovoljan je jedan.\n\n## Ostale operacije\n\n**XOR** (isključivo ILI): istinito ako je **točno jedan** istinit (1 ⊕ 1 = 0). Koristi se za zbrajanje bitova.\n\n**NI (NAND)** i **NILI (NOR)**: negirani I i ILI. Od samih NAND vrata može se složiti bilo koji logički sklop.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Boolean algebra",
+              "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+            },
+            {
+              "naziv": "Wikipedia (en): Truth table",
+              "url": "https://en.wikipedia.org/wiki/Truth_table"
+            }
+          ]
+        },
+        {
+          "id": "sklopovi",
+          "naslov": "Logički sklopovi",
+          "minuta": 7,
+          "sadrzaj": "**Logički sklop** (logička vrata) je elektronički element koji izvodi jednu logičku operaciju. Ulaz i izlaz su naponi: visoki napon je 1, niski 0.\n\n| Sklop | Izlaz je 1 kada… |\n|---|---|\n| **NE** | je ulaz 0 |\n| **I** | su svi ulazi 1 |\n| **ILI** | je barem jedan ulaz 1 |\n| **XOR** | je točno jedan ulaz 1 |\n| **NI** | nisu svi ulazi 1 |\n| **NILI** | su svi ulazi 0 |\n\n## Složeni izrazi\n\nIzraz **(A I B) ILI (NE C)** računaš korak po korak. Za A = 1, B = 0, C = 0:\n\n- A I B = 0\n- NE C = 1\n- 0 ILI 1 = **1**\n\nRedoslijed: najprije **NE**, zatim **I**, zatim **ILI** (kao u matematici prvo množenje pa zbrajanje), osim ako zagrade kažu drukčije.\n\n## Od sklopova do računala\n\nSpajanjem logičkih sklopova nastaju:\n\n- **zbrajalo** (XOR daje zbroj bita, I daje prijenos)\n- **memorija** (sklopovi koji pamte 0 ili 1)\n- **procesor**: današnji procesori imaju milijarde tranzistora koji čine logičke sklopove\n\n==Sve što računalo radi, od igrica do videa, svodi se na ogroman broj jednostavnih operacija s nulama i jedinicama.==\n\nU programiranju se iste operacije pišu kao `and`, `or`, `not` (Python) ili `&&`, `||`, `!` (C, Java, JavaScript).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Logic gate",
+              "url": "https://en.wikipedia.org/wiki/Logic_gate"
+            },
+            {
+              "naziv": "Wikipedia (en): Adder (electronics)",
+              "url": "https://en.wikipedia.org/wiki/Adder_(electronics)"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je 1 I 0?",
+          "odgovori": [
+            "1",
+            "0",
+            "10",
+            "2"
+          ],
+          "tocno": 1,
+          "objasnjenje": "I je istinito samo ako su oba ulaza 1."
+        },
+        {
+          "pitanje": "Koliko je 0 ILI 1?",
+          "odgovori": [
+            "0",
+            "1",
+            "01",
+            "Ne može se izračunati"
+          ],
+          "tocno": 1,
+          "objasnjenje": "ILI je istinito ako je barem jedan ulaz 1."
+        },
+        {
+          "pitanje": "Za A = 1, B = 1, koliko je A XOR B?",
+          "odgovori": [
+            "1",
+            "0",
+            "2",
+            "11"
+          ],
+          "tocno": 1,
+          "objasnjenje": "XOR je istinit samo kad je točno jedan ulaz 1."
+        },
+        {
+          "pitanje": "Koliko je (1 I 0) ILI (NE 0)?",
+          "odgovori": [
+            "0",
+            "1",
+            "Ovisi",
+            "2"
+          ],
+          "tocno": 1,
+          "objasnjenje": "0 ILI 1 = 1."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
