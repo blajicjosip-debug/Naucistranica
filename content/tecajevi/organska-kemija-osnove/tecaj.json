@@ -1,0 +1,197 @@
+{
+  "tema": "organska-kemija-osnove",
+  "naslov": "Organska kemija: osnove",
+  "podnaslov": "Ugljikovodici, imenovanje spojeva, funkcionalne skupine i organski spojevi oko nas.",
+  "kategorija": "Kemija",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 4,
+  "napomena": "Nauči napamet korijene imena za 1 do 10 ugljikovih atoma (met-, et-, prop-…). Na njima počiva cijelo imenovanje u organskoj kemiji.",
+  "kljucneRijeci": [
+    "organska kemija",
+    "ugljikovodici",
+    "alkani",
+    "alkeni",
+    "alkini",
+    "metan",
+    "etanol",
+    "alkoholi",
+    "karboksilne kiseline",
+    "funkcionalne skupine",
+    "izomeri",
+    "polimeri",
+    "kemija",
+    "3. razred",
+    "nomenklatura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Ugljikovodici",
+      "lekcije": [
+        {
+          "id": "ugljik",
+          "naslov": "Zašto je ugljik poseban",
+          "minuta": 7,
+          "sadrzaj": "**Organska kemija** je kemija spojeva ugljika. Poznato je više milijuna organskih spojeva, puno više nego svih ostalih zajedno.\n\n## Zašto baš ugljik?\n\n- ugljik ima **4 valentna elektrona**, pa stvara **4 kovalentne veze**\n- ==atomi ugljika mogu se povezivati jedni s drugima u duge lance, razgranate lance i prstenove==\n- može tvoriti jednostruke, dvostruke i trostruke veze\n\nZato od istih nekoliko elemenata (C, H, O, N) nastaje golema raznolikost spojeva: šećeri, masti, proteini, DNK, plastika, lijekovi, goriva.\n\n## Ugljikovodici\n\n**Ugljikovodici** su spojevi samo ugljika i vodika. Glavni su izvor energije: nafta i zemni plin su smjese ugljikovodika.\n\n| Skupina | Veze | Opća formula | Primjer |\n|---|---|---|---|\n| **alkani** | samo jednostruke | CₙH₂ₙ₊₂ | metan CH₄ |\n| **alkeni** | jedna dvostruka | CₙH₂ₙ | eten C₂H₄ |\n| **alkini** | jedna trostruka | CₙH₂ₙ₋₂ | etin C₂H₂ |\n\nAlkani su **zasićeni** ugljikovodici (svaki C ima najviše mogućih H), a alkeni i alkini **nezasićeni**.\n\n> Organski spojevi nisu samo \"iz živih bića\". Ime je povijesno: nekad se mislilo da ih mogu stvoriti samo organizmi, dok Wöhler 1828. nije u laboratoriju sintetizirao ureu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Organska kemija",
+              "url": "https://hr.wikipedia.org/wiki/Organska_kemija"
+            },
+            {
+              "naziv": "Wikipedia (en): Organic chemistry",
+              "url": "https://en.wikipedia.org/wiki/Organic_chemistry"
+            }
+          ]
+        },
+        {
+          "id": "imena",
+          "naslov": "Imenovanje alkana",
+          "minuta": 10,
+          "sadrzaj": "## Korijeni imena\n\n| Broj C | Korijen | Alkan | Formula |\n|---|---|---|---|\n| 1 | met- | **metan** | CH₄ |\n| 2 | et- | **etan** | C₂H₆ |\n| 3 | prop- | **propan** | C₃H₈ |\n| 4 | but- | **butan** | C₄H₁₀ |\n| 5 | pent- | pentan | C₅H₁₂ |\n| 6 | heks- | heksan | C₆H₁₄ |\n| 7 | hept- | heptan | C₇H₁₆ |\n| 8 | okt- | oktan | C₈H₁₈ |\n| 9 | non- | nonan | C₉H₂₀ |\n| 10 | dek- | dekan | C₁₀H₂₂ |\n\n==Nastavak kaže vrstu veze: -an (jednostruka), -en (dvostruka), -in (trostruka).==\n\n- C₃H₈ propan, C₃H₆ propen, C₃H₄ propin\n\n## Razgranati lanci\n\n1. Nađi **najdulji** lanac ugljikovih atoma, on daje osnovno ime.\n2. Numeriraj ga tako da ogranci dobiju **što manje brojeve**.\n3. Ogranke imenuj s nastavkom **-il**: metil (CH₃–), etil (C₂H₅–).\n\n**Primjer:** CH₃–CH(CH₃)–CH₃\n\n- najdulji lanac: 3 C → propan\n- ogranak metil na 2. ugljiku\n- ime: **2-metilpropan**\n\n## Izomeri\n\n**Izomeri** imaju istu molekulsku formulu, a različitu strukturu i svojstva. Butan (ravan lanac) i 2-metilpropan (razgranat) oba su C₄H₁₀.\n\n> Na plinskim bocama za kampiranje piše \"propan-butan\": to su smjese ova dva alkana.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Organic chemistry",
+              "url": "https://en.wikipedia.org/wiki/Organic_chemistry"
+            },
+            {
+              "naziv": "Wikipedia (en): Alkane",
+              "url": "https://en.wikipedia.org/wiki/Alkane"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko veza stvara atom ugljika?",
+          "odgovori": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Ugljik ima 4 valentna elektrona i stvara 4 veze."
+        },
+        {
+          "pitanje": "Koja je formula propana?",
+          "odgovori": [
+            "C₃H₆",
+            "C₃H₈",
+            "C₂H₆",
+            "C₄H₁₀"
+          ],
+          "tocno": 1,
+          "objasnjenje": "CₙH₂ₙ₊₂ za n = 3 daje C₃H₈."
+        },
+        {
+          "pitanje": "Što znači nastavak -en u imenu ugljikovodika?",
+          "odgovori": [
+            "Samo jednostruke veze",
+            "Jedna dvostruka veza",
+            "Trostruka veza",
+            "Prsten"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Alkeni imaju dvostruku vezu."
+        },
+        {
+          "pitanje": "Što su izomeri?",
+          "odgovori": [
+            "Spojevi iste formule, različite strukture",
+            "Isti spojevi",
+            "Spojevi različite formule",
+            "Atomi istog elementa"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Ista molekulska formula, različit raspored atoma."
+        }
+      ]
+    },
+    {
+      "naslov": "Funkcionalne skupine",
+      "lekcije": [
+        {
+          "id": "skupine",
+          "naslov": "Alkoholi, kiseline i druge skupine",
+          "minuta": 10,
+          "sadrzaj": "**Funkcionalna skupina** je dio molekule koji određuje njezina kemijska svojstva. Spojevi s istom skupinom ponašaju se slično.\n\n| Skupina | Formula | Vrsta spoja | Nastavak | Primjer |\n|---|---|---|---|---|\n| hidroksilna | –OH | **alkoholi** | -ol | etanol C₂H₅OH |\n| karboksilna | –COOH | **karboksilne kiseline** | -ska kiselina | etanska (octena) kiselina |\n| aldehidna | –CHO | **aldehidi** | -al | metanal (formaldehid) |\n| karbonilna (u lancu) | C=O | **ketoni** | -on | propanon (aceton) |\n| esterska | –COO– | **esteri** | -oat | etil-etanoat |\n\n## Alkoholi\n\n==Etanol je alkohol u alkoholnim pićima.== Nastaje alkoholnim vrenjem šećera. Koristi se i kao otapalo i dezinficijens.\n\nMetanol je izrazito **otrovan**: već mala količina može izazvati sljepoću ili smrt.\n\n## Karboksilne kiseline\n\n**Octena kiselina** daje kiseli okus i miris octu. **Mravlja (metanska) kiselina** nalazi se u ubodu mrava i koprive. Masne kiseline su dugi lanci s –COOH skupinom i grade masti.\n\n## Esteri\n\nNastaju reakcijom kiseline i alkohola. Mnogi imaju ugodan miris voća: banane, jabuke, ananasa. Masti i ulja također su esteri.\n\n> Aceton (propanon) je glavni sastojak mnogih odstranjivača laka za nokte.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Organic chemistry",
+              "url": "https://en.wikipedia.org/wiki/Organic_chemistry"
+            },
+            {
+              "naziv": "Wikipedia (en): Functional group",
+              "url": "https://en.wikipedia.org/wiki/Functional_group"
+            }
+          ]
+        },
+        {
+          "id": "oko-nas",
+          "naslov": "Organski spojevi oko nas",
+          "minuta": 8,
+          "sadrzaj": "## Goriva\n\nNafta je smjesa ugljikovodika koja se u rafinerijama razdvaja **frakcijskom destilacijom** prema vrelištu: plinovi, benzin, kerozin, dizel, mazivo, asfalt.\n\n**Gorenje** ugljikovodika oslobađa energiju:\n\nCH₄ + 2O₂ → CO₂ + 2H₂O\n\nPri nedovoljno kisika nastaje otrovni **ugljikov monoksid (CO)**. ==Zato se prostorije s plinskim bojlerom ili peći moraju dobro prozračivati.==\n\n## Polimeri (plastika)\n\n**Polimeri** su divovske molekule nastale povezivanjem mnogo malih molekula (monomera).\n\n| Polimer | Monomer | Primjena |\n|---|---|---|\n| polietilen (PE) | eten | vrećice, boce |\n| polipropilen (PP) | propen | posude, čepovi |\n| PVC | vinil-klorid | cijevi, podovi |\n| PET | tereftalna kiselina i etilen-glikol | boce za piće |\n\nPlastika je jeftina i izdržljiva, ali se vrlo sporo razgrađuje. Zato je recikliranje toliko važno.\n\n## Spojevi života\n\n- **ugljikohidrati**: glukoza, škrob, celuloza\n- **masti**: esteri glicerola i masnih kiselina\n- **proteini**: lanci aminokiselina\n- **nukleinske kiseline**: DNK i RNK\n\nSve ih detaljnije proučava **biokemija**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Organska kemija",
+              "url": "https://hr.wikipedia.org/wiki/Organska_kemija"
+            },
+            {
+              "naziv": "Wikipedia (en): Polymer",
+              "url": "https://en.wikipedia.org/wiki/Polymer"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja funkcionalna skupina čini alkohole?",
+          "odgovori": [
+            "–COOH",
+            "–OH",
+            "–CHO",
+            "C=O"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Hidroksilna skupina –OH."
+        },
+        {
+          "pitanje": "Koja kiselina daje okus octu?",
+          "odgovori": [
+            "Mravlja",
+            "Octena (etanska)",
+            "Limunska",
+            "Sumporna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ocat je razrijeđena octena kiselina."
+        },
+        {
+          "pitanje": "Što nastaje nepotpunim gorenjem pri manjku kisika?",
+          "odgovori": [
+            "Samo CO₂",
+            "Ugljikov monoksid (CO)",
+            "Kisik",
+            "Vodik"
+          ],
+          "tocno": 1,
+          "objasnjenje": "CO je bezbojan i vrlo otrovan plin."
+        },
+        {
+          "pitanje": "Od kojeg monomera nastaje polietilen?",
+          "odgovori": [
+            "Metan",
+            "Eten",
+            "Etanol",
+            "Benzen"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Polietilen nastaje polimerizacijom etena."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
