@@ -1,0 +1,194 @@
+{
+  "tema": "matrice-i-determinante",
+  "naslov": "Matrice i determinante",
+  "podnaslov": "Računanje s matricama, determinanta, inverzna matrica i rješavanje sustava. Za prvu godinu fakulteta.",
+  "kategorija": "Matematika",
+  "za": [
+    "fakultet"
+  ],
+  "minDana": 3,
+  "napomena": "Množenje matrica i determinante uče se samo vježbom. Riješi barem pet primjera rukom prije nego što provjeriš kalkulatorom.",
+  "kljucneRijeci": [
+    "matrice",
+    "matrica",
+    "determinanta",
+    "inverzna matrica",
+    "množenje matrica",
+    "mnozenje matrica",
+    "sarrusovo pravilo",
+    "cramerovo pravilo",
+    "linearna algebra",
+    "sustav jednadžbi",
+    "fakultet",
+    "matematika 1"
+  ],
+  "moduli": [
+    {
+      "naslov": "Matrice",
+      "lekcije": [
+        {
+          "id": "osnove",
+          "naslov": "Što je matrica i osnovne operacije",
+          "minuta": 9,
+          "sadrzaj": "**Matrica** je pravokutna tablica brojeva. Matrica tipa **m × n** ima m redaka i n stupaca.\n\n```\nA = | 2  1 |      B = | 1  0 |\n    | 3  4 |          | 2  5 |\n```\n\nElement u i-tom retku i j-tom stupcu označava se **aᵢⱼ**. U matrici A je a₂₁ = 3.\n\n## Posebne matrice\n\n| Matrica | Opis |\n|---|---|\n| **kvadratna** | jednako redaka i stupaca (n × n) |\n| **nul-matrica** O | svi elementi 0 |\n| **jedinična** I | jedinice na glavnoj dijagonali, drugdje nule |\n| **dijagonalna** | izvan glavne dijagonale samo nule |\n| **transponirana** Aᵀ | retci postaju stupci |\n\n## Zbrajanje\n\nZbrajaju se samo matrice **istog tipa**, element po element:\n\n```\nA + B = | 3  1 |\n        | 5  9 |\n```\n\n## Množenje skalarom\n\nSvaki se element pomnoži brojem: 2A ima elemente 4, 2, 6, 8.\n\n## Transponiranje\n\n```\nA  = | 2  1 |     Aᵀ = | 2  3 |\n     | 3  4 |          | 1  4 |\n```\n\nVrijedi (Aᵀ)ᵀ = A i (A + B)ᵀ = Aᵀ + Bᵀ.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Matrix (mathematics)",
+              "url": "https://en.wikipedia.org/wiki/Matrix_(mathematics)"
+            },
+            {
+              "naziv": "Wikipedia (en): Transpose",
+              "url": "https://en.wikipedia.org/wiki/Transpose"
+            }
+          ]
+        },
+        {
+          "id": "mnozenje",
+          "naslov": "Množenje matrica",
+          "minuta": 9,
+          "sadrzaj": "Umnožak A · B postoji samo ako **A ima onoliko stupaca koliko B ima redaka**.\n\n> (m × **n**) · (**n** × p) = m × p\n\n## Pravilo \"redak puta stupac\"\n\nElement cᵢⱼ umnoška je zbroj umnožaka **i-tog retka** prve matrice i **j-tog stupca** druge.\n\n```\nA = | 2  1 |    B = | 1  0 |\n    | 3  4 |        | 2  5 |\n```\n\n- c₁₁ = 2·1 + 1·2 = 4\n- c₁₂ = 2·0 + 1·5 = 5\n- c₂₁ = 3·1 + 4·2 = 11\n- c₂₂ = 3·0 + 4·5 = 20\n\n```\nA · B = |  4   5 |\n        | 11  20 |\n```\n\n## Množenje nije komutativno\n\n```\nB · A = |  2   1 |\n        | 19  22 |\n```\n\n==Općenito je A · B ≠ B · A. Redoslijed množenja matrica je važan.==\n\n## Svojstva\n\n| Svojstvo | Vrijedi? |\n|---|---|\n| (AB)C = A(BC) | da (asocijativnost) |\n| A(B + C) = AB + AC | da (distributivnost) |\n| AI = IA = A | da |\n| AB = BA | **ne** općenito |\n| (AB)ᵀ = BᵀAᵀ | da (obrnuti redoslijed!) |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Matrix (mathematics)",
+              "url": "https://en.wikipedia.org/wiki/Matrix_(mathematics)"
+            },
+            {
+              "naziv": "Wikipedia (en): Matrix multiplication",
+              "url": "https://en.wikipedia.org/wiki/Matrix_multiplication"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kojeg je tipa umnožak matrica tipa 2 × 3 i 3 × 4?",
+          "odgovori": [
+            "3 × 3",
+            "2 × 4",
+            "4 × 2",
+            "Ne može se množiti"
+          ],
+          "tocno": 1,
+          "objasnjenje": "(2 × 3)(3 × 4) = 2 × 4."
+        },
+        {
+          "pitanje": "Može li se pomnožiti matrica 2 × 3 s matricom 2 × 3?",
+          "odgovori": [
+            "Da, uvijek",
+            "Ne, broj stupaca prve ≠ broj redaka druge",
+            "Da, ako su kvadratne",
+            "Da, element po element"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Treba 3 = 2, što ne vrijedi."
+        },
+        {
+          "pitanje": "Koliko je (AB)ᵀ?",
+          "odgovori": [
+            "AᵀBᵀ",
+            "BᵀAᵀ",
+            "AB",
+            "BA"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kod transponiranja umnoška redoslijed se obrće."
+        },
+        {
+          "pitanje": "Vrijedi li općenito AB = BA?",
+          "odgovori": [
+            "Da",
+            "Ne",
+            "Samo za 2 × 2",
+            "Samo za nul-matricu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Množenje matrica nije komutativno."
+        }
+      ]
+    },
+    {
+      "naslov": "Determinante i sustavi",
+      "lekcije": [
+        {
+          "id": "determinanta",
+          "naslov": "Determinanta",
+          "minuta": 10,
+          "sadrzaj": "**Determinanta** je broj pridružen **kvadratnoj** matrici. Oznaka: det A ili |A|.\n\n## Determinanta 2 × 2\n\n```\n| a  b |\n| c  d |  = ad − bc\n```\n\nZa A gore: det A = 2·4 − 1·3 = **5**\n\n## Determinanta 3 × 3: Sarrusovo pravilo\n\nPrepiši prva dva stupca desno od matrice. Zbroji umnoške triju **silaznih** dijagonala i oduzmi umnoške triju **uzlaznih**.\n\n```\n| 1  2  3 |\n| 0  1  4 |\n| 5  6  0 |\n```\n\n- silazne: 1·1·0 + 2·4·5 + 3·0·6 = 0 + 40 + 0 = 40\n- uzlazne: 3·1·5 + 1·4·6 + 2·0·0 = 15 + 24 + 0 = 39\n\ndet = 40 − 39 = **1**\n\n==Sarrusovo pravilo vrijedi samo za 3 × 3. Za veće matrice koristi Laplaceov razvoj po retku ili stupcu.==\n\n## Svojstva\n\n| Promjena | Učinak na determinantu |\n|---|---|\n| zamjena dvaju redaka | mijenja predznak |\n| redak pomnožen brojem k | determinanta se množi s k |\n| retku dodan višekratnik drugog retka | ne mijenja se |\n| dva jednaka (ili proporcionalna) retka | det = 0 |\n| transponiranje | ne mijenja se |\n| det(AB) | = det A · det B |\n\n> Treće svojstvo je najkorisnije: s njim napraviš nule u stupcu i lakše računaš.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Determinant",
+              "url": "https://en.wikipedia.org/wiki/Determinant"
+            },
+            {
+              "naziv": "Wikipedia (en): Rule of Sarrus",
+              "url": "https://en.wikipedia.org/wiki/Rule_of_Sarrus"
+            }
+          ]
+        },
+        {
+          "id": "inverz",
+          "naslov": "Inverzna matrica i sustavi",
+          "minuta": 10,
+          "sadrzaj": "## Inverzna matrica\n\n**Inverzna** matrica A⁻¹ zadovoljava A · A⁻¹ = A⁻¹ · A = I.\n\n==A⁻¹ postoji ako i samo ako je det A ≠ 0.== Takva se matrica zove **regularna**, a ona s det A = 0 **singularna**.\n\n## Inverz 2 × 2\n\n> zamijeni a i d, promijeni predznak b i c, podijeli s determinantom\n\n```\nA = | 2  1 |      A⁻¹ = 1/5 · |  4  −1 |\n    | 3  4 |                  | −3   2 |\n```\n\nProvjera: A · A⁻¹ daje I.\n\nZa veće matrice inverz se traži **Gauss-Jordanovom metodom**: uz A napišeš I, pa retčanim transformacijama A pretvoriš u I. Ono što nastane desno je A⁻¹.\n\n## Rješavanje sustava\n\nSustav\n\n2x + y = 5\n3x + 4y = 10\n\nzapiše se kao **A · X = B**, gdje je X = (x, y), B = (5, 10).\n\n**Matrično:** X = A⁻¹ · B\n\n**Cramerovo pravilo:** x = Dₓ / D, y = D_y / D\n\n- D = det A = 5\n- Dₓ: prvi stupac zamijeni s B: 5·4 − 1·10 = 10, pa x = 10/5 = **2**\n- D_y: drugi stupac zamijeni s B: 2·10 − 5·3 = 5, pa y = 5/5 = **1**\n\nProvjera: 2·2 + 1 = 5 ✓, 3·2 + 4·1 = 10 ✓\n\n| D | Sustav |\n|---|---|\n| D ≠ 0 | jedinstveno rješenje |\n| D = 0 | nema rješenja ili ih ima beskonačno mnogo |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Invertible matrix",
+              "url": "https://en.wikipedia.org/wiki/Invertible_matrix"
+            },
+            {
+              "naziv": "Wikipedia (en): Cramer's rule",
+              "url": "https://en.wikipedia.org/wiki/Cramer%27s_rule"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kolika je determinanta matrice s retcima (3, 2) i (1, 4)?",
+          "odgovori": [
+            "14",
+            "10",
+            "12",
+            "−10"
+          ],
+          "tocno": 1,
+          "objasnjenje": "3·4 − 2·1 = 10."
+        },
+        {
+          "pitanje": "Što se dogodi s determinantom kad zamijeniš dva retka?",
+          "odgovori": [
+            "Ne mijenja se",
+            "Mijenja predznak",
+            "Postane 0",
+            "Udvostruči se"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zamjena redaka mijenja predznak."
+        },
+        {
+          "pitanje": "Kada postoji inverzna matrica?",
+          "odgovori": [
+            "Uvijek",
+            "Kad je det A ≠ 0",
+            "Kad je det A = 0",
+            "Samo za 2 × 2"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Matrica je invertibilna ako i samo ako je det ≠ 0."
+        },
+        {
+          "pitanje": "Ako je det A = 3, koliko je det(A · A)?",
+          "odgovori": [
+            "6",
+            "9",
+            "3",
+            "27"
+          ],
+          "tocno": 1,
+          "objasnjenje": "det(AB) = det A · det B = 3 · 3 = 9."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
