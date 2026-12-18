@@ -33,14 +33,17 @@ export default function Kviz({
 
   return (
     <div className="kviz">
-      <h2>{naslov}</h2>
-      <p className="tiho">
+      <h2 className="k-naslov-lekcije">{naslov}</h2>
+      <p className="k-citanje">
         {pitanja.length} pitanja · za prolaz treba {Math.ceil(pitanja.length * PRAG_PROLAZA)} točnih
       </p>
-      <ol>
+      <ol className="pitanja">
         {pitanja.map((p, i) => (
           <li key={i} className="pitanje">
-            <p className="pitanje-tekst">{p.pitanje}</p>
+            <p className="pitanje-tekst">
+              <span className="pitanje-broj">{i + 1}</span>
+              {p.pitanje}
+            </p>
             <div className="odgovori" role="radiogroup">
               {p.odgovori.map((o, j) => {
                 const odabran = odgovori[i] === j;
@@ -73,12 +76,12 @@ export default function Kviz({
             </strong>{" "}
             {prolaz ? "· Prošao si! Modul je završen." : "· Još malo. Pročitaj objašnjenja i pokušaj ponovno."}
           </p>
-          <button type="button" className="gumb-obrub" onClick={ponovi}>
+          <button type="button" className="k-gumb-sporedni" onClick={ponovi}>
             Ponovi kviz
           </button>
         </div>
       ) : (
-        <button type="button" className="gumb" onClick={provjeri} disabled={!sveOdgovoreno}>
+        <button type="button" className="k-gumb" onClick={provjeri} disabled={!sveOdgovoreno}>
           Provjeri odgovore
         </button>
       )}

@@ -44,7 +44,9 @@ Pravila za sadržaj:
 - Kad god postoje, koristi hrvatske izvore i hrvatski kontekst (zakoni RH, NCVVO i državna matura, hrvatski kurikulum, HAK, gov.hr, Hrvatska enciklopedija, hr.wikipedia). Strani izvori su u redu kad hrvatskih nema.
 - Pretraži web i provjeri činjenice. Ne izmišljaj brojke, zakone ni linkove. Svaki izvor mora biti stvaran URL koji postoji. Ako nešto nisi siguran, izostavi.
 - Sadržaj piši svojim riječima, ne kopiraj tekst s izvora.
-- Lekcija traje 5–15 minuta čitanja. Koristi Markdown: podnaslove (##), popise, tablice, citate (>) za savjete, primjere iz stvarnog života. Bez naslova lekcije na početku sadržaja (prikazuje se posebno).
+- Lekcija traje 5–15 minuta čitanja. Koristi Markdown: podnaslove (##), popise, tablice, citate (>) za savjete (prikazuju se kao okvir sa žaruljicom), **podebljano** za pojmove i primjere iz stvarnog života. Bez naslova lekcije na početku sadržaja (prikazuje se posebno).
+- U svakoj lekciji označi markerom 1–2 najvažnije rečenice ili misli, ovako: ==najvažnija misao== (prikazuje se kao žuti marker). Ne pretjeruj, inače marker gubi smisao.
+- Kratki odlomci (2–4 rečenice). Radije više podnaslova i popisa nego dugi zidovi teksta.
 - Svaki modul ima 2–4 lekcije i kviz od 3–5 pitanja s 4 ponuđena odgovora i objašnjenjem točnog odgovora.
 - Ako je tema prevelika za jedan tečaj (npr. cijeli programski jezik), napravi samo 1. dio od 2 do 6 sati gradiva, popuni "serija" i u "napomena" napiši realno koliko traje svladati cijelo područje.
 - "minDana" je najmanji broj dana na koji ima smisla rasporediti ovo gradivo da se stvarno nauči.
