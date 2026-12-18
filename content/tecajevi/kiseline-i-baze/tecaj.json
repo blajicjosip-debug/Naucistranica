@@ -1,0 +1,198 @@
+{
+  "tema": "kiseline-i-baze",
+  "naslov": "Kiseline i baze",
+  "podnaslov": "Što su kiseline i baze, pH ljestvica, neutralizacija i jednostavni računi s koncentracijom.",
+  "kategorija": "Kemija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Za računski dio trebaš znati mol i logaritme. Ako ih ne znaš, prvo prođi tečajeve Mol i stehiometrija te Logaritmi.",
+  "kljucneRijeci": [
+    "kiseline",
+    "baze",
+    "luzine",
+    "lužine",
+    "ph",
+    "ph vrijednost",
+    "neutralizacija",
+    "indikator",
+    "lakmus",
+    "hcl",
+    "naoh",
+    "koncentracija",
+    "titracija",
+    "kemija",
+    "soli"
+  ],
+  "moduli": [
+    {
+      "naslov": "Kiseline, baze i pH",
+      "lekcije": [
+        {
+          "id": "pojmovi",
+          "naslov": "Što su kiseline i baze",
+          "minuta": 9,
+          "sadrzaj": "## Kiseline\n\n**Kiseline** su tvari koje u vodenoj otopini otpuštaju **vodikove ione** H⁺ (točnije, nastaju oksonijevi ioni H₃O⁺).\n\nHCl → H⁺ + Cl⁻\n\nSvojstva: kiselog su okusa (limun, ocat), nagrizaju metale i mramor, boje plavi lakmus u **crveno**.\n\n| Kiselina | Formula | Gdje |\n|---|---|---|\n| klorovodična | HCl | želučani sok |\n| sumporna | H₂SO₄ | akumulatori |\n| dušična | HNO₃ | proizvodnja gnojiva |\n| octena | CH₃COOH | ocat |\n| limunska | C₆H₈O₇ | limun |\n\n## Baze\n\n**Baze** u vodenoj otopini daju **hidroksidne ione** OH⁻. Baze topljive u vodi zovu se **lužine**.\n\nNaOH → Na⁺ + OH⁻\n\nSvojstva: sklisko pod prstima, gorkog okusa, boje crveni lakmus u **plavo**.\n\n| Baza | Formula | Gdje |\n|---|---|---|\n| natrijev hidroksid | NaOH | sredstva za čišćenje odvoda |\n| kalcijev hidroksid | Ca(OH)₂ | gašeno vapno |\n| amonijak | NH₃ | sredstva za čišćenje |\n\n==Kiseline daju H⁺, baze daju OH⁻ (ili primaju H⁺).==\n\n## Jake i slabe\n\n- **jake** kiseline i baze u vodi potpuno disociraju: HCl, H₂SO₄, NaOH\n- **slabe** samo djelomično: octena kiselina, amonijak\n\n> Nikad ne kušaj i ne diraj kemikalije u laboratoriju. Jake kiseline i lužine izazivaju teške opekline. Uvijek nosi zaštitne naočale.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Kiseline",
+              "url": "https://hr.wikipedia.org/wiki/Kiseline"
+            },
+            {
+              "naziv": "Wikipedia (en): Acid–base reaction",
+              "url": "https://en.wikipedia.org/wiki/Acid%E2%80%93base_reaction"
+            }
+          ]
+        },
+        {
+          "id": "ph",
+          "naslov": "pH ljestvica i indikatori",
+          "minuta": 9,
+          "sadrzaj": "**pH** pokazuje koliko je otopina kisela ili lužnata. Ljestvica ide od **0 do 14** (pri 25 °C).\n\n| pH | Otopina | Primjeri |\n|---|---|---|\n| 0 do 3 | jako kisela | želučani sok (≈ 1,5 do 2), sok limuna (≈ 2) |\n| 4 do 6 | slabo kisela | kava (≈ 5), kiša (≈ 5,6) |\n| **7** | **neutralna** | čista voda |\n| 8 do 10 | slabo lužnata | morska voda (≈ 8), sapun |\n| 11 do 14 | jako lužnata | sredstvo za odvod (≈ 13 do 14) |\n\n==Što je pH manji, otopina je kiselija.== Svaka jedinica znači 10 puta veću razliku: pH 3 deset je puta kiselije od pH 4, a sto puta od pH 5.\n\n## Računanje\n\n> **pH = −log [H⁺]**\n\n- [H⁺] = 0,01 mol/L = 10⁻² → pH = **2**\n- [H⁺] = 10⁻⁷ mol/L → pH = **7**\n\nVrijedi i **pH + pOH = 14** (pri 25 °C). Lužina s pOH = 3 ima pH = 11.\n\n## Indikatori\n\nIndikatori su tvari koje mijenjaju boju ovisno o pH.\n\n| Indikator | Kiselo | Lužnato |\n|---|---|---|\n| lakmus | crven | plav |\n| fenolftalein | bezbojan | ružičast |\n| univerzalni indikator | crven do narančast | zelen (neutralno), plav do ljubičast |\n\n> Sok od crvenog kupusa prirodni je indikator: u octu postane crven, a u otopini sode bikarbone zeleno-plav. Isprobaj kod kuće!",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): pH",
+              "url": "https://en.wikipedia.org/wiki/PH"
+            },
+            {
+              "naziv": "Wikipedia (en): pH indicator",
+              "url": "https://en.wikipedia.org/wiki/PH_indicator"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koju boju poprima plavi lakmus u kiselini?",
+          "odgovori": [
+            "Plavu",
+            "Crvenu",
+            "Zelenu",
+            "Ružičastu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kiseline boje plavi lakmus u crveno."
+        },
+        {
+          "pitanje": "Koja otopina je najkiselija?",
+          "odgovori": [
+            "pH 7",
+            "pH 3",
+            "pH 1",
+            "pH 12"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Najmanji pH znači najkiseliju otopinu."
+        },
+        {
+          "pitanje": "Koliki je pH otopine s [H⁺] = 0,001 mol/L?",
+          "odgovori": [
+            "1",
+            "3",
+            "−3",
+            "0,001"
+          ],
+          "tocno": 1,
+          "objasnjenje": "0,001 = 10⁻³, pa je pH = 3."
+        },
+        {
+          "pitanje": "Što daju lužine u vodenoj otopini?",
+          "odgovori": [
+            "H⁺ ione",
+            "OH⁻ ione",
+            "Cl⁻ ione",
+            "Samo vodu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Baze daju hidroksidne ione."
+        }
+      ]
+    },
+    {
+      "naslov": "Neutralizacija",
+      "lekcije": [
+        {
+          "id": "neutralizacija",
+          "naslov": "Neutralizacija i soli",
+          "minuta": 9,
+          "sadrzaj": "Kad se pomiješaju kiselina i baza, one se međusobno \"poništavaju\". To je **neutralizacija**:\n\n> **kiselina + baza → sol + voda**\n\nHCl + NaOH → NaCl + H₂O\n\n==Bit svake neutralizacije je spajanje H⁺ i OH⁻ u vodu: H⁺ + OH⁻ → H₂O.==\n\n## Primjeri\n\n| Kiselina | Baza | Sol |\n|---|---|---|\n| HCl | NaOH | NaCl (natrijev klorid) |\n| H₂SO₄ | 2NaOH | Na₂SO₄ (natrijev sulfat) + 2H₂O |\n| HNO₃ | KOH | KNO₃ (kalijev nitrat) |\n\n## Imena soli\n\nIme soli dolazi od metala iz baze i kiselinskog ostatka:\n\n- klorovodična kiselina → **kloridi**\n- sumporna → **sulfati**\n- dušična → **nitrati**\n- ugljična → **karbonati**\n\n## Neutralizacija u svakodnevici\n\n- tablete protiv žgaravice sadrže baze koje neutraliziraju višak želučane kiseline\n- kisela tla poljoprivrednici popravljaju vapnom\n- ubod pčele (kiseo) ublažava se blagom bazom, poput sode bikarbone\n\n> Neutralizacijom jake kiseline i jake baze u točnom omjeru dobiva se neutralna otopina (pH 7).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Acid–base reaction",
+              "url": "https://en.wikipedia.org/wiki/Acid%E2%80%93base_reaction"
+            },
+            {
+              "naziv": "Wikipedia (en): Neutralization (chemistry)",
+              "url": "https://en.wikipedia.org/wiki/Neutralization_(chemistry)"
+            }
+          ]
+        },
+        {
+          "id": "koncentracija",
+          "naslov": "Koncentracija i titracija",
+          "minuta": 10,
+          "sadrzaj": "## Množinska koncentracija\n\n> **c = n / V**\n\n- **c**: koncentracija (mol/L)\n- **n**: množina otopljene tvari (mol)\n- **V**: volumen otopine (L)\n\n**Primjer:** u 500 mL otopine otopljeno je 0,1 mol NaOH.\n\nc = 0,1 / 0,5 = **0,2 mol/L**\n\n## Razrjeđivanje\n\nKad otopinu razrijediš vodom, množina tvari ostaje ista:\n\n> **c₁ · V₁ = c₂ · V₂**\n\nKoliko mL otopine 2 mol/L treba za 500 mL otopine 0,5 mol/L?\n\nV₁ = 0,5 · 500 / 2 = **125 mL**\n\n==Pravilo sigurnosti: uvijek dodaj kiselinu u vodu, a nikad vodu u kiselinu.== Razrjeđivanje oslobađa toplinu i voda dodana u koncentriranu kiselinu može naglo proključati i prsnuti.\n\n## Titracija\n\n**Titracija** je postupak kojim se određuje nepoznata koncentracija. Otopini kiseline dodaje se lužina poznate koncentracije, kap po kap, dok indikator ne promijeni boju (**točka ekvivalencije**).\n\n**Primjer:** 20 mL HCl nepoznate koncentracije neutralizirano je s 25 mL NaOH koncentracije 0,1 mol/L.\n\n1. n(NaOH) = 0,1 · 0,025 = 0,0025 mol\n2. HCl i NaOH reagiraju 1 : 1, pa je n(HCl) = 0,0025 mol\n3. c(HCl) = 0,0025 / 0,020 = **0,125 mol/L**\n\n> Volumen uvijek pretvori u litre prije računanja: 25 mL = 0,025 L.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Acid–base reaction",
+              "url": "https://en.wikipedia.org/wiki/Acid%E2%80%93base_reaction"
+            },
+            {
+              "naziv": "Wikipedia (en): Titration",
+              "url": "https://en.wikipedia.org/wiki/Titration"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što nastaje neutralizacijom kiseline i baze?",
+          "odgovori": [
+            "Kiselina i voda",
+            "Sol i voda",
+            "Samo plin",
+            "Baza i sol"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kiselina + baza → sol + voda."
+        },
+        {
+          "pitanje": "Kako se zovu soli sumporne kiseline?",
+          "odgovori": [
+            "Kloridi",
+            "Nitrati",
+            "Sulfati",
+            "Karbonati"
+          ],
+          "tocno": 2,
+          "objasnjenje": "H₂SO₄ daje sulfate."
+        },
+        {
+          "pitanje": "Kolika je koncentracija ako je 0,2 mol tvari otopljeno u 2 L otopine?",
+          "odgovori": [
+            "0,4 mol/L",
+            "0,1 mol/L",
+            "10 mol/L",
+            "2,2 mol/L"
+          ],
+          "tocno": 1,
+          "objasnjenje": "c = 0,2 / 2 = 0,1 mol/L."
+        },
+        {
+          "pitanje": "Kako se pravilno razrjeđuje koncentrirana kiselina?",
+          "odgovori": [
+            "Voda u kiselinu",
+            "Kiselina u vodu",
+            "Svejedno je",
+            "Kiselina se ne razrjeđuje"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uvijek kiselinu u vodu."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
