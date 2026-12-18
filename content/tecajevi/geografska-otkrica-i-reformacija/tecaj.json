@@ -1,0 +1,199 @@
+{
+  "tema": "geografska-otkrica-i-reformacija",
+  "naslov": "Geografska otkrića i reformacija",
+  "podnaslov": "Početak novog vijeka: Kolumbo, Vasco da Gama i Magellan, Luther i podjela kršćanstva, katolička obnova.",
+  "kategorija": "Povijest",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "1492. (Kolumbo) i 1517. (Luther) dva su datuma koja otvaraju novi vijek. Sve ostalo u ovom tečaju veži uz njih.",
+  "kljucneRijeci": [
+    "geografska otkrića",
+    "geografska otkrica",
+    "kolumbo",
+    "vasco da gama",
+    "magellan",
+    "amerika",
+    "reformacija",
+    "luther",
+    "protestantizam",
+    "kalvin",
+    "protureformacija",
+    "katolička obnova",
+    "novi vijek",
+    "povijest",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Velika geografska otkrića",
+      "lekcije": [
+        {
+          "id": "uzroci",
+          "naslov": "Zašto su Europljani krenuli na more",
+          "minuta": 8,
+          "sadrzaj": "Krajem 15. stoljeća Europljani kreću na velika putovanja preko oceana. Ta otkrića, zajedno s izumom tiska i reformacijom, označavaju početak **novog vijeka**.\n\n## Uzroci\n\n| Uzrok | Objašnjenje |\n|---|---|\n| **trgovina** | Europa traži **začine**, svilu i zlato s Istoka |\n| **Osmanlije** | nakon pada **Carigrada 1453.** kopneni putovi prema Aziji postaju skupi i nesigurni |\n| **vjera** | želja za širenjem kršćanstva |\n| **znanje** | renesansa, nove karte, uvjerenje da je Zemlja okrugla |\n\n==Glavni cilj bio je pronaći morski put do Indije i njezinih začina.==\n\n## Tehnička podloga\n\n- **kompas** za određivanje smjera\n- **astrolab** za određivanje geografske širine prema zvijezdama\n- **karavela**: brz i okretan brod koji može ploviti i protiv vjetra\n- bolje karte i portolani\n\n## Portugal i Španjolska\n\nPrve su krenule dvije iberske zemlje uz Atlantik. Portugalski princ **Henrik Moreplovac** osnovao je središte za pomorstvo i poticao putovanja uz obalu Afrike.\n\nDa bi izbjegle sukobe, Španjolska i Portugal su **Ugovorom iz Tordesillasa (1494.)** podijelile novootkrivene zemlje crtom kroz Atlantik: zapadno Španjolskoj, istočno Portugalu. Zato se u Brazilu danas govori portugalski, a u ostatku Južne Amerike uglavnom španjolski.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Age of Discovery",
+              "url": "https://en.wikipedia.org/wiki/Age_of_Discovery"
+            },
+            {
+              "naziv": "Wikipedia (en): Treaty of Tordesillas",
+              "url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"
+            }
+          ]
+        },
+        {
+          "id": "putovanja",
+          "naslov": "Velika putovanja i posljedice",
+          "minuta": 9,
+          "sadrzaj": "| Moreplovac | Za koga | Godina | Što je postigao |\n|---|---|---|---|\n| **Bartolomeu Dias** | Portugal | 1488. | oplovio **Rt dobre nade** na jugu Afrike |\n| **Kristofor Kolumbo** | Španjolsku | **1492.** | stigao do **Amerike** (Bahami), mislio da je u Indiji |\n| **Vasco da Gama** | Portugal | 1498. | prvi morskim putem oko Afrike stigao do **Indije** |\n| **Pedro Álvares Cabral** | Portugal | 1500. | stigao do **Brazila** |\n| **Ferdinand Magellan** | Španjolsku | 1519. – 1522. | ==prvo putovanje oko svijeta== |\n\nKolumbo do smrti nije shvatio da je otkrio novi kontinent. Zato se starosjedioci Amerike i danas zovu \"Indijanci\". Ime Amerika dolazi od **Ameriga Vespuccija**, koji je zaključio da je to \"Novi svijet\".\n\nMagellan je poginuo na Filipinima 1521. Putovanje je dovršio **Juan Sebastián Elcano** s jednim brodom i 18 ljudi od 270-ak koji su krenuli. Time je dokazano da je Zemlja okrugla i da se oko nje može oploviti.\n\n## Osvajanja Amerike\n\nŠpanjolski konkvistadori srušili su velika carstva:\n\n- **Hernán Cortés** osvaja **Asteke** (Meksiko), 1519. – 1521.\n- **Francisco Pizarro** osvaja **Inke** (Peru), 1532. – 1533.\n\n## Posljedice\n\n| Za Europu | Za ostatak svijeta |\n|---|---|\n| bogatstvo, priljev zlata i srebra | propast američkih civilizacija |\n| trgovina se seli sa Sredozemlja na Atlantik | starosjedioci umiru od europskih bolesti (boginje) |\n| nove namirnice: **krumpir, kukuruz, rajčica, kakao, duhan** | početak **trgovine robljem** iz Afrike |\n| početak kolonijalnih carstava | kolonijalno izrabljivanje |\n\nRazmjena biljaka, životinja i bolesti između Starog i Novog svijeta zove se **kolumbovska razmjena**.\n\n> Mediteranski gradovi, uključujući Veneciju i Dubrovnik, postupno gube na važnosti jer se glavni trgovački putovi sele na Atlantik.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Age of Discovery",
+              "url": "https://en.wikipedia.org/wiki/Age_of_Discovery"
+            },
+            {
+              "naziv": "Wikipedia (en): Columbian exchange",
+              "url": "https://en.wikipedia.org/wiki/Columbian_exchange"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koje je godine Kolumbo stigao do Amerike?",
+          "odgovori": [
+            "1453.",
+            "1488.",
+            "1492.",
+            "1517."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Kolumbo je 1492. stigao na Bahame."
+        },
+        {
+          "pitanje": "Tko je prvi morskim putem stigao do Indije?",
+          "odgovori": [
+            "Kolumbo",
+            "Vasco da Gama",
+            "Magellan",
+            "Dias"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Vasco da Gama 1498."
+        },
+        {
+          "pitanje": "Što je podijelio Ugovor iz Tordesillasa?",
+          "odgovori": [
+            "Europu između careva",
+            "Novootkrivene zemlje između Španjolske i Portugala",
+            "Indiju",
+            "Afriku između Britanije i Francuske"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Crta kroz Atlantik dijelila je Španjolsku i Portugal."
+        },
+        {
+          "pitanje": "Koje je carstvo osvojio Pizarro?",
+          "odgovori": [
+            "Astečko",
+            "Inkovsko",
+            "Osmansko",
+            "Majansko"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pizarro je osvojio Inke u Peruu."
+        }
+      ]
+    },
+    {
+      "naslov": "Reformacija",
+      "lekcije": [
+        {
+          "id": "reformacija",
+          "naslov": "Luther i podjela kršćanstva",
+          "minuta": 9,
+          "sadrzaj": "## Uzroci\n\nKrajem srednjeg vijeka mnogi su kritizirali Crkvu:\n\n- svećenstvo je bilo bogato, a dio ga je živio raskošno i neobrazovano\n- prodaja **oprosta** (indulgencija): plaćanjem se navodno smanjivala kazna za grijehe\n- jačali su vladari koji nisu htjeli plaćati Rimu\n- **tisak** (Gutenberg, oko 1450.) omogućio je brzo širenje novih ideja\n\n## Martin Luther\n\nNjemački redovnik **Martin Luther** objavio je **1517.** u Wittenbergu **95 teza** protiv prodaje oprosta. To se uzima kao početak **reformacije**.\n\nLutherove ideje:\n\n- čovjek se spašava **vjerom**, a ne djelima ni kupnjom oprosta\n- jedini izvor vjere je **Biblija**; preveo ju je na njemački\n- samo dva sakramenta (krštenje i pričest)\n- svećenici se mogu ženiti\n\n==Reformacija je trajno podijelila zapadno kršćanstvo na katolike i protestante.==\n\nLutherove pristaše prozvane su **protestantima**. **Augsburški vjerski mir (1555.)** dopustio je njemačkim vladarima da biraju vjeru za svoje područje: *čija vlast, njegova vjera*.\n\n## Ostali reformatori\n\n| Reformator | Gdje | Obilježje |\n|---|---|---|\n| **Jean Calvin** (Kalvin) | Ženeva | predestinacija (Bog unaprijed određuje spasenje), strog moral |\n| **Henrik VIII.** | Engleska | 1534. odvaja englesku crkvu od Rima (anglikanska crkva) jer mu papa nije poništio brak |\n\n## Hrvati i reformacija\n\n**Matija Vlačić Ilirik** (rođen u Labinu) bio je jedan od vodećih Lutherovih suradnika i teologa. U **Urachu** kraj Tübingena tiskane su protestantske knjige na hrvatskom jeziku, glagoljicom, ćirilicom i latinicom. U Hrvatskoj se protestantizam ipak nije trajno održao.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Reformation",
+              "url": "https://en.wikipedia.org/wiki/Reformation"
+            },
+            {
+              "naziv": "Wikipedia (en): Martin Luther",
+              "url": "https://en.wikipedia.org/wiki/Martin_Luther"
+            }
+          ]
+        },
+        {
+          "id": "obnova",
+          "naslov": "Katolička obnova",
+          "minuta": 7,
+          "sadrzaj": "Katolička crkva odgovorila je na reformaciju **katoličkom obnovom** (ranije zvanom **protureformacija**).\n\n## Tridentski sabor (1545. – 1563.)\n\nCrkveni sabor u Trentu u sjevernoj Italiji:\n\n- potvrdio je katolički nauk: spasenje vjerom **i** djelima, sedam sakramenata, važnost tradicije uz Bibliju\n- zabranio je prodaju oprosta\n- osnovao **sjemeništa** za školovanje svećenika\n- uveo strožu disciplinu svećenstva\n\n## Isusovci\n\nRed **isusovaca** (Družba Isusova) osnovao je **Ignacije Loyola**, a papa ga je potvrdio **1540.** Isusovci su se posvetili obrazovanju i misijama.\n\n==Isusovci su osnivali gimnazije i kolegije diljem Europe, i u Hrvatskoj (Zagreb, Rijeka, Dubrovnik, Varaždin).==\n\nIz isusovačke akademije u Zagrebu, kojoj je kralj Leopold I. dao povlastice **1669.**, razvilo se današnje **Sveučilište u Zagrebu**.\n\n## Vjerski ratovi\n\nPodjela kršćanstva dovela je do krvavih sukoba:\n\n| Sukob | Vrijeme |\n|---|---|\n| vjerski ratovi u Francuskoj (Bartolomejska noć 1572.) | 1562. – 1598. |\n| **Tridesetogodišnji rat** | 1618. – 1648. |\n\nTridesetogodišnji rat završio je **Vestfalskim mirom (1648.)**, koji je potvrdio vjersku podjelu Europe i oblikovao sustav suverenih država.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Counter-Reformation",
+              "url": "https://en.wikipedia.org/wiki/Counter-Reformation"
+            },
+            {
+              "naziv": "Wikipedia (en): Council of Trent",
+              "url": "https://en.wikipedia.org/wiki/Council_of_Trent"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koje je godine Luther objavio 95 teza?",
+          "odgovori": [
+            "1492.",
+            "1517.",
+            "1545.",
+            "1648."
+          ],
+          "tocno": 1,
+          "objasnjenje": "1517. je početak reformacije."
+        },
+        {
+          "pitanje": "Protiv čega je Luther najprije istupio?",
+          "odgovori": [
+            "Protiv tiska",
+            "Protiv prodaje oprosta",
+            "Protiv Osmanlija",
+            "Protiv isusovaca"
+          ],
+          "tocno": 1,
+          "objasnjenje": "95 teza bile su protiv prodaje oprosta."
+        },
+        {
+          "pitanje": "Tko je osnovao isusovce?",
+          "odgovori": [
+            "Jean Calvin",
+            "Ignacije Loyola",
+            "Martin Luther",
+            "Henrik VIII."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Družbu Isusovu osnovao je Ignacije Loyola."
+        },
+        {
+          "pitanje": "Kojim je mirom završio Tridesetogodišnji rat?",
+          "odgovori": [
+            "Augsburškim",
+            "Vestfalskim",
+            "Tordesillaskim",
+            "Karlovačkim"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Vestfalski mir 1648."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
