@@ -1,0 +1,194 @@
+{
+  "tema": "strujni-krug-ohmov-zakon",
+  "naslov": "Strujni krug i Ohmov zakon",
+  "podnaslov": "Napon, struja i otpor: kako radi strujni krug, serijski i paralelni spoj te električna snaga.",
+  "kategorija": "Fizika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Struju zamišljaj kao vodu u cijevima: napon je tlak, struja je protok, a otpor je uskoća cijevi. Ta usporedba objašnjava gotovo sve u ovom tečaju.",
+  "kljucneRijeci": [
+    "ohmov zakon",
+    "struja",
+    "napon",
+    "otpor",
+    "strujni krug",
+    "serijski spoj",
+    "paralelni spoj",
+    "elektricna snaga",
+    "električna snaga",
+    "volt",
+    "amper",
+    "om",
+    "fizika",
+    "elektricitet",
+    "elektrotehnika"
+  ],
+  "moduli": [
+    {
+      "naslov": "Osnovne veličine",
+      "lekcije": [
+        {
+          "id": "velicine",
+          "naslov": "Napon, struja i otpor",
+          "minuta": 9,
+          "sadrzaj": "Strujni krug je zatvoren put kojim teku elektroni: od izvora (baterije), kroz trošilo (žarulju), natrag u izvor. ==Ako je krug bilo gdje prekinut, struja ne teče.== Tako radi prekidač.\n\n## Tri veličine\n\n| Veličina | Oznaka | Jedinica | Kao voda u cijevi |\n|---|---|---|---|\n| **napon** | U | volt (V) | tlak koji gura vodu |\n| **struja** | I | amper (A) | koliko vode protječe |\n| **otpor** | R | om (Ω) | koliko je cijev uska |\n\n## Napon\n\nNapon \"gura\" elektrone. Baterija za daljinski ima 1,5 V, auto akumulator 12 V, a utičnica u kući 230 V.\n\n## Struja\n\nStruja je količina naboja koja u sekundi prođe kroz vodič. Mobitel se puni strujom od oko 1 do 3 A, a kuhalo za vodu povuče oko 9 A.\n\n## Otpor\n\nOtpor pokazuje koliko se materijal \"opire\" struji.\n\n- **vodiči** (bakar, aluminij) imaju malen otpor\n- **izolatori** (guma, plastika, staklo) imaju golem otpor\n\nZato su žice od bakra, a omotane plastikom.\n\n> Struja se mjeri **ampermetrom**, spojenim u krug, a napon **voltmetrom**, spojenim uz trošilo (paralelno).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Ohmov zakon",
+              "url": "https://hr.wikipedia.org/wiki/Ohmov_zakon"
+            },
+            {
+              "naziv": "Wikipedia (en): Electric current",
+              "url": "https://en.wikipedia.org/wiki/Electric_current"
+            }
+          ]
+        },
+        {
+          "id": "ohm",
+          "naslov": "Ohmov zakon",
+          "minuta": 8,
+          "sadrzaj": "Njemački fizičar Georg Ohm otkrio je kako su napon, struja i otpor povezani:\n\n> **U = R · I**\n\nIz toga slijede još dva oblika:\n\n> **I = U / R**    **R = U / I**\n\n==Što je veći napon, veća je struja. Što je veći otpor, manja je struja.==\n\n## Trokut za pamćenje\n\nNacrtaj trokut, gore **U**, dolje **R** i **I**. Pokrij veličinu koju tražiš i vidiš formulu:\n\n- pokriješ U: ostane R · I\n- pokriješ I: ostane U / R\n- pokriješ R: ostane U / I\n\n## Primjeri\n\n**1.** Žarulja otpora 4 Ω spojena je na 12 V. Kolika struja teče?\n\nI = 12 / 4 = **3 A**\n\n**2.** Kroz otpornik teče 0,5 A, a napon na njemu je 6 V. Koliki je otpor?\n\nR = 6 / 0,5 = **12 Ω**\n\n**3.** Kroz grijač otpora 46 Ω teče 5 A. Koliki je napon?\n\nU = 46 · 5 = **230 V**\n\n> Pazi na jedinice: mA (miliamper) je tisućinka ampera. 200 mA = 0,2 A. Pretvori prije računanja.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Ohmov zakon",
+              "url": "https://hr.wikipedia.org/wiki/Ohmov_zakon"
+            },
+            {
+              "naziv": "Wikipedia (en): Ohm's law",
+              "url": "https://en.wikipedia.org/wiki/Ohm%27s_law"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "U kojoj se jedinici mjeri otpor?",
+          "odgovori": [
+            "Volt",
+            "Amper",
+            "Om",
+            "Vat"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Otpor se mjeri u omima (Ω)."
+        },
+        {
+          "pitanje": "Na 9 V spojen je otpornik od 3 Ω. Kolika je struja?",
+          "odgovori": [
+            "27 A",
+            "3 A",
+            "6 A",
+            "0,33 A"
+          ],
+          "tocno": 1,
+          "objasnjenje": "I = U / R = 9 / 3 = 3 A."
+        },
+        {
+          "pitanje": "Što se dogodi sa strujom ako se otpor udvostruči, a napon ostane isti?",
+          "odgovori": [
+            "Udvostruči se",
+            "Prepolovi se",
+            "Ostane ista",
+            "Učetverostruči se"
+          ],
+          "tocno": 1,
+          "objasnjenje": "I = U / R, pa veći otpor daje manju struju."
+        },
+        {
+          "pitanje": "Kako se spaja voltmetar?",
+          "odgovori": [
+            "U seriju",
+            "Paralelno s trošilom",
+            "Na kraj kruga",
+            "Nije važno"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Voltmetar mjeri razliku potencijala, pa se spaja uz trošilo."
+        }
+      ]
+    },
+    {
+      "naslov": "Spojevi i snaga",
+      "lekcije": [
+        {
+          "id": "spojevi",
+          "naslov": "Serijski i paralelni spoj",
+          "minuta": 11,
+          "sadrzaj": "## Serijski spoj\n\nTrošila su spojena **jedno za drugim**, u jednom nizu.\n\n- **struja je ista** kroz sva trošila\n- naponi se zbrajaju: U = U₁ + U₂\n- **otpori se zbrajaju:** ==R = R₁ + R₂ + …==\n\n**Primjer:** otpornici 2 Ω i 4 Ω u seriji na 12 V.\n\n- R = 2 + 4 = 6 Ω\n- I = 12 / 6 = 2 A (kroz oba)\n- U₁ = 2 · 2 = 4 V, U₂ = 4 · 2 = 8 V (zbroj je 12 V ✓)\n\n**Mana:** ako jedna žarulja pregori, ugase se sve. Tako su radile stare lampice za bor.\n\n## Paralelni spoj\n\nTrošila su spojena **jedno uz drugo**, svako na svoju \"granu\".\n\n- **napon je isti** na svim trošilima\n- struje se zbrajaju: I = I₁ + I₂\n- za otpor vrijedi: ==1/R = 1/R₁ + 1/R₂ + …==\n\n**Primjer:** otpornici 6 Ω i 3 Ω paralelno na 12 V.\n\n- 1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, pa je R = 2 Ω\n- I₁ = 12 / 6 = 2 A, I₂ = 12 / 3 = 4 A\n- ukupno I = 6 A (provjera: 12 / 2 = 6 ✓)\n\n==Ukupni otpor paralelnog spoja uvijek je manji od najmanjeg pojedinog otpora.==\n\n## Zašto su kućne utičnice paralelne\n\nSvaki uređaj dobiva punih 230 V i radi neovisno o drugima. Kad ugasiš svjetlo, frižider radi dalje.\n\n> Za dva otpornika u paralelu postoji prečac: R = (R₁ · R₂) / (R₁ + R₂). Za 6 i 3: 18 / 9 = 2 Ω.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Series and parallel circuits",
+              "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+            }
+          ]
+        },
+        {
+          "id": "snaga",
+          "naslov": "Električna snaga i potrošnja",
+          "minuta": 8,
+          "sadrzaj": "## Snaga\n\n**Snaga** pokazuje koliko energije trošilo potroši u sekundi. Jedinica je **vat (W)**.\n\n> **P = U · I**\n\nKuhalo na 230 V povlači 8,7 A: P = 230 · 8,7 ≈ **2000 W** (2 kW).\n\nUz Ohmov zakon vrijede i oblici P = I² · R i P = U² / R.\n\n| Uređaj | Snaga (približno) |\n|---|---|\n| LED žarulja | 5 do 10 W |\n| punjač mobitela | 10 do 30 W |\n| laptop | 30 do 100 W |\n| perilica rublja (grijanje) | oko 2000 W |\n| kuhalo za vodu | 2000 W |\n\n## Potrošena energija\n\n> **E = P · t**\n\nStruja se plaća po **kilovatsatu (kWh)**: to je energija koju trošilo snage 1 kW potroši u jednom satu.\n\nKuhalo od 2 kW radi pola sata: E = 2 kW · 0,5 h = **1 kWh**.\n\n==Najviše troše uređaji koji griju ili hlade: grijalice, klima-uređaji, bojleri, pećnice.==\n\n## Osigurači\n\nPrevelika struja zagrijava žice i može izazvati požar. **Osigurač** prekida krug kad struja prijeđe dopuštenu vrijednost. Zato ne treba spajati previše jakih uređaja na jedan produžni kabel.\n\n> Kratki spoj nastaje kad struja nađe put gotovo bez otpora. Po Ohmovu zakonu, mali R znači ogromnu struju.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Electric power",
+              "url": "https://en.wikipedia.org/wiki/Electric_power"
+            },
+            {
+              "naziv": "Wikipedia (en): Kilowatt-hour",
+              "url": "https://en.wikipedia.org/wiki/Kilowatt-hour"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Otpornici od 5 Ω i 10 Ω spojeni su serijski. Koliki je ukupni otpor?",
+          "odgovori": [
+            "15 Ω",
+            "3,33 Ω",
+            "50 Ω",
+            "5 Ω"
+          ],
+          "tocno": 0,
+          "objasnjenje": "U serijskom spoju otpori se zbrajaju."
+        },
+        {
+          "pitanje": "Dva otpornika od 4 Ω spojena su paralelno. Koliki je ukupni otpor?",
+          "odgovori": [
+            "8 Ω",
+            "4 Ω",
+            "2 Ω",
+            "16 Ω"
+          ],
+          "tocno": 2,
+          "objasnjenje": "1/R = 1/4 + 1/4 = 1/2, pa je R = 2 Ω."
+        },
+        {
+          "pitanje": "Što je isto za sva trošila u paralelnom spoju?",
+          "odgovori": [
+            "Struja",
+            "Napon",
+            "Otpor",
+            "Snaga"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sva su trošila spojena na isti napon."
+        },
+        {
+          "pitanje": "Grijalica od 1,5 kW radi 4 sata. Koliko energije potroši?",
+          "odgovori": [
+            "6 kWh",
+            "1,5 kWh",
+            "5,5 kWh",
+            "0,375 kWh"
+          ],
+          "tocno": 0,
+          "objasnjenje": "E = 1,5 · 4 = 6 kWh."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
