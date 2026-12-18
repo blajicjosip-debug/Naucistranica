@@ -1,0 +1,183 @@
+{
+  "tema": "hrvatska-od-1848-do-1918",
+  "naslov": "Hrvatska od 1848. do 1918.",
+  "podnaslov": "Jelačić i 1848., ukidanje kmetstva, Bachov apsolutizam, Hrvatsko-ugarska nagodba, Strossmayer i Starčević, Khuen-Héderváry.",
+  "kategorija": "Povijest",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Ovo razdoblje je niz godina i imena. Napravi vremensku crtu s pet točaka: 1848., 1850-e (Bach), 1868. (Nagodba), 1883. – 1903. (Khuen), 1918. Sve ostalo smjesti između.",
+  "kljucneRijeci": [
+    "1848",
+    "jelačić",
+    "jelacic",
+    "ukidanje kmetstva",
+    "bachov apsolutizam",
+    "nagodba",
+    "hrvatsko-ugarska nagodba",
+    "strossmayer",
+    "starčević",
+    "starcevic",
+    "khuen",
+    "jazu",
+    "sveučilište",
+    "19. stoljeće",
+    "povijest",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Revolucija i apsolutizam",
+      "lekcije": [
+        {
+          "id": "1848",
+          "naslov": "Godina 1848. i ban Jelačić",
+          "minuta": 9,
+          "sadrzaj": "Godine **1848.** revolucije su potresle cijelu Europu (*proljeće naroda*). U Habsburškoj Monarhiji Mađari su tražili samostalnost i nametali mađarski jezik ostalim narodima u Ugarskoj, pa i Hrvatima.\n\n## Ban Josip Jelačić\n\n**Josip Jelačić** imenovan je hrvatskim banom u ožujku 1848.\n\nVažne odluke Hrvatskog sabora 1848.:\n\n- ==**ukidanje kmetstva**: seljaci postaju slobodni vlasnici zemlje koju obrađuju==\n- prekid državnopravnih veza s Ugarskom\n- prvi Sabor u kojem nisu sjedili samo plemići, nego i izabrani predstavnici (građani, svećenstvo, seljaci)\n- zahtjev za ujedinjenjem hrvatskih zemalja (Hrvatske, Slavonije i Dalmacije)\n\nJelačić je s vojskom krenuo protiv mađarske revolucije i podržao Beč. Mađarska revolucija ugušena je 1849. uz pomoć ruske vojske.\n\n> Jelačićev kip na glavnom zagrebačkom trgu postavljen je 1866. Uklonjen je 1947., a vraćen 1990.\n\n## Bachov apsolutizam (1851. – 1859.)\n\nUnatoč pomoći Beču, Hrvatska nije dobila nagradu. Car **Franjo Josip I.** uveo je **apsolutizam** (ministar Alexander Bach):\n\n- ukinut je ustav, Sabor ne djeluje\n- **germanizacija**: njemački jezik u upravi i školama\n- centralizacija iz Beča, žandari, cenzura\n\nHrvati su govorili: *\"Što su Mađari dobili kao kaznu, mi smo dobili kao nagradu.\"*\n\nApsolutizam je propao nakon poraza Austrije u ratu u Italiji 1859.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Josip Jelačić",
+              "url": "https://en.wikipedia.org/wiki/Josip_Jela%C4%8Di%C4%87"
+            },
+            {
+              "naziv": "Wikipedia (en): Kingdom of Croatia-Slavonia",
+              "url": "https://en.wikipedia.org/wiki/Kingdom_of_Croatia-Slavonia"
+            }
+          ]
+        },
+        {
+          "id": "nagodba",
+          "naslov": "Austro-ugarska i Hrvatsko-ugarska nagodba",
+          "minuta": 9,
+          "sadrzaj": "## Austro-ugarska nagodba (1867.)\n\nOslabljena porazima, Austrija se nagodila s Mađarima. Monarhija je podijeljena na dva dijela: **austrijski** i **ugarski**. Nastaje **Austro-Ugarska**.\n\nHrvatska je podijeljena: **Hrvatska i Slavonija** pripale su ugarskom dijelu, a **Dalmacija** i **Istra** austrijskom.\n\n## Hrvatsko-ugarska nagodba (1868.)\n\n==Nagodba je uredila odnos Hrvatske i Slavonije prema Ugarskoj: Hrvatska je dobila autonomiju u unutarnjim poslovima, ali je ovisila o Budimpešti.==\n\n| Autonomni poslovi Hrvatske | Zajednički poslovi s Ugarskom |\n|---|---|\n| uprava, unutarnji poslovi | financije (većina poreza ide u Budimpeštu) |\n| pravosuđe | vojska (dio) |\n| prosvjeta i vjera | promet, trgovina |\n| hrvatski jezik kao službeni | zajednički ugarsko-hrvatski sabor za te poslove |\n\n- **ban** je predlagao ugarski predsjednik vlade, a imenovao kralj: ban je zato često bio \"čovjek Budimpešte\"\n- Hrvatski sabor slao je zastupnike u zajednički ugarsko-hrvatski sabor\n\nPosebna sporna točka bila je **riječka krpica**: naknadno zalijepljen dio teksta prema kojem je Rijeka pripala izravno Ugarskoj.\n\n## Khuen-Héderváry (1883. – 1903.)\n\nBan **Károly Khuen-Héderváry** vladao je dvadeset godina oslanjajući se na Mađare:\n\n- mađarizacija (mađarski natpisi na željeznici)\n- poticanje sukoba Hrvata i Srba (*zavadi pa vladaj*)\n- izborne manipulacije, cenzura\n\nNezadovoljstvo je eksplodiralo u **narodnom pokretu 1903.**, nakon čega je Khuen otišao.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Croatian–Hungarian Settlement",
+              "url": "https://en.wikipedia.org/wiki/Croatian%E2%80%93Hungarian_Settlement"
+            },
+            {
+              "naziv": "Wikipedia (en): Austro-Hungarian Compromise of 1867",
+              "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je Hrvatski sabor odlučio 1848.?",
+          "odgovori": [
+            "Uveo apsolutizam",
+            "Ukinuo kmetstvo",
+            "Proglasio republiku",
+            "Prihvatio Nagodbu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ukidanje kmetstva najvažnija je odluka 1848."
+        },
+        {
+          "pitanje": "Što je obilježilo Bachov apsolutizam?",
+          "odgovori": [
+            "Hrvatska samostalnost",
+            "Germanizacija i centralizacija",
+            "Mađarizacija",
+            "Demokratski izbori"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Njemački jezik i vlast iz Beča."
+        },
+        {
+          "pitanje": "Koje je godine sklopljena Hrvatsko-ugarska nagodba?",
+          "odgovori": [
+            "1848.",
+            "1867.",
+            "1868.",
+            "1903."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Hrvatsko-ugarska nagodba 1868."
+        },
+        {
+          "pitanje": "Što je 'riječka krpica'?",
+          "odgovori": [
+            "Zastava Rijeke",
+            "Naknadno zalijepljen dio Nagodbe o Rijeci",
+            "Riječka luka",
+            "Ime stranke"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Rijeka je tim dijelom pripala Ugarskoj."
+        }
+      ]
+    },
+    {
+      "naslov": "Politika i kultura",
+      "lekcije": [
+        {
+          "id": "strossmayer",
+          "naslov": "Strossmayer, Starčević i put do 1918.",
+          "minuta": 9,
+          "sadrzaj": "## Glavne političke opcije\n\n| | Narodna stranka | Stranka prava |\n|---|---|---|\n| vođa | **Josip Juraj Strossmayer** (i Franjo Rački) | **Ante Starčević** (i Eugen Kvaternik) |\n| cilj | suradnja južnoslavenskih naroda (**jugoslavenstvo**) | **samostalna Hrvatska** temeljem hrvatskog državnog prava |\n| prema Beču i Pešti | pregovori, umjerenost | odbijanje, ni Beč ni Pešta |\n\nStarčević je nazvan **\"Otac domovine\"**. Kvaternik je 1871. podigao **Rakovičku bunu**, koja je brzo ugušena, a on je ubijen.\n\n## Strossmayer i kultura\n\nBiskup **Josip Juraj Strossmayer** (Đakovo) bio je najveći mecena svog vremena:\n\n| Ustanova | Godina |\n|---|---|\n| **Jugoslavenska akademija znanosti i umjetnosti** (danas HAZU) | 1866. |\n| moderno **Sveučilište u Zagrebu** | **1874.** |\n| Strossmayerova galerija | 1884. |\n| katedrala u Đakovu | dovršena 1882. |\n\n==Strossmayer je novcem i ugledom podignuo temeljne hrvatske znanstvene i kulturne ustanove.==\n\nBan **Ivan Mažuranić** (1873. – 1880.), prvi ban pučanin, proveo je velike reforme: odvojio sudstvo od uprave, uveo obvezno osnovno školovanje i otvorio Sveučilište.\n\n## Početak 20. stoljeća\n\n- **Hrvatsko-srpska koalicija** (1905.) postaje glavna politička snaga\n- braća **Radić** osnivaju **Hrvatsku pučku seljačku stranku** (1904.)\n- Prvi svjetski rat (1914. – 1918.) slabi Monarhiju\n\n**29. listopada 1918.** Hrvatski sabor prekida sve veze s Austro-Ugarskom. Hrvatska ulazi u kratkotrajnu Državu SHS, a **1. prosinca 1918.** nastaje Kraljevstvo Srba, Hrvata i Slovenaca.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Josip Juraj Strossmayer",
+              "url": "https://en.wikipedia.org/wiki/Josip_Juraj_Strossmayer"
+            },
+            {
+              "naziv": "Wikipedia (en): Ante Starčević",
+              "url": "https://en.wikipedia.org/wiki/Ante_Star%C4%8Devi%C4%87"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Tko je vodio Stranku prava?",
+          "odgovori": [
+            "Strossmayer",
+            "Ante Starčević",
+            "Jelačić",
+            "Mažuranić"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Starčević, Otac domovine."
+        },
+        {
+          "pitanje": "Koje je godine osnovano moderno Sveučilište u Zagrebu?",
+          "odgovori": [
+            "1848.",
+            "1866.",
+            "1874.",
+            "1918."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Sveučilište je otvoreno 1874."
+        },
+        {
+          "pitanje": "Tko je bio prvi ban pučanin?",
+          "odgovori": [
+            "Jelačić",
+            "Khuen-Héderváry",
+            "Ivan Mažuranić",
+            "Strossmayer"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Ivan Mažuranić, 1873. – 1880."
+        },
+        {
+          "pitanje": "Kada je Hrvatski sabor prekinuo veze s Austro-Ugarskom?",
+          "odgovori": [
+            "1. prosinca 1918.",
+            "29. listopada 1918.",
+            "1868.",
+            "1903."
+          ],
+          "tocno": 1,
+          "objasnjenje": "29. listopada 1918."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
