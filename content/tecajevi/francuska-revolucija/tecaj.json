@@ -1,0 +1,194 @@
+{
+  "tema": "francuska-revolucija",
+  "naslov": "Francuska revolucija i Napoleon",
+  "podnaslov": "Od Bastille do Waterlooa: kako je revolucija srušila staro društvo i kako je Napoleon promijenio Europu i hrvatske krajeve.",
+  "kategorija": "Povijest",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Francuska revolucija je granica između novog i modernog doba. Ideje slobode, jednakosti i ljudskih prava koje su tada proglašene temelj su današnjih demokracija.",
+  "kljucneRijeci": [
+    "francuska revolucija",
+    "revolucija",
+    "1789",
+    "bastilla",
+    "bastille",
+    "luj xvi",
+    "robespierre",
+    "jakobinci",
+    "napoleon",
+    "ilirske pokrajine",
+    "waterloo",
+    "deklaracija o pravima covjeka",
+    "deklaracija o pravima čovjeka",
+    "povijest",
+    "sloboda jednakost bratstvo"
+  ],
+  "moduli": [
+    {
+      "naslov": "Revolucija",
+      "lekcije": [
+        {
+          "id": "uzroci",
+          "naslov": "Staro društvo i uzroci revolucije",
+          "minuta": 8,
+          "sadrzaj": "Prije revolucije Francuska je bila **apsolutistička monarhija**: kralj **Luj XVI.** imao je svu vlast. Društvo je bilo podijeljeno u tri **staleža**:\n\n| Stalež | Tko | Udio stanovništva | Porez |\n|---|---|---|---|\n| 1. | svećenstvo | < 1 % | nije plaćao |\n| 2. | plemstvo | ≈ 1 do 2 % | nije plaćao |\n| 3. | svi ostali: građanstvo, seljaci, radnici | ≈ 97 % | ==plaćao sve poreze== |\n\n## Uzroci\n\n1. **Nepravedno društvo**: treći stalež nosio je teret, a nije imao vlast.\n2. **Prosvjetiteljstvo**: filozofi poput **Rousseaua**, **Voltairea** i **Montesquieua** širili su ideje o slobodi, jednakosti, podjeli vlasti i vladavini razuma.\n3. **Financijska kriza**: država je bila u golemim dugovima, među ostalim zbog pomoći američkim kolonijama u ratu za neovisnost.\n4. **Glad**: loše žetve 1788. udvostručile su cijenu kruha.\n\n## Generalni staleži\n\nDa bi riješio krizu, kralj je **1789.** sazvao **Generalne staleže**, skupštinu predstavnika svih triju staleža. Glasalo se po staležima (svaki stalež jedan glas), pa su prvi i drugi stalež uvijek mogli nadglasati treći.\n\nPredstavnici trećeg staleža proglasili su se **Narodnom skupštinom** i zakleli (**zakletva u dvorani za igru loptom**) da se neće razići dok Francuska ne dobije ustav.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Francuska revolucija",
+              "url": "https://hr.wikipedia.org/wiki/Francuska_revolucija"
+            },
+            {
+              "naziv": "Wikipedia (en): French Revolution",
+              "url": "https://en.wikipedia.org/wiki/French_Revolution"
+            }
+          ]
+        },
+        {
+          "id": "tijek",
+          "naslov": "Od Bastille do terora",
+          "minuta": 10,
+          "sadrzaj": "## 14. srpnja 1789.\n\nNarod Pariza zauzeo je **Bastillu**, utvrdu i zatvor koji je simbolizirao kraljevu samovolju. ==Taj se dan smatra početkom revolucije i danas je francuski državni praznik.==\n\n## Deklaracija o pravima čovjeka i građanina\n\nU kolovozu 1789. Narodna skupština donosi **Deklaraciju o pravima čovjeka i građanina**:\n\n- ljudi se rađaju i ostaju **slobodni i jednaki** u pravima\n- vlast proizlazi iz **naroda**\n- sloboda govora, vjere i vlasništva\n\nUkinute su i povlastice plemstva i svećenstva.\n\n## Republika\n\n| Godina | Događaj |\n|---|---|\n| 1791. | ustav: Francuska postaje **ustavna monarhija** |\n| 1792. | ukinuta monarhija, proglašena **republika** |\n| 1793. | ==Luj XVI. pogubljen na giljotini== |\n\n## Jakobinski teror (1793. – 1794.)\n\nRepublika je ratovala s gotovo cijelom Europom, a u zemlji su izbijale pobune. Vlast su preuzeli radikalni **jakobinci** pod vodstvom **Maximiliena Robespierrea**. Uslijedila je **vladavina terora**: na tisuće ljudi pogubljeno je kao \"neprijatelji revolucije\", često bez pravog suđenja.\n\nGodine 1794. i sam Robespierre završio je pod giljotinom. Vlast je zatim preuzeo umjereniji **Direktorij**.\n\n> Geslo revolucije **Sloboda, jednakost, bratstvo** (Liberté, égalité, fraternité) i danas je službeno geslo Francuske.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Francuska revolucija",
+              "url": "https://hr.wikipedia.org/wiki/Francuska_revolucija"
+            },
+            {
+              "naziv": "Wikipedia (en): Declaration of the Rights of Man and of the Citizen",
+              "url": "https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je stalež plaćao poreze u predrevolucionarnoj Francuskoj?",
+          "odgovori": [
+            "Svećenstvo",
+            "Plemstvo",
+            "Treći stalež",
+            "Svi jednako"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Prva dva staleža bila su oslobođena poreza."
+        },
+        {
+          "pitanje": "Što se dogodilo 14. srpnja 1789.?",
+          "odgovori": [
+            "Pogubljenje Luja XVI.",
+            "Pad Bastille",
+            "Proglašenje republike",
+            "Napoleonova krunidba"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pad Bastille simbolični je početak revolucije."
+        },
+        {
+          "pitanje": "Tko je predvodio jakobinski teror?",
+          "odgovori": [
+            "Napoleon",
+            "Robespierre",
+            "Voltaire",
+            "Luj XVI."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Maximilien Robespierre."
+        },
+        {
+          "pitanje": "Koje je geslo Francuske revolucije?",
+          "odgovori": [
+            "Bog, kralj i domovina",
+            "Sloboda, jednakost, bratstvo",
+            "Kruha i igara",
+            "Red i rad"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Liberté, égalité, fraternité."
+        }
+      ]
+    },
+    {
+      "naslov": "Napoleon",
+      "lekcije": [
+        {
+          "id": "napoleon",
+          "naslov": "Napoleonovo doba",
+          "minuta": 9,
+          "sadrzaj": "**Napoleon Bonaparte** bio je mladi general s Korzike koji se proslavio pobjedama u ratovima revolucije.\n\n## Uspon\n\n| Godina | Događaj |\n|---|---|\n| 1799. | državnim udarom preuzima vlast kao **prvi konzul** |\n| 1804. | ==proglašava se **carem** Francuza== |\n| 1805. | pobjeda kod **Austerlitza** nad Austrijom i Rusijom |\n\n## Code civil\n\nNajtrajnije Napoleonovo djelo je **Građanski zakonik** (Code civil, 1804.): jednakost pred zakonom, zaštita vlasništva, građanski brak. Po njegovu uzoru pisani su zakoni mnogih država, a neke njegove ideje vrijede i danas.\n\n## Pad\n\n- **kontinentalna blokada**: zabrana trgovine s Britanijom, koja je štetila i samoj Europi\n- **pohod na Rusiju (1812.)**: Napoleon ulazi u Moskvu, ali je zatiče spaljenu. Povlačenje kroz rusku zimu uništilo je golemu vojsku.\n- **1814.**: saveznici zauzimaju Pariz, Napoleon odlazi u izgnanstvo na Elbu\n- **1815.**: vraća se na \"sto dana\", ali je konačno poražen kod **Waterlooa**\n\nUmro je 1821. u izgnanstvu na otoku Svetoj Heleni.\n\n## Bečki kongres (1815.)\n\nPobjednici su na **Bečkom kongresu** ponovno uredili kartu Europe i vratili stare vladare na prijestolja. Ali ideje revolucije više se nisu mogle izbrisati.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Napoleon I.",
+              "url": "https://hr.wikipedia.org/wiki/Napoleon_I."
+            },
+            {
+              "naziv": "Wikipedia (en): Napoleon",
+              "url": "https://en.wikipedia.org/wiki/Napoleon"
+            }
+          ]
+        },
+        {
+          "id": "ilirske",
+          "naslov": "Ilirske pokrajine",
+          "minuta": 7,
+          "sadrzaj": "Napoleonovo doba izravno je zahvatilo i hrvatske krajeve.\n\n## Dalmacija pod Francuzima\n\nNakon pada **Mletačke Republike** (1797.) Dalmacija je pripala Austriji, a nakon Napoleonovih pobjeda Francuskoj (1805.). Godine 1808. Francuzi ukidaju i **Dubrovačku Republiku**, koja je bila samostalna stoljećima.\n\n## Ilirske pokrajine (1809. – 1813.)\n\nGodine 1809. Napoleon je od osvojenih područja stvorio **Ilirske pokrajine**, sa središtem u **Ljubljani**. Obuhvaćale su dijelove današnje Slovenije, Istru, Dalmaciju, Dubrovnik, Boku kotorsku te dio Hrvatske južno od Save.\n\nUpraviteljem je bio maršal **Auguste Marmont**.\n\n## Što su Francuzi donijeli\n\n- **ceste**: najpoznatija je cesta kroz Dalmaciju, a i danas se po Marmontu zovu ulice i šetnice\n- **škole** na narodnom jeziku\n- **jednakost pred zakonom** i moderna uprava\n- prve novine na hrvatskom: **Kraljski Dalmatin** (Zadar, 1806.), na hrvatskom i talijanskom\n\n==Iako je francuska vlast trajala kratko, donijela je modernizaciju i potaknula buđenje narodne svijesti==, koja će doći do izražaja u hrvatskom narodnom preporodu.\n\nNakon Napoleonova pada Ilirske pokrajine pripale su Austriji.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Ilirske pokrajine",
+              "url": "https://hr.wikipedia.org/wiki/Ilirske_pokrajine"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koje se godine Napoleon proglasio carem?",
+          "odgovori": [
+            "1799.",
+            "1804.",
+            "1812.",
+            "1815."
+          ],
+          "tocno": 1,
+          "objasnjenje": "1804. godine."
+        },
+        {
+          "pitanje": "Gdje je Napoleon konačno poražen?",
+          "odgovori": [
+            "Kod Austerlitza",
+            "Kod Waterlooa",
+            "U Moskvi",
+            "Na Elbi"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kod Waterlooa 1815."
+        },
+        {
+          "pitanje": "Koji je grad bio središte Ilirskih pokrajina?",
+          "odgovori": [
+            "Zagreb",
+            "Split",
+            "Ljubljana",
+            "Zadar"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Središte je bilo u Ljubljani."
+        },
+        {
+          "pitanje": "Koja je država ukinuta 1808. za francuske vlasti?",
+          "odgovori": [
+            "Mletačka Republika",
+            "Dubrovačka Republika",
+            "Kraljevina Hrvatska",
+            "Osmansko Carstvo"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Francuzi su 1808. ukinuli Dubrovačku Republiku."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
