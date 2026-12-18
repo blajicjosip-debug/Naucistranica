@@ -1,0 +1,172 @@
+{
+  "tema": "ekologija",
+  "naslov": "Ekologija i ekosustavi",
+  "podnaslov": "Hranidbeni lanci, kruženje tvari, odnosi među organizmima i kako čovjek utječe na prirodu.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Za svaki pojam pronađi primjer iz prirode oko sebe: šume, mora, livade ili parka. Ekologija je oko nas.",
+  "kljucneRijeci": [
+    "ekologija",
+    "ekosustav",
+    "hranidbeni lanac",
+    "hranidbena mreža",
+    "proizvodaci",
+    "proizvođači",
+    "potrosaci",
+    "potrošači",
+    "razlagaci",
+    "razlagači",
+    "kruzenje tvari",
+    "kruženje tvari",
+    "biologija",
+    "klimatske promjene",
+    "bioraznolikost",
+    "simbioza"
+  ],
+  "moduli": [
+    {
+      "naslov": "Ekosustav",
+      "lekcije": [
+        {
+          "id": "pojmovi",
+          "naslov": "Ekosustav i hranidbeni lanci",
+          "minuta": 9,
+          "sadrzaj": "**Ekologija** proučava odnose živih bića međusobno i s okolišem.\n\n## Osnovni pojmovi\n\n| Pojam | Značenje | Primjer |\n|---|---|---|\n| **populacija** | jedinke iste vrste na istom području | svi jeleni u šumi |\n| **životna zajednica** (biocenoza) | sve populacije na tom području | jeleni, vukovi, drveće, gljive… |\n| **stanište** (biotop) | prostor s neživim uvjetima | tlo, voda, klima |\n| **ekosustav** | zajednica + stanište i njihovi odnosi | šuma, jezero, livada |\n\n## Uloge u ekosustavu\n\n- **proizvođači**: biljke i alge, fotosintezom stvaraju hranu iz sunčeve energije\n- **potrošači**: životinje koje jedu biljke (biljojedi) ili druge životinje (mesojedi)\n- **razlagači**: bakterije i gljive razgrađuju mrtve organizme i vraćaju tvari u tlo\n\n## Hranidbeni lanac\n\ntrava → zec → lisica → (razlagači)\n\n==Na svakoj razini prenese se samo oko 10 % energije==, a ostatak se potroši na život i izgubi kao toplina. Zato lanci rijetko imaju više od 4 do 5 karika i zato je vrhunskih grabežljivaca uvijek malo.\n\n## Hranidbena mreža\n\nU prirodi se lanci isprepliću: zec je hrana lisici, ali i orlu, a lisica jede i miševe. Ta isprepletena mreža čini ekosustav stabilnijim.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Ekologija",
+              "url": "https://hr.wikipedia.org/wiki/Ekologija"
+            },
+            {
+              "naziv": "Wikipedia (en): Ecosystem",
+              "url": "https://en.wikipedia.org/wiki/Ecosystem"
+            }
+          ]
+        },
+        {
+          "id": "odnosi",
+          "naslov": "Odnosi među organizmima i kruženje tvari",
+          "minuta": 9,
+          "sadrzaj": "## Odnosi među vrstama\n\n| Odnos | Opis | Primjer |\n|---|---|---|\n| **grabežljivost** | jedan lovi drugoga | vuk i jelen |\n| **natjecanje** (kompeticija) | bore se za iste resurse | stabla za svjetlost |\n| **mutualizam** | ==obje vrste imaju korist== | pčela i cvijet |\n| **komenzalizam** | jedna ima korist, drugoj je svejedno | ptica gnijezdo na stablu |\n| **parazitizam** | jedna ima korist, druga štetu | krpelj i pas |\n\nMutualizam, komenzalizam i parazitizam zajedno se nazivaju **simbioza** (zajednički život).\n\n## Kruženje tvari\n\nEnergija kroz ekosustav **teče** (od Sunca do topline), a **tvari kruže**.\n\n**Kruženje ugljika:**\n\n1. biljke fotosintezom uzimaju CO₂ iz zraka\n2. ugljik prelazi u životinje kroz hranidbeni lanac\n3. disanjem i razgradnjom ugljik se vraća u zrak kao CO₂\n4. izgaranjem fosilnih goriva vraća se ugljik pohranjen milijunima godina\n\n**Kruženje vode:** isparavanje → oblaci → oborine → rijeke i podzemne vode → more → ponovno isparavanje\n\n> Bez razlagača bi se mrtvi organizmi gomilali, a tlo bi ostalo bez hranjivih tvari.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Ecosystem",
+              "url": "https://en.wikipedia.org/wiki/Ecosystem"
+            },
+            {
+              "naziv": "Wikipedia (en): Carbon cycle",
+              "url": "https://en.wikipedia.org/wiki/Carbon_cycle"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji organizmi su proizvođači?",
+          "odgovori": [
+            "Gljive",
+            "Biljke i alge",
+            "Biljojedi",
+            "Bakterije razlagači"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Proizvođači fotosintezom stvaraju hranu."
+        },
+        {
+          "pitanje": "Koliko se energije otprilike prenosi na sljedeću razinu hranidbenog lanca?",
+          "odgovori": [
+            "100 %",
+            "50 %",
+            "10 %",
+            "1 %"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Oko 10 %, ostalo se gubi kao toplina."
+        },
+        {
+          "pitanje": "Koji je odnos između pčele i cvijeta?",
+          "odgovori": [
+            "Parazitizam",
+            "Mutualizam",
+            "Natjecanje",
+            "Grabežljivost"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Obje strane imaju korist."
+        },
+        {
+          "pitanje": "Što rade razlagači?",
+          "odgovori": [
+            "Stvaraju hranu fotosintezom",
+            "Razgrađuju mrtve organizme i vraćaju tvari u tlo",
+            "Love druge životinje",
+            "Proizvode kisik"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bakterije i gljive razgrađuju organsku tvar."
+        }
+      ]
+    },
+    {
+      "naslov": "Čovjek i okoliš",
+      "lekcije": [
+        {
+          "id": "covjek",
+          "naslov": "Utjecaj čovjeka na okoliš",
+          "minuta": 9,
+          "sadrzaj": "Čovjek mijenja ekosustave više od bilo koje druge vrste.\n\n## Klimatske promjene\n\nIzgaranjem ugljena, nafte i plina u atmosferu odlazi mnogo **CO₂**. On, uz druge **stakleničke plinove** (metan), zadržava toplinu i Zemlja se zagrijava.\n\nPosljedice: češći toplinski valovi i suše, topljenje ledenjaka, rast razine mora, promjene u rasprostranjenosti vrsta.\n\n## Gubitak bioraznolikosti\n\n**Bioraznolikost** je raznolikost živog svijeta. Glavni uzroci njezina gubitka:\n\n- **uništavanje staništa** (krčenje šuma, isušivanje močvara, gradnja)\n- **onečišćenje** zraka, vode i tla\n- **prekomjerno iskorištavanje** (pretjerani ribolov, lov)\n- **invazivne vrste**, unesene iz drugih krajeva, potiskuju domaće\n\n==Ekosustav s više vrsta otporniji je na promjene.==\n\n## Plastika\n\nPlastika se raspada stotinama godina na sve sitnije komadiće (**mikroplastika**), koja završava u moru, ribama i na kraju u nama. I Jadran je pogođen, osobito otpadom koji more nanosi na obale.\n\n## Što možemo učiniti\n\n- **smanji, ponovno koristi, recikliraj** (tim redom)\n- štedi energiju i vodu\n- koristi javni prijevoz, bicikl, hodaj\n- ne bacaj otpad u prirodu\n- podupiri zaštićena područja i lokalne akcije čišćenja\n\n> Hrvatska je, zahvaljujući raznolikom reljefu i položaju, jedna od europskih zemalja s najvećom bioraznolikošću.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Human impact on the environment",
+              "url": "https://en.wikipedia.org/wiki/Human_impact_on_the_environment"
+            },
+            {
+              "naziv": "Wikipedia (en): Biodiversity",
+              "url": "https://en.wikipedia.org/wiki/Biodiversity"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji plin najviše pridonosi klimatskim promjenama zbog ljudske djelatnosti?",
+          "odgovori": [
+            "Kisik",
+            "Dušik",
+            "Ugljikov dioksid",
+            "Helij"
+          ],
+          "tocno": 2,
+          "objasnjenje": "CO₂ iz izgaranja fosilnih goriva."
+        },
+        {
+          "pitanje": "Što su invazivne vrste?",
+          "odgovori": [
+            "Ugrožene domaće vrste",
+            "Unesene vrste koje potiskuju domaće",
+            "Izumrle vrste",
+            "Endemi"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Invazivne vrste šire se na štetu domaćih."
+        },
+        {
+          "pitanje": "Koji je ispravan redoslijed odgovornog postupanja s otpadom?",
+          "odgovori": [
+            "Recikliraj, smanji, ponovno koristi",
+            "Smanji, ponovno koristi, recikliraj",
+            "Baci, recikliraj, smanji",
+            "Ponovno koristi, baci, smanji"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Najbolji otpad je onaj koji ne nastane."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
