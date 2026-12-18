@@ -1,0 +1,195 @@
+{
+  "tema": "kompleksni-brojevi",
+  "naslov": "Kompleksni brojevi",
+  "podnaslov": "Imaginarna jedinica, računanje s kompleksnim brojevima, modul, kompleksna ravnina i trigonometrijski oblik.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "S kompleksnim brojevima računaš kao s binomima, samo umjesto i² uvijek napišeš −1. To je cijeli trik.",
+  "kljucneRijeci": [
+    "kompleksni brojevi",
+    "imaginarna jedinica",
+    "kompleksni broj",
+    "modul",
+    "konjugirani",
+    "kompleksna ravnina",
+    "gaussova ravnina",
+    "trigonometrijski oblik",
+    "de moivre",
+    "matematika",
+    "matura",
+    "i na kvadrat"
+  ],
+  "moduli": [
+    {
+      "naslov": "Računanje s kompleksnim brojevima",
+      "lekcije": [
+        {
+          "id": "i",
+          "naslov": "Imaginarna jedinica",
+          "minuta": 8,
+          "sadrzaj": "Jednadžba x² = −1 nema rješenja u realnim brojevima, jer kvadrat realnog broja nikad nije negativan. Zato uvodimo novi broj.\n\n> **Imaginarna jedinica i: i² = −1**\n\n## Kompleksni broj\n\n> **z = a + bi**\n\n| Dio | Oznaka | Primjer za z = 3 + 2i |\n|---|---|---|\n| realni dio | Re z = a | 3 |\n| imaginarni dio | Im z = b | 2 (bez i!) |\n\n==Imaginarni dio je realan broj b, a ne bi. Za z = 3 + 2i, Im z = 2.==\n\nRealni brojevi su kompleksni brojevi s b = 0, pa skup kompleksnih brojeva ℂ sadrži sve realne brojeve.\n\n## Potencije broja i\n\n| Potencija | Vrijednost |\n|---|---|\n| i¹ | i |\n| i² | −1 |\n| i³ | −i |\n| i⁴ | 1 |\n\nPotencije se ponavljaju s periodom 4. Za iⁿ podijeli n s 4 i gledaj ostatak:\n\n- i¹⁰⁰: 100 : 4 = 25, ostatak 0, pa je i¹⁰⁰ = **1**\n- i⁴³: ostatak 3, pa je i⁴³ = **−i**\n\n## Kvadratna jednadžba s negativnom diskriminantom\n\nx² + 4 = 0 → x² = −4 → x = ±2i\n\nx² − 2x + 5 = 0: D = 4 − 20 = −16, √(−16) = 4i, pa x = (2 ± 4i) / 2 = **1 ± 2i**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Complex number",
+              "url": "https://en.wikipedia.org/wiki/Complex_number"
+            },
+            {
+              "naziv": "Wikipedia (en): Imaginary unit",
+              "url": "https://en.wikipedia.org/wiki/Imaginary_unit"
+            }
+          ]
+        },
+        {
+          "id": "racun",
+          "naslov": "Zbrajanje, množenje i dijeljenje",
+          "minuta": 9,
+          "sadrzaj": "Uzmimo z₁ = 3 + 2i i z₂ = 1 − 4i.\n\n## Zbrajanje i oduzimanje\n\nZbrajaju se realni dijelovi s realnima, a imaginarni s imaginarnima:\n\nz₁ + z₂ = (3 + 1) + (2 − 4)i = **4 − 2i**\n\nz₁ − z₂ = (3 − 1) + (2 + 4)i = **2 + 6i**\n\n## Množenje\n\nMnoži se kao binom, a i² zamijeniš s −1:\n\n(3 + 2i)(1 − 4i) = 3 − 12i + 2i − 8i² = 3 − 10i + 8 = **11 − 10i**\n\n## Konjugirani broj\n\nKonjugirani broj od z = a + bi je **z̄ = a − bi** (mijenja se predznak imaginarnog dijela).\n\n==Umnožak broja i njegova konjugata uvijek je realan: (a + bi)(a − bi) = a² + b².==\n\n## Dijeljenje\n\nBrojnik i nazivnik pomnožiš **konjugatom nazivnika**:\n\n(3 + 2i) / (1 − 4i) = (3 + 2i)(1 + 4i) / ((1 − 4i)(1 + 4i))\n\nBrojnik: 3 + 12i + 2i + 8i² = −5 + 14i\nNazivnik: 1² + 4² = 17\n\nRezultat: **−5/17 + (14/17)i**\n\n## Jednakost\n\nDva su kompleksna broja jednaka ako su im jednaki i realni i imaginarni dijelovi. Iz x + 2i = 5 + yi slijedi x = 5 i y = 2.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Complex number",
+              "url": "https://en.wikipedia.org/wiki/Complex_number"
+            },
+            {
+              "naziv": "Wikipedia (en): Complex conjugate",
+              "url": "https://en.wikipedia.org/wiki/Complex_conjugate"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je imaginarni dio broja 5 − 7i?",
+          "odgovori": [
+            "7i",
+            "−7",
+            "−7i",
+            "5"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Im z je realan broj −7."
+        },
+        {
+          "pitanje": "Koliko je i¹⁰³?",
+          "odgovori": [
+            "i",
+            "−1",
+            "−i",
+            "1"
+          ],
+          "tocno": 2,
+          "objasnjenje": "103 : 4 daje ostatak 3, i³ = −i."
+        },
+        {
+          "pitanje": "Koliko je (2 + i)(2 − i)?",
+          "odgovori": [
+            "4 − i",
+            "3",
+            "5",
+            "4 + i²"
+          ],
+          "tocno": 2,
+          "objasnjenje": "a² + b² = 4 + 1 = 5."
+        },
+        {
+          "pitanje": "Koja su rješenja jednadžbe x² + 9 = 0?",
+          "odgovori": [
+            "±3",
+            "±3i",
+            "±9i",
+            "Nema rješenja ni u ℂ"
+          ],
+          "tocno": 1,
+          "objasnjenje": "x² = −9, x = ±3i."
+        }
+      ]
+    },
+    {
+      "naslov": "Kompleksna ravnina",
+      "lekcije": [
+        {
+          "id": "ravnina",
+          "naslov": "Kompleksna ravnina i modul",
+          "minuta": 8,
+          "sadrzaj": "Kompleksni broj z = a + bi prikazuje se kao **točka (a, b)** u ravnini. Vodoravna os je **realna**, a okomita **imaginarna**. To je **kompleksna (Gaussova) ravnina**.\n\n| Broj | Točka |\n|---|---|\n| 3 + 2i | (3, 2) |\n| −1 + i | (−1, 1) |\n| 4 | (4, 0), na realnoj osi |\n| −2i | (0, −2), na imaginarnoj osi |\n\n## Modul\n\n**Modul** |z| je udaljenost točke od ishodišta. Po Pitagorinu poučku:\n\n> **|z| = √(a² + b²)**\n\n|3 + 4i| = √(9 + 16) = **5**\n\n==Modul je uvijek realan i nenegativan broj.==\n\n## Geometrijsko značenje\n\n- konjugirani broj z̄ je zrcalna slika z preko realne osi\n- zbrajanje kompleksnih brojeva je zbrajanje vektora (pravilo paralelograma)\n- |z₁ − z₂| je udaljenost između dviju točaka\n- skup svih z za koje je |z| = 2 je kružnica polumjera 2 sa središtem u ishodištu",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Complex number",
+              "url": "https://en.wikipedia.org/wiki/Complex_number"
+            },
+            {
+              "naziv": "Wikipedia (en): Complex plane",
+              "url": "https://en.wikipedia.org/wiki/Complex_plane"
+            }
+          ]
+        },
+        {
+          "id": "trig",
+          "naslov": "Trigonometrijski oblik",
+          "minuta": 9,
+          "sadrzaj": "Točku u ravnini možeš zadati i **udaljenošću** od ishodišta r = |z| i **kutom** φ (argument) koji spojnica zatvara s pozitivnim dijelom realne osi.\n\n> **z = r(cos φ + i sin φ)**\n\nPretvorba:\n\n- r = √(a² + b²)\n- tg φ = b / a (pazi u kojem je kvadrantu točka)\n\n**Primjer:** z = 1 + i. r = √2, točka je u 1. kvadrantu, tg φ = 1, pa je φ = 45° = π/4.\n\nz = √2 (cos 45° + i sin 45°)\n\n## Množenje i dijeljenje\n\n==Moduli se množe, a kutovi zbrajaju.==\n\nz₁ · z₂ = r₁r₂ (cos(φ₁ + φ₂) + i sin(φ₁ + φ₂))\n\nz₁ / z₂ = (r₁/r₂) (cos(φ₁ − φ₂) + i sin(φ₁ − φ₂))\n\nMnoženje s i (modul 1, kut 90°) znači **zakretanje za 90°**.\n\n## De Moivreova formula\n\n> **zⁿ = rⁿ (cos nφ + i sin nφ)**\n\n**Primjer:** (1 + i)⁸ = (√2)⁸ (cos 360° + i sin 360°) = 16 · 1 = **16**\n\n| Oblik | Zapis | Dobar za |\n|---|---|---|\n| algebarski | a + bi | zbrajanje i oduzimanje |\n| trigonometrijski | r(cos φ + i sin φ) | množenje, dijeljenje, potencije, korijene |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Complex number",
+              "url": "https://en.wikipedia.org/wiki/Complex_number"
+            },
+            {
+              "naziv": "Wikipedia (en): De Moivre's formula",
+              "url": "https://en.wikipedia.org/wiki/De_Moivre%27s_formula"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je modul broja 6 − 8i?",
+          "odgovori": [
+            "14",
+            "10",
+            "−2",
+            "100"
+          ],
+          "tocno": 1,
+          "objasnjenje": "√(36 + 64) = 10."
+        },
+        {
+          "pitanje": "Gdje se u kompleksnoj ravnini nalazi broj −3i?",
+          "odgovori": [
+            "Na realnoj osi",
+            "Na imaginarnoj osi, ispod ishodišta",
+            "U 1. kvadrantu",
+            "U 2. kvadrantu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Točka (0, −3) je na imaginarnoj osi."
+        },
+        {
+          "pitanje": "Što se događa s argumentima pri množenju kompleksnih brojeva?",
+          "odgovori": [
+            "Množe se",
+            "Zbrajaju se",
+            "Oduzimaju se",
+            "Ne mijenjaju se"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Moduli se množe, argumenti zbrajaju."
+        },
+        {
+          "pitanje": "Koliko je (1 + i)⁸?",
+          "odgovori": [
+            "8",
+            "16",
+            "16i",
+            "−16"
+          ],
+          "tocno": 1,
+          "objasnjenje": "(√2)⁸ = 16, kut 8 · 45° = 360°."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
