@@ -1,0 +1,213 @@
+{
+  "tema": "stanica",
+  "naslov": "Stanica",
+  "podnaslov": "Osnovna jedinica života: građa stanice, organeli i kako se stanice dijele.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Za organele je najlakše zamisliti stanicu kao tvornicu ili grad: svaki organel ima svoj \"posao\". Nacrtaj stanicu sam, po sjećanju, i označi dijelove.",
+  "kljucneRijeci": [
+    "stanica",
+    "stanice",
+    "organeli",
+    "mitohondrij",
+    "jezgra",
+    "ribosom",
+    "kloroplast",
+    "mitoza",
+    "mejoza",
+    "dioba stanice",
+    "prokariot",
+    "eukariot",
+    "biologija",
+    "stanična membrana"
+  ],
+  "moduli": [
+    {
+      "naslov": "Građa stanice",
+      "lekcije": [
+        {
+          "id": "tipovi",
+          "naslov": "Prokariotske i eukariotske stanice",
+          "minuta": 8,
+          "sadrzaj": "**Stanica** je najmanja jedinica koja je živa. Neki organizmi su samo jedna stanica (bakterije, amebe), a ljudsko tijelo ima desetke bilijuna stanica.\n\n## Stanična teorija\n\n1. Sva živa bića građena su od stanica.\n2. Stanica je osnovna jedinica građe i funkcije živih bića.\n3. ==Svaka stanica nastaje diobom već postojeće stanice.==\n\n## Dva tipa stanica\n\n| | Prokariotska | Eukariotska |\n|---|---|---|\n| **jezgra** | nema (DNK slobodno u citoplazmi) | ima, s ovojnicom |\n| **organeli s membranom** | nema | ima (mitohondriji, ER…) |\n| **veličina** | mala (1 do 10 µm) | veća (10 do 100 µm) |\n| **primjeri** | bakterije | biljke, životinje, gljive, praživotinje |\n\n**Pro-** znači \"prije\", a **eu-** \"pravi\": eukarioti imaju \"pravu\" jezgru.\n\n## Što imaju sve stanice\n\n- **staničnu membranu**: granicu koja kontrolira što ulazi i izlazi\n- **citoplazmu**: unutrašnjost stanice\n- **DNK**: nasljednu uputu\n- **ribosome**: \"strojeve\" za proizvodnju proteina\n\n> 1 µm (mikrometar) je tisućinka milimetra. Većinu stanica vidiš samo mikroskopom.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Stanica",
+              "url": "https://hr.wikipedia.org/wiki/Stanica"
+            },
+            {
+              "naziv": "Wikipedia (en): Cell (biology)",
+              "url": "https://en.wikipedia.org/wiki/Cell_(biology)"
+            }
+          ]
+        },
+        {
+          "id": "organeli",
+          "naslov": "Organeli: tko što radi",
+          "minuta": 11,
+          "sadrzaj": "Eukariotska stanica podsjeća na tvornicu u kojoj svaki odjel ima svoj posao.\n\n| Organel | Posao | U tvornici |\n|---|---|---|\n| **jezgra** | čuva DNK, upravlja stanicom | uprava s nacrtima |\n| **mitohondrij** | stanično disanje, stvara energiju (ATP) | elektrana |\n| **ribosomi** | sintetiziraju proteine | radnici na traci |\n| **hrapavi ER** | proizvodnja i prijenos proteina (ima ribosome) | proizvodna traka |\n| **glatki ER** | proizvodnja lipida, razgradnja otrova | kemijski odjel |\n| **Golgijevo tijelo** | doradi, pakira i šalje proteine | pošta i pakiranje |\n| **lizosomi** | razgrađuju otpad i stare dijelove | odvoz smeća |\n| **stanična membrana** | kontrolira ulaz i izlaz | portir |\n\n==Mitohondrij je \"elektrana\" stanice: u njemu se iz glukoze i kisika dobiva energija u obliku ATP-a.== Stanice mišića i srca imaju ih posebno puno.\n\n## Zanimljivost\n\nMitohondriji imaju **vlastitu DNK** i dijele se sami. Prema teoriji endosimbioze, nekad su bili samostalne bakterije koje je davno \"progutala\" veća stanica i one su ostale živjeti u njoj.\n\n> Mitohondrijsku DNK nasljeđuješ samo od majke, jer jajna stanica daje gotovo svu citoplazmu zametku.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Cell (biology)",
+              "url": "https://en.wikipedia.org/wiki/Cell_(biology)"
+            },
+            {
+              "naziv": "Wikipedia (en): Organelle",
+              "url": "https://en.wikipedia.org/wiki/Organelle"
+            }
+          ]
+        },
+        {
+          "id": "biljna",
+          "naslov": "Biljna i životinjska stanica",
+          "minuta": 7,
+          "sadrzaj": "Biljna i životinjska stanica imaju većinu istih organela, ali biljna ima tri dodatna dijela.\n\n| Dio | Biljna | Životinjska |\n|---|---|---|\n| **stanična stijenka** (celuloza) | ✓ | ✗ |\n| **kloroplasti** | ✓ | ✗ |\n| **velika središnja vakuola** | ✓ | ✗ (male ili nikakve) |\n| jezgra, mitohondriji, ribosomi, ER | ✓ | ✓ |\n\n## Kloroplasti\n\nU kloroplastima se odvija **fotosinteza**: iz ugljikova dioksida, vode i sunčeve svjetlosti nastaju glukoza i kisik. Zeleni su zbog pigmenta **klorofila**.\n\n==Biljke imaju i kloroplaste i mitohondrije.== Kloroplasti stvaraju glukozu, a mitohondriji iz nje dobivaju energiju. Česta greška na testovima je misliti da biljke nemaju mitohondrije.\n\n## Stanična stijenka i vakuola\n\n- **stijenka** daje čvrstoću i oblik, zato su biljne stanice često pravilne, kao cigle\n- **vakuola** je spremnik vode; kad je puna, biljka je čvrsta, a kad se isprazni, biljka uvene\n\n> Gljive također imaju staničnu stijenku, ali od hitina, a ne od celuloze.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Cell (biology)",
+              "url": "https://en.wikipedia.org/wiki/Cell_(biology)"
+            },
+            {
+              "naziv": "Wikipedia (en): Plant cell",
+              "url": "https://en.wikipedia.org/wiki/Plant_cell"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji organel stvara energiju (ATP) staničnim disanjem?",
+          "odgovori": [
+            "Ribosom",
+            "Mitohondrij",
+            "Golgijevo tijelo",
+            "Lizosom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Mitohondrij je elektrana stanice."
+        },
+        {
+          "pitanje": "Što NEMA prokariotska stanica?",
+          "odgovori": [
+            "Ribosome",
+            "Staničnu membranu",
+            "Jezgru s ovojnicom",
+            "DNK"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Prokarioti nemaju pravu jezgru."
+        },
+        {
+          "pitanje": "Koji dio ima biljna, a nema životinjska stanica?",
+          "odgovori": [
+            "Mitohondrij",
+            "Kloroplast",
+            "Jezgru",
+            "Ribosom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kloroplasti su samo u biljnim (i nekim algama)."
+        },
+        {
+          "pitanje": "Gdje se sintetiziraju proteini?",
+          "odgovori": [
+            "U ribosomima",
+            "U vakuoli",
+            "U lizosomima",
+            "U staničnoj stijenci"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Ribosomi su \"radnici\" koji slažu proteine."
+        }
+      ]
+    },
+    {
+      "naslov": "Dioba stanice",
+      "lekcije": [
+        {
+          "id": "mitoza",
+          "naslov": "Mitoza",
+          "minuta": 9,
+          "sadrzaj": "**Mitoza** je dioba kojom iz jedne stanice nastaju **dvije jednake stanice**, s istim brojem kromosoma kao majčinska.\n\nSluži za **rast, obnovu i popravak** tkiva: kad zacjeljuje rana ili raste kosa, stanice se dijele mitozom.\n\n## Prije diobe\n\nU **interfazi** stanica raste i ==udvostručuje svoju DNK==, tako da svaka nova stanica dobije potpunu kopiju.\n\n## Faze mitoze\n\n| Faza | Što se događa | Kako zapamtiti |\n|---|---|---|\n| **profaza** | kromosomi se zgušnjavaju i postaju vidljivi, nestaje jezgrina ovojnica | **P**ripremaju se |\n| **metafaza** | kromosomi se slažu u sredinu stanice | **M**iddle (sredina) |\n| **anafaza** | sestrinske kromatide razdvajaju se prema polovima | **A**way (razdvajanje) |\n| **telofaza** | oko dviju skupina kromosoma stvaraju se nove jezgre | **T**wo (dvije jezgre) |\n\nNakon telofaze dijeli se i citoplazma (**citokineza**), pa nastaju dvije stanice.\n\n## Rezultat\n\n- 2 stanice\n- genetski **jednake** majčinskoj\n- kod čovjeka svaka ima **46 kromosoma** (diploidne, 2n)\n\n> Rak nastaje kad stanice izgube kontrolu nad mitozom i dijele se nekontrolirano.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Mitoza",
+              "url": "https://hr.wikipedia.org/wiki/Mitoza"
+            },
+            {
+              "naziv": "Wikipedia (en): Mitosis",
+              "url": "https://en.wikipedia.org/wiki/Mitosis"
+            }
+          ]
+        },
+        {
+          "id": "mejoza",
+          "naslov": "Mejoza",
+          "minuta": 9,
+          "sadrzaj": "**Mejoza** je posebna dioba kojom nastaju **spolne stanice (gamete)**: spermiji i jajne stanice.\n\n## Zašto je potrebna\n\nKad bi spermij i jajna stanica imali po 46 kromosoma, dijete bi imalo 92. Zato mejoza ==prepolovi broj kromosoma: gamete imaju 23 kromosoma (haploidne, n)==. Oplodnjom se opet dobije 46.\n\n## Kako teče\n\nMejoza ima **dvije diobe** zaredom:\n\n1. **Mejoza I**: razdvajaju se parovi homolognih kromosoma (jedan od oca, jedan od majke). Broj kromosoma se prepolovi.\n2. **Mejoza II**: razdvajaju se kromatide, slično mitozi.\n\nRezultat: **4 stanice s po 23 kromosoma**.\n\n## Izvor raznolikosti\n\nU mejozi I homologni kromosomi izmjenjuju dijelove (**crossing-over**) i nasumično se raspoređuju. Zato je ==svaka gameta genetski jedinstvena==, a braća i sestre (osim jednojajčanih blizanaca) nisu isti.\n\n## Mitoza i mejoza\n\n| | Mitoza | Mejoza |\n|---|---|---|\n| broj dioba | 1 | 2 |\n| broj nastalih stanica | 2 | 4 |\n| kromosomi (čovjek) | 46 (2n) | 23 (n) |\n| genetski | jednake majčinskoj | sve različite |\n| svrha | rast, obnova | spolne stanice |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Mejoza",
+              "url": "https://hr.wikipedia.org/wiki/Mejoza"
+            },
+            {
+              "naziv": "Wikipedia (en): Meiosis",
+              "url": "https://en.wikipedia.org/wiki/Meiosis"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "U kojoj se fazi mitoze kromosomi slažu u sredinu stanice?",
+          "odgovori": [
+            "Profaza",
+            "Metafaza",
+            "Anafaza",
+            "Telofaza"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Metafaza: kromosomi u sredini (ekvatorijalnoj ravnini)."
+        },
+        {
+          "pitanje": "Koliko kromosoma ima ljudska spolna stanica?",
+          "odgovori": [
+            "46",
+            "23",
+            "92",
+            "12"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Gamete su haploidne: 23 kromosoma."
+        },
+        {
+          "pitanje": "Koliko stanica nastaje mejozom?",
+          "odgovori": [
+            "1",
+            "2",
+            "4",
+            "8"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Dvije diobe daju 4 stanice."
+        },
+        {
+          "pitanje": "Čemu služi mitoza?",
+          "odgovori": [
+            "Stvaranju spolnih stanica",
+            "Rastu i obnovi tkiva",
+            "Fotosintezi",
+            "Smanjenju broja kromosoma"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Mitozom nastaju jednake stanice za rast i popravak."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
