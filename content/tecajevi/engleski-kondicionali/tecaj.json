@@ -1,0 +1,168 @@
+{
+  "tema": "engleski-kondicionali",
+  "naslov": "Engleski: kondicionali (if-rečenice)",
+  "podnaslov": "Zero, first, second i third conditional: kada koji i kako ih ne pomiješati.",
+  "kategorija": "Engleski jezik",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Najvažnije pravilo: u dijelu s \"if\" nikad ne stoji \"will\" ni \"would\". To pravilo samo po sebi ispravlja većinu grešaka.",
+  "kljucneRijeci": [
+    "conditionals",
+    "kondicionali",
+    "if recenice",
+    "if rečenice",
+    "first conditional",
+    "second conditional",
+    "third conditional",
+    "zero conditional",
+    "engleski",
+    "english",
+    "gramatika",
+    "matura engleski",
+    "would"
+  ],
+  "moduli": [
+    {
+      "naslov": "Stvarne situacije",
+      "lekcije": [
+        {
+          "id": "zero-first",
+          "naslov": "Zero i First Conditional",
+          "minuta": 9,
+          "sadrzaj": "Kondicionalne rečenice imaju dva dijela: **uvjet** (if…) i **posljedicu**. Redoslijed dijelova može biti bilo koji; kad if-dio ide prvi, iza njega stavljamo zarez.\n\n## Zero Conditional: uvijek istinito\n\n> **If + Present Simple, Present Simple**\n\n- If you **heat** ice, it **melts**.\n- If I **drink** coffee at night, I **can't** sleep.\n\nKoristi se za **opće istine** i stvari koje se uvijek događaju. \"If\" ovdje znači gotovo isto što i \"when\".\n\n## First Conditional: stvarna mogućnost u budućnosti\n\n> **If + Present Simple, will + infinitiv**\n\n- If it **rains** tomorrow, we **will stay** at home.\n- If you **study**, you**'ll pass** the exam.\n- I **won't go** if you **don't come** with me.\n\nKoristi se za ono što je **stvarno moguće** i vjerojatno.\n\n## Najčešća greška\n\n==U if-dijelu NE ide will.==\n\n- ✗ If it **will rain**, we will stay at home.\n- ✓ If it **rains**, we will stay at home.\n\nIsto vrijedi za **when, as soon as, unless, before, after**:\n\n- I'll call you **when** I **get** home. (ne \"when I will get\")\n\n## unless\n\n**unless** = if … not\n\n- **Unless** you hurry, you'll miss the bus. = **If** you **don't** hurry, you'll miss the bus.",
+          "izvori": [
+            {
+              "naziv": "British Council: Conditionals",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/conditionals-zero-first-second"
+            },
+            {
+              "naziv": "Cambridge Dictionary: Conditionals",
+              "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-and-wishes"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "If you ___ water to 100 °C, it boils.",
+          "odgovori": [
+            "will heat",
+            "heat",
+            "heated",
+            "would heat"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Opća istina: Zero Conditional, Present Simple."
+        },
+        {
+          "pitanje": "If she ___ hard, she will pass.",
+          "odgovori": [
+            "will study",
+            "studies",
+            "studied",
+            "would study"
+          ],
+          "tocno": 1,
+          "objasnjenje": "First Conditional: Present Simple u if-dijelu."
+        },
+        {
+          "pitanje": "Što znači \"unless\"?",
+          "odgovori": [
+            "if",
+            "if not",
+            "when",
+            "because"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Unless = if not."
+        }
+      ]
+    },
+    {
+      "naslov": "Zamišljene situacije",
+      "lekcije": [
+        {
+          "id": "second",
+          "naslov": "Second Conditional",
+          "minuta": 9,
+          "sadrzaj": "## Second Conditional: zamišljena sadašnjost ili budućnost\n\n> **If + Past Simple, would + infinitiv**\n\n- If I **had** a million euros, I **would travel** the world.\n- If I **were** you, I **would talk** to her.\n- What **would** you **do** if you **won** the lottery?\n\n==Past Simple ovdje NE znači prošlost, nego da je situacija nestvarna ili malo vjerojatna.==\n\n## were za sve osobe\n\nU formalnom engleskom s \"be\" se koristi **were** i za I, he, she, it:\n\n- If I **were** rich… / If she **were** here…\n\n\"If I was\" se čuje u razgovoru, ali na ispitima je sigurnije **were**. Izraz **\"If I were you\"** koristi se za savjet.\n\n## First ili Second?\n\nOvisi o tome koliko je situacija **vjerojatna**:\n\n| First | Second |\n|---|---|\n| If I **pass** the exam, I'll celebrate. (realno je) | If I **won** the lottery, I'd buy a house. (malo vjerojatno) |\n| If it **rains**, I'll take an umbrella. | If I **were** a bird, I'd fly. (nemoguće) |\n\n> **I'd** je skraćeno od **I would** (ali i od I had, pa pazi na kontekst).",
+          "izvori": [
+            {
+              "naziv": "British Council: Conditionals",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/conditionals-zero-first-second"
+            },
+            {
+              "naziv": "Wikipedia (en): English conditional sentences",
+              "url": "https://en.wikipedia.org/wiki/English_conditional_sentences"
+            }
+          ]
+        },
+        {
+          "id": "third",
+          "naslov": "Third Conditional i miješani",
+          "minuta": 9,
+          "sadrzaj": "## Third Conditional: zamišljena prošlost\n\nGovorimo o nečemu što se **nije** dogodilo i o tome kako bi bilo da jest. Često izražava **žaljenje** ili kritiku.\n\n> **If + Past Perfect, would have + Past Participle**\n\n- If I **had studied**, I **would have passed** the exam. (nisam učio i nisam prošao)\n- If we **had left** earlier, we **wouldn't have missed** the train.\n- She **would have come** if you **had invited** her.\n\n==Prošlost se ne može promijeniti, pa je third conditional uvijek nestvaran.==\n\n## Pregled\n\n| Tip | if-dio | glavni dio | Značenje |\n|---|---|---|---|\n| Zero | Present Simple | Present Simple | uvijek istinito |\n| First | Present Simple | will + inf. | stvarno moguće |\n| Second | Past Simple | would + inf. | zamišljeno sada |\n| Third | Past Perfect | would have + p.p. | zamišljena prošlost |\n\n## Miješani kondicional\n\nKombinira prošli uvjet sa sadašnjom posljedicom:\n\n- If I **had taken** the job, I **would be** rich **now**.\n\n## wish\n\nS **wish** izražavamo žaljenje, slično kondicionalima:\n\n- I wish I **had** more time. (sad nemam)\n- I wish I **had studied** more. (u prošlosti nisam)\n\n> Na ispitima se najčešće traže first, second i third. Ako znaš tablicu iznad, znaš 90 % zadataka.",
+          "izvori": [
+            {
+              "naziv": "Cambridge Dictionary: Conditionals",
+              "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-and-wishes"
+            },
+            {
+              "naziv": "Wikipedia (en): English conditional sentences",
+              "url": "https://en.wikipedia.org/wiki/English_conditional_sentences"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "If I ___ you, I would apologise.",
+          "odgovori": [
+            "am",
+            "was being",
+            "were",
+            "will be"
+          ],
+          "tocno": 2,
+          "objasnjenje": "If I were you, savjet u Second Conditionalu."
+        },
+        {
+          "pitanje": "If he had left earlier, he ___ the bus.",
+          "odgovori": [
+            "wouldn't miss",
+            "won't miss",
+            "wouldn't have missed",
+            "didn't miss"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Third Conditional: would have + past participle."
+        },
+        {
+          "pitanje": "Koja rečenica izražava nestvarnu sadašnjost?",
+          "odgovori": [
+            "If it rains, I'll stay.",
+            "If I had wings, I would fly.",
+            "If you heat ice, it melts.",
+            "If I had known, I would have come."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Second Conditional."
+        },
+        {
+          "pitanje": "Koja je rečenica točna?",
+          "odgovori": [
+            "If I will see him, I'll tell him.",
+            "If I see him, I'll tell him.",
+            "If I would see him, I tell him.",
+            "If I saw him, I'll tell him."
+          ],
+          "tocno": 1,
+          "objasnjenje": "First Conditional: Present Simple u if-dijelu."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
