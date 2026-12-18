@@ -1,0 +1,182 @@
+{
+  "tema": "hrvatska-u-srednjem-vijeku",
+  "naslov": "Hrvatska u srednjem vijeku",
+  "podnaslov": "Doseljenje Hrvata, kneževine, Tomislav i narodni vladari, Pacta conventa i glagoljica.",
+  "kategorija": "Povijest",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Vladare pamti u parovima ime → po čemu je poznat (Tomislav: kraljevstvo, Krešimir IV.: more, Zvonimir: papina kruna). Na ispitu se upravo to pita.",
+  "kljucneRijeci": [
+    "srednji vijek",
+    "hrvatski narodni vladari",
+    "tomislav",
+    "zvonimir",
+    "petar krešimir",
+    "petar kresimir",
+    "pacta conventa",
+    "bašćanska ploča",
+    "bascanska ploca",
+    "glagoljica",
+    "višeslav",
+    "trpimir",
+    "branimir",
+    "hrvatska povijest",
+    "povijest"
+  ],
+  "moduli": [
+    {
+      "naslov": "Doseljenje i narodni vladari",
+      "lekcije": [
+        {
+          "id": "doseljenje",
+          "naslov": "Doseljenje i prve kneževine",
+          "minuta": 9,
+          "sadrzaj": "## Doseljenje Hrvata\n\nHrvati su se, prema većini povjesničara, doselili na današnje područje u **7. stoljeću**, u vrijeme slabljenja Bizanta i ratova s Avarima. Glavni pisani izvor je djelo bizantskog cara **Konstantina VII. Porfirogeneta** *O upravljanju carstvom* iz 10. stoljeća.\n\nNa novom prostoru zatekli su romansko stanovništvo u primorskim gradovima (Zadar, Split, Trogir…), koji su dugo ostali pod Bizantom.\n\n## Pokrštavanje\n\nHrvati su se pokrstili postupno, od 7. do 9. stoljeća, pod utjecajem Rima i Franaka. ==Krstionica kneza Višeslava (oko 800.) jedan je od najstarijih spomenika hrvatske povijesti.==\n\n## Dvije kneževine\n\n| Kneževina | Područje | Poznati vladari |\n|---|---|---|\n| **Primorska Hrvatska** (Dalmatinska) | između Cetine i Raše, s Dalmacijom | Višeslav, Borna, Trpimir, Branimir |\n| **Panonska Hrvatska** (Posavska) | između Save i Drave | Ljudevit Posavski |\n\n## Važni knezovi\n\n| Knez | Po čemu je poznat |\n|---|---|\n| **Trpimir** (oko 845. – 864.) | u ispravi iz 852. prvi put se spominje hrvatsko ime (\"dux Chroatorum\"); po njemu se dinastija zove **Trpimirovići** |\n| **Branimir** (879. – oko 892.) | papa Ivan VIII. 879. blagoslivlja njega i narod, što se smatra **međunarodnim priznanjem** Hrvatske |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Kingdom of Croatia (925–1102)",
+              "url": "https://en.wikipedia.org/wiki/Kingdom_of_Croatia_(925%E2%80%931102)"
+            },
+            {
+              "naziv": "Wikipedia (en): Duchy of Croatia",
+              "url": "https://en.wikipedia.org/wiki/Duchy_of_Croatia"
+            }
+          ]
+        },
+        {
+          "id": "kraljevi",
+          "naslov": "Hrvatski kraljevi",
+          "minuta": 10,
+          "sadrzaj": "## Tomislav: prvi kralj\n\n**Tomislav** je oko **925.** postao prvi hrvatski kralj. Ujedinio je Primorsku i Panonsku Hrvatsku i pobijedio Mađare i Bugare. U pismu pape Ivana X. naziva se kraljem Hrvata.\n\n==Tomislav = prvi hrvatski kralj, oko 925.==\n\n## Narodni vladari nakon Tomislava\n\n| Vladar | Vrijeme | Po čemu je poznat |\n|---|---|---|\n| **Stjepan Držislav** | 969. – 997. | dobio kraljevske oznake od Bizanta |\n| **Petar Krešimir IV.** | 1058. – 1074. | vrhunac moći; dobio vlast nad dalmatinskim gradovima; Hrvatska na moru najveća; \"naše more\" (*nostrum mare*) |\n| **Dmitar Zvonimir** | 1075. – 1089. | okrunjen 1075. u Solinu krunom koju je poslao papa Grgur VII.; spominje se na Bašćanskoj ploči |\n| **Stjepan II.** | 1089. – 1091. | posljednji kralj iz dinastije Trpimirovića |\n| **Petar Snačić** | 1093. – 1097. | posljednji hrvatski kralj narodnog podrijetla, poginuo na Gvozdu |\n\n## Kraj samostalnog kraljevstva\n\nNakon Zvonimirove smrti bez nasljednika nastaju borbe za prijestolje. Ugarski kralj Ladislav polaže pravo preko svoje sestre Jelene Lijepe, Zvonimirove udovice.\n\nPetar Snačić gine **1097.** u bitci na Gvozdu protiv Ugara. Godine **1102.** Hrvatska i Ugarska dobivaju zajedničkog kralja **Kolomana**.\n\nPrema kasnijoj ispravi zvanoj **Pacta conventa**, hrvatski plemići priznali su Kolomana za kralja, a on im je zajamčio posjede i povlastice. Hrvatska je zadržala svoj **sabor** i **bana**.\n\n> Autentičnost Pacte convente povjesničari raspravljaju, jer je sačuvan samo prijepis iz 14. stoljeća. No zajednička kruna od 1102. nesporna je činjenica.\n\nTa će personalna unija s Ugarskom, u različitim oblicima, trajati sve do **1918.**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Kingdom of Croatia (925–1102)",
+              "url": "https://en.wikipedia.org/wiki/Kingdom_of_Croatia_(925%E2%80%931102)"
+            },
+            {
+              "naziv": "Wikipedia (en): Pacta conventa (Croatia)",
+              "url": "https://en.wikipedia.org/wiki/Pacta_conventa_(Croatia)"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Tko je bio prvi hrvatski kralj?",
+          "odgovori": [
+            "Trpimir",
+            "Branimir",
+            "Tomislav",
+            "Zvonimir"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Tomislav je postao kralj oko 925."
+        },
+        {
+          "pitanje": "Za kojeg je vladara Hrvatska imala najveću vlast na moru?",
+          "odgovori": [
+            "Petar Krešimir IV.",
+            "Stjepan II.",
+            "Višeslav",
+            "Koloman"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Petar Krešimir IV. dobio je vlast nad dalmatinskim gradovima."
+        },
+        {
+          "pitanje": "Koje godine Hrvatska i Ugarska dobivaju zajedničkog kralja?",
+          "odgovori": [
+            "925.",
+            "1075.",
+            "1102.",
+            "1527."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Koloman je okrunjen 1102."
+        },
+        {
+          "pitanje": "Čime se Branimirova vladavina smatra važnom?",
+          "odgovori": [
+            "Prvim kraljevstvom",
+            "Papinim blagoslovom 879., tj. međunarodnim priznanjem",
+            "Bitkom na Gvozdu",
+            "Osnivanjem Zagreba"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Papa Ivan VIII. blagoslovio je Branimira i narod 879."
+        }
+      ]
+    },
+    {
+      "naslov": "Kultura srednjovjekovne Hrvatske",
+      "lekcije": [
+        {
+          "id": "glagoljica",
+          "naslov": "Glagoljica i Bašćanska ploča",
+          "minuta": 8,
+          "sadrzaj": "## Glagoljica\n\n**Glagoljicu** je u 9. stoljeću sastavio **Konstantin (Ćiril)**, koji je s bratom **Metodom** širio kršćanstvo među Slavenima. Pismo je u Hrvatsku stiglo nakon njihove misije, a ovdje se održalo stoljećima dulje nego drugdje.\n\n==Hrvati su jedini narod kojem je papa (1248.) dopustio misu na narodnom jeziku i glagoljici umjesto latinskog.==\n\nHrvatska je glagoljica dobila uglati oblik, pa je zovemo **uglata glagoljica**.\n\nPisalo se trima pismima: **glagoljicom**, **latinicom** i **bosančicom** (hrvatskom ćirilicom). Zato se kaže da je srednjovjekovna hrvatska kultura bila **tropismena** i **trojezična** (hrvatski, staroslavenski i latinski).\n\n## Bašćanska ploča\n\nKamena ploča iz crkve sv. Lucije u Jurandvoru kraj Baške na Krku, nastala **oko 1100.**\n\n- pisana **glagoljicom**, na hrvatskoj redakciji staroslavenskog jezika\n- spominje **kralja Zvonimira** i darivanje zemlje samostanu\n- u njoj se prvi put hrvatskim jezikom spominje hrvatsko ime: \"Zvъnimirъ kralъ hrъvatъskъ\"\n\nZove se \"**krsni list hrvatskoga naroda**\". Original je u Zagrebu, u HAZU-u.\n\n## Ostali spomenici\n\n| Spomenik | Važnost |\n|---|---|\n| **Misal kneza Novaka** (1368.) | bogato ukrašen glagoljski misal |\n| **Misal po zakonu rimskoga dvora** (1483.) | prva hrvatska tiskana knjiga, tiskan glagoljicom |\n| **Vinodolski zakonik** (1288.) | jedan od najstarijih zakonika pisanih na slavenskom jeziku |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Glagolitic script",
+              "url": "https://en.wikipedia.org/wiki/Glagolitic_script"
+            },
+            {
+              "naziv": "Wikipedia (en): Baška tablet",
+              "url": "https://en.wikipedia.org/wiki/Ba%C5%A1ka_tablet"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Gdje je pronađena Bašćanska ploča?",
+          "odgovori": [
+            "U Splitu",
+            "Na Krku, kraj Baške",
+            "U Ninu",
+            "U Zagrebu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ploča je iz crkve sv. Lucije u Jurandvoru kraj Baške."
+        },
+        {
+          "pitanje": "Kojim je pismom pisana Bašćanska ploča?",
+          "odgovori": [
+            "Latinicom",
+            "Glagoljicom",
+            "Grčkim alfabetom",
+            "Bosančicom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bašćanska ploča pisana je glagoljicom."
+        },
+        {
+          "pitanje": "Koja je prva hrvatska tiskana knjiga?",
+          "odgovori": [
+            "Vinodolski zakonik",
+            "Misal po zakonu rimskoga dvora (1483.)",
+            "Judita",
+            "Misal kneza Novaka"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Misal iz 1483. tiskan je glagoljicom."
+        },
+        {
+          "pitanje": "Zašto kažemo da je srednjovjekovna hrvatska kultura tropismena?",
+          "odgovori": [
+            "Imala je tri kralja",
+            "Pisalo se glagoljicom, latinicom i bosančicom",
+            "Imala je tri grada",
+            "Pisalo se na tri materijala"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Tri pisma: glagoljica, latinica i bosančica."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
