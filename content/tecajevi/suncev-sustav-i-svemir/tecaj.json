@@ -1,0 +1,182 @@
+{
+  "tema": "suncev-sustav-i-svemir",
+  "naslov": "Sunčev sustav i svemir",
+  "podnaslov": "Sunce i planeti, Zemlja i Mjesec, godišnja doba i pomrčine, zvijezde, galaksije i Veliki prasak.",
+  "kategorija": "Geografija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Za redoslijed planeta smisli rečenicu u kojoj riječi počinju s M, V, Z, M, J, S, U, N (Merkur, Venera, Zemlja, Mars, Jupiter, Saturn, Uran, Neptun).",
+  "kljucneRijeci": [
+    "svemir",
+    "sunčev sustav",
+    "suncev sustav",
+    "planeti",
+    "sunce",
+    "mjesec",
+    "zemlja",
+    "godišnja doba",
+    "pomrčina",
+    "zvijezde",
+    "galaksija",
+    "mliječni put",
+    "veliki prasak",
+    "svjetlosna godina",
+    "astronomija"
+  ],
+  "moduli": [
+    {
+      "naslov": "Sunčev sustav",
+      "lekcije": [
+        {
+          "id": "planeti",
+          "naslov": "Sunce i planeti",
+          "minuta": 9,
+          "sadrzaj": "**Sunčev sustav** čine Sunce i sva tijela koja kruže oko njega: planeti, njihovi sateliti, patuljasti planeti, asteroidi i kometi. Nastao je prije oko **4,6 milijardi godina**.\n\n## Sunce\n\nSunce je **zvijezda**, užarena kugla plina (uglavnom vodika i helija). U njegovoj jezgri vodik se **nuklearnom fuzijom** pretvara u helij i oslobađa golemu energiju. Sunce sadrži više od 99 % mase cijelog sustava.\n\nSvjetlost od Sunca do Zemlje putuje oko **8 minuta i 20 sekundi**.\n\n## Osam planeta\n\n| Planet | Vrsta | Zanimljivost |\n|---|---|---|\n| **Merkur** | stjenoviti | najmanji i najbliži Suncu |\n| **Venera** | stjenoviti | ==najtopliji planet zbog gustih oblaka CO₂== (efekt staklenika) |\n| **Zemlja** | stjenoviti | jedini poznati planet sa životom |\n| **Mars** | stjenoviti | \"crveni planet\"; najviši vulkan Sunčeva sustava, Olympus Mons |\n| **Jupiter** | plinoviti div | najveći planet; Velika crvena pjega je ogromna oluja |\n| **Saturn** | plinoviti div | najizraženiji prstenovi od leda i kamenja |\n| **Uran** | ledeni div | rotira \"na boku\" |\n| **Neptun** | ledeni div | najudaljeniji; najjači vjetrovi |\n\nČetiri unutarnja planeta su mala i stjenovita, a četiri vanjska velika i plinovita.\n\nIzmeđu Marsa i Jupitera je **asteroidni pojas**. **Pluton** je od 2006. svrstan u **patuljaste planete**.\n\n## Jedinica udaljenosti\n\n**Astronomska jedinica (AU)** je srednja udaljenost Zemlje od Sunca, oko **150 milijuna km**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Solar System",
+              "url": "https://en.wikipedia.org/wiki/Solar_System"
+            },
+            {
+              "naziv": "Wikipedia (en): Sun",
+              "url": "https://en.wikipedia.org/wiki/Sun"
+            }
+          ]
+        },
+        {
+          "id": "zemlja",
+          "naslov": "Zemlja i Mjesec",
+          "minuta": 9,
+          "sadrzaj": "## Gibanja Zemlje\n\n| Gibanje | Traje | Posljedica |\n|---|---|---|\n| **rotacija** (oko svoje osi) | oko 24 sata | izmjena dana i noći |\n| **revolucija** (oko Sunca) | oko 365,25 dana | izmjena godišnjih doba |\n\nZbog četvrtine dana viška svake četvrte godine dodajemo 29. veljače (**prijestupna godina**).\n\n## Godišnja doba\n\n==Godišnja doba ne nastaju zato što je Zemlja nekad bliže Suncu, nego zato što je Zemljina os nagnuta za oko 23,4°.==\n\nKad je sjeverna polutka nagnuta prema Suncu, zrake padaju okomitije i dan je dulji: kod nas je **ljeto**, a na južnoj polutki zima.\n\n| Datum (približno) | Događaj (sjeverna polutka) |\n|---|---|\n| 21. ožujka | proljetni ekvinocij, dan i noć jednaki |\n| 21. lipnja | ljetni solsticij, najdulji dan |\n| 23. rujna | jesenski ekvinocij |\n| 21. prosinca | zimski solsticij, najkraći dan |\n\n## Mjesec\n\nMjesec je Zemljin prirodni satelit, udaljen oko **384 000 km**. Oko Zemlje obiđe za oko 27 dana, a mijene se ponavljaju svakih oko 29,5 dana.\n\nMjesec ne svijetli sam: **odbija Sunčevu svjetlost**. Mijene (mlađak, prva četvrt, uštap, zadnja četvrt) nastaju jer vidimo različit dio njegove osvijetljene polovice.\n\nMjesec uvijek okreće istu stranu prema Zemlji. Njegova gravitacija uzrokuje **morske mijene** (plimu i oseku).\n\n## Pomrčine\n\n| Pomrčina | Raspored | Kada |\n|---|---|---|\n| **Sunca** | Mjesec je između Sunca i Zemlje | za mlađaka |\n| **Mjeseca** | Zemlja je između Sunca i Mjeseca | za uštapa |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Earth",
+              "url": "https://en.wikipedia.org/wiki/Earth"
+            },
+            {
+              "naziv": "Wikipedia (en): Moon",
+              "url": "https://en.wikipedia.org/wiki/Moon"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je planet najtopliji?",
+          "odgovori": [
+            "Merkur",
+            "Venera",
+            "Mars",
+            "Jupiter"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Venera zbog jakog efekta staklenika."
+        },
+        {
+          "pitanje": "Koji je najveći planet Sunčeva sustava?",
+          "odgovori": [
+            "Saturn",
+            "Zemlja",
+            "Jupiter",
+            "Neptun"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Jupiter je najveći planet."
+        },
+        {
+          "pitanje": "Zašto postoje godišnja doba?",
+          "odgovori": [
+            "Zemlja je ljeti bliže Suncu",
+            "Zemljina os je nagnuta",
+            "Sunce mijenja jakost",
+            "Mjesec zaklanja Sunce"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uzrok je nagib Zemljine osi."
+        },
+        {
+          "pitanje": "Kada nastaje pomrčina Sunca?",
+          "odgovori": [
+            "Kad je Zemlja između Sunca i Mjeseca",
+            "Kad je Mjesec između Sunca i Zemlje",
+            "Za uštapa",
+            "Svake noći"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Mjesec zakloni Sunce."
+        }
+      ]
+    },
+    {
+      "naslov": "Zvijezde i svemir",
+      "lekcije": [
+        {
+          "id": "svemir",
+          "naslov": "Zvijezde, galaksije i Veliki prasak",
+          "minuta": 9,
+          "sadrzaj": "## Svjetlosna godina\n\nUdaljenosti u svemiru su ogromne, pa se mjere **svjetlosnim godinama**. Svjetlosna godina je **udaljenost** (ne vrijeme!) koju svjetlost prijeđe za godinu dana: oko **9,46 bilijuna km**.\n\n==Kad gledaš zvijezde, gledaš u prošlost: vidiš svjetlost koja je krenula prije mnogo godina.==\n\nNajbliža zvijezda nakon Sunca je **Proksima Kentaura**, udaljena oko 4,2 svjetlosne godine.\n\n## Život zvijezde\n\nZvijezda nastaje iz oblaka plina i prašine (**maglice**) koji se pod vlastitom gravitacijom sažme dok u jezgri ne počne fuzija.\n\n| Masa zvijezde | Kraj života |\n|---|---|\n| slična Suncu | **crveni div**, zatim **bijeli patuljak** |\n| mnogo veća od Sunca | eksplozija **supernove**, zatim **neutronska zvijezda** ili **crna rupa** |\n\nSunce je otprilike na polovici života.\n\n## Galaksije\n\n**Galaksija** je ogroman skup zvijezda, plina i prašine povezan gravitacijom. Naš Sunčev sustav je u galaksiji **Mliječni put**, spiralnoj galaksiji promjera oko 100 000 svjetlosnih godina, s više od 100 milijardi zvijezda.\n\nNajbliža velika susjedna galaksija je **Andromeda**. U svemiru postoje stotine milijardi galaksija.\n\n## Veliki prasak\n\nSvemir je nastao prije oko **13,8 milijardi godina** iz iznimno vrućeg i gustog stanja. Od tada se **širi**.\n\nDokazi:\n\n- galaksije se udaljavaju od nas, i to brže što su dalje (**crveni pomak**, Hubble)\n- **kozmičko mikrovalno pozadinsko zračenje**, \"jeka\" ranog svemira\n- količina vodika i helija u svemiru odgovara predviđanjima teorije",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Universe",
+              "url": "https://en.wikipedia.org/wiki/Universe"
+            },
+            {
+              "naziv": "Wikipedia (en): Big Bang",
+              "url": "https://en.wikipedia.org/wiki/Big_Bang"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je svjetlosna godina?",
+          "odgovori": [
+            "Vrijeme od jedne godine",
+            "Udaljenost koju svjetlost prijeđe za godinu",
+            "Starost zvijezde",
+            "Godina na Mjesecu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Svjetlosna godina je jedinica udaljenosti."
+        },
+        {
+          "pitanje": "Kako se zove naša galaksija?",
+          "odgovori": [
+            "Andromeda",
+            "Mliječni put",
+            "Orion",
+            "Proksima"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Živimo u Mliječnom putu."
+        },
+        {
+          "pitanje": "Što ostaje nakon smrti zvijezde slične Suncu?",
+          "odgovori": [
+            "Crna rupa",
+            "Bijeli patuljak",
+            "Neutronska zvijezda",
+            "Nova galaksija"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zvijezde poput Sunca završe kao bijeli patuljci."
+        },
+        {
+          "pitanje": "Prije koliko je otprilike nastao svemir?",
+          "odgovori": [
+            "4,6 milijardi godina",
+            "13,8 milijardi godina",
+            "6000 godina",
+            "100 milijuna godina"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Veliki prasak dogodio se prije oko 13,8 milijardi godina."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
