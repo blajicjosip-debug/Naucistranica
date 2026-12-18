@@ -1,0 +1,193 @@
+{
+  "tema": "geometrijska-optika",
+  "naslov": "Optika: odbijanje i lom svjetlosti",
+  "podnaslov": "Zakon odbijanja, ravna i sferna zrcala, lom svjetlosti, totalna refleksija i leće.",
+  "kategorija": "Fizika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Optika je crtanje zraka. Uzmi ravnalo i za svaki zadatak nacrtaj bar dvije zrake, tako se slika najlakše nađe.",
+  "kljucneRijeci": [
+    "optika",
+    "svjetlost",
+    "odbijanje",
+    "refleksija",
+    "lom svjetlosti",
+    "zrcalo",
+    "leća",
+    "indeks loma",
+    "totalna refleksija",
+    "žarište",
+    "zariste",
+    "jakost leće",
+    "dioptrija",
+    "fizika"
+  ],
+  "moduli": [
+    {
+      "naslov": "Odbijanje svjetlosti",
+      "lekcije": [
+        {
+          "id": "odbijanje",
+          "naslov": "Zakon odbijanja i ravno zrcalo",
+          "minuta": 8,
+          "sadrzaj": "Svjetlost se u jednom sredstvu širi **pravocrtno**. Zato nastaju sjene i zato zraku crtamo ravnom crtom.\n\n## Zakon odbijanja\n\nKad svjetlost padne na glatku plohu, odbije se tako da je:\n\n> **kut upadanja = kut odbijanja**\n\nOba se kuta mjere od **okomice** na plohu (ne od same plohe). Upadna zraka, odbijena zraka i okomica leže u istoj ravnini.\n\n==Najčešća greška: kut mjeren od plohe umjesto od okomice.==\n\n## Raspršeno odbijanje\n\nHrapava ploha (papir, zid) odbija svjetlost na sve strane. Zato papir vidimo s bilo koje strane, ali se u njemu ne ogledamo.\n\n## Slika u ravnom zrcalu\n\n| Svojstvo | Slika u ravnom zrcalu |\n|---|---|\n| veličina | jednaka predmetu |\n| udaljenost | iza zrcala, jednako daleko kao predmet ispred |\n| vrsta | **prividna** (ne može se uhvatiti na zastoru) |\n| orijentacija | uspravna, ali zamijenjene lijevo i desno |\n\n> Zato na vozilima hitne pomoći piše zrcalno: vozač ispred to u retrovizoru pročita normalno.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Optics",
+              "url": "https://en.wikipedia.org/wiki/Optics"
+            },
+            {
+              "naziv": "Wikipedia (en): Specular reflection",
+              "url": "https://en.wikipedia.org/wiki/Specular_reflection"
+            }
+          ]
+        },
+        {
+          "id": "sferna",
+          "naslov": "Sferna zrcala",
+          "minuta": 8,
+          "sadrzaj": "**Sferno zrcalo** je dio kugle koji odbija svjetlost.\n\n| Vrsta | Ploha koja odbija | Primjer |\n|---|---|---|\n| **udubljeno (konkavno)** | unutarnja | zrcalo za šminkanje, reflektor, farovi |\n| **izbočeno (konveksno)** | vanjska | retrovizor, zrcala na raskrižjima |\n\n## Važne točke\n\n- **središte zakrivljenosti** C, polumjer r\n- **žarište** F: točka u kojoj se sijeku zrake paralelne s optičkom osi\n- **žarišna daljina**: f = r / 2\n\n## Karakteristične zrake (udubljeno zrcalo)\n\n1. zraka paralelna s osi odbija se **kroz žarište**\n2. zraka kroz žarište odbija se **paralelno s osi**\n3. zraka kroz središte zakrivljenosti vraća se istim putem\n\nSjecište odbijenih zraka daje sliku.\n\n## Jednadžba zrcala\n\n> **1/f = 1/a + 1/b**\n\na je udaljenost predmeta, b udaljenost slike. Povećanje je m = b / a.\n\n**Primjer:** f = 10 cm, predmet na a = 30 cm. 1/b = 1/10 − 1/30 = 2/30, pa je **b = 15 cm**. Povećanje 15/30 = 0,5: slika je realna, obrnuta i dvostruko manja.\n\n==Izbočeno zrcalo uvijek daje umanjenu, uspravnu i prividnu sliku, ali vidi šire. Zato su retrovizori izbočeni.==",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Curved mirror",
+              "url": "https://en.wikipedia.org/wiki/Curved_mirror"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Od čega se mjeri kut upadanja?",
+          "odgovori": [
+            "Od plohe zrcala",
+            "Od okomice na plohu",
+            "Od horizontale",
+            "Od izvora svjetlosti"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kutovi se mjere od okomice."
+        },
+        {
+          "pitanje": "Kakva je slika u ravnom zrcalu?",
+          "odgovori": [
+            "Realna i obrnuta",
+            "Prividna, uspravna, jednake veličine",
+            "Uvećana",
+            "Umanjena"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ravno zrcalo daje prividnu sliku iste veličine."
+        },
+        {
+          "pitanje": "Polumjer zakrivljenosti zrcala je 40 cm. Kolika je žarišna daljina?",
+          "odgovori": [
+            "80 cm",
+            "40 cm",
+            "20 cm",
+            "10 cm"
+          ],
+          "tocno": 2,
+          "objasnjenje": "f = r / 2 = 20 cm."
+        },
+        {
+          "pitanje": "Zašto su retrovizori izbočeni?",
+          "odgovori": [
+            "Daju veću sliku",
+            "Imaju šire vidno polje",
+            "Jeftiniji su",
+            "Ne odbijaju svjetlost"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Izbočeno zrcalo vidi šire, iako umanjuje."
+        }
+      ]
+    },
+    {
+      "naslov": "Lom svjetlosti i leće",
+      "lekcije": [
+        {
+          "id": "lom",
+          "naslov": "Lom svjetlosti i totalna refleksija",
+          "minuta": 9,
+          "sadrzaj": "Kad svjetlost prelazi iz jednog sredstva u drugo, mijenja brzinu i zato **skreće**. To je **lom** (refrakcija).\n\nZbog loma žličica u čaši vode izgleda slomljeno, a bazen se čini plićim nego što jest.\n\n## Indeks loma\n\n> **n = c / v**\n\nc je brzina svjetlosti u vakuumu, v brzina u sredstvu.\n\n| Sredstvo | n (približno) |\n|---|---|\n| zrak | 1,00 |\n| voda | 1,33 |\n| staklo | 1,5 |\n| dijamant | 2,42 |\n\n## Pravilo skretanja\n\n- iz **rjeđeg u gušće** sredstvo (zrak → voda) zraka se lomi **prema okomici**\n- iz **gušćeg u rjeđe** (voda → zrak) lomi se **od okomice**\n\nTočan zakon je **Snellov zakon**: n₁ · sin α = n₂ · sin β.\n\n## Totalna refleksija\n\nKad svjetlost ide iz gušćeg u rjeđe sredstvo, a kut upadanja je veći od **graničnog kuta**, svjetlost uopće ne izlazi van: potpuno se odbije.\n\nZa prijelaz voda → zrak granični kut je oko 49°, a za staklo → zrak oko 42°.\n\n==Na totalnoj refleksiji rade optička vlakna: svjetlost se odbija unutar vlakna i nosi internet ispod oceana.==\n\nSjaj dijamanta također dolazi od totalne refleksije, jer dijamant ima velik indeks loma i mali granični kut.\n\n## Disperzija\n\nIndeks loma malo ovisi o boji, pa prizma razlaže bijelu svjetlost na boje. Ljubičasta se lomi najviše, a crvena najmanje. Tako nastaje i duga.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Refraction",
+              "url": "https://en.wikipedia.org/wiki/Refraction"
+            },
+            {
+              "naziv": "Wikipedia (en): Total internal reflection",
+              "url": "https://en.wikipedia.org/wiki/Total_internal_reflection"
+            }
+          ]
+        },
+        {
+          "id": "lece",
+          "naslov": "Leće i oko",
+          "minuta": 9,
+          "sadrzaj": "**Leća** je prozirno tijelo omeđeno zakrivljenim plohama koje lomom skuplja ili raspršuje svjetlost.\n\n| Vrsta | Oblik | Djelovanje |\n|---|---|---|\n| **sabirna (konveksna)** | deblja u sredini | skuplja zrake u žarište |\n| **rastresna (konkavna)** | tanja u sredini | raspršuje zrake |\n\n## Jednadžba leće\n\nIsta kao za zrcalo:\n\n> **1/f = 1/a + 1/b**\n\nZa rastresnu leću žarišna daljina je negativna.\n\n## Jakost leće\n\n> **j = 1 / f**, jedinica **dioptrija (dpt)**, f u metrima\n\nLeća sa žarišnom daljinom 0,5 m ima jakost 2 dpt. \"Minus\" naočale (−2 dpt) imaju rastresne leće.\n\n## Slike sabirne leće\n\n| Položaj predmeta | Slika |\n|---|---|\n| dalje od 2f | realna, obrnuta, umanjena (fotoaparat, oko) |\n| između f i 2f | realna, obrnuta, uvećana (projektor) |\n| bliže od f | prividna, uspravna, uvećana (**povećalo**) |\n\n==Oko je sabirna leća koja na mrežnici stvara realnu, obrnutu i umanjenu sliku.==\n\n## Primjene\n\n- **naočale**: rastresne za kratkovidne, sabirne za dalekovidne\n- **povećalo**: sabirna leća, predmet bliže od žarišta\n- **mikroskop i teleskop**: kombinacija dviju ili više leća\n- **fotoaparat**: leća stvara sliku na senzoru",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Lens",
+              "url": "https://en.wikipedia.org/wiki/Lens"
+            },
+            {
+              "naziv": "Wikipedia (en): Dioptre",
+              "url": "https://en.wikipedia.org/wiki/Dioptre"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kako se lomi zraka koja iz zraka ulazi u vodu?",
+          "odgovori": [
+            "Od okomice",
+            "Prema okomici",
+            "Ne lomi se",
+            "Vraća se natrag"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Iz rjeđeg u gušće sredstvo zraka se lomi prema okomici."
+        },
+        {
+          "pitanje": "Na kojoj pojavi rade optička vlakna?",
+          "odgovori": [
+            "Disperziji",
+            "Totalnoj refleksiji",
+            "Raspršenju",
+            "Ogibu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Svjetlost se totalno odbija unutar vlakna."
+        },
+        {
+          "pitanje": "Kolika je jakost leće žarišne daljine 25 cm?",
+          "odgovori": [
+            "0,25 dpt",
+            "4 dpt",
+            "25 dpt",
+            "2,5 dpt"
+          ],
+          "tocno": 1,
+          "objasnjenje": "j = 1 / 0,25 m = 4 dpt."
+        },
+        {
+          "pitanje": "Gdje mora biti predmet da sabirna leća radi kao povećalo?",
+          "odgovori": [
+            "Dalje od 2f",
+            "Između f i 2f",
+            "Bliže od žarišta",
+            "Točno u žarištu"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Predmet bliže od f daje prividnu uvećanu sliku."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
