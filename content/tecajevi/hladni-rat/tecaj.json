@@ -1,0 +1,184 @@
+{
+  "tema": "hladni-rat",
+  "naslov": "Hladni rat",
+  "podnaslov": "SAD protiv SSSR-a 1947. – 1991.: blokovi, krize, utrka u naoružanju, Jugoslavija i pad Berlinskog zida.",
+  "kategorija": "Povijest",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Hladni rat je niz kriza. Za svaku zapamti: godinu, gdje se dogodila i kako je završila.",
+  "kljucneRijeci": [
+    "hladni rat",
+    "sad",
+    "sssr",
+    "nato",
+    "varšavski pakt",
+    "varsavski pakt",
+    "berlinski zid",
+    "kubanska kriza",
+    "vijetnam",
+    "utrka u svemiru",
+    "jugoslavija",
+    "tito",
+    "pokret nesvrstanih",
+    "hrvatsko proljeće",
+    "povijest",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Podijeljeni svijet",
+      "lekcije": [
+        {
+          "id": "pocetak",
+          "naslov": "Početak hladnog rata i blokovi",
+          "minuta": 9,
+          "sadrzaj": "Nakon Drugog svjetskog rata dvije su sile ostale najjače: **SAD** i **SSSR**. Bile su saveznice protiv Hitlera, ali su imale suprotne sustave.\n\n| | SAD (Zapad) | SSSR (Istok) |\n|---|---|---|\n| politika | višestranačka demokracija | jednostranačka komunistička vlast |\n| gospodarstvo | kapitalizam, tržište | planska privreda, državno vlasništvo |\n| vojni savez | **NATO** (1949.) | **Varšavski pakt** (1955.) |\n\n==Hladni rat se zove \"hladni\" jer se SAD i SSSR nikad nisu izravno sukobili oružjem: borili su se preko drugih zemalja, propagandom i utrkom u naoružanju.==\n\n## Željezna zavjesa\n\nWinston Churchill je 1946. rekao da se preko Europe spustila \"**željezna zavjesa**\". Istočna Europa (Poljska, Mađarska, Čehoslovačka, Rumunjska, Bugarska, Istočna Njemačka) došla je pod sovjetsku kontrolu.\n\n## Trumanova doktrina i Marshallov plan\n\n- **Trumanova doktrina** (1947.): SAD će pomagati zemljama koje se odupiru komunizmu (\"politika obuzdavanja\")\n- **Marshallov plan** (1948.): američka gospodarska pomoć za obnovu zapadne Europe\n\n## Podijeljena Njemačka\n\nNjemačka je nakon rata podijeljena na četiri okupacijske zone. Godine **1949.** nastaju dvije države:\n\n- **SR Njemačka** (Zapadna), u NATO-u\n- **DR Njemačka** (Istočna), komunistička\n\nBerlin, unutar Istočne Njemačke, također je podijeljen. Tijekom **berlinske blokade** (1948. – 1949.) SSSR je zatvorio kopnene putove, a Zapad je zapadni Berlin opskrbljivao zračnim mostom.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Cold War",
+              "url": "https://en.wikipedia.org/wiki/Cold_War"
+            },
+            {
+              "naziv": "Wikipedia (en): Iron Curtain",
+              "url": "https://en.wikipedia.org/wiki/Iron_Curtain"
+            }
+          ]
+        },
+        {
+          "id": "krize",
+          "naslov": "Krize i utrke",
+          "minuta": 10,
+          "sadrzaj": "## Najvažnije krize\n\n| Kriza | Godina | Što se dogodilo |\n|---|---|---|\n| **Korejski rat** | 1950. – 1953. | Sjever (uz SSSR i Kinu) napada Jug (uz SAD); Koreja ostaje podijeljena |\n| **Mađarska revolucija** | 1956. | sovjetski tenkovi guše ustanak u Budimpešti |\n| **Berlinski zid** | 1961. | DR Njemačka gradi zid da spriječi bijeg na Zapad |\n| **Kubanska kriza** | 1962. | sovjetske rakete na Kubi; svijet najbliže nuklearnom ratu; SSSR povlači rakete |\n| **Vijetnamski rat** | 1955. – 1975. | SAD gubi rat, Vijetnam ujedinjen pod komunistima |\n| **Praško proljeće** | 1968. | Varšavski pakt guši reforme u Čehoslovačkoj |\n| **Afganistan** | 1979. – 1989. | sovjetska intervencija, dugi i neuspješan rat |\n\n==Kubanska kriza (1962.) bila je trenutak kad je svijet bio najbliže nuklearnom ratu.==\n\n## Utrka u naoružanju\n\nObje strane su gomilale nuklearno oružje. Rat se nije dogodio dijelom zbog straha od **uzajamnog uništenja**: tko prvi napadne, i sam bi bio uništen.\n\n## Svemirska utrka\n\n| Događaj | Godina | Tko |\n|---|---|---|\n| prvi umjetni satelit (**Sputnjik**) | 1957. | SSSR |\n| prvi čovjek u svemiru (**Jurij Gagarin**) | 1961. | SSSR |\n| prvi ljudi na Mjesecu (**Armstrong i Aldrin**, Apollo 11) | 1969. | SAD |\n\n## Kraj hladnog rata\n\n**Mihail Gorbačov** (od 1985.) uvodi reforme: *glasnost* (otvorenost) i *perestrojka* (preustroj).\n\n- **9. studenog 1989.** pada **Berlinski zid**\n- 1989. komunizam pada u većini istočne Europe\n- **1990.** ponovno ujedinjenje Njemačke\n- **prosinac 1991.** raspad **SSSR-a**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Cold War",
+              "url": "https://en.wikipedia.org/wiki/Cold_War"
+            },
+            {
+              "naziv": "Wikipedia (en): Cuban Missile Crisis",
+              "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je vojni savez vodio SAD?",
+          "odgovori": [
+            "Varšavski pakt",
+            "NATO",
+            "Pokret nesvrstanih",
+            "UN"
+          ],
+          "tocno": 1,
+          "objasnjenje": "NATO je osnovan 1949."
+        },
+        {
+          "pitanje": "Koje je godine izgrađen Berlinski zid?",
+          "odgovori": [
+            "1949.",
+            "1961.",
+            "1968.",
+            "1989."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Zid je podignut 1961., srušen 1989."
+        },
+        {
+          "pitanje": "Koja je kriza svijet dovela najbliže nuklearnom ratu?",
+          "odgovori": [
+            "Korejski rat",
+            "Kubanska kriza",
+            "Praško proljeće",
+            "Berlinska blokada"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kubanska kriza 1962."
+        },
+        {
+          "pitanje": "Tko je bio prvi čovjek u svemiru?",
+          "odgovori": [
+            "Neil Armstrong",
+            "Jurij Gagarin",
+            "Buzz Aldrin",
+            "Mihail Gorbačov"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Gagarin je poletio 1961."
+        }
+      ]
+    },
+    {
+      "naslov": "Jugoslavija i Hrvatska u hladnom ratu",
+      "lekcije": [
+        {
+          "id": "jugoslavija",
+          "naslov": "Titova Jugoslavija",
+          "minuta": 9,
+          "sadrzaj": "Nakon 1945. Hrvatska je bila jedna od šest republika komunističke **Jugoslavije** (FNRJ, od 1963. SFRJ), na čelu s **Josipom Brozom Titom**.\n\n## Raskid sa Staljinom 1948.\n\nJugoslavija je isprva bila bliska SSSR-u, ali je **1948.** Tito odbio Staljinovu kontrolu. Uslijedio je **sukob s Informbiroom**. Protivnici Tita i pristaše Staljina slani su u logor na **Golom otoku**.\n\nNakon raskida Jugoslavija dobiva pomoć Zapada, a uvodi vlastiti model: **samoupravljanje** (radnici formalno upravljaju poduzećima).\n\n## Pokret nesvrstanih\n\n==Jugoslavija nije pripadala ni NATO-u ni Varšavskom paktu.== Tito je s Indijom (Nehru) i Egiptom (Naser) pokrenuo **Pokret nesvrstanih**. Prva konferencija održana je **1961. u Beogradu**.\n\n## Hrvatsko proljeće\n\nKrajem 1960-ih i početkom 1970-ih u Hrvatskoj jača pokret za veća prava republike: više gospodarske samostalnosti, zaštitu hrvatskog jezika i kulture.\n\n- 1967.: *Deklaracija o nazivu i položaju hrvatskog književnog jezika*\n- vođe: Savka Dabčević-Kučar, Miko Tripalo\n- **1971.** Tito u Karađorđevu slama pokret, tisuće ljudi su uklonjene s položaja, a mnogi zatvoreni\n\n## Ustav 1974. i kraj\n\nUstav iz **1974.** daje republikama više ovlasti. Nakon Titove smrti **1980.** slijede gospodarska kriza, inflacija i jačanje nacionalizma. Godine **1990.** u Hrvatskoj se održavaju prvi višestranački izbori, a **1991.** Hrvatska proglašava neovisnost.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Socialist Federal Republic of Yugoslavia",
+              "url": "https://en.wikipedia.org/wiki/Socialist_Federal_Republic_of_Yugoslavia"
+            },
+            {
+              "naziv": "Wikipedia (en): Croatian Spring",
+              "url": "https://en.wikipedia.org/wiki/Croatian_Spring"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koje se godine Tito sukobio sa Staljinom?",
+          "odgovori": [
+            "1945.",
+            "1948.",
+            "1961.",
+            "1971."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Raskid s Informbiroom bio je 1948."
+        },
+        {
+          "pitanje": "Gdje je održana prva konferencija nesvrstanih?",
+          "odgovori": [
+            "U Zagrebu",
+            "U Beogradu",
+            "U Kairu",
+            "U New Delhiju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prva konferencija bila je 1961. u Beogradu."
+        },
+        {
+          "pitanje": "Što je bilo Hrvatsko proljeće?",
+          "odgovori": [
+            "Ustanak protiv Turaka",
+            "Pokret za veća prava Hrvatske u Jugoslaviji",
+            "Proslava kraja rata",
+            "Gospodarska reforma SSSR-a"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pokret je slomljen 1971."
+        },
+        {
+          "pitanje": "Koje je godine umro Tito?",
+          "odgovori": [
+            "1974.",
+            "1980.",
+            "1989.",
+            "1991."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Tito je umro 1980."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
