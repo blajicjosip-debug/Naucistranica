@@ -1,0 +1,274 @@
+{
+  "tema": "derivacije",
+  "naslov": "Derivacije",
+  "podnaslov": "Što derivacija zapravo znači, kako se računa i čemu služi: tangente, rast i ekstremi.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 5,
+  "napomena": "Pravila deriviranja moraš uvježbati dok ne postanu automatska. Uz svaku lekciju riješi 10 do 15 zadataka. Lančano pravilo zahtijeva najviše vježbe.",
+  "kljucneRijeci": [
+    "derivacija",
+    "derivacije",
+    "deriviranje",
+    "tangenta",
+    "ekstremi",
+    "lancano pravilo",
+    "lančano pravilo",
+    "analiza",
+    "matematika",
+    "matura",
+    "4. razred",
+    "limes"
+  ],
+  "moduli": [
+    {
+      "naslov": "Što je derivacija",
+      "lekcije": [
+        {
+          "id": "ideja",
+          "naslov": "Brzina promjene i tangenta",
+          "minuta": 10,
+          "sadrzaj": "Derivacija odgovara na jedno pitanje: **koliko se brzo funkcija mijenja u nekoj točki?**\n\n## Primjer iz života\n\nAutom prijeđeš 120 km za 2 sata. **Prosječna** brzina ti je 60 km/h. Ali brzinomjer u svakom trenutku pokazuje **trenutnu** brzinu, koja je možda baš sad 85 km/h. ==Derivacija je matematička verzija brzinomjera.==\n\n## Geometrijski: nagib tangente\n\nZamisli graf funkcije i točku na njemu. **Tangenta** je pravac koji graf u toj točki samo \"dotakne\". Derivacija u toj točki jednaka je **nagibu (koeficijentu smjera) tangente**.\n\n- velika pozitivna derivacija: graf strmo raste\n- derivacija 0: graf je u toj točki \"ravan\" (vrh brijega ili dno doline)\n- negativna derivacija: graf pada\n\n## Definicija\n\nProsječna promjena između točaka x i x + h je (f(x + h) − f(x)) / h. Kad h postaje sve manji, dobivamo trenutnu promjenu:\n\n> **f′(x) = lim (h → 0) (f(x + h) − f(x)) / h**\n\n## Primjer: f(x) = x²\n\n- f(x + h) − f(x) = (x + h)² − x² = 2xh + h²\n- podijeli s h: 2x + h\n- pusti h → 0: **f′(x) = 2x**\n\nDakle, u x = 3 parabola x² raste brzinom 6, a u x = 0 je ravna. Srećom, ovo ne moraš raditi svaki put: za to postoje tablica i pravila.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Derivacija",
+              "url": "https://hr.wikipedia.org/wiki/Derivacija"
+            }
+          ]
+        },
+        {
+          "id": "tablica",
+          "naslov": "Tablica osnovnih derivacija",
+          "minuta": 8,
+          "sadrzaj": "Ove derivacije treba znati napamet, kao tablicu množenja.\n\n| Funkcija f(x) | Derivacija f′(x) |\n|---|---|\n| c (konstanta) | 0 |\n| x | 1 |\n| xⁿ | n · xⁿ⁻¹ |\n| √x | 1 / (2√x) |\n| 1/x | −1/x² |\n| sin x | cos x |\n| cos x | −sin x |\n| eˣ | eˣ |\n| ln x | 1/x |\n\n## Pravilo za potencije\n\n==Eksponent \"siđe\" ispred, a novi eksponent je za jedan manji.==\n\n- (x⁵)′ = 5x⁴\n- (x³)′ = 3x²\n- (x)′ = 1 · x⁰ = 1\n\nPravilo vrijedi i za negativne i razlomljene eksponente. Zato je zgodno korijene i razlomke prvo prepisati kao potencije:\n\n- √x = x^(1/2), pa je derivacija (1/2) · x^(−1/2) = 1 / (2√x)\n- 1/x² = x⁻², pa je derivacija −2x⁻³ = −2 / x³\n\n> Konstanta ima derivaciju 0 jer se ne mijenja. Graf y = 5 je vodoravan pravac, nagib mu je nula.\n\n## Zanimljivost\n\n**eˣ** je jedina (do na konstantu) funkcija koja je jednaka svojoj derivaciji. Zato se pojavljuje svuda gdje nešto raste \"proporcionalno sebi\": kamate, populacije, radioaktivni raspad.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Derivacija",
+              "url": "https://hr.wikipedia.org/wiki/Derivacija"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što geometrijski predstavlja derivacija funkcije u točki?",
+          "odgovori": [
+            "Površinu ispod grafa",
+            "Nagib tangente na graf u toj točki",
+            "Vrijednost funkcije u toj točki",
+            "Nultočku funkcije"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Derivacija je koeficijent smjera tangente u toj točki."
+        },
+        {
+          "pitanje": "Kolika je derivacija funkcije f(x) = x⁷?",
+          "odgovori": [
+            "7x⁸",
+            "x⁶",
+            "7x⁶",
+            "6x⁷"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Eksponent ide ispred, novi eksponent je za 1 manji: 7x⁶."
+        },
+        {
+          "pitanje": "Kolika je derivacija funkcije f(x) = cos x?",
+          "odgovori": [
+            "sin x",
+            "−sin x",
+            "cos x",
+            "−cos x"
+          ],
+          "tocno": 1,
+          "objasnjenje": "(cos x)′ = −sin x. Pazi na minus!"
+        },
+        {
+          "pitanje": "Kolika je derivacija konstante f(x) = 12?",
+          "odgovori": [
+            "12",
+            "1",
+            "0",
+            "12x"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Konstanta se ne mijenja, pa joj je derivacija 0."
+        }
+      ]
+    },
+    {
+      "naslov": "Pravila deriviranja",
+      "lekcije": [
+        {
+          "id": "pravila",
+          "naslov": "Zbroj, umnožak i kvocijent",
+          "minuta": 10,
+          "sadrzaj": "Uz tablicu ti trebaju još četiri pravila. Neka su f i g funkcije, a c konstanta.\n\n## 1. Konstanta ispred\n\n> (c · f)′ = c · f′\n\n(5x³)′ = 5 · 3x² = 15x²\n\n## 2. Zbroj i razlika\n\n> (f ± g)′ = f′ ± g′\n\n(x⁴ − 3x² + 2x − 7)′ = 4x³ − 6x + 2. Deriviraš član po član.\n\n## 3. Umnožak\n\n> **(f · g)′ = f′ · g + f · g′**\n\n==Umnožak se NE derivira tako da pomnožiš derivacije.== Primjer:\n\n(x² · sin x)′ = 2x · sin x + x² · cos x\n\n## 4. Kvocijent\n\n> **(f / g)′ = (f′ · g − f · g′) / g²**\n\nPrimjer: (x / (x + 1))′ = (1 · (x + 1) − x · 1) / (x + 1)² = **1 / (x + 1)²**\n\n> Kod kvocijenta je redoslijed u brojniku bitan jer je ondje minus. Pomaže rečenica: \"derivacija gornjeg puta donji, minus gornji puta derivacija donjeg, sve kroz donji na kvadrat\".\n\n## Savjet\n\nPrije deriviranja pojednostavi ako možeš. (x³ + x) / x je isto što i x² + 1, a to je puno lakše derivirati od kvocijenta.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Derivacija",
+              "url": "https://hr.wikipedia.org/wiki/Derivacija"
+            },
+            {
+              "naziv": "Wikipedia (en): Product rule",
+              "url": "https://en.wikipedia.org/wiki/Product_rule"
+            },
+            {
+              "naziv": "Wikipedia (en): Quotient rule",
+              "url": "https://en.wikipedia.org/wiki/Quotient_rule"
+            }
+          ]
+        },
+        {
+          "id": "lancano",
+          "naslov": "Lančano pravilo (složena funkcija)",
+          "minuta": 12,
+          "sadrzaj": "Složena funkcija je \"funkcija unutar funkcije\". Npr. u sin(3x) je unutarnja funkcija 3x, a vanjska sinus.\n\n## Pravilo\n\n> **(f(g(x)))′ = f′(g(x)) · g′(x)**\n\nRiječima: ==deriviraj vanjsku funkciju (unutrašnjost ostavi kakva jest), pa pomnoži s derivacijom unutrašnjosti.==\n\n## Primjeri\n\n**sin(3x)**\n- vanjska: sin → derivacija cos, unutrašnjost ostaje: cos(3x)\n- unutarnja: 3x → derivacija 3\n- rezultat: **3cos(3x)**\n\n**(2x + 1)⁵**\n- vanjska: (…)⁵ → 5(…)⁴, dakle 5(2x + 1)⁴\n- unutarnja: 2x + 1 → derivacija 2\n- rezultat: **10(2x + 1)⁴**\n\n**e^(x²)**\n- vanjska: e^(…) → ostaje e^(x²)\n- unutarnja: x² → 2x\n- rezultat: **2x · e^(x²)**\n\n**ln(x² + 1)**\n- vanjska: ln(…) → 1/(…), dakle 1 / (x² + 1)\n- unutarnja: x² + 1 → 2x\n- rezultat: **2x / (x² + 1)**\n\n## Najčešća greška\n\nZaboraviti pomnožiti s derivacijom unutrašnjosti. (sin(3x))′ **nije** cos(3x).\n\n> Kod višestrukih \"slojeva\", npr. sin²(5x) = (sin(5x))², pravilo primjenjuješ sloj po sloj, od vani prema unutra: 2sin(5x) · cos(5x) · 5.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Derivacija",
+              "url": "https://hr.wikipedia.org/wiki/Derivacija"
+            },
+            {
+              "naziv": "Wikipedia (en): Chain rule",
+              "url": "https://en.wikipedia.org/wiki/Chain_rule"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kolika je derivacija funkcije f(x) = 4x³ − 2x + 9?",
+          "odgovori": [
+            "12x² − 2",
+            "12x² − 2 + 9",
+            "4x² − 2",
+            "12x³ − 2"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Član po član: 4 · 3x² = 12x², (−2x)′ = −2, (9)′ = 0."
+        },
+        {
+          "pitanje": "Kolika je derivacija funkcije f(x) = x · eˣ?",
+          "odgovori": [
+            "eˣ",
+            "x · eˣ",
+            "eˣ + x · eˣ",
+            "1 · eˣ · x"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Pravilo umnoška: 1 · eˣ + x · eˣ."
+        },
+        {
+          "pitanje": "Kolika je derivacija funkcije f(x) = sin(5x)?",
+          "odgovori": [
+            "cos(5x)",
+            "5cos(5x)",
+            "5sin(5x)",
+            "−5cos(5x)"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Lančano pravilo: cos(5x) puta derivacija unutrašnjosti (5)."
+        },
+        {
+          "pitanje": "Kolika je derivacija funkcije f(x) = (x² + 3)⁴?",
+          "odgovori": [
+            "4(x² + 3)³",
+            "8x(x² + 3)³",
+            "4(2x)³",
+            "(2x)⁴"
+          ],
+          "tocno": 1,
+          "objasnjenje": "4(x² + 3)³ · 2x = 8x(x² + 3)³."
+        }
+      ]
+    },
+    {
+      "naslov": "Primjena",
+      "lekcije": [
+        {
+          "id": "tangenta",
+          "naslov": "Jednadžba tangente",
+          "minuta": 8,
+          "sadrzaj": "Derivacija daje nagib tangente, a uz jednu točku to je dovoljno za jednadžbu pravca.\n\n## Formula\n\nTangenta na graf funkcije f u točki s apscisom x₀:\n\n> **y − f(x₀) = f′(x₀) · (x − x₀)**\n\n## Postupak u tri koraka\n\nZadatak: tangenta na f(x) = x² u točki x₀ = 1.\n\n1. **Točka:** f(1) = 1, dakle diralište je T(1, 1)\n2. **Nagib:** f′(x) = 2x, pa je f′(1) = 2\n3. **Uvrsti:** y − 1 = 2(x − 1), pa je **y = 2x − 1**\n\n## Provjera\n\nPravac y = 2x − 1 mora prolaziti točkom (1, 1): 2 · 1 − 1 = 1 ✓\n\n## Okomita i paralelna tangenta\n\n- ==Tangenta je vodoravna tamo gdje je f′(x) = 0.==\n- Ako se traži tangenta paralelna s pravcem y = 4x + 3, traži x za koji je f′(x) = 4 (paralelni pravci imaju isti nagib).\n\n> Za f(x) = x²: f′(x) = 4 daje x = 2, pa je tangenta paralelna s y = 4x + 3 ona u točki (2, 4).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Derivacija",
+              "url": "https://hr.wikipedia.org/wiki/Derivacija"
+            },
+            {
+              "naziv": "Wikipedia (en): Tangent",
+              "url": "https://en.wikipedia.org/wiki/Tangent"
+            }
+          ]
+        },
+        {
+          "id": "ekstremi",
+          "naslov": "Rast, pad i ekstremi",
+          "minuta": 12,
+          "sadrzaj": "Najvažnija primjena derivacije: iz nje vidiš kako se funkcija ponaša, a da ne crtaš graf točku po točku.\n\n## Rast i pad\n\n- ako je **f′(x) > 0** na nekom intervalu, f tamo **raste**\n- ako je **f′(x) < 0**, f tamo **pada**\n\n## Ekstremi\n\nNa vrhu brijega (maksimum) ili dnu doline (minimum) tangenta je vodoravna, pa je ==f′(x) = 0==. Takve točke zovemo **stacionarne**.\n\nAli pazi: f′(x) = 0 je **nužan**, a ne dovoljan uvjet. Za f(x) = x³ je f′(0) = 0, ali u 0 nema ekstrema, funkcija samo \"zastane\" pa nastavi rasti.\n\n## Postupak na primjeru f(x) = x³ − 3x\n\n1. **Derivacija:** f′(x) = 3x² − 3\n2. **Stacionarne točke:** 3x² − 3 = 0, pa je x² = 1, tj. **x = −1** i **x = 1**\n3. **Predznak derivacije** po intervalima:\n\n| Interval | f′(x) | Funkcija |\n|---|---|---|\n| x < −1 | + | raste |\n| −1 < x < 1 | − | pada |\n| x > 1 | + | raste |\n\n4. **Zaključak:**\n   - u x = −1 rast prelazi u pad: **maksimum**, f(−1) = 2\n   - u x = 1 pad prelazi u rast: **minimum**, f(1) = −2\n\n## Druga derivacija (brža provjera)\n\nf″(x) = 6x. Ako je f″ u stacionarnoj točki negativna, to je maksimum; ako je pozitivna, minimum. f″(−1) = −6 < 0 → maksimum ✓, f″(1) = 6 > 0 → minimum ✓.\n\n> Problemski zadaci s ekstremima (\"najveća površina\", \"najmanji trošak\") rješavaju se istim postupkom: postavi funkciju, deriviraj, izjednači s nulom.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Derivacija",
+              "url": "https://hr.wikipedia.org/wiki/Derivacija"
+            },
+            {
+              "naziv": "Wikipedia (en): Stationary point",
+              "url": "https://en.wikipedia.org/wiki/Stationary_point"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je tangenta na graf f(x) = x² u točki x₀ = 3?",
+          "odgovori": [
+            "y = 6x − 9",
+            "y = 6x + 9",
+            "y = 3x",
+            "y = 9x − 6"
+          ],
+          "tocno": 0,
+          "objasnjenje": "f(3) = 9, f′(3) = 6, pa je y − 9 = 6(x − 3), tj. y = 6x − 9."
+        },
+        {
+          "pitanje": "Ako je f′(x) < 0 na intervalu, funkcija na tom intervalu:",
+          "odgovori": [
+            "raste",
+            "pada",
+            "je konstantna",
+            "ima maksimum"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Negativna derivacija znači negativan nagib, dakle pad."
+        },
+        {
+          "pitanje": "Koje su stacionarne točke funkcije f(x) = x² − 4x?",
+          "odgovori": [
+            "x = 4",
+            "x = 2",
+            "x = 0 i x = 4",
+            "x = −2"
+          ],
+          "tocno": 1,
+          "objasnjenje": "f′(x) = 2x − 4 = 0 daje x = 2."
+        },
+        {
+          "pitanje": "Vrijedi f′(a) = 0 i f″(a) > 0. Što je u točki a?",
+          "odgovori": [
+            "Lokalni maksimum",
+            "Lokalni minimum",
+            "Nultočka",
+            "Ništa posebno"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pozitivna druga derivacija znači da je graf ondje \"udubljen\", pa je to minimum."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
