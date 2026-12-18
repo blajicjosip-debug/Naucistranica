@@ -1,0 +1,187 @@
+{
+  "tema": "linearna-funkcija",
+  "naslov": "Linearna funkcija",
+  "podnaslov": "f(x) = ax + b: graf, nagib, nultočka i kako iz dvije točke dobiti jednadžbu pravca.",
+  "kategorija": "Matematika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Nacrtaj graf za svaki zadatak, makar skicu. Kad vidiš pravac, a i b prestanu biti apstraktna slova.",
+  "kljucneRijeci": [
+    "linearna funkcija",
+    "funkcija",
+    "pravac",
+    "graf",
+    "nagib",
+    "koeficijent smjera",
+    "nultocka",
+    "nultočka",
+    "y=ax+b",
+    "jednadzba pravca",
+    "jednadžba pravca",
+    "matematika",
+    "8. razred",
+    "1. razred"
+  ],
+  "moduli": [
+    {
+      "naslov": "Funkcija i graf",
+      "lekcije": [
+        {
+          "id": "pojam",
+          "naslov": "Što je linearna funkcija",
+          "minuta": 9,
+          "sadrzaj": "**Linearna funkcija** je funkcija oblika\n\n> **f(x) = ax + b**  (ili y = ax + b)\n\n- **a** je **koeficijent smjera** (nagib)\n- **b** je **odsječak na osi y**\n\n==Graf linearne funkcije uvijek je pravac.==\n\n## Primjer iz života\n\nTaksi naplaćuje 3 € start i 1,50 € po kilometru. Cijena vožnje od x kilometara:\n\nf(x) = 1,5x + 3\n\n- 0 km: 3 €\n- 4 km: 1,5 · 4 + 3 = 9 €\n- 10 km: 18 €\n\nOvdje je **a = 1,5** (koliko cijena raste po kilometru), a **b = 3** (početna cijena).\n\n## Tablica vrijednosti\n\nZa f(x) = 2x − 1:\n\n| x | −1 | 0 | 1 | 2 |\n|---|---|---|---|---|\n| f(x) | −3 | −1 | 1 | 3 |\n\nKad x poraste za 1, f(x) poraste za 2, a to je točno a.\n\n## Crtanje grafa\n\nPravac je određen **dvjema točkama**. Izračunaj dvije vrijednosti iz tablice, ucrtaj točke i spoji ih ravnalom.\n\n> Za kontrolu izračunaj i treću točku. Ako ne leži na pravcu, negdje je greška u računu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Linearna funkcija",
+              "url": "https://hr.wikipedia.org/wiki/Linearna_funkcija"
+            },
+            {
+              "naziv": "Wikipedia (en): Linear function",
+              "url": "https://en.wikipedia.org/wiki/Linear_function"
+            }
+          ]
+        },
+        {
+          "id": "a-i-b",
+          "naslov": "Značenje a i b",
+          "minuta": 9,
+          "sadrzaj": "## Koeficijent smjera a\n\n**a** govori koliko se y promijeni kad x poraste za 1.\n\n| a | Graf |\n|---|---|\n| a > 0 | pravac **raste** (ide gore desno) |\n| a < 0 | pravac **pada** |\n| a = 0 | pravac je **vodoravan** (konstantna funkcija) |\n\n==Što je |a| veći, to je pravac strmiji.== y = 5x je strmiji od y = x.\n\n## Odsječak b\n\n**b** je mjesto gdje pravac siječe os y, u točki **(0, b)**.\n\n- y = 2x + 3 siječe os y u (0, 3)\n- y = 2x − 4 siječe os y u (0, −4)\n- y = 2x prolazi ishodištem (0, 0): to je **proporcionalnost**\n\n## Nultočka\n\n**Nultočka** je mjesto gdje pravac siječe os x, tj. gdje je f(x) = 0.\n\n> **x₀ = −b / a**\n\nZa f(x) = 2x − 6: 2x − 6 = 0, pa je **x₀ = 3**. Pravac siječe os x u točki (3, 0).\n\n## Paralelni pravci\n\n==Pravci s istim koeficijentom smjera su paralelni.==\n\ny = 3x + 1 i y = 3x − 5 su paralelni (oba a = 3), samo su pomaknuti gore-dolje.\n\n> Kad je a = 0, funkcija nema nultočku (osim ako je i b = 0), jer je vodoravni pravac paralelan s osi x.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Linearna funkcija",
+              "url": "https://hr.wikipedia.org/wiki/Linearna_funkcija"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je odsječak na osi y za f(x) = −2x + 5?",
+          "odgovori": [
+            "−2",
+            "5",
+            "2,5",
+            "−5"
+          ],
+          "tocno": 1,
+          "objasnjenje": "b = 5, pravac siječe os y u (0, 5)."
+        },
+        {
+          "pitanje": "Raste li funkcija f(x) = −3x + 1?",
+          "odgovori": [
+            "Raste",
+            "Pada",
+            "Konstantna je",
+            "Ne može se odrediti"
+          ],
+          "tocno": 1,
+          "objasnjenje": "a = −3 < 0, pa funkcija pada."
+        },
+        {
+          "pitanje": "Kolika je nultočka funkcije f(x) = 4x − 8?",
+          "odgovori": [
+            "−2",
+            "2",
+            "8",
+            "−8"
+          ],
+          "tocno": 1,
+          "objasnjenje": "4x − 8 = 0, pa je x = 2."
+        },
+        {
+          "pitanje": "Koji je pravac paralelan s y = 2x + 7?",
+          "odgovori": [
+            "y = 7x + 2",
+            "y = −2x + 7",
+            "y = 2x − 3",
+            "y = x + 7"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Paralelni pravci imaju isti a."
+        }
+      ]
+    },
+    {
+      "naslov": "Jednadžba pravca",
+      "lekcije": [
+        {
+          "id": "dvije-tocke",
+          "naslov": "Pravac kroz dvije točke",
+          "minuta": 10,
+          "sadrzaj": "Česta zadaća: zadane su dvije točke, nađi jednadžbu pravca.\n\n## Koeficijent smjera iz dvije točke\n\n> **a = (y₂ − y₁) / (x₂ − x₁)**\n\n\"Promjena y kroz promjenu x.\"\n\n## Primjer\n\nNađi pravac kroz A(1, 3) i B(3, 7).\n\n1. **Nagib:** a = (7 − 3) / (3 − 1) = 4 / 2 = **2**\n2. **Odsječak:** uvrsti jednu točku u y = 2x + b. Za A(1, 3): 3 = 2 · 1 + b, pa je **b = 1**\n3. **Rezultat:** y = 2x + 1\n\n**Provjera s točkom B:** 2 · 3 + 1 = 7 ✓\n\n## Pripada li točka pravcu?\n\nUvrsti koordinate. Ako jednadžba vrijedi, točka je na pravcu.\n\nJe li T(4, 9) na pravcu y = 2x + 1? 2 · 4 + 1 = 9 ✓ **Jest.**\n\nJe li S(0, 2)? 2 · 0 + 1 = 1 ≠ 2. **Nije.**\n\n==Točka pripada pravcu ako njezine koordinate zadovoljavaju jednadžbu.==\n\n## Primjer iz života\n\nMobitel je u 8:00 imao 90 % baterije, a u 12:00 70 %. Uz pretpostavku jednolikog pražnjenja:\n\n- a = (70 − 90) / (12 − 8) = −20 / 4 = **−5 % na sat**\n- kada će pasti na 0 %? Od 70 % treba još 70 / 5 = 14 sati, dakle oko **2:00 ujutro**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Linearna funkcija",
+              "url": "https://hr.wikipedia.org/wiki/Linearna_funkcija"
+            },
+            {
+              "naziv": "Wikipedia (en): Slope",
+              "url": "https://en.wikipedia.org/wiki/Slope"
+            }
+          ]
+        },
+        {
+          "id": "sjeciste",
+          "naslov": "Sjecište pravaca",
+          "minuta": 8,
+          "sadrzaj": "Gdje se sijeku dva pravca? U točki koja pripada **oba** pravca, pa zadovoljava obje jednadžbe.\n\n## Postupak\n\nPravci: y = 2x + 1 i y = −x + 7\n\n1. Izjednači desne strane: 2x + 1 = −x + 7\n2. Riješi: 3x = 6, pa je **x = 2**\n3. Uvrsti u bilo koju jednadžbu: y = 2 · 2 + 1 = **5**\n\n**Sjecište: S(2, 5)**\n\n## Zašto je to važno\n\nTraženje sjecišta je zapravo **rješavanje sustava dviju jednadžbi**. Grafički, rješenje sustava je točka u kojoj se pravci sijeku.\n\n| Odnos pravaca | Broj rješenja sustava |\n|---|---|\n| sijeku se | jedno rješenje |\n| paralelni (isti a, različit b) | nema rješenja |\n| podudaraju se (isti a i b) | beskonačno rješenja |\n\n## Primjer iz života\n\nTeretana A: 30 € upisnina + 20 € mjesečno → y = 20x + 30\nTeretana B: bez upisnine, 25 € mjesečno → y = 25x\n\nKada su jednako skupe? 20x + 30 = 25x, pa je x = 6.\n\n==Do 6 mjeseci jeftinija je B, a nakon toga A.== Tako se uspoređuju tarife, pretplate i ponude.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Linear function",
+              "url": "https://en.wikipedia.org/wiki/Linear_function"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je koeficijent smjera pravca kroz točke (0, 1) i (2, 7)?",
+          "odgovori": [
+            "3",
+            "6",
+            "2",
+            "4"
+          ],
+          "tocno": 0,
+          "objasnjenje": "a = (7 − 1) / (2 − 0) = 3."
+        },
+        {
+          "pitanje": "Leži li točka (2, 5) na pravcu y = 3x − 1?",
+          "odgovori": [
+            "Da",
+            "Ne"
+          ],
+          "tocno": 0,
+          "objasnjenje": "3 · 2 − 1 = 5 ✓"
+        },
+        {
+          "pitanje": "U kojoj se točki sijeku y = x + 2 i y = −x + 4?",
+          "odgovori": [
+            "(1, 3)",
+            "(2, 4)",
+            "(3, 1)",
+            "(0, 2)"
+          ],
+          "tocno": 0,
+          "objasnjenje": "x + 2 = −x + 4, pa je x = 1, y = 3."
+        },
+        {
+          "pitanje": "Koliko sjecišta imaju y = 4x + 1 i y = 4x − 2?",
+          "odgovori": [
+            "Jedno",
+            "Nijedno",
+            "Dva",
+            "Beskonačno"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Isti nagib, različit odsječak: paralelni su."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
