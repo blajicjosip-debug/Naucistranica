@@ -1,0 +1,179 @@
+{
+  "tema": "engleski-modalni-glagoli",
+  "naslov": "Engleski: modalni glagoli",
+  "podnaslov": "Can, could, may, might, must, have to, should: sposobnost, dopuštenje, obveza, savjet i vjerojatnost.",
+  "kategorija": "Engleski jezik",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 1,
+  "napomena": "Modalni glagoli razlikuju se po značenju, a ne po obliku. Za svaki zapamti jednu rečenicu iz svog života, npr. 'I can swim', 'I must study'.",
+  "kljucneRijeci": [
+    "modal verbs",
+    "modalni glagoli",
+    "can",
+    "could",
+    "may",
+    "might",
+    "must",
+    "have to",
+    "should",
+    "mustn't",
+    "don't have to",
+    "engleski",
+    "engleski jezik",
+    "gramatika",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Značenja modalnih glagola",
+      "lekcije": [
+        {
+          "id": "pravila",
+          "naslov": "Pravila i sposobnost",
+          "minuta": 8,
+          "sadrzaj": "**Modalni glagoli** (can, could, may, might, must, should, will, would) dodaju značenje glavnom glagolu: mogućnost, obvezu, dopuštenje, savjet.\n\n## Tri pravila\n\n==1. Iza modalnog glagola dolazi infinitiv **bez to**: *I can swim* (ne *I can to swim*).==\n\n2. Nemaju -s u 3. licu: *She **can** swim* (ne *She cans*).\n\n3. Pitanje i niječnica bez *do*: ***Can** you swim? I **can't** swim.*\n\n## Sposobnost: can, could, be able to\n\n| Vrijeme | Oblik | Primjer |\n|---|---|---|\n| sadašnjost | **can** | *I can speak three languages.* |\n| prošlost (općenito) | **could** | *I could swim when I was five.* |\n| budućnost | **will be able to** | *I will be able to drive next year.* |\n| jedan uspjeh u prošlosti | **was able to / managed to** | *The fire was big, but everyone was able to escape.* |\n\n*Can* nema budućeg vremena ni perfekta, pa se tada koristi **be able to**: *I have been able to…*, *I will be able to…*\n\n## Dopuštenje i molbe\n\n| Izraz | Ton |\n|---|---|\n| **Can** I go out? | obično, među prijateljima |\n| **Could** I open the window? | pristojnije |\n| **May** I come in? | najformalnije |\n\n*Could you help me?* je pristojna molba, a ne pitanje o prošlosti.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): English modal auxiliary verbs",
+              "url": "https://en.wikipedia.org/wiki/English_modal_auxiliary_verbs"
+            },
+            {
+              "naziv": "Wikipedia (en): Modal verb",
+              "url": "https://en.wikipedia.org/wiki/Modal_verb"
+            }
+          ]
+        },
+        {
+          "id": "obveza",
+          "naslov": "Obveza, zabrana i savjet",
+          "minuta": 8,
+          "sadrzaj": "## Must i have to\n\nOba znače obvezu, ali s malom razlikom:\n\n| | Značenje | Primjer |\n|---|---|---|\n| **must** | obveza koju osjeća govornik, pravila | *I must call my grandma.* *Passengers must wear seatbelts.* |\n| **have to** | vanjska obveza, okolnosti | *I have to wear a uniform at work.* |\n\nMust nema prošlo vrijeme: koristi se **had to**. *Yesterday I **had to** stay at home.*\n\n## Velika zamka: mustn't i don't have to\n\n==mustn't = ne smiješ (zabrana). don't have to = ne moraš (nije obvezno).==\n\n| Rečenica | Značenje |\n|---|---|\n| *You **mustn't** smoke here.* | Ovdje je zabranjeno pušiti. |\n| *You **don't have to** come.* | Ne moraš doći (ali možeš). |\n\n## Savjet: should\n\n*You **should** see a doctor.* (Trebao bi otići liječniku.)\n*You **shouldn't** eat so much sugar.*\n\n*Ought to* znači isto, ali je rjeđi: *You ought to apologise.*\n\nSavjet za prošlost (kajanje): **should have + 3. oblik**\n*I **should have studied** more.* (Trebao sam više učiti, a nisam.)\n\n## Pregled\n\n| Glagol | Značenje |\n|---|---|\n| must / have to | moraš |\n| mustn't | ne smiješ |\n| don't have to | ne moraš |\n| should | trebao bi |\n| can / may | smiješ |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): English modal auxiliary verbs",
+              "url": "https://en.wikipedia.org/wiki/English_modal_auxiliary_verbs"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je rečenica pravilna?",
+          "odgovori": [
+            "She cans dance.",
+            "She can to dance.",
+            "She can dance.",
+            "She can dances."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Modalni glagol + infinitiv bez to, bez -s."
+        },
+        {
+          "pitanje": "'You ___ wear a uniform, but you can if you want.'",
+          "odgovori": [
+            "mustn't",
+            "don't have to",
+            "must",
+            "can't"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Don't have to znači da nije obvezno."
+        },
+        {
+          "pitanje": "Koji je oblik must u prošlosti?",
+          "odgovori": [
+            "musted",
+            "had to",
+            "must have",
+            "should"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Obveza u prošlosti izražava se s had to."
+        },
+        {
+          "pitanje": "Koja je molba najformalnija?",
+          "odgovori": [
+            "Can I come in?",
+            "May I come in?",
+            "I come in?",
+            "Do I can come in?"
+          ],
+          "tocno": 1,
+          "objasnjenje": "May je najformalniji."
+        }
+      ]
+    },
+    {
+      "naslov": "Vjerojatnost",
+      "lekcije": [
+        {
+          "id": "vjerojatnost",
+          "naslov": "Koliko je nešto vjerojatno",
+          "minuta": 8,
+          "sadrzaj": "Modalni glagoli izražavaju i **koliko smo sigurni** da je nešto istina.\n\n| Sigurnost | Glagol | Primjer |\n|---|---|---|\n| gotovo sigurno da | **must** | *He's been working all day. He **must** be tired.* |\n| moguće | **may / might / could** | *She **might** be at home.* |\n| gotovo sigurno da ne | **can't** | *That **can't** be true!* |\n\n==Suprotno od \"must be\" (sigurno jest) je \"can't be\" (sigurno nije), a ne \"mustn't be\".==\n\n*Might* zvuči malo manje sigurno od *may*.\n\n## Zaključci o prošlosti\n\nModalni glagol + **have + 3. oblik**:\n\n| Oblik | Značenje | Primjer |\n|---|---|---|\n| **must have done** | sigurno je bilo | *The ground is wet. It **must have rained**.* |\n| **might / may have done** | možda je bilo | *She's late. She **might have missed** the bus.* |\n| **can't have done** | sigurno nije bilo | *He **can't have seen** me, he didn't wave.* |\n| **should have done** | trebalo je, a nije | *You **should have told** me.* |\n| **could have done** | moglo je, a nije | *You **could have been** hurt!* |\n\n## Česte greške\n\n| Krivo | Pravilno |\n|---|---|\n| *He must to go.* | *He **must go**.* |\n| *She mustn't be at home, the lights are off.* | *She **can't be** at home…* |\n| *I should studied.* | *I **should have studied**.* |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): English modal auxiliary verbs",
+              "url": "https://en.wikipedia.org/wiki/English_modal_auxiliary_verbs"
+            },
+            {
+              "naziv": "Wikipedia (en): Epistemic modality",
+              "url": "https://en.wikipedia.org/wiki/Epistemic_modality"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "'The lights are off. They ___ be at home.'",
+          "odgovori": [
+            "must",
+            "can't",
+            "should",
+            "have to"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sigurno nisu kod kuće: can't be."
+        },
+        {
+          "pitanje": "'She didn't answer. She ___ be asleep.' (moguće)",
+          "odgovori": [
+            "might",
+            "mustn't",
+            "can't",
+            "had to"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Might izražava mogućnost."
+        },
+        {
+          "pitanje": "'The street is wet. It ___ rained.'",
+          "odgovori": [
+            "must have",
+            "can't have",
+            "should",
+            "must"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Siguran zaključak o prošlosti: must have + 3. oblik."
+        },
+        {
+          "pitanje": "Kako se kaže 'Trebao sam ti reći'?",
+          "odgovori": [
+            "I should tell you.",
+            "I should have told you.",
+            "I must told you.",
+            "I had told you."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Should have + 3. oblik izražava kajanje."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
