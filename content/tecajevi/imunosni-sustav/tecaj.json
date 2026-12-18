@@ -1,0 +1,198 @@
+{
+  "tema": "imunosni-sustav",
+  "naslov": "Imunosni sustav i cjepiva",
+  "podnaslov": "Kako se tijelo brani od bakterija i virusa, kako radi imunosno pamćenje i zašto cjepiva djeluju.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Imunosni sustav zamišljaj kao vojsku s dvije linije: brzu \"policiju\" koja napada sve sumnjivo i specijalne postrojbe koje uče prepoznati točno određenog neprijatelja.",
+  "kljucneRijeci": [
+    "imunosni sustav",
+    "imunitet",
+    "imunološki sustav",
+    "cjepivo",
+    "cjepiva",
+    "protutijela",
+    "antitijela",
+    "limfociti",
+    "leukociti",
+    "bakterije",
+    "virusi",
+    "antibiotici",
+    "alergija",
+    "biologija",
+    "zarazne bolesti"
+  ],
+  "moduli": [
+    {
+      "naslov": "Obrana tijela",
+      "lekcije": [
+        {
+          "id": "nespecificna",
+          "naslov": "Prva linija obrane",
+          "minuta": 8,
+          "sadrzaj": "Tijelo je stalno izloženo **uzročnicima bolesti** (patogenima): bakterijama, virusima, gljivicama i parazitima. Imunosni sustav ima dvije razine obrane.\n\n## Nespecifična (prirođena) obrana\n\nDjeluje **odmah** i **jednako** protiv svih uljeza.\n\n**1. Barijere**\n\n- **koža**: neprobojan zid za većinu mikroorganizama\n- **sluznice** u nosu i dišnim putovima: sluz hvata čestice, a trepetljike ih izbacuju\n- **želučana kiselina** uništava mikroorganizme iz hrane\n- **suze i slina** sadrže enzim lizozim koji razgrađuje bakterije\n\n**2. Upala**\n\nKad uljez prođe barijeru, mjesto ozljede postane crveno, toplo, natečeno i bolno. ==Upala nije bolest nego obrana==: krvne žile se šire da bi do mjesta stiglo više bijelih krvnih stanica.\n\n**3. Fagociti**\n\nNeke bijele krvne stanice (**fagociti**) \"gutaju\" i probavljaju bakterije i ostatke stanica.\n\n**4. Vrućica**\n\nPovišena temperatura usporava razmnožavanje mnogih uzročnika i ubrzava rad imunosnih stanica.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Imunosni sustav",
+              "url": "https://hr.wikipedia.org/wiki/Imunosni_sustav"
+            },
+            {
+              "naziv": "Wikipedia (en): Immune system",
+              "url": "https://en.wikipedia.org/wiki/Immune_system"
+            }
+          ]
+        },
+        {
+          "id": "specificna",
+          "naslov": "Specifična obrana i pamćenje",
+          "minuta": 9,
+          "sadrzaj": "## Specifična (stečena) obrana\n\nDjeluje **sporije** (prvi put nekoliko dana), ali **precizno**: prepoznaje točno određenog uzročnika.\n\nGlavni igrači su **limfociti**, posebna vrsta bijelih krvnih stanica:\n\n| Stanice | Što rade |\n|---|---|\n| **B-limfociti** | stvaraju **protutijela** |\n| **T-limfociti** | uništavaju zaražene stanice i usmjeravaju obranu |\n\n## Antigeni i protutijela\n\n**Antigen** je molekula na površini uzročnika po kojoj ga tijelo prepoznaje kao strano. ==Protutijela se vežu točno na određeni antigen, kao ključ u bravu==, i označe uljeza za uništenje.\n\n## Imunosno pamćenje\n\nNakon preboljele bolesti u tijelu ostaju **memorijske stanice**. Kad isti uzročnik ponovno napadne, one ga odmah prepoznaju i obrana je brza i snažna, često prije nego što se pojave simptomi.\n\nZato mnoge bolesti, poput vodenih kozica, obično preboliš samo jednom.\n\n## Zašto se gripa vraća?\n\nVirus gripe brzo **mutira**, mijenja svoje antigene, pa ga memorijske stanice više ne prepoznaju. Zato se cjepivo protiv gripe mijenja svake godine.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Immune system",
+              "url": "https://en.wikipedia.org/wiki/Immune_system"
+            },
+            {
+              "naziv": "Wikipedia (en): Antibody",
+              "url": "https://en.wikipedia.org/wiki/Antibody"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je prva linija obrane tijela?",
+          "odgovori": [
+            "Protutijela",
+            "Koža i sluznice",
+            "T-limfociti",
+            "Cjepiva"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Barijere sprječavaju ulazak uzročnika."
+        },
+        {
+          "pitanje": "Koje stanice stvaraju protutijela?",
+          "odgovori": [
+            "Eritrociti",
+            "B-limfociti",
+            "Trombociti",
+            "Fagociti"
+          ],
+          "tocno": 1,
+          "objasnjenje": "B-limfociti proizvode protutijela."
+        },
+        {
+          "pitanje": "Zašto vodene kozice obično preboliš samo jednom?",
+          "odgovori": [
+            "Virus nestane",
+            "Memorijske stanice ga pamte",
+            "Koža postane deblja",
+            "Zbog antibiotika"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Imunosno pamćenje omogućuje brzu obranu."
+        },
+        {
+          "pitanje": "Što je upala?",
+          "odgovori": [
+            "Bolest",
+            "Obrambena reakcija tijela",
+            "Alergija",
+            "Vrsta virusa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Upala dovodi imunosne stanice na mjesto ozljede."
+        }
+      ]
+    },
+    {
+      "naslov": "Cjepiva i lijekovi",
+      "lekcije": [
+        {
+          "id": "cjepiva",
+          "naslov": "Kako djeluju cjepiva",
+          "minuta": 8,
+          "sadrzaj": "**Cjepivo** \"uči\" imunosni sustav da prepozna uzročnika **bez da se razboliš**.\n\n## Kako radi\n\nCjepivo sadrži:\n\n- oslabljeni ili mrtvi uzročnik, ili\n- samo njegov dio (npr. protein s površine), ili\n- uputu (mRNA) prema kojoj stanice same nakratko stvore taj protein\n\nImunosni sustav reagira kao da je pravi napad i stvara **protutijela i memorijske stanice**. ==Kad kasnije naiđe pravi uzročnik, tijelo je spremno.==\n\n## Kolektivni imunitet\n\nKad je cijepljen dovoljan dio stanovništva, uzročnik se teško širi. Tako su zaštićeni i oni koji se ne mogu cijepiti: novorođenčad, bolesni, starije osobe.\n\n## Uspjesi\n\n- **velike boginje** potpuno su iskorijenjene (1980.)\n- dječja paraliza nestala je iz većine svijeta\n- ospice, tetanus, difterija i hripavac postali su rijetki gdje je procijepljenost visoka\n\n## Nuspojave\n\nNajčešće su blage i kratke: bol na mjestu uboda, umor, blago povišena temperatura. To je znak da imunosni sustav radi. Ozbiljne nuspojave su vrlo rijetke, a cjepiva se prije i nakon odobrenja pomno prate.\n\n> Kad procijepljenost padne, bolesti se vraćaju. Ospice su u posljednjih desetak godina ponovno izbijale u nekoliko europskih zemalja.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Vaccine",
+              "url": "https://en.wikipedia.org/wiki/Vaccine"
+            },
+            {
+              "naziv": "Wikipedia (en): Herd immunity",
+              "url": "https://en.wikipedia.org/wiki/Herd_immunity"
+            }
+          ]
+        },
+        {
+          "id": "antibiotici",
+          "naslov": "Antibiotici, alergije i autoimune bolesti",
+          "minuta": 8,
+          "sadrzaj": "## Antibiotici\n\n**Antibiotici** su lijekovi koji ubijaju **bakterije** ili ih sprječavaju da se razmnožavaju. Prvi antibiotik, **penicilin**, otkrio je Alexander Fleming 1928.\n\n==Antibiotici NE djeluju na viruse.== Prehlada, gripa i većina upala grla uzrokovani su virusima, pa im antibiotik ne pomaže.\n\nNepotrebno i nepravilno uzimanje antibiotika potiče nastanak **otpornih bakterija**. Zato:\n\n- uzimaj antibiotik samo kad ga propiše liječnik\n- popij ga točno onoliko dana koliko je propisano\n- ne uzimaj ostatke starih antibiotika i ne dijeli ih s drugima\n\n## Kad imunosni sustav pogriješi\n\n**Alergija** je pretjerana reakcija na bezopasne tvari (pelud, grinje, orašaste plodove, ubod pčele). Najteži oblik je **anafilaktički šok**, kad je hitno potrebna pomoć i lijek (adrenalin).\n\n**Autoimune bolesti** nastaju kad imunosni sustav napada vlastite stanice. Primjeri su šećerna bolest tipa 1, celijakija i multipla skleroza.\n\n## Kako pomoći imunosnom sustavu\n\n- dovoljno sna\n- raznolika prehrana s voćem i povrćem\n- redovita tjelesna aktivnost\n- pranje ruku\n- cijepljenje prema kalendaru",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Antibiotic",
+              "url": "https://en.wikipedia.org/wiki/Antibiotic"
+            },
+            {
+              "naziv": "Wikipedia (en): Allergy",
+              "url": "https://en.wikipedia.org/wiki/Allergy"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što sadrži cjepivo?",
+          "odgovori": [
+            "Antibiotik",
+            "Oslabljeni uzročnik, njegov dio ili uputu za njegov protein",
+            "Protutijela iz životinja",
+            "Vitamine"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Cjepivo potiče tijelo da samo stvori obranu."
+        },
+        {
+          "pitanje": "Pomaže li antibiotik kod prehlade?",
+          "odgovori": [
+            "Da, uvijek",
+            "Ne, prehladu uzrokuju virusi",
+            "Samo ako je jak",
+            "Samo djeci"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Antibiotici djeluju samo na bakterije."
+        },
+        {
+          "pitanje": "Što je kolektivni imunitet?",
+          "odgovori": [
+            "Kad su svi bolesni",
+            "Kad je dovoljno ljudi zaštićeno pa se bolest teško širi",
+            "Imunitet životinja",
+            "Vrsta cjepiva"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Štiti i one koji se ne mogu cijepiti."
+        },
+        {
+          "pitanje": "Što je alergija?",
+          "odgovori": [
+            "Infekcija",
+            "Pretjerana reakcija na bezopasnu tvar",
+            "Vrsta cjepiva",
+            "Nedostatak vitamina"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Imunosni sustav reagira na nešto bezopasno."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
