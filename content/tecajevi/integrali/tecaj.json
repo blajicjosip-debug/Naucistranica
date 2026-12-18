@@ -1,0 +1,194 @@
+{
+  "tema": "integrali",
+  "naslov": "Integrali",
+  "podnaslov": "Neodređeni i određeni integral, osnovna tablica, supstitucija i računanje površina.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 5,
+  "napomena": "Integral je obrnuto deriviranje, pa prvo moraš dobro znati derivacije (tečaj Derivacije). Svaki rezultat provjeri deriviranjem: moraš dobiti funkciju koju si integrirao.",
+  "kljucneRijeci": [
+    "integral",
+    "integrali",
+    "integriranje",
+    "neodredeni integral",
+    "neodređeni integral",
+    "odredeni integral",
+    "određeni integral",
+    "primitivna funkcija",
+    "povrsina ispod grafa",
+    "površina ispod grafa",
+    "newton-leibniz",
+    "supstitucija",
+    "matematika",
+    "analiza",
+    "fakultet"
+  ],
+  "moduli": [
+    {
+      "naslov": "Neodređeni integral",
+      "lekcije": [
+        {
+          "id": "primitivna",
+          "naslov": "Primitivna funkcija",
+          "minuta": 9,
+          "sadrzaj": "Deriviranje odgovara na pitanje: \"Kolika je brzina promjene?\" Integriranje ide **unatrag**: ==znamo derivaciju, a tražimo funkciju od koje je nastala.==\n\n## Primitivna funkcija\n\nF je **primitivna funkcija** od f ako je **F′(x) = f(x)**.\n\nPrimjer: za f(x) = 2x primitivna funkcija je F(x) = x², jer je (x²)′ = 2x.\n\nAli i x² + 5, x² − 3 imaju derivaciju 2x, jer konstanta ima derivaciju nula. Zato pišemo:\n\n> **∫ 2x dx = x² + C**\n\n- **∫** je znak integrala\n- **dx** kaže po kojoj varijabli integriramo\n- **C** je **konstanta integracije**, bilo koji broj\n\nTo se zove **neodređeni integral**: skup svih primitivnih funkcija.\n\n## Provjera\n\nUvijek možeš provjeriti rezultat deriviranjem:\n\n∫ 3x² dx = x³ + C. Provjera: (x³ + C)′ = 3x² ✓\n\n> Konstantu C ne zaboravi! Bez nje odgovor u neodređenom integralu nije potpun.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Integral",
+              "url": "https://hr.wikipedia.org/wiki/Integral"
+            },
+            {
+              "naziv": "Wikipedia (en): Integral",
+              "url": "https://en.wikipedia.org/wiki/Integral"
+            }
+          ]
+        },
+        {
+          "id": "tablica",
+          "naslov": "Tablica i pravila",
+          "minuta": 10,
+          "sadrzaj": "## Osnovna tablica\n\n| f(x) | ∫ f(x) dx |\n|---|---|\n| k (konstanta) | kx + C |\n| xⁿ (n ≠ −1) | xⁿ⁺¹ / (n + 1) + C |\n| 1/x | ln\\|x\\| + C |\n| eˣ | eˣ + C |\n| sin x | −cos x + C |\n| cos x | sin x + C |\n\n## Pravilo za potencije\n\n==Eksponent povećaj za jedan i podijeli s novim eksponentom.== Točno obrnuto od deriviranja.\n\n- ∫ x³ dx = x⁴/4 + C\n- ∫ x dx = x²/2 + C\n- ∫ √x dx = ∫ x^(1/2) dx = x^(3/2) / (3/2) + C = (2/3)x√x + C\n- ∫ 1/x² dx = ∫ x⁻² dx = x⁻¹ / (−1) + C = −1/x + C\n\n## Pravila\n\n- **konstanta izlazi ispred:** ∫ k · f(x) dx = k · ∫ f(x) dx\n- **zbroj se integrira član po član:** ∫ (f + g) dx = ∫ f dx + ∫ g dx\n\n**Primjer:**\n\n∫ (6x² − 4x + 5) dx = 6 · x³/3 − 4 · x²/2 + 5x + C = **2x³ − 2x² + 5x + C**\n\nProvjera: (2x³ − 2x² + 5x)′ = 6x² − 4x + 5 ✓\n\n> Za umnožak i kvocijent NE postoji jednostavno pravilo kao kod derivacija. ∫ f · g dx nije (∫f) · (∫g).",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Integral",
+              "url": "https://en.wikipedia.org/wiki/Integral"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je ∫ x⁴ dx?",
+          "odgovori": [
+            "4x³ + C",
+            "x⁵/5 + C",
+            "x⁵ + C",
+            "5x⁵ + C"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Eksponent + 1, podijeli s novim eksponentom."
+        },
+        {
+          "pitanje": "Koliko je ∫ cos x dx?",
+          "odgovori": [
+            "−sin x + C",
+            "sin x + C",
+            "cos x + C",
+            "−cos x + C"
+          ],
+          "tocno": 1,
+          "objasnjenje": "(sin x)′ = cos x."
+        },
+        {
+          "pitanje": "Koliko je ∫ (4x + 3) dx?",
+          "odgovori": [
+            "4 + C",
+            "2x² + 3x + C",
+            "4x² + 3x + C",
+            "2x² + C"
+          ],
+          "tocno": 1,
+          "objasnjenje": "4 · x²/2 + 3x + C."
+        },
+        {
+          "pitanje": "Zašto se piše + C?",
+          "odgovori": [
+            "Zbog tradicije",
+            "Jer konstanta ima derivaciju nula, pa ima beskonačno primitivnih funkcija",
+            "Jer je C jednak 1",
+            "Samo kod određenog integrala"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sve funkcije koje se razlikuju za konstantu imaju istu derivaciju."
+        }
+      ]
+    },
+    {
+      "naslov": "Određeni integral",
+      "lekcije": [
+        {
+          "id": "odredeni",
+          "naslov": "Newton-Leibnizova formula",
+          "minuta": 10,
+          "sadrzaj": "**Određeni integral** funkcije f od a do b:\n\n> **∫ₐᵇ f(x) dx = F(b) − F(a)**\n\ngdje je F bilo koja primitivna funkcija od f. To je **Newton-Leibnizova formula**, jedan od najvažnijih rezultata matematike.\n\n==Rezultat određenog integrala je broj, a ne funkcija.== Konstanta C se pokrati, pa je ne pišemo.\n\n## Primjer 1\n\n∫₀² x² dx\n\n1. Primitivna funkcija: F(x) = x³/3\n2. F(2) − F(0) = 8/3 − 0 = **8/3**\n\n## Primjer 2\n\n∫₁³ (2x + 1) dx\n\n1. F(x) = x² + x\n2. F(3) − F(1) = (9 + 3) − (1 + 1) = 12 − 2 = **10**\n\n## Primjer 3\n\n∫₀^π sin x dx\n\n1. F(x) = −cos x\n2. −cos π − (−cos 0) = −(−1) + 1 = **2**\n\n## Zapis\n\nČesto se piše s uglatim zagradama:\n\n∫₀² x² dx = [x³/3]₀² = 8/3 − 0 = 8/3\n\n## Svojstva\n\n- ∫ₐᵃ f(x) dx = 0\n- zamjena granica mijenja predznak: ∫ᵦᵃ = −∫ₐᵇ",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Integral",
+              "url": "https://hr.wikipedia.org/wiki/Integral"
+            },
+            {
+              "naziv": "Wikipedia (en): Fundamental theorem of calculus",
+              "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus"
+            }
+          ]
+        },
+        {
+          "id": "povrsina",
+          "naslov": "Površina ispod grafa",
+          "minuta": 10,
+          "sadrzaj": "Geometrijski, određeni integral pozitivne funkcije jednak je **površini** između grafa i osi x, od a do b.\n\n## Primjer\n\nPovršina ispod parabole y = x² od 0 do 2 je ∫₀² x² dx = **8/3 ≈ 2,67**.\n\n## Pazi na predznak\n\nKad je funkcija **ispod** osi x, integral je **negativan**. ∫₀^(2π) sin x dx = 0, jer se pozitivni i negativni dio ponište.\n\n==Za površinu dijelove ispod osi x uzmi s apsolutnom vrijednošću.== Površina ispod sinusa od 0 do 2π je 2 + 2 = **4**.\n\n## Površina između dviju krivulja\n\n> **P = ∫ₐᵇ (gornja − donja) dx**\n\n**Primjer:** površina između y = x i y = x² na [0, 1].\n\n1. Sjecišta: x = x², pa je x = 0 ili x = 1\n2. Na [0, 1] je x ≥ x², pa je y = x gornja\n3. P = ∫₀¹ (x − x²) dx = [x²/2 − x³/3]₀¹ = 1/2 − 1/3 = **1/6**\n\n## Supstitucija (ukratko)\n\nKad u integralu vidiš funkciju i njezinu derivaciju, uvedi novu varijablu.\n\n∫ 2x(x² + 1)³ dx: neka je t = x² + 1, onda je dt = 2x dx, pa je\n\n∫ t³ dt = t⁴/4 + C = **(x² + 1)⁴ / 4 + C**\n\n> Integrali se koriste za put iz brzine, rad iz sile, volumene tijela, vjerojatnosti u statistici i još puno toga.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Integral",
+              "url": "https://en.wikipedia.org/wiki/Integral"
+            },
+            {
+              "naziv": "Wikipedia (en): Integration by substitution",
+              "url": "https://en.wikipedia.org/wiki/Integration_by_substitution"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je ∫₀¹ 3x² dx?",
+          "odgovori": [
+            "1",
+            "3",
+            "x³",
+            "0"
+          ],
+          "tocno": 0,
+          "objasnjenje": "[x³]₀¹ = 1 − 0 = 1."
+        },
+        {
+          "pitanje": "Koliko je ∫₁² 2x dx?",
+          "odgovori": [
+            "2",
+            "3",
+            "4",
+            "1"
+          ],
+          "tocno": 1,
+          "objasnjenje": "[x²]₁² = 4 − 1 = 3."
+        },
+        {
+          "pitanje": "Što je rezultat određenog integrala?",
+          "odgovori": [
+            "Funkcija",
+            "Broj",
+            "Skup funkcija",
+            "Derivacija"
+          ],
+          "tocno": 1,
+          "objasnjenje": "F(b) − F(a) je broj."
+        },
+        {
+          "pitanje": "Kolika je površina između y = x i y = x² na [0, 1]?",
+          "odgovori": [
+            "1/2",
+            "1/3",
+            "1/6",
+            "1"
+          ],
+          "tocno": 2,
+          "objasnjenje": "∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
