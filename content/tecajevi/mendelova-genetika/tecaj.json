@@ -1,0 +1,250 @@
+{
+  "tema": "mendelova-genetika",
+  "naslov": "Mendelova genetika",
+  "podnaslov": "Geni, aleli i križanja: kako se osobine nasljeđuju i kako riješiti genetički zadatak.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Genetika je zapravo vjerojatnost. Za svaki zadatak nacrtaj Punnettov kvadrat, čak i kad misliš da znaš rješenje napamet.",
+  "kljucneRijeci": [
+    "genetika",
+    "mendel",
+    "mendelova pravila",
+    "mendelovi zakoni",
+    "gen",
+    "alel",
+    "dominantno",
+    "recesivno",
+    "krizanje",
+    "križanje",
+    "punnett",
+    "fenotip",
+    "genotip",
+    "biologija",
+    "krvne grupe"
+  ],
+  "moduli": [
+    {
+      "naslov": "Osnovni pojmovi",
+      "lekcije": [
+        {
+          "id": "pojmovi",
+          "naslov": "Gen, alel, genotip, fenotip",
+          "minuta": 9,
+          "sadrzaj": "Prije križanja treba razjasniti nekoliko riječi koje se stalno ponavljaju.\n\n| Pojam | Značenje | Primjer |\n|---|---|---|\n| **gen** | dio DNK koji određuje neku osobinu | gen za boju cvijeta |\n| **alel** | inačica gena | ljubičasti ili bijeli |\n| **genotip** | koje alele organizam ima | Aa |\n| **fenotip** | kako organizam izgleda | ljubičast cvijet |\n\n## Dva alela za svaki gen\n\nSvaki organizam od svake osobine ima **dva alela**: jedan od majke, jedan od oca.\n\n- **AA**: dva ista alela, **homozigot** (dominantni)\n- **aa**: dva ista alela, homozigot (recesivni)\n- **Aa**: dva različita alela, **heterozigot**\n\n## Dominantno i recesivno\n\n==Dominantni alel (veliko slovo) prekrije recesivni (malo slovo). Recesivna osobina vidi se samo kad organizam ima dva recesivna alela.==\n\nKod graška je ljubičasta boja (A) dominantna nad bijelom (a):\n\n| Genotip | Fenotip |\n|---|---|\n| AA | ljubičast |\n| Aa | ljubičast |\n| aa | bijel |\n\n> Fenotip ne otkriva uvijek genotip: ljubičast cvijet može biti AA ili Aa.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Mendelian inheritance",
+              "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance"
+            },
+            {
+              "naziv": "Wikipedia (en): Allele",
+              "url": "https://en.wikipedia.org/wiki/Allele"
+            }
+          ]
+        },
+        {
+          "id": "mendel",
+          "naslov": "Mendel i njegov grašak",
+          "minuta": 7,
+          "sadrzaj": "**Gregor Mendel** (1822. – 1884.) bio je redovnik iz Brna koji je u samostanskom vrtu godinama križao grašak i brojao potomke. Tako je otkrio pravila nasljeđivanja, mnogo prije nego što se znalo za DNK.\n\n## Zašto grašak?\n\n- brzo raste i ima puno potomaka\n- ima jasno različite osobine (žuto ili zeleno sjeme, visoka ili niska biljka)\n- lako se kontrolira tko se s kim oprašuje\n\n## Mendelova pravila\n\n**1. Pravilo uniformnosti:** križaš li dva različita homozigota (AA × aa), ==svi potomci u prvoj generaciji (F₁) izgledaju isto== (svi Aa, ljubičasti).\n\n**2. Pravilo segregacije (razdvajanja):** pri stvaranju spolnih stanica dva alela se razdvoje, pa svaka gameta nosi samo jedan alel.\n\n**3. Pravilo neovisnog nasljeđivanja:** aleli različitih gena nasljeđuju se neovisno jedni o drugima (vrijedi za gene na različitim kromosomima).\n\n> Mendelov rad bio je zanemaren više od 30 godina. Tek oko 1900. godine znanstvenici su ga ponovno otkrili i shvatili koliko je važan.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Gregor Mendel",
+              "url": "https://hr.wikipedia.org/wiki/Gregor_Mendel"
+            },
+            {
+              "naziv": "Wikipedia (en): Mendelian inheritance",
+              "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kako se zove organizam s genotipom Aa?",
+          "odgovori": [
+            "Homozigot",
+            "Heterozigot",
+            "Recesivac",
+            "Mutant"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Dva različita alela: heterozigot."
+        },
+        {
+          "pitanje": "Koji genotip daje recesivni fenotip?",
+          "odgovori": [
+            "AA",
+            "Aa",
+            "aa",
+            "aA"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Recesivna osobina vidi se samo kad su oba alela recesivna."
+        },
+        {
+          "pitanje": "Što je fenotip?",
+          "odgovori": [
+            "Popis alela",
+            "Izgled, vidljiva osobina organizma",
+            "Broj kromosoma",
+            "Vrsta DNK"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Fenotip je ono kako organizam izgleda, a genotip su njegovi aleli."
+        }
+      ]
+    },
+    {
+      "naslov": "Križanja",
+      "lekcije": [
+        {
+          "id": "punnett",
+          "naslov": "Punnettov kvadrat",
+          "minuta": 10,
+          "sadrzaj": "**Punnettov kvadrat** je tablica koja pokazuje sve moguće kombinacije alela potomaka.\n\n## Postupak\n\n1. Napiši genotipe roditelja.\n2. Odvoji gamete: Aa daje gamete **A** i **a**.\n3. Gamete jednog roditelja stavi gore, drugog lijevo.\n4. Popuni polja.\n\n## Križanje Aa × Aa\n\n| | **A** | **a** |\n|---|---|---|\n| **A** | AA | Aa |\n| **a** | Aa | aa |\n\n**Rezultat:**\n- genotipovi: AA : Aa : aa = **1 : 2 : 1**\n- fenotipovi: ljubičasti : bijeli = **3 : 1**\n\n==Omjer 3 : 1 je \"potpis\" križanja dvaju heterozigota.== Vjerojatnost bijelog potomka je 1/4 (25 %).\n\n## Križanje Aa × aa\n\n| | **A** | **a** |\n|---|---|---|\n| **a** | Aa | aa |\n| **a** | Aa | aa |\n\nRezultat: Aa : aa = **1 : 1** (50 % ljubičastih, 50 % bijelih).\n\n## Povratno križanje\n\nKako saznati je li ljubičasta biljka AA ili Aa? Križaj je s **aa**:\n\n- svi potomci ljubičasti → biljka je bila **AA**\n- pola potomaka bijelo → biljka je bila **Aa**\n\n> Omjeri su vjerojatnosti, ne jamstva. Par heterozigota može imati četvero djece i sva četiri mogu biti aa, samo je to malo vjerojatno.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Mendelian inheritance",
+              "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance"
+            },
+            {
+              "naziv": "Wikipedia (en): Punnett square",
+              "url": "https://en.wikipedia.org/wiki/Punnett_square"
+            }
+          ]
+        },
+        {
+          "id": "dihibrid",
+          "naslov": "Dvije osobine istovremeno",
+          "minuta": 9,
+          "sadrzaj": "Kad pratimo dvije osobine, npr. boju sjemena (**A** žuto, a zeleno) i oblik (**B** okruglo, b naborano), govorimo o **dihibridnom križanju**.\n\n## Gamete\n\nRoditelj **AaBb** daje četiri vrste gameta: **AB, Ab, aB, ab**.\n\n## Križanje AaBb × AaBb\n\nKvadrat ima 4 × 4 = 16 polja. Rezultat po fenotipovima:\n\n| Fenotip | Omjer |\n|---|---|\n| žuto, okruglo | 9 |\n| žuto, naborano | 3 |\n| zeleno, okruglo | 3 |\n| zeleno, naborano | 1 |\n\n==Omjer 9 : 3 : 3 : 1 je \"potpis\" dihibridnog križanja dvaju dvostrukih heterozigota.==\n\n## Prečac bez velikog kvadrata\n\nZbog neovisnog nasljeđivanja vjerojatnosti se **množe**:\n\n- vjerojatnost zelenog (aa) iz Aa × Aa = 1/4\n- vjerojatnost naboranog (bb) iz Bb × Bb = 1/4\n- vjerojatnost zelenog I naboranog = 1/4 · 1/4 = **1/16** ✓\n\n> Taj prečac štedi puno vremena na ispitu. Za tri osobine kvadrat bi imao 64 polja, a množenje traje 10 sekundi.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Mendelian inheritance",
+              "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je omjer fenotipova kod križanja Aa × Aa?",
+          "odgovori": [
+            "1 : 1",
+            "3 : 1",
+            "1 : 2 : 1",
+            "9 : 3 : 3 : 1"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Tri dominantna fenotipa (AA, Aa, Aa) na jedan recesivni (aa)."
+        },
+        {
+          "pitanje": "Kolika je vjerojatnost potomka aa iz križanja Aa × aa?",
+          "odgovori": [
+            "25 %",
+            "50 %",
+            "75 %",
+            "0 %"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Polovica potomaka je Aa, a polovica aa."
+        },
+        {
+          "pitanje": "Koliko različitih gameta daje jedinka AaBb?",
+          "odgovori": [
+            "2",
+            "3",
+            "4",
+            "16"
+          ],
+          "tocno": 2,
+          "objasnjenje": "AB, Ab, aB i ab."
+        },
+        {
+          "pitanje": "Kolika je vjerojatnost aabb iz AaBb × AaBb?",
+          "odgovori": [
+            "1/4",
+            "1/8",
+            "1/16",
+            "9/16"
+          ],
+          "tocno": 2,
+          "objasnjenje": "1/4 · 1/4 = 1/16."
+        }
+      ]
+    },
+    {
+      "naslov": "Čovjek",
+      "lekcije": [
+        {
+          "id": "krvne",
+          "naslov": "Krvne grupe i spolno vezano nasljeđivanje",
+          "minuta": 11,
+          "sadrzaj": "Nisu sve osobine jednostavne kao Mendelov grašak.\n\n## Krvne grupe: tri alela\n\nGen za krvnu grupu ima tri alela: **Iᴬ**, **Iᴮ** i **i**.\n\n- Iᴬ i Iᴮ su dominantni nad i\n- Iᴬ i Iᴮ su međusobno **kodominantni**: ==kad su oba prisutna, oba se izraze (krvna grupa AB)==\n\n| Genotip | Krvna grupa |\n|---|---|\n| IᴬIᴬ ili Iᴬi | A |\n| IᴮIᴮ ili Iᴮi | B |\n| IᴬIᴮ | AB |\n| ii | 0 |\n\n**Primjer:** roditelji su A (Iᴬi) i B (Iᴮi). Dijete može imati **svaku** krvnu grupu: AB, A, B ili 0, svaku s vjerojatnošću 1/4.\n\n## Spolno vezano nasljeđivanje\n\nŽene imaju spolne kromosome **XX**, a muškarci **XY**. Neki geni nalaze se samo na X kromosomu, npr. za **daltonizam** i **hemofiliju**. Ti su aleli recesivni.\n\n- žena treba **dva** recesivna alela da bi bila daltonist (XᵈXᵈ)\n- muškarcu je dovoljan **jedan** jer ima samo jedan X (XᵈY)\n\nZato su daltonizam i hemofilija **puno češći kod muškaraca**.\n\nŽena XᴰXᵈ vidi normalno, ali je **prenositeljica**: polovica njenih sinova bit će daltonisti (ako je otac zdrav).\n\n> Sin nasljeđuje X kromosom uvijek od majke, a Y od oca. Zato otac daltonist ne može bolest prenijeti na sina.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): ABO blood group system",
+              "url": "https://en.wikipedia.org/wiki/ABO_blood_group_system"
+            },
+            {
+              "naziv": "Wikipedia (en): Sex linkage",
+              "url": "https://en.wikipedia.org/wiki/Sex_linkage"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koju krvnu grupu ima osoba s genotipom IᴬIᴮ?",
+          "odgovori": [
+            "A",
+            "B",
+            "AB",
+            "0"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Iᴬ i Iᴮ su kodominantni, oba se izraze."
+        },
+        {
+          "pitanje": "Roditelji su oboje krvne grupe 0. Koju grupu može imati dijete?",
+          "odgovori": [
+            "Samo 0",
+            "A ili 0",
+            "Bilo koju",
+            "AB"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Oba roditelja su ii, pa i dijete može biti samo ii."
+        },
+        {
+          "pitanje": "Zašto je daltonizam češći kod muškaraca?",
+          "odgovori": [
+            "Imaju više gena",
+            "Imaju samo jedan X kromosom",
+            "Recesivan je samo kod žena",
+            "Nasljeđuje se po ocu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Muškarcu je dovoljan jedan recesivni alel na jedinom X kromosomu."
+        },
+        {
+          "pitanje": "Od koga sin nasljeđuje X kromosom?",
+          "odgovori": [
+            "Od oca",
+            "Od majke",
+            "Od oba roditelja",
+            "Ovisi o slučaju"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sin od oca dobiva Y, a od majke X."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
