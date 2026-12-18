@@ -1,0 +1,185 @@
+{
+  "tema": "razlomci",
+  "naslov": "Razlomci",
+  "podnaslov": "Što je razlomak, skraćivanje i proširivanje te zbrajanje, oduzimanje, množenje i dijeljenje razlomaka.",
+  "kategorija": "Matematika",
+  "za": [
+    "osnovna škola"
+  ],
+  "minDana": 3,
+  "napomena": "Razlomke zamišljaj kao komade pizze. Kad ti nešto nije jasno, nacrtaj krug i podijeli ga.",
+  "kljucneRijeci": [
+    "razlomci",
+    "razlomak",
+    "brojnik",
+    "nazivnik",
+    "skracivanje",
+    "skraćivanje",
+    "prosirivanje",
+    "proširivanje",
+    "zajednicki nazivnik",
+    "zajednički nazivnik",
+    "mjesoviti broj",
+    "mješoviti broj",
+    "matematika",
+    "5. razred",
+    "6. razred"
+  ],
+  "moduli": [
+    {
+      "naslov": "Što je razlomak",
+      "lekcije": [
+        {
+          "id": "pojam",
+          "naslov": "Brojnik i nazivnik",
+          "minuta": 7,
+          "sadrzaj": "**Razlomak** pokazuje dio cjeline.\n\n> **3/4**: tri četvrtine\n\n- **nazivnik** (dolje, 4): na koliko jednakih dijelova je cjelina podijeljena\n- **brojnik** (gore, 3): koliko takvih dijelova uzimamo\n\nPizza je izrezana na 4 jednaka komada i pojeo si 3: pojeo si 3/4 pizze.\n\n==Razlomačka crta znači dijeljenje.== 3/4 = 3 : 4 = 0,75\n\n## Vrste razlomaka\n\n| Vrsta | Primjer | Značenje |\n|---|---|---|\n| pravi | 3/4 | manji od 1 (brojnik < nazivnik) |\n| nepravi | 7/4 | veći od 1 (brojnik > nazivnik) |\n| jednak jedinici | 4/4 | cijela pizza |\n\n## Mješoviti broj\n\nNepravi razlomak može se zapisati kao **mješoviti broj**:\n\n7/4 = 1 cijela i 3/4 = **1 3/4**\n\nPostupak: 7 : 4 = 1, ostatak 3. Ostatak ide u brojnik.\n\nObrnuto: 2 1/3 = (2 · 3 + 1)/3 = **7/3**\n\n> Nazivnik nikad ne smije biti 0, jer se nulom ne može dijeliti.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Razlomak",
+              "url": "https://hr.wikipedia.org/wiki/Razlomak"
+            },
+            {
+              "naziv": "Wikipedia (en): Fraction",
+              "url": "https://en.wikipedia.org/wiki/Fraction"
+            }
+          ]
+        },
+        {
+          "id": "skracivanje",
+          "naslov": "Skraćivanje i proširivanje",
+          "minuta": 8,
+          "sadrzaj": "Isti dio cjeline može se zapisati na više načina: 1/2 = 2/4 = 4/8. Pola pizze je pola pizze, bez obzira na koliko je komada izrezana.\n\n## Proširivanje\n\n==Brojnik i nazivnik pomnožiš istim brojem (različitim od nule).==\n\n3/4 = (3 · 5)/(4 · 5) = 15/20\n\n## Skraćivanje\n\nBrojnik i nazivnik **podijeliš** istim brojem.\n\n12/18: oba su djeljiva sa 6 → 12/18 = **2/3**\n\nRazlomak je **do kraja skraćen** kad brojnik i nazivnik više nemaju zajedničkog djelitelja osim 1.\n\n## Najbrži način\n\nPodijeli brojnik i nazivnik njihovim **najvećim zajedničkim djeliteljem** (NZD). Ako ga ne vidiš odmah, skraćuj postupno: prvo s 2, pa s 3, pa s 5…\n\n24/36 → (:2) 12/18 → (:2) 6/9 → (:3) **2/3**\n\n## Uspoređivanje razlomaka\n\n- isti nazivnik: veći je onaj s većim brojnikom. 5/8 > 3/8\n- isti brojnik: veći je onaj s **manjim** nazivnikom. 1/3 > 1/5 (trećina pizze veća je od petine)\n- inače: proširi na zajednički nazivnik ili pretvori u decimalni broj\n\n> Rezultat zadatka uvijek skrati do kraja. Odgovor 6/9 nije pogrešan, ali se očekuje 2/3.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Razlomak",
+              "url": "https://hr.wikipedia.org/wiki/Razlomak"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji razlomak je do kraja skraćen oblik od 15/25?",
+          "odgovori": [
+            "5/15",
+            "3/5",
+            "1/5",
+            "15/25"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Podijeli sa 5: 3/5."
+        },
+        {
+          "pitanje": "Koliko je 11/4 kao mješoviti broj?",
+          "odgovori": [
+            "2 3/4",
+            "2 1/4",
+            "3 1/4",
+            "1 7/4"
+          ],
+          "tocno": 0,
+          "objasnjenje": "11 : 4 = 2, ostatak 3."
+        },
+        {
+          "pitanje": "Koji je razlomak veći: 2/7 ili 2/9?",
+          "odgovori": [
+            "2/7",
+            "2/9",
+            "Jednaki su",
+            "Ne može se usporediti"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Isti brojnik: veći je onaj s manjim nazivnikom."
+        },
+        {
+          "pitanje": "Što pokazuje nazivnik?",
+          "odgovori": [
+            "Koliko dijelova uzimamo",
+            "Na koliko je dijelova cjelina podijeljena",
+            "Rezultat dijeljenja",
+            "Ništa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Nazivnik kaže na koliko je jednakih dijelova cjelina podijeljena."
+        }
+      ]
+    },
+    {
+      "naslov": "Računanje",
+      "lekcije": [
+        {
+          "id": "zbrajanje",
+          "naslov": "Zbrajanje i oduzimanje",
+          "minuta": 9,
+          "sadrzaj": "## Isti nazivnik\n\n==Zbroji (ili oduzmi) brojnike, a nazivnik ostavi isti.==\n\n5/8 + 3/8 = 8/8 = **1**\n\n7/9 − 4/9 = 3/9 = **1/3**\n\nČesta greška: 1/4 + 1/4 = 2/8. **Netočno!** Dvije četvrtine pizze su 2/4 = 1/2, a ne 2/8.\n\n## Različiti nazivnici\n\nPrvo proširi razlomke na **zajednički nazivnik** (najbolje najmanji zajednički višekratnik, NZV).\n\n**Primjer 1:** 1/2 + 1/3\n\n- zajednički nazivnik: 6\n- 1/2 = 3/6, 1/3 = 2/6\n- 3/6 + 2/6 = **5/6**\n\n**Primjer 2:** 3/4 − 1/6\n\n- NZV(4, 6) = 12\n- 3/4 = 9/12, 1/6 = 2/12\n- 9/12 − 2/12 = **7/12**\n\n## Mješoviti brojevi\n\nPretvori ih u neprave razlomke, pa računaj:\n\n1 1/2 + 2 1/3 = 3/2 + 7/3 = 9/6 + 14/6 = 23/6 = **3 5/6**\n\n> Zajednički nazivnik uvijek možeš dobiti množenjem nazivnika (2 · 3 = 6). Nije uvijek najmanji, ali uvijek radi; na kraju samo skrati.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Fraction",
+              "url": "https://en.wikipedia.org/wiki/Fraction"
+            }
+          ]
+        },
+        {
+          "id": "mnozenje",
+          "naslov": "Množenje i dijeljenje",
+          "minuta": 8,
+          "sadrzaj": "Množenje i dijeljenje su **lakši** od zbrajanja: ne treba zajednički nazivnik.\n\n## Množenje\n\n==Brojnik puta brojnik, nazivnik puta nazivnik.==\n\n2/3 · 9/10 = 18/30 = **3/5**\n\nPametnije: skrati **prije** množenja (unakrsno). 3 i 9 dijele se s 3, a 2 i 10 s 2:\n\n2/3 · 9/10 = (1 · 3)/(1 · 5) = **3/5**\n\n**Razlomak od broja:** 3/4 od 20 = 3/4 · 20 = 60/4 = **15**\n\n## Dijeljenje\n\n==Dijeljenje razlomkom = množenje njegovom recipročnom vrijednošću== (okreneš drugi razlomak).\n\n3/5 : 9/10 = 3/5 · 10/9 = 30/45 = **2/3**\n\nRecipročna vrijednost od 4 je 1/4, a od 2/7 je 7/2.\n\n## Zašto je tako?\n\nKoliko polovina stane u 3? Šest. Dakle 3 : 1/2 = 3 · 2 = 6. Dijeliti s polovinom isto je što i množiti s dva.\n\n## Pregled\n\n| Operacija | Pravilo |\n|---|---|\n| + i − | zajednički nazivnik, pa brojnici |\n| · | brojnik · brojnik, nazivnik · nazivnik |\n| : | okreni drugi razlomak i pomnoži |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Fraction",
+              "url": "https://en.wikipedia.org/wiki/Fraction"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko je 1/4 + 1/4?",
+          "odgovori": [
+            "2/8",
+            "1/2",
+            "1/8",
+            "2/16"
+          ],
+          "tocno": 1,
+          "objasnjenje": "2/4 = 1/2."
+        },
+        {
+          "pitanje": "Koliko je 2/3 + 1/6?",
+          "odgovori": [
+            "3/9",
+            "5/6",
+            "3/6",
+            "1/2"
+          ],
+          "tocno": 1,
+          "objasnjenje": "4/6 + 1/6 = 5/6."
+        },
+        {
+          "pitanje": "Koliko je 3/4 · 2/9?",
+          "odgovori": [
+            "1/6",
+            "6/13",
+            "5/13",
+            "27/8"
+          ],
+          "tocno": 0,
+          "objasnjenje": "6/36 = 1/6."
+        },
+        {
+          "pitanje": "Koliko je 1/2 : 1/4?",
+          "odgovori": [
+            "1/8",
+            "2",
+            "1/2",
+            "4"
+          ],
+          "tocno": 1,
+          "objasnjenje": "1/2 · 4/1 = 2."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
