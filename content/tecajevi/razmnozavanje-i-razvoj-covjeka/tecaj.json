@@ -1,0 +1,184 @@
+{
+  "tema": "razmnozavanje-i-razvoj-covjeka",
+  "naslov": "Razmnožavanje i razvoj čovjeka",
+  "podnaslov": "Mitoza i mejoza, spolni sustav, oplodnja i razvoj zametka, hormoni i puberteta.",
+  "kategorija": "Biologija",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Mitozu i mejozu najlakše razlikuješ po rezultatu: mitoza daje 2 jednake stanice s 46 kromosoma, mejoza 4 različite stanice s 23 kromosoma.",
+  "kljucneRijeci": [
+    "razmnožavanje",
+    "razmnozavanje",
+    "mitoza",
+    "mejoza",
+    "kromosomi",
+    "oplodnja",
+    "trudnoća",
+    "trudnoca",
+    "embrij",
+    "fetus",
+    "pubertet",
+    "hormoni",
+    "spolne stanice",
+    "biologija",
+    "matura",
+    "menstrualni ciklus"
+  ],
+  "moduli": [
+    {
+      "naslov": "Dioba stanica",
+      "lekcije": [
+        {
+          "id": "mitoza",
+          "naslov": "Mitoza i mejoza",
+          "minuta": 9,
+          "sadrzaj": "Ljudska tjelesna stanica ima **46 kromosoma**, odnosno **23 para**: jedan kromosom iz svakog para dobili smo od majke, a drugi od oca. Takva je stanica **diploidna** (2n).\n\n| | **Mitoza** | **Mejoza** |\n|---|---|---|\n| gdje | tjelesne stanice | spolne žlijezde (jajnici, sjemenici) |\n| svrha | rast, obnavljanje, cijeljenje rana | nastanak spolnih stanica |\n| broj dioba | jedna | dvije |\n| nastaje stanica | **2** | **4** |\n| kromosoma u novoj stanici | **46** (2n) | **23** (n), haploidna |\n| nove stanice su | genetički **jednake** | genetički **različite** |\n\n==Mejoza prepolovi broj kromosoma, pa oplodnjom (23 + 23) nastaje opet stanica sa 46 kromosoma.==\n\n## Zašto su potomci različiti\n\nU mejozi se kromosomi iz svakog para nasumično raspoređuju, a dijelovi kromosoma se izmjenjuju (**crossing-over**). Zato su braća i sestre (osim jednojajčanih blizanaca) različiti.\n\n## Spolni kromosomi\n\nOd 23 para, jedan par su **spolni kromosomi**:\n\n- žena: **XX**\n- muškarac: **XY**\n\nJajna stanica uvijek nosi X. Spermij nosi X ili Y, pa **spermij određuje spol** djeteta.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Meiosis",
+              "url": "https://en.wikipedia.org/wiki/Meiosis"
+            },
+            {
+              "naziv": "Wikipedia (en): Mitosis",
+              "url": "https://en.wikipedia.org/wiki/Mitosis"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko kromosoma ima ljudska tjelesna stanica?",
+          "odgovori": [
+            "23",
+            "46",
+            "92",
+            "48"
+          ],
+          "tocno": 1,
+          "objasnjenje": "23 para, ukupno 46."
+        },
+        {
+          "pitanje": "Koliko stanica nastaje mejozom?",
+          "odgovori": [
+            "1",
+            "2",
+            "4",
+            "8"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Mejoza daje četiri haploidne stanice."
+        },
+        {
+          "pitanje": "Čemu služi mitoza?",
+          "odgovori": [
+            "Nastanku spolnih stanica",
+            "Rastu i obnavljanju tkiva",
+            "Oplodnji",
+            "Smanjenju broja kromosoma"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Mitoza služi rastu i obnovi."
+        },
+        {
+          "pitanje": "Što određuje spol djeteta?",
+          "odgovori": [
+            "Jajna stanica",
+            "Spermij (X ili Y)",
+            "Majčina dob",
+            "Prehrana"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Jajna stanica uvijek nosi X, spermij X ili Y."
+        }
+      ]
+    },
+    {
+      "naslov": "Razmnožavanje i razvoj",
+      "lekcije": [
+        {
+          "id": "razmnozavanje",
+          "naslov": "Spolni sustav i oplodnja",
+          "minuta": 9,
+          "sadrzaj": "## Spolne žlijezde i stanice\n\n| | Žena | Muškarac |\n|---|---|---|\n| spolne žlijezde | **jajnici** | **sjemenici** (testisi) |\n| spolne stanice | **jajne stanice** | **spermiji** |\n| spolni hormoni | estrogen, progesteron | testosteron |\n\n## Menstrualni ciklus\n\nTraje prosječno oko **28 dana** (normalno je i kraće ili dulje).\n\n1. u jajniku sazrijeva jajna stanica\n2. oko sredine ciklusa jajna stanica izlazi iz jajnika (**ovulacija**) i putuje jajovodom\n3. sluznica maternice zadebljava da primi oplođenu stanicu\n4. ako nema oplodnje, sluznica se odbacuje: to je **menstruacija**\n\n## Oplodnja\n\n==Oplodnja je spajanje spermija i jajne stanice; obično se događa u jajovodu.== Nastaje **zigota**, prva stanica novog organizma, sa 46 kromosoma.\n\nZigota se dijeli mitozom i putuje u maternicu, gdje se ugnijezdi u sluznicu.\n\n## Razvoj u maternici\n\nTrudnoća traje oko **40 tjedana** (računajući od zadnje menstruacije).\n\n| Razdoblje | Naziv | Što se događa |\n|---|---|---|\n| do 8. tjedna razvoja | **embrij** (zametak) | razvijaju se svi organi; srce počinje kucati |\n| od 9. tjedna do rođenja | **fetus** (plod) | rast i sazrijevanje organa |\n\n**Posteljica** (placenta) povezuje majku i plod: kroz nju prolaze kisik i hranjive tvari prema plodu, a otpadne tvari prema majci. Krv majke i ploda se ne miješa.\n\nZato su alkohol, pušenje i neki lijekovi u trudnoći opasni: mogu proći kroz posteljicu i oštetiti plod.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Human reproduction",
+              "url": "https://en.wikipedia.org/wiki/Human_reproduction"
+            },
+            {
+              "naziv": "Wikipedia (en): Prenatal development",
+              "url": "https://en.wikipedia.org/wiki/Prenatal_development"
+            }
+          ]
+        },
+        {
+          "id": "pubertet",
+          "naslov": "Hormoni i pubertet",
+          "minuta": 7,
+          "sadrzaj": "**Hormoni** su kemijski glasnici koje izlučuju **žlijezde s unutarnjim izlučivanjem** (endokrine žlijezde) izravno u krv.\n\n| Žlijezda | Hormon | Uloga |\n|---|---|---|\n| **hipofiza** | hormon rasta i hormoni koji upravljaju drugim žlijezdama | \"glavna\" žlijezda, ispod mozga |\n| **štitnjača** | tiroksin | brzina metabolizma |\n| **gušterača** | **inzulin**, glukagon | razina šećera u krvi |\n| **nadbubrežne žlijezde** | **adrenalin** | reakcija na stres: ubrzano srce |\n| jajnici / sjemenici | estrogen / testosteron | spolne osobine |\n\nManjak inzulina uzrokuje **šećernu bolest** (dijabetes).\n\n## Pubertet\n\n**Pubertet** je razdoblje spolnog sazrijevanja, najčešće između 10. i 16. godine. Kod djevojčica u prosjeku počinje ranije.\n\n==Pubertet pokreću hormoni hipofize, koji potiču jajnike i sjemenike na lučenje spolnih hormona.==\n\n| Djevojčice | Dječaci |\n|---|---|\n| razvoj grudi | mutiranje glasa |\n| prva menstruacija | rast brade i dlaka |\n| širenje bokova | jačanje mišića |\n| nagli rast | nagli rast |\n\nKod oboje: rast dlaka, akne, promjene raspoloženja i jača potreba za samostalnošću. Sve su to normalne promjene, a tempo se razlikuje od osobe do osobe.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Endocrine system",
+              "url": "https://en.wikipedia.org/wiki/Endocrine_system"
+            },
+            {
+              "naziv": "Wikipedia (en): Puberty",
+              "url": "https://en.wikipedia.org/wiki/Puberty"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Gdje se obično događa oplodnja?",
+          "odgovori": [
+            "U maternici",
+            "U jajovodu",
+            "U jajniku",
+            "U posteljici"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Oplodnja se obično događa u jajovodu."
+        },
+        {
+          "pitanje": "Kako se zove prva stanica novog organizma?",
+          "odgovori": [
+            "Embrij",
+            "Fetus",
+            "Zigota",
+            "Spermij"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Oplodnjom nastaje zigota."
+        },
+        {
+          "pitanje": "Koju ulogu ima posteljica?",
+          "odgovori": [
+            "Proizvodi spermije",
+            "Povezuje majku i plod, prenosi kisik i hranu",
+            "Luči inzulin",
+            "Štiti mozak"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Posteljica omogućuje izmjenu tvari."
+        },
+        {
+          "pitanje": "Koji hormon snižava razinu šećera u krvi?",
+          "odgovori": [
+            "Adrenalin",
+            "Tiroksin",
+            "Inzulin",
+            "Testosteron"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Inzulin iz gušterače snižava šećer."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
