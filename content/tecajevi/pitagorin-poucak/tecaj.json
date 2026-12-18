@@ -1,0 +1,163 @@
+{
+  "tema": "pitagorin-poucak",
+  "naslov": "Pitagorin poučak",
+  "podnaslov": "a² + b² = c²: najpoznatija formula geometrije, kako je koristiti i gdje se sve krije.",
+  "kategorija": "Matematika",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "U svakom zadatku prvo pronađi pravi kut i hipotenuzu (najdulju stranicu, nasuprot pravom kutu). Kad to znaš, pola posla je gotovo.",
+  "kljucneRijeci": [
+    "pitagora",
+    "pitagorin poucak",
+    "pitagorin poučak",
+    "pitagorin teorem",
+    "hipotenuza",
+    "kateta",
+    "pravokutni trokut",
+    "dijagonala",
+    "geometrija",
+    "matematika",
+    "8. razred"
+  ],
+  "moduli": [
+    {
+      "naslov": "Poučak",
+      "lekcije": [
+        {
+          "id": "poucak",
+          "naslov": "a² + b² = c²",
+          "minuta": 8,
+          "sadrzaj": "Pitagorin poučak vrijedi **samo za pravokutni trokut**, onaj s kutom od 90°.\n\n## Nazivi stranica\n\n- **katete** (a i b): dvije kraće stranice, one koje zatvaraju pravi kut\n- **hipotenuza** (c): najdulja stranica, **nasuprot pravom kutu**\n\n## Poučak\n\n> **a² + b² = c²**\n\n==Zbroj kvadrata kateta jednak je kvadratu hipotenuze.==\n\nGeometrijski: ako nad svakom stranicom nacrtaš kvadrat, površina velikog kvadrata (nad hipotenuzom) jednaka je zbroju površina dvaju manjih.\n\n## Računanje hipotenuze\n\nKatete su 6 cm i 8 cm. Kolika je hipotenuza?\n\nc² = 6² + 8² = 36 + 64 = 100\n\nc = √100 = **10 cm**\n\n## Računanje katete\n\nHipotenuza je 13 cm, a jedna kateta 5 cm. Kolika je druga?\n\nb² = c² − a² = 169 − 25 = 144\n\nb = √144 = **12 cm**\n\n> Pazi na najčešću grešku: kod računanja katete oduzimaš, ne zbrajaš. Hipotenuza je uvijek najdulja, pa ako ti kateta ispadne dulja od hipotenuze, nešto ne valja.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Pitagorin poučak",
+              "url": "https://hr.wikipedia.org/wiki/Pitagorin_pou%C4%8Dak"
+            },
+            {
+              "naziv": "Wikipedia (en): Pythagorean theorem",
+              "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem"
+            }
+          ]
+        },
+        {
+          "id": "trojke",
+          "naslov": "Pitagorine trojke i obrat poučka",
+          "minuta": 7,
+          "sadrzaj": "## Pitagorine trojke\n\nNeki pravokutni trokuti imaju sve stranice cijele brojeve. Te brojeve zovemo **Pitagorine trojke**:\n\n| a | b | c |\n|---|---|---|\n| 3 | 4 | 5 |\n| 5 | 12 | 13 |\n| 8 | 15 | 17 |\n| 7 | 24 | 25 |\n\nSvaki višekratnik trojke je također trojka: 6, 8, 10 ili 9, 12, 15.\n\n==Kad u zadatku vidiš 3 i 4, odmah znaš da je treća stranica 5.== Zadaci se često namjerno sastavljaju s trojkama.\n\n## Obrat poučka\n\nVrijedi i obrnuto: **ako je a² + b² = c², trokut je pravokutan.**\n\nJe li trokut sa stranicama 9, 12 i 15 pravokutan?\n\n9² + 12² = 81 + 144 = 225 = 15² ✓ Jest.\n\nA trokut sa stranicama 4, 5 i 6?\n\n4² + 5² = 16 + 25 = 41, a 6² = 36. 41 ≠ 36, pa **nije**.\n\n## Zidarski trik\n\nGraditelji su tisućama godina provjeravali prave kutove užetom s 12 jednakih razmaka: napeto u trokut 3 – 4 – 5, uže stvara savršen pravi kut.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Pythagorean theorem",
+              "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem"
+            },
+            {
+              "naziv": "Wikipedia (en): Pythagorean triple",
+              "url": "https://en.wikipedia.org/wiki/Pythagorean_triple"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Katete pravokutnog trokuta su 9 i 12. Kolika je hipotenuza?",
+          "odgovori": [
+            "21",
+            "15",
+            "13",
+            "√63"
+          ],
+          "tocno": 1,
+          "objasnjenje": "√(81 + 144) = √225 = 15."
+        },
+        {
+          "pitanje": "Hipotenuza je 10, a jedna kateta 6. Kolika je druga kateta?",
+          "odgovori": [
+            "4",
+            "8",
+            "√136",
+            "16"
+          ],
+          "tocno": 1,
+          "objasnjenje": "√(100 − 36) = √64 = 8."
+        },
+        {
+          "pitanje": "Koja stranica je hipotenuza?",
+          "odgovori": [
+            "Najkraća",
+            "Ona nasuprot pravom kutu",
+            "Bilo koja",
+            "Ona uz pravi kut"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Hipotenuza leži nasuprot pravom kutu i najdulja je."
+        },
+        {
+          "pitanje": "Je li trokut sa stranicama 5, 6 i 8 pravokutan?",
+          "odgovori": [
+            "Da",
+            "Ne",
+            "Ne može se odrediti",
+            "Samo ako je jednakokračan"
+          ],
+          "tocno": 1,
+          "objasnjenje": "25 + 36 = 61, a 8² = 64, pa nije."
+        }
+      ]
+    },
+    {
+      "naslov": "Primjena",
+      "lekcije": [
+        {
+          "id": "primjena",
+          "naslov": "Dijagonale i visine",
+          "minuta": 9,
+          "sadrzaj": "Pitagorin poučak skriva se u gotovo svakom geometrijskom liku. Trik je **pronaći pravokutni trokut**.\n\n## Dijagonala pravokutnika\n\nDijagonala dijeli pravokutnik na dva pravokutna trokuta.\n\n> **d = √(a² + b²)**\n\nPravokutnik 3 m × 4 m ima dijagonalu **5 m**.\n\n## Dijagonala kvadrata\n\n> **d = a√2**\n\nKvadrat stranice 5 cm ima dijagonalu 5√2 ≈ **7,07 cm**.\n\n## Visina jednakostraničnog trokuta\n\nVisina dijeli jednakostranični trokut na dva pravokutna trokuta s katetama a/2 i v, a hipotenuzom a.\n\n> **v = a√3 / 2**\n\nZa a = 5 cm: v = 5√3 / 2 ≈ **4,33 cm**\n\n## Prostorna dijagonala kvadra\n\n==U prostoru se poučak primijeni dvaput==: prvo za dijagonalu baze, pa za trokut koji ona čini s visinom.\n\n> **D = √(a² + b² + c²)**\n\nKutija 3 × 4 × 12 cm: D = √(9 + 16 + 144) = √169 = **13 cm**. Toliko dug štapić stane u nju ukoso.\n\n## Udaljenost dviju točaka\n\nUdaljenost točaka A(x₁, y₁) i B(x₂, y₂) u koordinatnom sustavu:\n\n> **d = √((x₂ − x₁)² + (y₂ − y₁)²)**\n\nTo je samo Pitagorin poučak: razlike koordinata su katete.\n\n> Televizori se mjere po dijagonali. Ekran od 55 inča ima dijagonalu oko 140 cm.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Pythagorean theorem",
+              "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kolika je dijagonala pravokutnika 6 cm × 8 cm?",
+          "odgovori": [
+            "14 cm",
+            "10 cm",
+            "12 cm",
+            "48 cm"
+          ],
+          "tocno": 1,
+          "objasnjenje": "√(36 + 64) = 10."
+        },
+        {
+          "pitanje": "Kolika je dijagonala kvadrata stranice 4?",
+          "odgovori": [
+            "4√2",
+            "8",
+            "16",
+            "2√4"
+          ],
+          "tocno": 0,
+          "objasnjenje": "d = a√2 = 4√2."
+        },
+        {
+          "pitanje": "Kolika je udaljenost točaka A(1, 1) i B(4, 5)?",
+          "odgovori": [
+            "5",
+            "7",
+            "25",
+            "√7"
+          ],
+          "tocno": 0,
+          "objasnjenje": "√(3² + 4²) = √25 = 5."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
