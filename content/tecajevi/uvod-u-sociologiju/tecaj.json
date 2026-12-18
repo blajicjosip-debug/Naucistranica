@@ -1,0 +1,199 @@
+{
+  "tema": "uvod-u-sociologiju",
+  "naslov": "Uvod u sociologiju",
+  "podnaslov": "Društvo i sociološka perspektiva, kultura, norme i vrijednosti, socijalizacija, društvene skupine i stratifikacija.",
+  "kategorija": "Sociologija",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Sociologija se uči gledanjem oko sebe. Za svaki pojam (norma, uloga, status, socijalizacija) nađi primjer iz svoje škole, obitelji ili društvenih mreža.",
+  "kljucneRijeci": [
+    "sociologija",
+    "društvo",
+    "drustvo",
+    "kultura",
+    "norme",
+    "vrijednosti",
+    "socijalizacija",
+    "društvene skupine",
+    "status",
+    "uloga",
+    "stratifikacija",
+    "devijacija",
+    "durkheim",
+    "weber",
+    "marx",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Društvo i kultura",
+      "lekcije": [
+        {
+          "id": "sociologija",
+          "naslov": "Što je sociologija",
+          "minuta": 8,
+          "sadrzaj": "**Sociologija** je znanost o društvu: proučava kako ljudi žive zajedno, kako nastaju skupine, ustanove i pravila te kako društvo utječe na pojedinca.\n\nNaziv je skovao francuski filozof **Auguste Comte** u 19. stoljeću. Sociologija je nastala u vrijeme industrijske revolucije, kad su se društva naglo mijenjala.\n\n==Sociološka perspektiva znači vidjeti kako osobne situacije oblikuju društvene sile.== Ako je jedan čovjek nezaposlen, to je osobni problem. Ako je nezaposlena četvrtina mladih, to je društveni problem.\n\n## Klasici sociologije\n\n| Sociolog | Glavna ideja |\n|---|---|\n| **Émile Durkheim** | društvo drže na okupu zajedničke norme i vrijednosti; proučavao samoubojstvo kao društvenu pojavu |\n| **Karl Marx** | povijest je povijest **klasnih sukoba**; gospodarstvo oblikuje društvo |\n| **Max Weber** | važne su i ideje i vjera; *Protestantska etika i duh kapitalizma*; birokracija |\n\n## Teorijski pristupi\n\n| Pristup | Društvo vidi kao | Predstavnik |\n|---|---|---|\n| **funkcionalizam** | sustav dijelova koji surađuju i održavaju ravnotežu | Durkheim |\n| **teorija sukoba** | borbu skupina za moć i resurse | Marx |\n| **simbolički interakcionizam** | svakodnevne interakcije i značenja koja ljudi pridaju stvarima | Mead |\n\n## Metode\n\nAnkete, intervjui, promatranje (i promatranje sa sudjelovanjem), analiza statističkih podataka i dokumenata.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Sociology",
+              "url": "https://en.wikipedia.org/wiki/Sociology"
+            },
+            {
+              "naziv": "Wikipedia (en): Émile Durkheim",
+              "url": "https://en.wikipedia.org/wiki/%C3%89mile_Durkheim"
+            }
+          ]
+        },
+        {
+          "id": "kultura",
+          "naslov": "Kultura, norme i vrijednosti",
+          "minuta": 8,
+          "sadrzaj": "**Kultura** u sociologiji nije samo umjetnost: to je **cjelokupan način života** neke skupine koji se uči i prenosi.\n\n| Vrsta | Primjeri |\n|---|---|\n| **materijalna** | alati, odjeća, zgrade, mobiteli |\n| **nematerijalna** | jezik, vjerovanja, vrijednosti, običaji, znanje |\n\n## Vrijednosti i norme\n\n| Pojam | Značenje | Primjer |\n|---|---|---|\n| **vrijednosti** | opće ideje o tome što je dobro i poželjno | poštenje, sloboda, obitelj |\n| **norme** | konkretna pravila ponašanja koja proizlaze iz vrijednosti | ne prepisuj na testu |\n\n==Vrijednosti su ciljevi, a norme su pravila kako se do njih ponaša.==\n\n## Vrste normi\n\n| Norma | Kršenje | Primjer |\n|---|---|---|\n| **običaji** | blago neodobravanje | pozdraviti kad uđeš |\n| **moralne norme** | osuda okoline | ne lagati |\n| **pravne norme (zakoni)** | službena kazna | ne krasti |\n\n## Devijacija\n\n**Devijacija** je ponašanje koje krši norme društva. Što se smatra devijantnim ovisi o kulturi i vremenu: nekad je bilo nezamislivo da žene nose hlače.\n\n## Kulturni pojmovi\n\n- **etnocentrizam**: procjenjivanje drugih kultura mjerilima vlastite, kao da je ona jedina ispravna\n- **kulturni relativizam**: razumijevanje kulture iz nje same\n- **supkultura**: skupina unutar društva s vlastitim stilom i normama (navijači, gameri, skejteri)",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Culture",
+              "url": "https://en.wikipedia.org/wiki/Culture"
+            },
+            {
+              "naziv": "Wikipedia (en): Social norm",
+              "url": "https://en.wikipedia.org/wiki/Social_norm"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Tko je skovao naziv sociologija?",
+          "odgovori": [
+            "Marx",
+            "Weber",
+            "Comte",
+            "Durkheim"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Auguste Comte u 19. stoljeću."
+        },
+        {
+          "pitanje": "Koji pristup naglašava borbu skupina za moć?",
+          "odgovori": [
+            "Funkcionalizam",
+            "Teorija sukoba",
+            "Simbolički interakcionizam",
+            "Etnocentrizam"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Teorija sukoba, Marx."
+        },
+        {
+          "pitanje": "Što je norma?",
+          "odgovori": [
+            "Opća ideja o dobrom",
+            "Konkretno pravilo ponašanja",
+            "Materijalni predmet",
+            "Društvena klasa"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Norme su pravila ponašanja."
+        },
+        {
+          "pitanje": "Kako se zove procjenjivanje drugih kultura mjerilima vlastite?",
+          "odgovori": [
+            "Kulturni relativizam",
+            "Etnocentrizam",
+            "Socijalizacija",
+            "Devijacija"
+          ],
+          "tocno": 1,
+          "objasnjenje": "To je etnocentrizam."
+        }
+      ]
+    },
+    {
+      "naslov": "Pojedinac i društvo",
+      "lekcije": [
+        {
+          "id": "socijalizacija",
+          "naslov": "Socijalizacija, status i uloga",
+          "minuta": 8,
+          "sadrzaj": "## Socijalizacija\n\n**Socijalizacija** je proces kojim pojedinac uči jezik, norme, vrijednosti i ponašanja svog društva i postaje njegov član. Traje cijeli život.\n\n| Vrsta | Kada | Glavni činitelji |\n|---|---|---|\n| **primarna** | rano djetinjstvo | **obitelj** |\n| **sekundarna** | kasnije | škola, vršnjaci, mediji, posao, vjerske zajednice |\n\n==Obitelj je najvažniji činitelj primarne socijalizacije, a vršnjaci posebno snažno utječu u adolescenciji.==\n\nDanas veliku ulogu imaju **mediji i društvene mreže**: oblikuju ideale ljepote, uspjeha i ponašanja.\n\n## Status i uloga\n\n| Pojam | Značenje | Primjer |\n|---|---|---|\n| **status** | položaj u društvu | učenik, kćer, kapetan tima |\n| **pripisani status** | dobiven rođenjem, bez vlastitog truda | spol, dob, podrijetlo |\n| **postignuti status** | stečen vlastitim trudom | liječnik, prvak, student |\n| **uloga** | ponašanje koje se očekuje od nekog statusa | učenik treba pisati zadaću |\n\nSvaka osoba ima više statusa istodobno. Kad se zahtjevi uloga sukobe (trening i ispit isti dan), nastaje **sukob uloga**.\n\n## Društvene skupine\n\n| Skupina | Obilježja | Primjer |\n|---|---|---|\n| **primarna** | mala, bliska, osobni odnosi | obitelj, prijatelji |\n| **sekundarna** | veća, formalnija, s određenom svrhom | razred, tvrtka, stranka |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Socialization",
+              "url": "https://en.wikipedia.org/wiki/Socialization"
+            },
+            {
+              "naziv": "Wikipedia (en): Social status",
+              "url": "https://en.wikipedia.org/wiki/Social_status"
+            }
+          ]
+        },
+        {
+          "id": "stratifikacija",
+          "naslov": "Društvena stratifikacija i pokretljivost",
+          "minuta": 8,
+          "sadrzaj": "**Društvena stratifikacija** je podjela društva na slojeve koji imaju nejednak pristup bogatstvu, moći i ugledu.\n\n## Povijesni sustavi\n\n| Sustav | Obilježje | Pokretljivost |\n|---|---|---|\n| **ropstvo** | ljudi su vlasništvo drugih | gotovo nikakva |\n| **kaste** | položaj određen rođenjem, vjerski utemeljen (tradicionalna Indija) | nikakva |\n| **staleži** | plemstvo, svećenstvo, puk (feudalna Europa) | vrlo mala |\n| **klase** | položaj ovisi o gospodarskom položaju | moguća |\n\n==U klasnom društvu položaj nije formalno određen rođenjem, ali podrijetlo i dalje snažno utječe na šanse.==\n\n## Kako se mjeri položaj\n\nWeber je razlikovao tri dimenzije:\n\n- **klasa**: gospodarski položaj, prihod i imovina\n- **status**: ugled\n- **moć**: utjecaj na odluke\n\n## Društvena pokretljivost\n\n| Vrsta | Značenje | Primjer |\n|---|---|---|\n| **vertikalna uzlazna** | prijelaz u viši sloj | dijete radnika postane liječnik |\n| **vertikalna silazna** | pad u niži sloj | gubitak posla i imovine |\n| **horizontalna** | promjena bez promjene sloja | prelazak iz jedne tvrtke u drugu na isto mjesto |\n| **međugeneracijska** | razlika između roditelja i djece | otac zidar, kći inženjerka |\n\nObrazovanje je glavni put uzlazne pokretljivosti u modernim društvima.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Social stratification",
+              "url": "https://en.wikipedia.org/wiki/Social_stratification"
+            },
+            {
+              "naziv": "Wikipedia (en): Social mobility",
+              "url": "https://en.wikipedia.org/wiki/Social_mobility"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je glavni činitelj primarne socijalizacije?",
+          "odgovori": [
+            "Škola",
+            "Mediji",
+            "Obitelj",
+            "Posao"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Primarna socijalizacija odvija se u obitelji."
+        },
+        {
+          "pitanje": "Što je pripisani status?",
+          "odgovori": [
+            "Status stečen trudom",
+            "Status dobiven rođenjem",
+            "Ugled u medijima",
+            "Školska ocjena"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pripisani status ne ovisi o trudu."
+        },
+        {
+          "pitanje": "Kako se zove sustav slojeva u kojem je položaj određen rođenjem i vjerom, bez mogućnosti promjene?",
+          "odgovori": [
+            "Klase",
+            "Kaste",
+            "Staleži",
+            "Sindikati"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kastinski sustav je zatvoren."
+        },
+        {
+          "pitanje": "Dijete radnika postane sveučilišni profesor. Kakva je to pokretljivost?",
+          "odgovori": [
+            "Horizontalna",
+            "Vertikalna silazna",
+            "Vertikalna uzlazna",
+            "Nikakva"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Prelazak u viši sloj."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
