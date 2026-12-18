@@ -1,0 +1,187 @@
+{
+  "tema": "trigonometrija",
+  "naslov": "Trigonometrija pravokutnog trokuta",
+  "podnaslov": "Sinus, kosinus i tangens: kako iz jednog kuta i jedne stranice izračunati cijeli trokut.",
+  "kategorija": "Matematika",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Provjeri je li kalkulator u stupnjevima (DEG), a ne u radijanima (RAD). To je najčešći razlog krivih rezultata.",
+  "kljucneRijeci": [
+    "trigonometrija",
+    "sinus",
+    "kosinus",
+    "tangens",
+    "kotangens",
+    "sin",
+    "cos",
+    "tan",
+    "pravokutni trokut",
+    "kut",
+    "matematika",
+    "2. razred",
+    "sohcahtoa"
+  ],
+  "moduli": [
+    {
+      "naslov": "Trigonometrijske funkcije",
+      "lekcije": [
+        {
+          "id": "definicije",
+          "naslov": "Sinus, kosinus i tangens",
+          "minuta": 10,
+          "sadrzaj": "U pravokutnom trokutu, gledano iz jednog šiljastog kuta α:\n\n- **nasuprotna kateta**: kateta nasuprot kutu α\n- **priležeća kateta**: kateta koja dira kut α\n- **hipotenuza**: najdulja stranica, nasuprot pravom kutu\n\n## Definicije\n\n| Funkcija | Omjer |\n|---|---|\n| **sin α** | nasuprotna kateta / hipotenuza |\n| **cos α** | priležeća kateta / hipotenuza |\n| **tg α** | nasuprotna kateta / priležeća kateta |\n| **ctg α** | priležeća kateta / nasuprotna kateta |\n\n==Omjeri ovise samo o kutu, a ne o veličini trokuta.== Svi pravokutni trokuti s kutom 30° slični su, pa im je sin 30° isti: 0,5.\n\n## Kako zapamtiti\n\nNa engleskom se uči riječ **SOH-CAH-TOA**:\n\n- **S**in = **O**pposite / **H**ypotenuse\n- **C**os = **A**djacent / **H**ypotenuse\n- **T**an = **O**pposite / **A**djacent\n\n## Primjer\n\nPravokutni trokut s katetama 3 i 4 i hipotenuzom 5. Za kut α nasuprot kateti 3:\n\n- sin α = 3/5 = 0,6\n- cos α = 4/5 = 0,8\n- tg α = 3/4 = 0,75\n\n> Sinus i kosinus šiljastog kuta uvijek su između 0 i 1, jer je kateta kraća od hipotenuze.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Trigonometrija",
+              "url": "https://hr.wikipedia.org/wiki/Trigonometrija"
+            },
+            {
+              "naziv": "Wikipedia (en): Trigonometric functions",
+              "url": "https://en.wikipedia.org/wiki/Trigonometric_functions"
+            }
+          ]
+        },
+        {
+          "id": "vrijednosti",
+          "naslov": "Važne vrijednosti i veze",
+          "minuta": 8,
+          "sadrzaj": "## Tablica koju vrijedi znati\n\n| α | 0° | 30° | 45° | 60° | 90° |\n|---|---|---|---|---|---|\n| sin | 0 | 1/2 | √2/2 | √3/2 | 1 |\n| cos | 1 | √3/2 | √2/2 | 1/2 | 0 |\n| tg | 0 | √3/3 | 1 | √3 | ne postoji |\n\nTrik za sinus: √0/2, √1/2, √2/2, √3/2, √4/2. Kosinus ide istim redom unatrag.\n\n## Osnovne veze\n\n> **sin²α + cos²α = 1**\n\nTo je zapravo Pitagorin poučak podijeljen s kvadratom hipotenuze.\n\n> **tg α = sin α / cos α**\n\n## Komplementarni kutovi\n\nŠiljasti kutovi pravokutnog trokuta zbrajaju se u 90°. Zato:\n\n==sin α = cos(90° − α)==\n\nNpr. sin 30° = cos 60° = 1/2. Nasuprotna kateta jednog kuta je priležeća drugome.\n\n**Primjer:** ako je sin α = 0,6, koliko je cos α?\n\ncos²α = 1 − 0,36 = 0,64, pa je cos α = **0,8**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Trigonometric functions",
+              "url": "https://en.wikipedia.org/wiki/Trigonometric_functions"
+            },
+            {
+              "naziv": "Wikipedia (en): Pythagorean trigonometric identity",
+              "url": "https://en.wikipedia.org/wiki/Pythagorean_trigonometric_identity"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što je sin α u pravokutnom trokutu?",
+          "odgovori": [
+            "Priležeća / hipotenuza",
+            "Nasuprotna / hipotenuza",
+            "Nasuprotna / priležeća",
+            "Hipotenuza / nasuprotna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sinus je nasuprotna kateta kroz hipotenuzu."
+        },
+        {
+          "pitanje": "Koliko je cos 60°?",
+          "odgovori": [
+            "√3/2",
+            "1/2",
+            "1",
+            "√2/2"
+          ],
+          "tocno": 1,
+          "objasnjenje": "cos 60° = 1/2."
+        },
+        {
+          "pitanje": "Ako je cos α = 0,8, koliko je sin α (α šiljast)?",
+          "odgovori": [
+            "0,2",
+            "0,6",
+            "0,64",
+            "0,36"
+          ],
+          "tocno": 1,
+          "objasnjenje": "sin²α = 1 − 0,64 = 0,36, pa je sin α = 0,6."
+        },
+        {
+          "pitanje": "Koliko je tg 45°?",
+          "odgovori": [
+            "0",
+            "1",
+            "√2",
+            "Ne postoji"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Nasuprotna i priležeća kateta su jednake."
+        }
+      ]
+    },
+    {
+      "naslov": "Rješavanje trokuta",
+      "lekcije": [
+        {
+          "id": "racunanje",
+          "naslov": "Računanje stranica i kutova",
+          "minuta": 10,
+          "sadrzaj": "**Riješiti trokut** znači izračunati sve stranice i kutove.\n\n## Postupak\n\n1. Nacrtaj trokut i označi što je zadano.\n2. Iz zadanog kuta odredi koje su stranice nasuprotna, priležeća i hipotenuza.\n3. Odaberi funkciju koja povezuje **zadano i traženo**.\n\n## Primjer 1: tražimo stranicu\n\nHipotenuza c = 10, kut α = 30°. Kolike su katete?\n\n- nasuprotna: a = c · sin α = 10 · 0,5 = **5**\n- priležeća: b = c · cos α = 10 · √3/2 ≈ **8,66**\n\n## Primjer 2: tražimo hipotenuzu\n\nKateta nasuprot kutu 40° je 5. Kolika je hipotenuza?\n\nsin 40° = 5 / c, pa je c = 5 / sin 40° ≈ **7,78**\n\n## Primjer 3: tražimo kut\n\nKatete su 3 i 4. Koliki je kut nasuprot kateti 3?\n\ntg α = 3/4 = 0,75, pa je α = tg⁻¹(0,75) ≈ **36,87°**\n\n==Za kut koristiš inverznu funkciju: na kalkulatoru SHIFT + sin, cos ili tan.==\n\n> Treći kut lako dobiješ: zbroj kutova u trokutu je 180°, pa je β = 90° − α.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Trigonometric functions",
+              "url": "https://en.wikipedia.org/wiki/Trigonometric_functions"
+            }
+          ]
+        },
+        {
+          "id": "primjena",
+          "naslov": "Primjena: visine i udaljenosti",
+          "minuta": 8,
+          "sadrzaj": "Trigonometrija je nastala zbog praktičnih problema: mjerenja zemljišta, plovidbe i astronomije.\n\n## Kut elevacije\n\n**Kut elevacije** je kut između vodoravne crte i pogleda **prema gore**.\n\n**Primjer:** stojiš 20 m od zgrade i vrh vidiš pod kutom od 35°. Kolika je zgrada?\n\ntg 35° = h / 20, pa je h = 20 · tg 35° ≈ **14 m**\n\n(Ako su ti oči na visini 1,6 m, dodaj i to: oko 15,6 m.)\n\n## Kut depresije\n\n**Kut depresije** je kut između vodoravne crte i pogleda **prema dolje**, npr. sa svjetionika prema brodu.\n\n**Primjer:** sa svjetionika visokog 30 m brod se vidi pod kutom depresije 10°. Koliko je brod udaljen?\n\ntg 10° = 30 / d, pa je d = 30 / tg 10° ≈ **170 m**\n\n## Nagib ceste\n\nZnak \"nagib 10 %\" znači da cesta na 100 m vodoravno poraste 10 m. To je tg α = 0,1, pa je α ≈ **5,7°**.\n\n==Postotak nagiba je tangens kuta nagiba, puta 100.==\n\n> Uvijek nacrtaj skicu. Zadaci s visinama i udaljenostima postanu jednostavni čim vidiš pravokutni trokut.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Trigonometrija",
+              "url": "https://hr.wikipedia.org/wiki/Trigonometrija"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Hipotenuza je 20, kut α = 30°. Kolika je kateta nasuprot α?",
+          "odgovori": [
+            "10",
+            "17,32",
+            "20",
+            "40"
+          ],
+          "tocno": 0,
+          "objasnjenje": "a = 20 · sin 30° = 10."
+        },
+        {
+          "pitanje": "Katete su 5 i 5. Koliki je kut α?",
+          "odgovori": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "tocno": 1,
+          "objasnjenje": "tg α = 1, pa je α = 45°."
+        },
+        {
+          "pitanje": "Koju tipku koristiš za izračun kuta iz poznatog sinusa?",
+          "odgovori": [
+            "sin",
+            "SHIFT + sin (sin⁻¹)",
+            "cos",
+            "tan"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Inverzna funkcija daje kut."
+        },
+        {
+          "pitanje": "Stojiš 10 m od stabla, vrh vidiš pod 45°. Kolika je visina stabla (od razine očiju)?",
+          "odgovori": [
+            "5 m",
+            "10 m",
+            "14,1 m",
+            "20 m"
+          ],
+          "tocno": 1,
+          "objasnjenje": "h = 10 · tg 45° = 10 m."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
