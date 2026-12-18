@@ -1,0 +1,200 @@
+{
+  "tema": "oplosje-i-obujam-tijela",
+  "naslov": "Oplošje i obujam geometrijskih tijela",
+  "podnaslov": "Kocka, kvadar, prizma, valjak, piramida, stožac i kugla: formule, skice i primjeri.",
+  "kategorija": "Matematika",
+  "za": [
+    "osnovna škola",
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Ne učiš 14 formula napamet. Zapamti dvije ideje: prizma i valjak imaju V = B · h, a piramida i stožac trećinu toga. Oplošje je zbroj površina svih ploha.",
+  "kljucneRijeci": [
+    "oplošje",
+    "oplosje",
+    "obujam",
+    "volumen",
+    "geometrijska tijela",
+    "kocka",
+    "kvadar",
+    "prizma",
+    "valjak",
+    "piramida",
+    "stožac",
+    "stozac",
+    "kugla",
+    "matematika",
+    "matura",
+    "površina"
+  ],
+  "moduli": [
+    {
+      "naslov": "Uglata tijela",
+      "lekcije": [
+        {
+          "id": "kvadar",
+          "naslov": "Kocka, kvadar i prizma",
+          "minuta": 9,
+          "sadrzaj": "Dvije veličine koje računamo:\n\n| Veličina | Značenje | Jedinice |\n|---|---|---|\n| **oplošje** O | zbroj površina svih ploha (koliko papira treba da se tijelo omota) | cm², m² |\n| **obujam** V | koliko prostora tijelo zauzima (koliko vode stane unutra) | cm³, m³, L |\n\n==1 L = 1 dm³ = 1000 cm³.==\n\n## Kvadar\n\nBridovi a, b, c.\n\n> **O = 2(ab + bc + ac)**\n> **V = a · b · c**\n\n**Primjer:** a = 4, b = 5, c = 6 cm.\nO = 2(20 + 30 + 24) = **148 cm²**, V = 4 · 5 · 6 = **120 cm³**\n\n## Kocka\n\nSvi bridovi jednaki, a.\n\n> **O = 6a²**, **V = a³**\n\nProstorna dijagonala kocke: D = a√3.\n\n## Prizma\n\nPrizma ima dvije jednake, paralelne **baze** i bočne plohe koje su pravokutnici (kod uspravne prizme).\n\n> **O = 2B + P** (B je površina baze, P je površina pobočja)\n> **V = B · h**\n\nPobočje uspravne prizme: P = opseg baze · visina.\n\n**Primjer:** pravilna trostrana prizma, brid baze a = 6 cm, visina h = 10 cm.\nB = a²√3 / 4 = 36√3 / 4 = 9√3 ≈ 15,59 cm²\nV = 9√3 · 10 ≈ **155,9 cm³**",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Volume",
+              "url": "https://en.wikipedia.org/wiki/Volume"
+            },
+            {
+              "naziv": "Wikipedia (en): Surface area",
+              "url": "https://en.wikipedia.org/wiki/Surface_area"
+            }
+          ]
+        },
+        {
+          "id": "piramida",
+          "naslov": "Piramida",
+          "minuta": 8,
+          "sadrzaj": "**Piramida** ima jednu bazu (mnogokut) i bočne plohe koje su trokuti sa zajedničkim vrhom.\n\n> **O = B + P**\n> **V = (1/3) · B · h**\n\n==Piramida ima točno trećinu obujma prizme s istom bazom i visinom.== (Napuniš piramidu vodom tri puta i prelijevaš u prizmu, i prizma je puna.)\n\n## Pravilna četverostrana piramida\n\nBaza je kvadrat stranice a, a visina piramide h.\n\n**Primjer:** a = 6 cm, h = 4 cm.\n\n- B = 36 cm²\n- V = (1/3) · 36 · 4 = **48 cm³**\n\nZa oplošje treba **visina bočne plohe** v (visina trokuta). Ona je hipotenuza pravokutnog trokuta s katetama h i a/2:\n\nv = √(h² + (a/2)²) = √(16 + 9) = **5 cm**\n\nJedna bočna ploha: (6 · 5) / 2 = 15 cm². Četiri plohe: P = 60 cm².\n\nO = 36 + 60 = **96 cm²**\n\n> U zadacima s piramidama gotovo uvijek treba Pitagorin poučak. Nacrtaj presjek i nađi pravokutni trokut.\n\n## Usporedba\n\n| Tijelo | Obujam |\n|---|---|\n| prizma | B · h |\n| piramida | (1/3) · B · h |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Volume",
+              "url": "https://en.wikipedia.org/wiki/Volume"
+            },
+            {
+              "naziv": "Wikipedia (en): Pyramid (geometry)",
+              "url": "https://en.wikipedia.org/wiki/Pyramid_(geometry)"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je obujam kvadra s bridovima 2, 3 i 5 cm?",
+          "odgovori": [
+            "10 cm³",
+            "30 cm³",
+            "62 cm³",
+            "15 cm³"
+          ],
+          "tocno": 1,
+          "objasnjenje": "V = 2 · 3 · 5 = 30 cm³."
+        },
+        {
+          "pitanje": "Koliko je oplošje kocke brida 3 cm?",
+          "odgovori": [
+            "27 cm²",
+            "54 cm²",
+            "18 cm²",
+            "9 cm²"
+          ],
+          "tocno": 1,
+          "objasnjenje": "O = 6 · 9 = 54 cm²."
+        },
+        {
+          "pitanje": "Koliko je litara u 1 m³?",
+          "odgovori": [
+            "10",
+            "100",
+            "1000",
+            "1 000 000"
+          ],
+          "tocno": 2,
+          "objasnjenje": "1 m³ = 1000 dm³ = 1000 L."
+        },
+        {
+          "pitanje": "Piramida i prizma imaju istu bazu i visinu. Koliki je omjer njihovih obujama?",
+          "odgovori": [
+            "1 : 1",
+            "1 : 2",
+            "1 : 3",
+            "1 : 4"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Piramida ima trećinu obujma prizme."
+        }
+      ]
+    },
+    {
+      "naslov": "Obla tijela",
+      "lekcije": [
+        {
+          "id": "valjak",
+          "naslov": "Valjak i stožac",
+          "minuta": 9,
+          "sadrzaj": "## Valjak\n\nBaza je krug polumjera r, visina h. Plašt je razmotani pravokutnik dimenzija 2rπ × h.\n\n> **O = 2r²π + 2rπh = 2rπ(r + h)**\n> **V = r²π · h**\n\n**Primjer:** r = 3 cm, h = 10 cm.\nO = 2 · 3 · π · 13 = 78π ≈ **245 cm²**\nV = 9π · 10 = 90π ≈ **282,7 cm³**\n\n## Stožac\n\nBaza je krug polumjera r, visina h, a **izvodnica** s je udaljenost od vrha do ruba baze.\n\n> **s = √(r² + h²)**\n> **O = r²π + rπs = rπ(r + s)**\n> **V = (1/3) · r²π · h**\n\n**Primjer:** r = 4 cm, h = 3 cm.\ns = √(16 + 9) = 5 cm\nO = 4π(4 + 5) = 36π ≈ **113 cm²**\nV = (1/3) · 16π · 3 = 16π ≈ **50,3 cm³**\n\n==Stožac prema valjku je isto što i piramida prema prizmi: trećina obujma.==\n\n| Tijelo | Obujam | Oplošje |\n|---|---|---|\n| valjak | r²πh | 2rπ(r + h) |\n| stožac | r²πh / 3 | rπ(r + s) |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Cylinder",
+              "url": "https://en.wikipedia.org/wiki/Cylinder"
+            },
+            {
+              "naziv": "Wikipedia (en): Cone",
+              "url": "https://en.wikipedia.org/wiki/Cone"
+            }
+          ]
+        },
+        {
+          "id": "kugla",
+          "naslov": "Kugla i primjena",
+          "minuta": 8,
+          "sadrzaj": "## Kugla\n\nPolumjer r.\n\n> **O = 4r²π**\n> **V = (4/3) · r³π**\n\n**Primjer:** r = 6 cm.\nO = 4 · 36 · π = 144π ≈ **452,4 cm²**\nV = (4/3) · 216 · π = 288π ≈ **904,8 cm³**\n\n==Ako polumjer udvostručiš, oplošje postaje 4 puta veće, a obujam 8 puta veći.== To vrijedi za sva slična tijela: površine rastu s kvadratom, a obujmi s kubom.\n\n## Zadaci iz života\n\n**Koliko vode stane u bazen?** Bazen 10 m × 5 m, dubok 1,5 m:\nV = 10 · 5 · 1,5 = 75 m³ = **75 000 L**\n\n**Koliko boje za zidove sobe?** Soba 4 × 3 m, visoka 2,5 m: zidovi = opseg · visina = 14 · 2,5 = 35 m² (umanji za prozore i vrata).\n\n**Limenka** (valjak), r = 3 cm, h = 12 cm: V = 9π · 12 ≈ 339 cm³ ≈ 0,34 L.\n\n## Pregled formula\n\n| Tijelo | V |\n|---|---|\n| kocka | a³ |\n| kvadar | abc |\n| prizma | B · h |\n| piramida | B · h / 3 |\n| valjak | r²π · h |\n| stožac | r²π · h / 3 |\n| kugla | 4r³π / 3 |",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Sphere",
+              "url": "https://en.wikipedia.org/wiki/Sphere"
+            },
+            {
+              "naziv": "Wikipedia (en): Volume",
+              "url": "https://en.wikipedia.org/wiki/Volume"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliki je obujam valjka r = 2 cm, h = 5 cm?",
+          "odgovori": [
+            "10π cm³",
+            "20π cm³",
+            "4π cm³",
+            "40π cm³"
+          ],
+          "tocno": 1,
+          "objasnjenje": "V = 4π · 5 = 20π cm³."
+        },
+        {
+          "pitanje": "Kolika je izvodnica stošca r = 6 cm, h = 8 cm?",
+          "odgovori": [
+            "10 cm",
+            "14 cm",
+            "7 cm",
+            "48 cm"
+          ],
+          "tocno": 0,
+          "objasnjenje": "s = √(36 + 64) = 10 cm."
+        },
+        {
+          "pitanje": "Koliko puta se poveća obujam kugle ako polumjer udvostručiš?",
+          "odgovori": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "tocno": 3,
+          "objasnjenje": "Obujam raste s kubom: 2³ = 8."
+        },
+        {
+          "pitanje": "Koliko litara vode stane u bazen 8 m × 4 m × 2 m?",
+          "odgovori": [
+            "64 L",
+            "640 L",
+            "64 000 L",
+            "6400 L"
+          ],
+          "tocno": 2,
+          "objasnjenje": "64 m³ = 64 000 L."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
