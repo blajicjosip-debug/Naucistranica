@@ -1,0 +1,190 @@
+{
+  "tema": "excel-osnove",
+  "naslov": "Excel i tablice: osnove",
+  "podnaslov": "Ćelije, formule, najkorisnije funkcije i grafovi u Excelu i Google tablicama.",
+  "kategorija": "Informatika",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 3,
+  "napomena": "Otvori Excel ili besplatne Google tablice i radi uz tečaj. Tablice se uče prstima, ne čitanjem.",
+  "kljucneRijeci": [
+    "excel",
+    "tablice",
+    "google tablice",
+    "google sheets",
+    "tablicni kalkulator",
+    "tablični kalkulator",
+    "formule",
+    "funkcije",
+    "sum",
+    "if",
+    "vlookup",
+    "xlookup",
+    "graf",
+    "informatika",
+    "office"
+  ],
+  "moduli": [
+    {
+      "naslov": "Osnove",
+      "lekcije": [
+        {
+          "id": "celije",
+          "naslov": "Ćelije i formule",
+          "minuta": 8,
+          "sadrzaj": "Tablica je mreža **ćelija**. Svaka ćelija ima adresu: stupac (slovo) i redak (broj). **B3** je ćelija u stupcu B i retku 3.\n\n## Formula\n\n==Svaka formula počinje znakom jednakosti (=).==\n\n| Upišeš | Dobiješ |\n|---|---|\n| `5+3` | tekst \"5+3\" |\n| `=5+3` | 8 |\n| `=A1+A2` | zbroj vrijednosti u A1 i A2 |\n\nPravi smisao je u **adresama**: kad promijeniš broj u A1, rezultat se sam izračuna ponovno.\n\n## Operatori\n\n| Operator | Značenje |\n|---|---|\n| `+` `-` | zbrajanje, oduzimanje |\n| `*` `/` | množenje, dijeljenje |\n| `^` | potencija |\n| `&` | spajanje teksta |\n\nVrijedi redoslijed računskih operacija: `=2+3*4` daje 14. Za drugačiji redoslijed koristi zagrade: `=(2+3)*4` daje 20.\n\n## Povlačenje formule\n\nUpiši formulu u jednu ćeliju, uhvati mali kvadratić u donjem desnom kutu i povuci prema dolje. ==Excel sam prilagodi adrese== za svaki redak: `=A1*B1` postaje `=A2*B2`, `=A3*B3`…\n\n> U hrvatskim postavkama decimalni znak je zarez, pa se argumenti funkcija odvajaju točkom-zarezom: `=SUM(A1;A10)`. U engleskim postavkama koristi se zarez.",
+          "izvori": [
+            {
+              "naziv": "Microsoft podrška: Excel",
+              "url": "https://support.microsoft.com/excel"
+            },
+            {
+              "naziv": "Wikipedia (en): Spreadsheet",
+              "url": "https://en.wikipedia.org/wiki/Spreadsheet"
+            }
+          ]
+        },
+        {
+          "id": "adrese",
+          "naslov": "Relativne i apsolutne adrese",
+          "minuta": 8,
+          "sadrzaj": "Kad povlačiš formulu, adrese se pomiču. To je **relativna adresa** i obično je upravo ono što želiš.\n\nAli ponekad jedna ćelija mora ostati **ista** za sve retke.\n\n## Primjer: PDV\n\n| | A | B | C |\n|---|---|---|---|\n| 1 | **PDV** | 0,25 | |\n| 2 | **Proizvod** | **Cijena** | **S PDV-om** |\n| 3 | Knjiga | 20 | `=B3*(1+$B$1)` |\n| 4 | Olovka | 2 | `=B4*(1+$B$1)` |\n\nZnak **$** \"zaključava\" adresu. ==**$B$1** ostaje B1 kamo god povukao formulu.==\n\n| Zapis | Što je zaključano |\n|---|---|\n| B1 | ništa (relativno) |\n| $B$1 | i stupac i redak (apsolutno) |\n| $B1 | samo stupac |\n| B$1 | samo redak |\n\nTipka **F4** (na Windowsima) dok je kursor na adresi prebacuje između tih oblika.\n\n> Najčešća greška početnika: povuče formulu, a svi rezultati osim prvog su nula ili greška. Gotovo uvijek nedostaje $.",
+          "izvori": [
+            {
+              "naziv": "Microsoft podrška: Excel",
+              "url": "https://support.microsoft.com/excel"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Čime počinje svaka formula?",
+          "odgovori": [
+            "Zagradom",
+            "Znakom =",
+            "Znakom $",
+            "Slovom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bez = Excel sadržaj smatra tekstom."
+        },
+        {
+          "pitanje": "Koliko je =2+3*4?",
+          "odgovori": [
+            "20",
+            "14",
+            "24",
+            "9"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prvo množenje: 3 · 4 = 12, pa 2 + 12 = 14."
+        },
+        {
+          "pitanje": "Što znači $B$1 u formuli?",
+          "odgovori": [
+            "Valutu",
+            "Apsolutnu adresu koja se ne mijenja pri povlačenju",
+            "Zbroj stupca B",
+            "Grešku"
+          ],
+          "tocno": 1,
+          "objasnjenje": "$ zaključava stupac i redak."
+        },
+        {
+          "pitanje": "Koja je adresa ćelije u stupcu D i retku 7?",
+          "odgovori": [
+            "7D",
+            "D7",
+            "D:7",
+            "$7$D"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prvo stupac (slovo), pa redak (broj)."
+        }
+      ]
+    },
+    {
+      "naslov": "Funkcije i grafovi",
+      "lekcije": [
+        {
+          "id": "funkcije",
+          "naslov": "Najkorisnije funkcije",
+          "minuta": 11,
+          "sadrzaj": "## Osnovne\n\n| Funkcija | Što radi | Primjer |\n|---|---|---|\n| `SUM` | zbroj | `=SUM(B2:B20)` |\n| `AVERAGE` | prosjek | `=AVERAGE(B2:B20)` |\n| `MIN`, `MAX` | najmanja, najveća vrijednost | `=MAX(B2:B20)` |\n| `COUNT` | broj ćelija s brojevima | `=COUNT(B2:B20)` |\n| `ROUND` | zaokruživanje | `=ROUND(B2;2)` |\n\n**B2:B20** je **raspon**: sve ćelije od B2 do B20.\n\n## IF: odluka\n\n> `=IF(uvjet; ako je istina; ako nije)`\n\n`=IF(B2>=50;\"Prolaz\";\"Pad\")`\n\n==IF je temelj svih \"pametnih\" tablica.==\n\n## COUNTIF i SUMIF\n\nBroje ili zbrajaju samo ćelije koje zadovoljavaju uvjet:\n\n- `=COUNTIF(C2:C30;\"Prolaz\")` broji koliko je učenika prošlo\n- `=SUMIF(A2:A50;\"Hrana\";B2:B50)` zbraja troškove u kategoriji Hrana\n\n## XLOOKUP (ili VLOOKUP)\n\nTraži vrijednost u tablici i vraća podatak iz istog retka. Npr. iz popisa učenika dohvati ocjenu po imenu:\n\n`=XLOOKUP(\"Ana\";A2:A30;D2:D30)`\n\nStarije verzije Excela imaju samo **VLOOKUP**: `=VLOOKUP(\"Ana\";A2:D30;4;FALSE)`.\n\n> Nazivi funkcija mogu biti prevedeni u nekim jezičnim verzijama Excela. Kad počneš upisivati `=` i prva slova, Excel predloži funkcije pa lako nađeš pravo ime.",
+          "izvori": [
+            {
+              "naziv": "Microsoft podrška: Excel",
+              "url": "https://support.microsoft.com/excel"
+            },
+            {
+              "naziv": "Microsoft podrška: Funkcija IF",
+              "url": "https://support.microsoft.com/office/if-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2"
+            }
+          ]
+        },
+        {
+          "id": "grafovi",
+          "naslov": "Sortiranje, filteri i grafovi",
+          "minuta": 8,
+          "sadrzaj": "## Tablica kao tablica\n\nOznači podatke i odaberi **Umetni → Tablica** (Insert → Table). Dobiješ:\n\n- naizmjenično obojane retke\n- strelice za **sortiranje i filtriranje** u zaglavlju\n- formule koje se same šire kad dodaš novi redak\n\n## Sortiranje i filtriranje\n\n- **sortiranje**: posloži retke po nekom stupcu (abecedno, od najvećeg)\n- **filtriranje**: privremeno sakrij retke koji te ne zanimaju (npr. prikaži samo listopad)\n\n## Grafovi\n\nOznači podatke s naslovima i odaberi **Umetni → Grafikon**.\n\n| Graf | Kada ga koristiti |\n|---|---|\n| **stupčasti** | usporedba kategorija (ocjene po predmetima) |\n| **linijski** | promjena kroz vrijeme (temperatura po danima) |\n| **kružni** | dijelovi cjeline, samo kad ih je malo (budžet) |\n| **raspršeni (XY)** | odnos dviju veličina (sati učenja i bodovi) |\n\n==Dobar graf ima naslov, označene osi i jedinice.==\n\n## Uvjetno oblikovanje\n\n**Početna → Uvjetno oblikovanje** boja ćelije prema vrijednosti: npr. sve ocjene ispod 2 crvenom bojom. Odmah vidiš što je važno.\n\n> Mali projekt za vježbu: napravi tablicu svojih troškova za mjesec dana, s kategorijama, zbrojem po kategoriji (SUMIF) i kružnim grafom.",
+          "izvori": [
+            {
+              "naziv": "Microsoft podrška: Excel",
+              "url": "https://support.microsoft.com/excel"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja formula računa prosjek ćelija od B2 do B10?",
+          "odgovori": [
+            "=SUM(B2:B10)",
+            "=AVERAGE(B2:B10)",
+            "=COUNT(B2:B10)",
+            "=B2/B10"
+          ],
+          "tocno": 1,
+          "objasnjenje": "AVERAGE računa aritmetičku sredinu."
+        },
+        {
+          "pitanje": "Što vraća =IF(A1>10;\"Da\";\"Ne\") ako je A1 = 7?",
+          "odgovori": [
+            "Da",
+            "Ne",
+            "7",
+            "Greška"
+          ],
+          "tocno": 1,
+          "objasnjenje": "7 nije veće od 10."
+        },
+        {
+          "pitanje": "Koji graf je najbolji za promjenu temperature kroz dane?",
+          "odgovori": [
+            "Kružni",
+            "Linijski",
+            "Stupčasti",
+            "Nijedan"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Linijski graf prikazuje promjenu kroz vrijeme."
+        },
+        {
+          "pitanje": "Što radi COUNTIF?",
+          "odgovori": [
+            "Zbraja sve brojeve",
+            "Broji ćelije koje zadovoljavaju uvjet",
+            "Traži vrijednost",
+            "Zaokružuje"
+          ],
+          "tocno": 1,
+          "objasnjenje": "COUNTIF broji ćelije prema uvjetu."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
