@@ -1,0 +1,187 @@
+{
+  "tema": "hrvatski-narodni-preporod",
+  "naslov": "Hrvatski narodni preporod",
+  "podnaslov": "Ilirski pokret 1830-ih i 1840-ih: kako su Gaj i preporoditelji izborili hrvatski jezik i nacionalni identitet.",
+  "kategorija": "Povijest",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Preporod se pojavljuje i u povijesti i u hrvatskom jeziku (književnost). Uz osobe uvijek zapamti i njihovo djelo.",
+  "kljucneRijeci": [
+    "hrvatski narodni preporod",
+    "preporod",
+    "ilirski pokret",
+    "ilirizam",
+    "ilirci",
+    "ljudevit gaj",
+    "janko draskovic",
+    "janko drašković",
+    "kukuljevic",
+    "kukuljević",
+    "1848",
+    "jelacic",
+    "jelačić",
+    "povijest",
+    "danica"
+  ],
+  "moduli": [
+    {
+      "naslov": "Pozadina i počeci",
+      "lekcije": [
+        {
+          "id": "pozadina",
+          "naslov": "Zašto je preporod bio potreban",
+          "minuta": 8,
+          "sadrzaj": "Početkom 19. stoljeća Hrvatska je bila u sastavu **Habsburške Monarhije** i povezana s Ugarskom. Hrvatske zemlje bile su podijeljene: Banska Hrvatska, Slavonija, Dalmacija, Istra i Vojna krajina imale su različite uprave.\n\n## Dvije prijetnje\n\n**1. Germanizacija.** Bečki dvor nametao je njemački jezik u upravi i školstvu.\n\n**2. Mađarizacija.** Mađarski političari tražili su da mađarski postane službeni jezik i u Hrvatskoj, umjesto latinskoga koji se do tada koristio u Saboru i upravi.\n\n==Narod nije imao zajednički književni jezik ni pravopis.== Pisalo se kajkavski, štokavski i čakavski, s različitim načinima pisanja istih glasova.\n\n## Europski duh vremena\n\nU cijeloj Europi tada jača **romantizam** i **nacionalna svijest**: narodi otkrivaju svoj jezik, povijest i narodne pjesme. Hrvatski preporoditelji bili su dio tog šireg pokreta.\n\n> Hrvatski narodni preporod obično se smješta u razdoblje od 1830-ih do 1848. godine.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Hrvatski narodni preporod",
+              "url": "https://hr.wikipedia.org/wiki/Hrvatski_narodni_preporod"
+            },
+            {
+              "naziv": "Hrvatska enciklopedija: Hrvatski narodni preporod",
+              "url": "https://www.enciklopedija.hr/clanak/hrvatski-narodni-preporod"
+            }
+          ]
+        },
+        {
+          "id": "gaj",
+          "naslov": "Ljudevit Gaj i ilirski pokret",
+          "minuta": 9,
+          "sadrzaj": "## Ljudevit Gaj\n\n**Ljudevit Gaj** (1809. – 1872.) bio je vođa preporoda. Njegova najvažnija djela:\n\n| Godina | Djelo |\n|---|---|\n| 1830. | **Kratka osnova horvatsko-slavenskoga pravopisanja**: prijedlog novog pravopisa |\n| 1833. | budnica **\"Još Hrvatska ni propala\"** |\n| 1835. | pokreće **Novine horvatske** i književni prilog **Danica** |\n\n## Gajev pravopis\n\nGaj je predložio pisanje po uzoru na češki: ==jedan znak za jedan glas==. Tako su u hrvatsku latinicu ušla slova **č, ž, š** i **ć**, a slovo **đ** kasnije je uveo Đuro Daničić. Prije toga isti se glas pisao na više načina, npr. \"cs\", \"ch\" ili \"cz\".\n\n## Zašto \"ilirski\"?\n\nPreporoditelji su vjerovali da su južni Slaveni potomci starih **Ilira**. Ilirsko ime trebalo je ujediniti sve južne Slavene i zaobići regionalne razlike (Hrvat, Slavonac, Dalmatinac). Zato se pokret zove **ilirski pokret**, a sudionici **ilirci**.\n\nGodine 1836. Novine horvatske postaju **Ilirske narodne novine**, a Danica **Danica ilirska**.\n\n## Štokavština\n\nIako je Gaj bio kajkavac, ilirci su za književni jezik odabrali **štokavštinu**, jer njome govori najviše ljudi i na njoj je pisana dubrovačka književnost. To je osnova današnjeg hrvatskog standarda.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Hrvatski narodni preporod",
+              "url": "https://hr.wikipedia.org/wiki/Hrvatski_narodni_preporod"
+            },
+            {
+              "naziv": "Wikipedia (hr): Ljudevit Gaj",
+              "url": "https://hr.wikipedia.org/wiki/Ljudevit_Gaj"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koje je djelo Ljudevit Gaj objavio 1830.?",
+          "odgovori": [
+            "Disertacija",
+            "Kratka osnova horvatsko-slavenskoga pravopisanja",
+            "Smrt Smail-age Čengića",
+            "Ljubav i zloba"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kratka osnova bila je prijedlog novog pravopisa."
+        },
+        {
+          "pitanje": "Zašto su ilirci odabrali štokavštinu?",
+          "odgovori": [
+            "Bila je Gajev materinski govor",
+            "Govori je najviše ljudi i na njoj je dubrovačka književnost",
+            "Tako je naredio Beč",
+            "Najstarija je"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Gaj je bio kajkavac, ali štokavština je ujedinjavala najviše ljudi."
+        },
+        {
+          "pitanje": "Koji jezik su mađarski političari htjeli nametnuti?",
+          "odgovori": [
+            "Njemački",
+            "Latinski",
+            "Mađarski",
+            "Talijanski"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Tražili su da mađarski zamijeni latinski kao službeni jezik."
+        }
+      ]
+    },
+    {
+      "naslov": "Politika i postignuća",
+      "lekcije": [
+        {
+          "id": "politika",
+          "naslov": "Od Disertacije do 1848.",
+          "minuta": 9,
+          "sadrzaj": "## Janko Drašković\n\nGrof **Janko Drašković** 1832. objavio je **Disertaciju**, prvi politički program preporoda, napisan na štokavskom. Tražio je:\n\n- ujedinjenje hrvatskih zemalja\n- hrvatski kao službeni jezik\n- veću samostalnost od Ugarske\n\n## Stranke\n\n| Ilirska (Narodna) stranka | Mađaroni |\n|---|---|\n| za hrvatski jezik i samostalnost | za blisku vezu s Ugarskom |\n| Gaj, Drašković, Kukuljević | dio plemstva |\n\nBečki dvor 1843. zabranjuje **ilirsko ime**, pa preporoditelji sve više koriste **hrvatsko** ime.\n\n## Ključni datumi\n\n| Datum | Događaj |\n|---|---|\n| 2. 5. 1843. | **Ivan Kukuljević Sakcinski** drži prvi govor na hrvatskom u Saboru |\n| 23. 10. 1847. | ==Hrvatski sabor proglašava hrvatski službenim jezikom== (umjesto latinskog) |\n| 1848. | ban **Josip Jelačić**; ukinuto **kmetstvo** |\n\n## 1848.\n\nRevolucionarne 1848. godine banom postaje **Josip Jelačić**. Sabor ukida kmetstvo, a Jelačić vodi vojsku protiv mađarske revolucije, nadajući se da će Hrvatska tako dobiti više prava od Beča. Nakon revolucije, umjesto nagrade, cijela Monarhija dobiva centralističku vladavinu (**Bachov apsolutizam**).\n\n> Kip bana Jelačića danas stoji na glavnom zagrebačkom trgu koji nosi njegovo ime.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Hrvatski narodni preporod",
+              "url": "https://hr.wikipedia.org/wiki/Hrvatski_narodni_preporod"
+            },
+            {
+              "naziv": "Hrvatska enciklopedija: Hrvatski narodni preporod",
+              "url": "https://www.enciklopedija.hr/clanak/hrvatski-narodni-preporod"
+            }
+          ]
+        },
+        {
+          "id": "kultura",
+          "naslov": "Kultura preporoda",
+          "minuta": 8,
+          "sadrzaj": "Preporod nije bio samo politika. Najtrajniji su rezultati u kulturi.\n\n## Ustanove\n\n- **1838.** osnovane su **čitaonice** (prva ilirska čitaonica u Zagrebu)\n- **1842.** osnovana **Matica ilirska**, današnja **Matica hrvatska**, za izdavanje knjiga na hrvatskom\n- **1846.** u Zagrebu je izvedena prva hrvatska opera\n\n## Književnost i umjetnost\n\n| Autor | Djelo |\n|---|---|\n| **Ivan Mažuranić** | ep **Smrt Smail-age Čengića** (1846.) |\n| **Vatroslav Lisinski** | ==**Ljubav i zloba**, prva hrvatska opera (1846.)== |\n| **Petar Preradović** | domoljubne pjesme |\n| **Antun Mihanović** | pjesma **Horvatska domovina** (1835.), danas tekst himne \"Lijepa naša domovino\" |\n| **Stanko Vraz** | ljubavna lirika (Đulabije) |\n\n## Zašto je preporod važan\n\n1. stvoren je **zajednički književni jezik** na štokavskoj osnovi\n2. uveden je **pravopis** koji, uz izmjene, koristimo i danas\n3. hrvatski postaje **službeni jezik**\n4. jača **nacionalna svijest** i nastaju kulturne ustanove\n\n> Kad pjevaš himnu, pjevaš stihove nastale u preporodu, 1835. godine.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Hrvatski narodni preporod",
+              "url": "https://hr.wikipedia.org/wiki/Hrvatski_narodni_preporod"
+            },
+            {
+              "naziv": "Wikipedia (hr): Matica hrvatska",
+              "url": "https://hr.wikipedia.org/wiki/Matica_hrvatska"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Tko je 1843. održao prvi govor na hrvatskom u Saboru?",
+          "odgovori": [
+            "Ljudevit Gaj",
+            "Janko Drašković",
+            "Ivan Kukuljević Sakcinski",
+            "Josip Jelačić"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Kukuljević je 2. svibnja 1843. govorio na hrvatskom."
+        },
+        {
+          "pitanje": "Kada je hrvatski proglašen službenim jezikom?",
+          "odgovori": [
+            "1830.",
+            "1835.",
+            "1847.",
+            "1918."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Sabor je to odlučio 23. listopada 1847."
+        },
+        {
+          "pitanje": "Tko je skladao prvu hrvatsku operu?",
+          "odgovori": [
+            "Ivan Zajc",
+            "Vatroslav Lisinski",
+            "Antun Mihanović",
+            "Petar Preradović"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Ljubav i zloba, 1846."
+        },
+        {
+          "pitanje": "Iz koje je pjesme nastao tekst hrvatske himne?",
+          "odgovori": [
+            "Još Hrvatska ni propala",
+            "Horvatska domovina",
+            "Smrt Smail-age Čengića",
+            "Đulabije"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Pjesmu Horvatska domovina napisao je Antun Mihanović 1835."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
