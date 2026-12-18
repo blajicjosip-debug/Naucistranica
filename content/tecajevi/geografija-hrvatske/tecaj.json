@@ -1,0 +1,202 @@
+{
+  "tema": "geografija-hrvatske",
+  "naslov": "Geografija Hrvatske",
+  "podnaslov": "Položaj, regije, reljef, klima, vode i nacionalni parkovi Hrvatske na jednom mjestu.",
+  "kategorija": "Geografija",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 3,
+  "napomena": "Uz tečaj drži otvorenu kartu Hrvatske (atlas ili mrežnu kartu) i pronađi svako mjesto koje se spominje. Geografija bez karte se brzo zaboravi.",
+  "kljucneRijeci": [
+    "geografija",
+    "geografija hrvatske",
+    "zemljopis",
+    "hrvatska",
+    "regije",
+    "reljef",
+    "klima",
+    "rijeke",
+    "otoci",
+    "nacionalni parkovi",
+    "jadran",
+    "dinaridi",
+    "panonska nizina",
+    "stanovnistvo",
+    "stanovništvo"
+  ],
+  "moduli": [
+    {
+      "naslov": "Položaj i regije",
+      "lekcije": [
+        {
+          "id": "polozaj",
+          "naslov": "Položaj i osnovni podaci",
+          "minuta": 8,
+          "sadrzaj": "Hrvatska leži na dodiru **Srednje Europe** i **Sredozemlja**, a dio se ubraja i u **Jugoistočnu Europu**. Zato je često zovu zemljom triju prostornih cjelina: panonske, gorske i primorske.\n\n## Osnovni podaci\n\n| Podatak | Vrijednost |\n|---|---|\n| površina kopna | oko 56 600 km² |\n| broj stanovnika (popis 2021.) | oko 3,87 milijuna |\n| glavni grad | Zagreb |\n| najviši vrh | Dinara (1831 m) |\n| broj otoka, otočića, hridi i grebena | 1244 |\n\n## Neobičan oblik\n\nHrvatska ima oblik **potkove ili polumjeseca**. To je posljedica povijesti: granice su nastale kroz stoljeća ratova s Osmanlijama, venecijanske vlasti na obali i habsburške uprave u unutrašnjosti.\n\n==Zbog takvog oblika Hrvatska ima dugu granicu i dugu obalu u odnosu na površinu.== To je prednost za turizam i pomorstvo, ali otežava prometno povezivanje.\n\n## Susjedi\n\nSlovenija, Mađarska, Srbija, Bosna i Hercegovina, Crna Gora, a morem graniči s Italijom.\n\n> Pelješki most, otvoren 2022., povezao je jug Dalmacije s ostatkom Hrvatske bez prolaska kroz Bosnu i Hercegovinu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Zemljopis Hrvatske",
+              "url": "https://hr.wikipedia.org/wiki/Zemljopis_Hrvatske"
+            },
+            {
+              "naziv": "Wikipedia (en): Geography of Croatia",
+              "url": "https://en.wikipedia.org/wiki/Geography_of_Croatia"
+            },
+            {
+              "naziv": "Državni zavod za statistiku",
+              "url": "https://dzs.gov.hr/"
+            }
+          ]
+        },
+        {
+          "id": "regije",
+          "naslov": "Tri velike regije",
+          "minuta": 10,
+          "sadrzaj": "## 1. Panonska i peripanonska Hrvatska\n\nSjeverni i istočni dio zemlje: Slavonija, Baranja, Srijem, Podravina, Posavina, Hrvatsko zagorje, Zagreb.\n\n- **reljef**: nizine i niska gorja (Papuk, Psunj, Medvednica)\n- **klima**: umjereno kontinentalna, topla ljeta i hladne zime\n- **gospodarstvo**: ==žitnica Hrvatske== (pšenica, kukuruz, šećerna repa), industrija, Zagreb kao najveće gospodarsko središte\n- gdje živi većina stanovništva\n\n## 2. Gorska Hrvatska\n\nLika, Gorski kotar, Kordun: prostor **Dinarida**.\n\n- **reljef**: planine i krška polja; Velebit, Velika Kapela, Risnjak\n- **klima**: planinska, hladne zime s puno snijega\n- **gospodarstvo**: šumarstvo, stočarstvo, turizam\n- **najrjeđe naseljen** dio Hrvatske, ali važan prometni prolaz između kontinenta i mora\n\n## 3. Primorska (jadranska) Hrvatska\n\nIstra, Kvarner, Dalmacija s otocima.\n\n- **reljef**: kršna obala, brojni otoci, poluotoci i zaljevi\n- **klima**: sredozemna, vruća suha ljeta i blage vlažne zime\n- **gospodarstvo**: turizam, pomorstvo, brodogradnja, maslinarstvo, vinogradarstvo\n- najveći gradovi: Split, Rijeka, Zadar\n\n## Krš\n\nVelik dio Hrvatske građen je od **vapnenca** koji voda otapa. Tako nastaje **krš**: špilje, jame, ponornice, krška polja i vrtače. ==Na kršu je malo površinske vode jer ona brzo ponire u podzemlje.==",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Zemljopis Hrvatske",
+              "url": "https://hr.wikipedia.org/wiki/Zemljopis_Hrvatske"
+            },
+            {
+              "naziv": "Wikipedia (en): Dinaric Alps",
+              "url": "https://en.wikipedia.org/wiki/Dinaric_Alps"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji je najviši vrh Hrvatske?",
+          "odgovori": [
+            "Sveto brdo",
+            "Dinara",
+            "Risnjak",
+            "Sljeme"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Dinara (vrh Sinjal), 1831 m."
+        },
+        {
+          "pitanje": "Koja je regija \"žitnica Hrvatske\"?",
+          "odgovori": [
+            "Lika",
+            "Istra",
+            "Slavonija",
+            "Dalmacija"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Slavonija je najvažnije poljoprivredno područje."
+        },
+        {
+          "pitanje": "Kakva je klima primorske Hrvatske?",
+          "odgovori": [
+            "Planinska",
+            "Sredozemna",
+            "Kontinentalna",
+            "Polarna"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Vruća suha ljeta i blage vlažne zime."
+        },
+        {
+          "pitanje": "Zašto na kršu ima malo površinske vode?",
+          "odgovori": [
+            "Zbog suše",
+            "Jer voda ponire kroz vapnenac u podzemlje",
+            "Jer nema kiše",
+            "Zbog mora"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Vapnenac je propustan i topiv."
+        }
+      ]
+    },
+    {
+      "naslov": "Vode i zaštićena priroda",
+      "lekcije": [
+        {
+          "id": "vode",
+          "naslov": "Rijeke, jezera i more",
+          "minuta": 8,
+          "sadrzaj": "## Dva slijeva\n\n==Rijeke Hrvatske pripadaju dvama slijevovima: crnomorskom i jadranskom.==\n\n| Slijev | Rijeke |\n|---|---|\n| **crnomorski** (preko Dunava) | Sava, Drava, Dunav, Kupa, Una, Korana |\n| **jadranski** | Neretva, Cetina, Krka, Zrmanja, Mirna |\n\n**Sava**, **Drava** i **Dunav** najveće su rijeke u Hrvatskoj. Dunav kod Vukovara i Iloka čini dio granice sa Srbijom.\n\nJadranske rijeke su kratke, jer su planine blizu mora, ali često vrlo slikovite, s kanjonima i slapovima (Krka, Cetina).\n\n## Jezera\n\n- **Plitvička jezera**: 16 jezera povezanih slapovima, nastalih taloženjem **sedre** (vapnenačkih naslaga)\n- **Vransko jezero** kod Biograda: najveće prirodno jezero u Hrvatskoj\n- brojna umjetna jezera (akumulacije hidroelektrana)\n\n## Jadransko more\n\nJadran je relativno plitak na sjeveru i dublji na jugu. Hrvatska obala jedna je od ==najrazvedenijih obala Europe==, s mnogo otoka, poluotoka i zaljeva.\n\nNajveći otoci su **Krk** i **Cres** (približno jednake površine), zatim Brač, Hvar i Pag.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Zemljopis Hrvatske",
+              "url": "https://hr.wikipedia.org/wiki/Zemljopis_Hrvatske"
+            },
+            {
+              "naziv": "Wikipedia (en): Adriatic Sea",
+              "url": "https://en.wikipedia.org/wiki/Adriatic_Sea"
+            }
+          ]
+        },
+        {
+          "id": "parkovi",
+          "naslov": "Nacionalni parkovi i parkovi prirode",
+          "minuta": 8,
+          "sadrzaj": "Hrvatska ima **8 nacionalnih parkova**:\n\n| Nacionalni park | Regija | Posebnost |\n|---|---|---|\n| **Plitvička jezera** | Lika | ==najstariji i najposjećeniji; na UNESCO-ovu popisu od 1979.== |\n| **Krka** | Dalmacija | slapovi na rijeci Krki (Skradinski buk) |\n| **Kornati** | Dalmacija | otočje; park obuhvaća 89 otoka, otočića i hridi |\n| **Mljet** | Dalmacija | šume i slana jezera na otoku |\n| **Brijuni** | Istra | otočje uz Istru, povijesni i prirodni spomenici |\n| **Paklenica** | Velebit | kanjoni, penjanje |\n| **Risnjak** | Gorski kotar | gorske šume, ris |\n| **Sjeverni Velebit** | Velebit | divljina, endemske biljke |\n\nUz to postoji i **12 parkova prirode**, među kojima su Kopački rit, Lonjsko polje, Velebit, Biokovo, Telašćica, Učka, Papuk i Dinara (najmlađi, proglašen 2021.).\n\n## Što razlikuje nacionalni park i park prirode\n\n- **nacionalni park**: najstroža zaštita, gospodarske djelatnosti uglavnom zabranjene\n- **park prirode**: dopuštene su gospodarske djelatnosti koje ne ugrožavaju prirodu (npr. poljoprivreda, turizam)\n\n## Endemi\n\n**Endemi** su vrste koje žive samo na jednom području. Na Velebitu raste **velebitska degenija**, biljka koja raste samo ondje, a nalazi se i na hrvatskoj kovanici od 50 lipa (prije eura).\n\n> Kopački rit kod Osijeka jedno je od najvećih poplavnih područja u Europi i važno odmorište ptica selica.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): List of national parks of Croatia",
+              "url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Croatia"
+            },
+            {
+              "naziv": "Wikipedia (en): Plitvice Lakes National Park",
+              "url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kojem slijevu pripada rijeka Sava?",
+          "odgovori": [
+            "Jadranskom",
+            "Crnomorskom",
+            "Sjevernomorskom",
+            "Egejskom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Sava se preko Dunava ulijeva u Crno more."
+        },
+        {
+          "pitanje": "Koliko nacionalnih parkova ima Hrvatska?",
+          "odgovori": [
+            "5",
+            "8",
+            "11",
+            "12"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Osam nacionalnih parkova."
+        },
+        {
+          "pitanje": "Koji je nacionalni park najstariji i na UNESCO-ovu popisu?",
+          "odgovori": [
+            "Krka",
+            "Mljet",
+            "Plitvička jezera",
+            "Kornati"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Plitvička jezera, na UNESCO-ovu popisu od 1979."
+        },
+        {
+          "pitanje": "Što je endem?",
+          "odgovori": [
+            "Vrsta koja živi samo na jednom području",
+            "Izumrla vrsta",
+            "Vrsta ptice selice",
+            "Strana vrsta"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Endemi žive samo na ograničenom području."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
