@@ -1,0 +1,275 @@
+{
+  "tema": "engleska-glagolska-vremena",
+  "naslov": "Engleska glagolska vremena",
+  "podnaslov": "Present, past, perfect i future: kada koje vrijeme, objašnjeno na hrvatskom.",
+  "kategorija": "Engleski jezik",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 4,
+  "napomena": "Hrvatski ima manje vremena od engleskog, pa nas najviše muči present perfect. Svaki dan napiši 5 vlastitih rečenica u vremenu koje učiš.",
+  "kljucneRijeci": [
+    "engleski",
+    "english",
+    "tenses",
+    "glagolska vremena",
+    "present simple",
+    "present continuous",
+    "past simple",
+    "present perfect",
+    "future",
+    "will",
+    "going to",
+    "gramatika",
+    "matura engleski"
+  ],
+  "moduli": [
+    {
+      "naslov": "Sadašnjost",
+      "lekcije": [
+        {
+          "id": "present-simple",
+          "naslov": "Present Simple",
+          "minuta": 8,
+          "sadrzaj": "**Present Simple** koristimo za ono što je **uvijek, redovito ili općenito** istina.\n\n## Tvorba\n\n| | Primjer |\n|---|---|\n| potvrdno | I **work**. She **works**. |\n| niječno | I **don't work**. She **doesn't work**. |\n| upitno | **Do** you **work**? **Does** she **work**? |\n\n==U 3. licu jednine (he, she, it) glagolu se dodaje **-s**.== To je najčešća greška hrvatskih učenika: \"She work\" je netočno, mora biti **\"She works\"**.\n\nPazi: u niječnim i upitnim rečenicama -s prelazi na pomoćni glagol: she **doesn't** work (ne \"doesn't works\").\n\n## Kada se koristi\n\n- **navike i rutine**: I **get up** at 7. We **play** football on Sundays.\n- **opće istine**: Water **boils** at 100 °C. The Sun **rises** in the east.\n- **raspored, vozni red**: The train **leaves** at 9:15.\n\n## Signalne riječi\n\nalways, usually, often, sometimes, never, every day, on Mondays\n\n> Priloge učestalosti stavljamo ispred glavnog glagola, ali iza \"be\": I **always** walk to school. She **is always** late.",
+          "izvori": [
+            {
+              "naziv": "British Council: English grammar",
+              "url": "https://learnenglish.britishcouncil.org/grammar"
+            },
+            {
+              "naziv": "Cambridge Dictionary: Grammar",
+              "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+            }
+          ]
+        },
+        {
+          "id": "present-continuous",
+          "naslov": "Present Continuous",
+          "minuta": 7,
+          "sadrzaj": "**Present Continuous** koristimo za ono što se događa **upravo sada** ili **privremeno**.\n\n## Tvorba\n\n> **am / is / are + glagol-ing**\n\n- I **am reading**.\n- She **is watching** TV.\n- They **aren't sleeping**.\n- **Are** you **listening**?\n\n## Kada se koristi\n\n- **upravo sada**: Be quiet, the baby **is sleeping**.\n- **privremeno**: I**'m living** with my aunt this month.\n- **dogovoreni planovi u bliskoj budućnosti**: We**'re meeting** Ana tomorrow.\n\n## Simple ili Continuous?\n\n| Present Simple | Present Continuous |\n|---|---|\n| I **play** tennis. (općenito, hobi) | I**'m playing** tennis. (baš sada) |\n| He **works** in a bank. (stalno) | He**'s working** from home this week. (privremeno) |\n\n## Glagoli stanja\n\n==Neki glagoli gotovo nikad nisu u continuousu jer opisuju stanje, a ne radnju==: know, like, love, hate, want, need, believe, understand, belong.\n\n- ✗ I am knowing the answer.\n- ✓ I **know** the answer.\n\n> Signalne riječi: now, right now, at the moment, today, this week, Look!, Listen!",
+          "izvori": [
+            {
+              "naziv": "British Council: English grammar",
+              "url": "https://learnenglish.britishcouncil.org/grammar"
+            },
+            {
+              "naziv": "Cambridge Dictionary: Grammar",
+              "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je rečenica točna?",
+          "odgovori": [
+            "She work in a hospital.",
+            "She works in a hospital.",
+            "She working in a hospital.",
+            "She is work in a hospital."
+          ],
+          "tocno": 1,
+          "objasnjenje": "3. lice jednine u Present Simpleu dobiva -s: she works."
+        },
+        {
+          "pitanje": "Odaberi točno: \"Look! It ___.\"",
+          "odgovori": [
+            "snows",
+            "is snowing",
+            "snow",
+            "snowing"
+          ],
+          "tocno": 1,
+          "objasnjenje": "\"Look!\" pokazuje da se radnja događa upravo sada, pa ide Present Continuous."
+        },
+        {
+          "pitanje": "Koja je rečenica NETOČNA?",
+          "odgovori": [
+            "I know her.",
+            "I am knowing her.",
+            "I like pizza.",
+            "She needs help."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Know je glagol stanja i ne koristi se u continuousu."
+        },
+        {
+          "pitanje": "Kako glasi pitanje: \"___ he play the guitar?\"",
+          "odgovori": [
+            "Do",
+            "Is",
+            "Does",
+            "Has"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Za he/she/it u Present Simpleu pitanje počinje s Does."
+        }
+      ]
+    },
+    {
+      "naslov": "Prošlost i present perfect",
+      "lekcije": [
+        {
+          "id": "past-simple",
+          "naslov": "Past Simple",
+          "minuta": 8,
+          "sadrzaj": "**Past Simple** koristimo za radnju koja je **završena u prošlosti**, u poznatom trenutku.\n\n## Tvorba\n\n**Pravilni glagoli** dobivaju **-ed**: work → work**ed**, play → play**ed**, stop → stop**ped**, study → stud**ied**.\n\n**Nepravilni glagoli** imaju svoj oblik koji treba naučiti napamet:\n\n| Infinitiv | Past Simple | Past Participle |\n|---|---|---|\n| go | went | gone |\n| see | saw | seen |\n| eat | ate | eaten |\n| buy | bought | bought |\n| write | wrote | written |\n| take | took | taken |\n\n## Niječno i upitno\n\nKoristi se **did** + infinitiv:\n\n- I **didn't go**. (ne \"didn't went\")\n- **Did** you **see** it? (ne \"Did you saw\")\n\n==Kad je did u rečenici, glagol se vraća u osnovni oblik.==\n\n## Signalne riječi\n\nyesterday, last week, last year, two days ago, in 2015, when I was a child\n\n> \"Was / were\" su prošli oblici od \"be\": I **was**, you **were**, he **was**, we **were**.",
+          "izvori": [
+            {
+              "naziv": "British Council: English grammar",
+              "url": "https://learnenglish.britishcouncil.org/grammar"
+            },
+            {
+              "naziv": "Wikipedia (en): List of English irregular verbs",
+              "url": "https://en.wikipedia.org/wiki/List_of_English_irregular_verbs"
+            }
+          ]
+        },
+        {
+          "id": "present-perfect",
+          "naslov": "Present Perfect",
+          "minuta": 12,
+          "sadrzaj": "**Present Perfect** je najteže vrijeme za nas jer ga hrvatski nema. ==Povezuje prošlost sa sadašnjošću: radnja se dogodila, ali VAŽNO JE SADA.==\n\n## Tvorba\n\n> **have / has + past participle (3. oblik glagola)**\n\n- I **have seen** that film.\n- She **has finished** her homework.\n- They **haven't arrived** yet.\n- **Have** you ever **been** to London?\n\n## Kada se koristi\n\n**1. Iskustvo u životu (kad nije bitno KADA)**\n- I **have been** to Paris twice.\n- **Have** you ever **eaten** sushi?\n\n**2. Radnja s posljedicom sada**\n- I**'ve lost** my keys. (i sad ih nemam)\n- She**'s broken** her leg. (i sad je u gipsu)\n\n**3. Radnja koja traje do sada (for / since)**\n- I **have lived** here **for** 5 years. (i dalje živim)\n- We **have known** each other **since** 2019.\n\n## Present Perfect ili Past Simple?\n\n==Ako je spomenuto KADA (yesterday, in 2020, last week), mora biti Past Simple.==\n\n| Past Simple | Present Perfect |\n|---|---|\n| I **saw** it **yesterday**. | I **have seen** it. |\n| She **lived** in Rome **in 2018**. | She **has lived** in Rome **for** two years. |\n\n- ✗ I have seen him yesterday.\n- ✓ I **saw** him yesterday.\n\n## for i since\n\n- **for** + razdoblje: for 3 hours, for a week, for ages\n- **since** + početni trenutak: since Monday, since 2010, since I was born\n\n> Signalne riječi: ever, never, already, yet, just, so far, for, since",
+          "izvori": [
+            {
+              "naziv": "British Council: English grammar",
+              "url": "https://learnenglish.britishcouncil.org/grammar"
+            },
+            {
+              "naziv": "Cambridge Dictionary: Grammar",
+              "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je rečenica točna?",
+          "odgovori": [
+            "Did you went to school?",
+            "Did you go to school?",
+            "Did you gone to school?",
+            "Do you went to school?"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Uz did glagol ide u osnovnom obliku: go."
+        },
+        {
+          "pitanje": "Odaberi točno: \"I ___ him yesterday.\"",
+          "odgovori": [
+            "have seen",
+            "saw",
+            "have saw",
+            "seen"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Yesterday je određeno vrijeme u prošlosti, pa ide Past Simple."
+        },
+        {
+          "pitanje": "Odaberi točno: \"We have lived here ___ 2015.\"",
+          "odgovori": [
+            "for",
+            "since",
+            "from",
+            "ago"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Since + početni trenutak (2015)."
+        },
+        {
+          "pitanje": "Kako glasi 3. oblik glagola write?",
+          "odgovori": [
+            "wrote",
+            "writed",
+            "written",
+            "writen"
+          ],
+          "tocno": 2,
+          "objasnjenje": "write – wrote – written."
+        }
+      ]
+    },
+    {
+      "naslov": "Budućnost",
+      "lekcije": [
+        {
+          "id": "buducnost",
+          "naslov": "Will, going to i present continuous",
+          "minuta": 10,
+          "sadrzaj": "Engleski nema jedno \"buduće vrijeme\", nego nekoliko načina, ovisno o tome **koliko je odluka planirana**.\n\n## will + infinitiv\n\n- **odluka u trenutku govora**: \"It's cold.\" \"I**'ll close** the window.\"\n- **predviđanje (mišljenje)**: I think it **will rain** tomorrow.\n- **obećanje, ponuda**: I **will help** you. I**'ll call** you later.\n\n## be going to + infinitiv\n\n- **plan, namjera (odluka donesena prije)**: I**'m going to study** medicine.\n- **predviđanje na temelju dokaza**: Look at those clouds! It**'s going to rain**.\n\n## Present Continuous\n\n- **dogovoreno, utvrđeno** (često s vremenom i mjestom): I**'m meeting** Marko at 6.\n\n## Usporedba\n\n| Situacija | Rečenica |\n|---|---|\n| odlučio sam upravo sad | I**'ll have** a coffee, please. |\n| planiram već neko vrijeme | I**'m going to buy** a new laptop. |\n| dogovoreno je | I**'m flying** to Zagreb on Friday. |\n\n==Glavno pitanje: je li odluka donesena SADA (will) ili PRIJE (going to)?==\n\n## Nakon \"when\" i \"if\" nema will\n\nKad govorimo o budućnosti iza **when, if, as soon as, before, after**, koristimo **Present Simple**:\n\n- ✗ When I will finish, I'll call you.\n- ✓ When I **finish**, I'll call you.\n- ✓ If it **rains**, we'll stay at home.\n\n> To je točno ono što testovi na maturi vole provjeravati.",
+          "izvori": [
+            {
+              "naziv": "British Council: English grammar",
+              "url": "https://learnenglish.britishcouncil.org/grammar"
+            },
+            {
+              "naziv": "Cambridge Dictionary: Grammar",
+              "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+            }
+          ]
+        },
+        {
+          "id": "pregled",
+          "naslov": "Pregled svih vremena",
+          "minuta": 6,
+          "sadrzaj": "Tablica za brzo ponavljanje.\n\n| Vrijeme | Tvorba | Primjer | Kada |\n|---|---|---|---|\n| Present Simple | glagol (+s) | She **plays**. | navike, istine |\n| Present Continuous | am/is/are + -ing | She **is playing**. | sada, privremeno |\n| Past Simple | -ed / 2. oblik | She **played**. | završeno, poznato kada |\n| Past Continuous | was/were + -ing | She **was playing**. | trajalo u prošlosti |\n| Present Perfect | have/has + 3. oblik | She **has played**. | iskustvo, posljedica sada |\n| Future (will) | will + glagol | She **will play**. | odluka sada, predviđanje |\n| Going to | am/is/are going to | She **is going to play**. | plan |\n\n## Past Continuous ukratko\n\nRadnja koja je **trajala** u nekom trenutku u prošlosti, često prekinuta drugom radnjom:\n\n- I **was reading** when the phone **rang**.\n- At 8 pm yesterday we **were watching** a film.\n\n==Dulja radnja ide u Past Continuous, a kratka (koja prekida) u Past Simple.==\n\n## Kako vježbati\n\n1. Uzmi jedan dan i opiši ga u svim vremenima: što radiš inače, što radiš sad, što si radio jučer, što ćeš sutra.\n2. Gledaj serije s engleskim titlovima i obrati pažnju na have/has.\n3. Kad pogriješiš, zapiši pravu rečenicu.\n\n> Ne moraš savršeno znati sva pravila da bi te razumjeli, ali za ispite i pisanje vrijedi ih uvježbati.",
+          "izvori": [
+            {
+              "naziv": "British Council: English grammar",
+              "url": "https://learnenglish.britishcouncil.org/grammar"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "\"The phone is ringing.\" \"___ answer it!\"",
+          "odgovori": [
+            "I'm going to",
+            "I'll",
+            "I answer",
+            "I'm answering to"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Odluka u trenutku govora: will."
+        },
+        {
+          "pitanje": "Koja je rečenica točna?",
+          "odgovori": [
+            "When I will arrive, I'll text you.",
+            "When I arrive, I'll text you.",
+            "When I arrived, I'll text you.",
+            "When I'm arrive, I'll text you."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Iza when za budućnost ide Present Simple."
+        },
+        {
+          "pitanje": "\"I ___ TV when you called.\"",
+          "odgovori": [
+            "watched",
+            "was watching",
+            "have watched",
+            "am watching"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Dulja radnja prekinuta kratkom: Past Continuous."
+        },
+        {
+          "pitanje": "Imaš kartu za koncert u subotu. Što kažeš?",
+          "odgovori": [
+            "I'll go to a concert on Saturday.",
+            "I'm going to a concert on Saturday.",
+            "I go to a concert on Saturday.",
+            "I have gone to a concert on Saturday."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Dogovoreno, s kartom u ruci: Present Continuous (ili going to)."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
