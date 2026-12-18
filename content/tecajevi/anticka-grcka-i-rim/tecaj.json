@@ -1,0 +1,199 @@
+{
+  "tema": "anticka-grcka-i-rim",
+  "naslov": "Antička Grčka i Rim",
+  "podnaslov": "Polisi i demokracija, filozofi, Rimska Republika i Carstvo te antika na hrvatskom tlu.",
+  "kategorija": "Povijest",
+  "za": [
+    "osnovna škola",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Napravi vremensku crtu od 800. pr. Kr. do 476. i na nju ucrtaj ključne događaje. Datumi prije Krista idu unatrag, pazi na to.",
+  "kljucneRijeci": [
+    "antika",
+    "antička grčka",
+    "anticka grcka",
+    "rim",
+    "rimsko carstvo",
+    "atena",
+    "sparta",
+    "demokracija",
+    "polis",
+    "sokrat",
+    "platon",
+    "aristotel",
+    "cezar",
+    "august",
+    "dioklecijan",
+    "povijest"
+  ],
+  "moduli": [
+    {
+      "naslov": "Antička Grčka",
+      "lekcije": [
+        {
+          "id": "polisi",
+          "naslov": "Polisi: Atena i Sparta",
+          "minuta": 9,
+          "sadrzaj": "Stara Grčka nije bila jedna država, nego mnoštvo gradova-država, **polisa**. Svaki je imao svoju vlast, vojsku i zakone, a povezivali su ih jezik, vjera i **Olimpijske igre** (prema predaji od 776. pr. Kr.).\n\n## Atena i Sparta\n\n| | Atena | Sparta |\n|---|---|---|\n| uređenje | **demokracija** | oligarhija, dva kralja |\n| naglasak | trgovina, umjetnost, filozofija | vojska i disciplina |\n| odgoj dječaka | škola, govorništvo, sport | od 7. godine vojni odgoj |\n| žene | bez političkih prava, u kući | slobodnije, mogle posjedovati zemlju |\n\n## Atenska demokracija\n\nDemokracija (grč. *demos* = narod, *kratos* = vlast) razvila se u Ateni u 6. i 5. st. pr. Kr. (Klisten, Periklo).\n\n- odluke donosi **narodna skupština** u kojoj glasaju građani\n- mnoge službe dodjeljuju se **ždrijebom**\n- ==pravo glasa imali su samo slobodni muškarci, atenski građani: žene, robovi i stranci nisu==\n\nTo je **izravna** demokracija: građani sami glasaju o zakonima. Danas je uglavnom **predstavnička**: biramo zastupnike.\n\n## Ratovi\n\n| Rat | Vrijeme | Ishod |\n|---|---|---|\n| **grčko-perzijski ratovi** | 5. st. pr. Kr. | Grci pobjeđuju (Maraton 490., Salamina 480. pr. Kr.) |\n| **peloponeski rat** | 431. – 404. pr. Kr. | Sparta pobjeđuje Atenu |\n\n## Aleksandar Veliki\n\nMakedonski kralj **Aleksandar Veliki** (356. – 323. pr. Kr.) osvojio je Perzijsko Carstvo i stigao do Indije. Grčka kultura proširila se Istokom: to razdoblje zovemo **helenizam**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Ancient Greece",
+              "url": "https://en.wikipedia.org/wiki/Ancient_Greece"
+            },
+            {
+              "naziv": "Wikipedia (en): Athenian democracy",
+              "url": "https://en.wikipedia.org/wiki/Athenian_democracy"
+            }
+          ]
+        },
+        {
+          "id": "kultura",
+          "naslov": "Grčka kultura i filozofija",
+          "minuta": 8,
+          "sadrzaj": "Grci su postavili temelje europske znanosti, umjetnosti i politike.\n\n## Filozofi\n\n| Filozof | Poznat po |\n|---|---|\n| **Sokrat** | postavljao pitanja (sokratovska metoda); \"Znam da ništa ne znam\"; osuđen na smrt 399. pr. Kr. |\n| **Platon** | Sokratov učenik; *Država*; svijet ideja; osnovao Akademiju |\n| **Aristotel** | Platonov učenik; logika, biologija, etika; učitelj Aleksandra Velikog |\n\n==Niz učitelj → učenik: Sokrat → Platon → Aristotel → Aleksandar.==\n\n## Znanost\n\n- **Pitagora**: matematika, poznati poučak\n- **Euklid**: geometrija\n- **Arhimed**: uzgon, poluga (\"Heureka!\")\n- **Hipokrat**: otac medicine, liječnička zakletva\n- **Herodot**: \"otac povijesti\"\n\n## Umjetnost i književnost\n\n- **Homer**: epovi *Ilijada* i *Odiseja*\n- kazalište: tragedije (Sofoklo, *Antigona*) i komedije\n- arhitektura: hram **Partenon** na atenskoj Akropoli\n- stupovi: dorski, jonski i korintski stil\n\n## Mitologija\n\nBogovi s Olimpa: **Zeus** (vrhovni bog), Hera, Atena, Apolon, Posejdon… Rimljani su ih preuzeli pod drugim imenima: Zeus je Jupiter, Posejdon Neptun, Afrodita Venera.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Ancient Greek philosophy",
+              "url": "https://en.wikipedia.org/wiki/Ancient_Greek_philosophy"
+            },
+            {
+              "naziv": "Wikipedia (en): Ancient Greece",
+              "url": "https://en.wikipedia.org/wiki/Ancient_Greece"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Tko je imao pravo glasa u atenskoj demokraciji?",
+          "odgovori": [
+            "Svi stanovnici",
+            "Slobodni muškarci, atenski građani",
+            "Samo bogataši",
+            "Muškarci i žene"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Žene, robovi i stranci nisu glasali."
+        },
+        {
+          "pitanje": "Čime se isticala Sparta?",
+          "odgovori": [
+            "Filozofijom",
+            "Trgovinom",
+            "Vojskom i disciplinom",
+            "Kazalištem"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Sparta je bila vojnička država."
+        },
+        {
+          "pitanje": "Tko je bio Aristotelov učitelj?",
+          "odgovori": [
+            "Sokrat",
+            "Platon",
+            "Pitagora",
+            "Homer"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Aristotel je bio Platonov učenik."
+        },
+        {
+          "pitanje": "Kako se zove razdoblje širenja grčke kulture nakon Aleksandra Velikog?",
+          "odgovori": [
+            "Helenizam",
+            "Renesansa",
+            "Romantizam",
+            "Prapovijest"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Helenizam je razdoblje nakon Aleksandrovih osvajanja."
+        }
+      ]
+    },
+    {
+      "naslov": "Stari Rim",
+      "lekcije": [
+        {
+          "id": "rim",
+          "naslov": "Od Republike do Carstva",
+          "minuta": 10,
+          "sadrzaj": "Prema predaji, **Rim je osnovan 753. pr. Kr.** (Romul i Rem). Rimska povijest dijeli se na tri razdoblja:\n\n| Razdoblje | Vrijeme | Vlast |\n|---|---|---|\n| **kraljevstvo** | 753. – 509. pr. Kr. | kraljevi |\n| **republika** | 509. – 27. pr. Kr. | konzuli i senat |\n| **carstvo** | od 27. pr. Kr. | car |\n\n## Republika\n\n- dva **konzula** biraju se na godinu dana\n- **senat** čine ugledni plemići (patriciji)\n- borba **patricija** (plemstva) i **plebejaca** (puka) za prava\n- Rim osvaja Italiju, a u **punskim ratovima** pobjeđuje Kartagu (Hanibal je prešao Alpe sa slonovima)\n\n## Kraj Republike\n\n**Gaj Julije Cezar** osvojio je Galiju, 49. pr. Kr. prešao Rubikon s vojskom i postao diktator. Ubijen je 44. pr. Kr.\n\nNjegov posinak **Oktavijan** 27. pr. Kr. dobiva naslov **August** i postaje ==prvi rimski car==.\n\n## Carstvo\n\nPrva dva stoljeća su vrijeme mira, *Pax Romana*. Carstvo se proteže od Britanije do Mezopotamije.\n\n| Događaj | Godina |\n|---|---|\n| podjela Carstva na Zapadno i Istočno | 395. |\n| pad Zapadnog Rimskog Carstva | **476.** |\n| pad Istočnog (Bizanta), Carigrad osvajaju Osmanlije | 1453. |\n\nPad Zapadnog Rimskog Carstva 476. uzima se kao **kraj starog vijeka**.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Ancient Rome",
+              "url": "https://en.wikipedia.org/wiki/Ancient_Rome"
+            },
+            {
+              "naziv": "Wikipedia (en): Roman Republic",
+              "url": "https://en.wikipedia.org/wiki/Roman_Republic"
+            }
+          ]
+        },
+        {
+          "id": "hrvatska",
+          "naslov": "Rimska ostavština i antika u Hrvatskoj",
+          "minuta": 8,
+          "sadrzaj": "## Što smo naslijedili od Rimljana\n\n- **latinski jezik**: iz njega su nastali talijanski, francuski, španjolski, rumunjski; latinski je stoljećima bio jezik znanosti i službeni jezik u Hrvatskoj (do 1847.)\n- **rimsko pravo**: temelj današnjih zakona u Europi\n- **ceste, akvadukti, amfiteatri**, kupališta (terme)\n- **kalendar**: julijanski kalendar uveo je Cezar; mjeseci srpanj i kolovoz na mnogim jezicima nose imena Julija Cezara i Augusta (*July, August*)\n- **kršćanstvo**: car Konstantin 313. donosi Milanski edikt o slobodi vjere\n\n## Antika na hrvatskom tlu\n\nPrije Rimljana ovdje su živjeli **Iliri** (Histri, Liburni, Delmati…). Na otoke su došli i **Grci** te osnovali naselja: **Issa** (Vis), **Pharos** (Stari Grad na Hvaru).\n\nRimljani su nakon dugih ratova pokorili Ilire, a područje je postalo provincija **Ilirik**, kasnije podijeljena na **Dalmaciju** i **Panoniju**.\n\n| Lokalitet | Što je tamo |\n|---|---|\n| **Split** | ==Dioklecijanova palača==, careva palača s početka 4. st., na UNESCO-ovu popisu |\n| **Pula** | amfiteatar (Arena), jedan od najbolje očuvanih na svijetu |\n| **Salona** (Solin) | glavni grad provincije Dalmacije |\n| **Zadar** | ostaci rimskog foruma |\n\nCar **Dioklecijan** (vladao 284. – 305.) rodom je iz Dalmacije. Nakon što se odrekao vlasti, živio je u svojoj palači, oko koje je kasnije nastao Split.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Diocletian's Palace",
+              "url": "https://en.wikipedia.org/wiki/Diocletian%27s_Palace"
+            },
+            {
+              "naziv": "Wikipedia (en): Dalmatia (Roman province)",
+              "url": "https://en.wikipedia.org/wiki/Dalmatia_(Roman_province)"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Tko je bio prvi rimski car?",
+          "odgovori": [
+            "Julije Cezar",
+            "Oktavijan August",
+            "Dioklecijan",
+            "Konstantin"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Oktavijan je 27. pr. Kr. dobio naslov August."
+        },
+        {
+          "pitanje": "Koje godine pada Zapadno Rimsko Carstvo?",
+          "odgovori": [
+            "395.",
+            "1453.",
+            "476.",
+            "753. pr. Kr."
+          ],
+          "tocno": 2,
+          "objasnjenje": "476. se uzima kao kraj starog vijeka."
+        },
+        {
+          "pitanje": "Koji je rimski spomenik u Splitu?",
+          "odgovori": [
+            "Arena",
+            "Dioklecijanova palača",
+            "Partenon",
+            "Koloseum"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Split je nastao oko Dioklecijanove palače."
+        },
+        {
+          "pitanje": "Kako se zvao grčki grad na Visu?",
+          "odgovori": [
+            "Issa",
+            "Pharos",
+            "Salona",
+            "Atena"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Issa je grčka kolonija na Visu."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
