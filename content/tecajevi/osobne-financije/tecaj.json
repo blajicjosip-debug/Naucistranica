@@ -1,0 +1,180 @@
+{
+  "tema": "osobne-financije",
+  "naslov": "Osobne financije za mlade",
+  "podnaslov": "Budžet, štednja, kartice i krediti: kako upravljati novcem kad prvi put imaš svoj.",
+  "kategorija": "Osobne financije",
+  "za": [
+    "srednja škola",
+    "fakultet"
+  ],
+  "minDana": 2,
+  "napomena": "Ovo je općenito obrazovanje o novcu, a ne financijski savjet. Za konkretne odluke (kredit, ulaganje) uvijek usporedi ponude i pročitaj uvjete.",
+  "kljucneRijeci": [
+    "financije",
+    "osobne financije",
+    "novac",
+    "budzet",
+    "budžet",
+    "stednja",
+    "štednja",
+    "kredit",
+    "kartica",
+    "kamata",
+    "inflacija",
+    "ulaganje",
+    "student",
+    "dzeparac",
+    "džeparac",
+    "plaća"
+  ],
+  "moduli": [
+    {
+      "naslov": "Budžet",
+      "lekcije": [
+        {
+          "id": "budzet",
+          "naslov": "Napravi budžet",
+          "minuta": 9,
+          "sadrzaj": "**Budžet** je plan koliko novca dolazi, a koliko odlazi. Zvuči dosadno, ali to je jedini način da novac radi za tebe, a ne da na kraju mjeseca ne znaš kamo je nestao.\n\n## Korak 1: prati potrošnju mjesec dana\n\nZapisuj **svaki** trošak: kava, prijevoz, aplikacije, izlasci. Može u bilježnicu, tablicu ili aplikaciju banke. ==Većina ljudi se iznenadi kad vidi koliko troše na sitnice.==\n\n## Korak 2: podijeli troškove\n\n| Vrsta | Primjeri |\n|---|---|\n| **fiksni** | stanarina, mobitel, prijevoz, pretplate |\n| **promjenjivi nužni** | hrana, knjige, higijena |\n| **želje** | izlasci, odjeća, igre, dostava hrane |\n\n## Korak 3: pravilo 50/30/20\n\nPopularan okvir za raspodjelu prihoda:\n\n- **50 %** za potrebe\n- **30 %** za želje\n- **20 %** za štednju\n\nStudentu s malim prihodima omjeri mogu biti drugačiji, ali ideja ostaje: ==štednja je stavka u budžetu, a ne ono što ostane na kraju mjeseca== (jer obično ne ostane ništa).\n\n## Korak 4: plati prvo sebi\n\nČim dobiješ novac, odmah prebaci dio na štedni račun. Tek onda troši ostatak.\n\n> Pretplate su tihi kradljivci. Jednom mjesečno provjeri na što si sve pretplaćen i ugasi ono što ne koristiš.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Personal budget",
+              "url": "https://en.wikipedia.org/wiki/Personal_budget"
+            }
+          ]
+        },
+        {
+          "id": "stednja",
+          "naslov": "Štednja i fond za hitne slučajeve",
+          "minuta": 8,
+          "sadrzaj": "## Zašto štedjeti\n\n- **hitni slučajevi**: pokvaren mobitel ili laptop, neočekivani trošak\n- **ciljevi**: putovanje, auto, selidba\n- **mir**: manje stresa kad znaš da imaš rezervu\n\n## Fond za hitne slučajeve\n\n==Prvi cilj štednje je rezerva za neočekivane troškove.== Za zaposlene se često preporučuje iznos troškova za 3 do 6 mjeseci. Studentu je dobar početak iznos koji bi pokrio jedan veći kvar.\n\nTaj novac drži odvojeno od računa za svakodnevnu potrošnju, da ga ne potrošiš slučajno.\n\n## Inflacija\n\n**Inflacija** je rast cijena. Ako su cijene porasle 5 % u godini, tvojih 100 € sljedeće godine kupuje kao danas 95 €.\n\nZato novac koji dugo stoji \"u ladici\" gubi vrijednost. Štedni računi i oročenja s kamatom pomažu da ga inflacija manje pojede.\n\n## Trikovi za štednju\n\n- **pravilo 24 sata**: za svaku nepotrebnu kupnju iznad nekog iznosa pričekaj dan\n- **kuhaj više**: dostava i jedenje vani najbrže prazne novčanik\n- **studentski popusti**: prijevoz, kino, muzeji, softver\n- **rabljeno**: knjige, elektronika, odjeća\n\n> Mali iznosi se zbrajaju. Kava od 2 € svaki radni dan je oko 40 € mjesečno, odnosno gotovo 500 € godišnje.",
+          "izvori": [
+            {
+              "naziv": "Hrvatska narodna banka",
+              "url": "https://www.hnb.hr/"
+            },
+            {
+              "naziv": "Wikipedia (en): Inflation",
+              "url": "https://en.wikipedia.org/wiki/Inflation"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što znači \"plati prvo sebi\"?",
+          "odgovori": [
+            "Kupi si nešto lijepo za plaću",
+            "Odmah odvoji dio za štednju, pa onda troši",
+            "Prvo plati stanarinu",
+            "Ne plaćaj račune"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Štednja ide prva, a ne ono što ostane."
+        },
+        {
+          "pitanje": "Koji je prvi cilj štednje?",
+          "odgovori": [
+            "Dionice",
+            "Fond za hitne slučajeve",
+            "Novi mobitel",
+            "Kriptovalute"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Rezerva za neočekivane troškove štiti te od dugova."
+        },
+        {
+          "pitanje": "Ako je inflacija 10 %, što se događa sa 100 € u ladici nakon godine?",
+          "odgovori": [
+            "Vrijede 110 €",
+            "Kupuju manje nego prije",
+            "Ništa",
+            "Vrijede dvostruko"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Cijene rastu, pa ista količina novca kupi manje."
+        }
+      ]
+    },
+    {
+      "naslov": "Banke, kartice i dugovi",
+      "lekcije": [
+        {
+          "id": "kartice",
+          "naslov": "Debitne i kreditne kartice",
+          "minuta": 8,
+          "sadrzaj": "## Debitna kartica\n\nTroši novac **koji imaš** na računu. Kad je račun prazan, plaćanje ne prolazi (osim ako imaš dopušteni minus).\n\n## Kreditna kartica\n\nTroši **novac banke**, koji vraćaš kasnije. Ako dug ne vratiš na vrijeme ili u cijelosti, plaćaš **kamate**, a one mogu biti visoke.\n\n## Dopušteno prekoračenje (\"minus\")\n\nBanka ti dopušta da odeš u minus do nekog iznosa. ==Minus nije tvoj novac, nego kredit s kamatom.== Kad je račun stalno u minusu, svaki mjesec plaćaš kamatu samo zato da bi imao \"normalnu\" plaću.\n\n## Sigurnost\n\n- **PIN** nikad ne zapisuj uz karticu i nikome ga ne govori\n- banka te **nikad** neće tražiti PIN ili lozinku porukom ili mailom\n- uključi obavijesti o svakoj transakciji u aplikaciji banke\n- ne kupuj na sumnjivim stranicama; provjeri adresu i \"lokot\" u pregledniku\n\n> Ako dobiješ poruku da ti je paket zaglavio ili da je račun blokiran, uz poveznicu za \"potvrdu podataka\", to je gotovo sigurno prijevara (phishing). Ne klikaj, nego se javi banci na službeni broj.",
+          "izvori": [
+            {
+              "naziv": "Hrvatska narodna banka",
+              "url": "https://www.hnb.hr/"
+            }
+          ]
+        },
+        {
+          "id": "krediti",
+          "naslov": "Krediti i kupi sada, plati kasnije",
+          "minuta": 9,
+          "sadrzaj": "**Kredit** je posuđeni novac koji vraćaš s kamatom. Može biti koristan (stan, obrazovanje), ali i opasan ako se uzima za stvari koje nisu nužne.\n\n## Što gledati kod kredita\n\n- **kamatna stopa**: koliko posudba košta godišnje\n- **EKS** (efektivna kamatna stopa): ==ukupni godišnji trošak kredita, uključujući naknade.== Kad uspoređuješ kredite, uspoređuj EKS, ne samo kamatu.\n- **rok otplate**: dulji rok znači manju ratu, ali **više** ukupno plaćene kamate\n- **fiksna ili promjenjiva kamata**: promjenjiva može rasti\n\n## Primjer\n\nPosudiš 1000 € i vraćaš u 12 rata po 90 €. Ukupno vratiš 1080 €. Kredit te stajao **80 €**.\n\n## Kupi sada, plati kasnije\n\nPlaćanje na rate preko trgovina i aplikacija zvuči bezazleno (\"samo 15 € mjesečno\"), ali:\n\n- lako se nakupi puno malih rata\n- kašnjenje donosi naknade\n- potiče kupnju stvari koje si inače ne bi kupio\n\n## Zlatno pravilo\n\n> **Ne zadužuj se za stvari koje gube vrijednost i koje ti nisu nužne.**\n\nAko nešto ne možeš platiti odjednom, a nije nužno, prvo uštedi.\n\n## Ako upadneš u dugove\n\n1. Popiši sve dugove i kamate.\n2. Prvo vrati one s najvećom kamatom.\n3. Javi se banci **prije** nego što počneš kasniti, često postoje rješenja.",
+          "izvori": [
+            {
+              "naziv": "Hrvatska narodna banka",
+              "url": "https://www.hnb.hr/"
+            },
+            {
+              "naziv": "Wikipedia (en): Annual percentage rate",
+              "url": "https://en.wikipedia.org/wiki/Annual_percentage_rate"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što pokazuje EKS?",
+          "odgovori": [
+            "Samo kamatu",
+            "Ukupni godišnji trošak kredita s naknadama",
+            "Iznos rate",
+            "Rok otplate"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Efektivna kamatna stopa uključuje i naknade."
+        },
+        {
+          "pitanje": "Što se događa ako produljiš rok otplate kredita?",
+          "odgovori": [
+            "Rata je veća, kamate manje",
+            "Rata je manja, ali ukupno platiš više kamata",
+            "Ništa",
+            "Kredit postaje besplatan"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Kamata se plaća dulje."
+        },
+        {
+          "pitanje": "Dobiješ SMS: \"Račun blokiran, potvrdite podatke na ovoj poveznici.\" Što napraviti?",
+          "odgovori": [
+            "Kliknuti i upisati podatke",
+            "Proslijediti prijateljima",
+            "Ne klikati i javiti se banci na službeni broj",
+            "Odgovoriti s PIN-om"
+          ],
+          "tocno": 2,
+          "objasnjenje": "To je tipičan phishing."
+        },
+        {
+          "pitanje": "Što je dopušteni minus?",
+          "odgovori": [
+            "Tvoj novac",
+            "Kredit s kamatom",
+            "Poklon banke",
+            "Štednja"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prekoračenje je posudba od banke."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
