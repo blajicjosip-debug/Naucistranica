@@ -1,0 +1,187 @@
+{
+  "tema": "engleski-pasiv-i-neupravni-govor",
+  "naslov": "Engleski: pasiv i neupravni govor",
+  "podnaslov": "Passive voice u svim vremenima i reported speech s pomicanjem vremena.",
+  "kategorija": "Engleski jezik",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Za oba gradiva vrijedi isto: prepiši 10 rečenica iz udžbenika i sam ih pretvori. Pretvaranje se uči rukom, ne čitanjem.",
+  "kljucneRijeci": [
+    "passive voice",
+    "pasiv",
+    "reported speech",
+    "neupravni govor",
+    "indirect speech",
+    "engleski",
+    "engleski jezik",
+    "gramatika",
+    "backshift",
+    "said",
+    "told",
+    "matura"
+  ],
+  "moduli": [
+    {
+      "naslov": "Passive voice",
+      "lekcije": [
+        {
+          "id": "pasiv",
+          "naslov": "Kako se tvori pasiv",
+          "minuta": 9,
+          "sadrzaj": "U **aktivu** naglasak je na onome tko radi radnju. U **pasivu** naglasak je na radnji ili na onome što trpi radnju.\n\n- Aktiv: *Shakespeare **wrote** Hamlet.*\n- Pasiv: *Hamlet **was written** by Shakespeare.*\n\n## Formula\n\n> **be (u odgovarajućem vremenu) + past participle (3. oblik glagola)**\n\n==Glagol \"be\" nosi vrijeme, a glavni glagol je uvijek u 3. obliku.==\n\n| Vrijeme | Aktiv | Pasiv |\n|---|---|---|\n| Present Simple | They **make** cars. | Cars **are made**. |\n| Present Continuous | They **are making** cars. | Cars **are being made**. |\n| Past Simple | They **made** cars. | Cars **were made**. |\n| Past Continuous | They **were making** cars. | Cars **were being made**. |\n| Present Perfect | They **have made** cars. | Cars **have been made**. |\n| Past Perfect | They **had made** cars. | Cars **had been made**. |\n| Future (will) | They **will make** cars. | Cars **will be made**. |\n| Modalni glagoli | They **can make** cars. | Cars **can be made**. |\n\n## Koraci pretvaranja\n\n1. objekt aktivne rečenice postaje subjekt (*cars*)\n2. odredi vrijeme glagola (*make* = Present Simple)\n3. stavi *be* u to vrijeme i slaganje sa subjektom (*are*)\n4. dodaj 3. oblik glagola (*made*)\n5. vršitelja dodaj s **by** samo ako je važan\n\n## Kad se koristi pasiv\n\n- vršitelj je nepoznat: *My bike **was stolen**.*\n- vršitelj je nevažan ili očit: *The road **is being repaired**.*\n- u znanstvenim i službenim tekstovima: *The samples **were heated** to 100 °C.*",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): English passive voice",
+              "url": "https://en.wikipedia.org/wiki/English_passive_voice"
+            },
+            {
+              "naziv": "Wikipedia (en): Past participle",
+              "url": "https://en.wikipedia.org/wiki/Participle"
+            }
+          ]
+        },
+        {
+          "id": "pasiv-2",
+          "naslov": "Česte zamke u pasivu",
+          "minuta": 7,
+          "sadrzaj": "## By ili with?\n\n- **by** + vršitelj: *The letter was written **by** my sister.*\n- **with** + sredstvo, alat: *The letter was written **with** a pen.*\n\n## Glagoli s dva objekta\n\n*They gave **me** **a present**.* Može na dva načina:\n\n- ***I** was given a present.* (češće)\n- ***A present** was given to me.*\n\n## Neprijelazni glagoli nemaju pasiv\n\nGlagoli bez objekta (*happen, arrive, die, sleep*) ne mogu u pasiv.\n\n| Krivo | Pravilno |\n|---|---|\n| The accident was happened. | The accident **happened**. |\n| He was died in 1990. | He **died** in 1990. |\n\n## \"Is born\"\n\nRođenje je u engleskom uvijek pasiv: *I **was born** in Split.* (ne *I born*, ne *I am born* za prošlost)\n\n## Have something done\n\nKad netko drugi nešto radi za tebe:\n\n*I **had my hair cut** yesterday.* (Ošišao sam se kod frizera.)\n*We are **having our house painted**.*\n\n==Struktura: have + objekt + 3. oblik glagola.==",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): English passive voice",
+              "url": "https://en.wikipedia.org/wiki/English_passive_voice"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Pretvori u pasiv: 'They are building a bridge.'",
+          "odgovori": [
+            "A bridge is built.",
+            "A bridge is being built.",
+            "A bridge was being built.",
+            "A bridge has built."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Present Continuous pasiv: is being + 3. oblik."
+        },
+        {
+          "pitanje": "Koji je pravilan pasiv Present Perfecta od 'They have sold the house'?",
+          "odgovori": [
+            "The house has been sold.",
+            "The house has sold.",
+            "The house was sold.",
+            "The house is been sold."
+          ],
+          "tocno": 0,
+          "objasnjenje": "Present Perfect pasiv: has/have been + 3. oblik."
+        },
+        {
+          "pitanje": "Koja je rečenica pogrešna?",
+          "odgovori": [
+            "I was born in 2008.",
+            "The window was broken by the wind.",
+            "The accident was happened at night.",
+            "English is spoken here."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Happen je neprijelazan glagol i nema pasiv."
+        },
+        {
+          "pitanje": "'Frizer me ošišao' na engleskom je:",
+          "odgovori": [
+            "I cut my hair.",
+            "I had my hair cut.",
+            "I was cut my hair.",
+            "I have cut hair."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Have + objekt + 3. oblik."
+        }
+      ]
+    },
+    {
+      "naslov": "Reported speech",
+      "lekcije": [
+        {
+          "id": "reported",
+          "naslov": "Pomicanje vremena (backshift)",
+          "minuta": 9,
+          "sadrzaj": "**Neupravni govor** (reported speech) prepričava što je netko rekao, bez navodnika.\n\n- Upravni: *Ana said, **\"I am tired.\"***\n- Neupravni: *Ana said (that) **she was tired**.*\n\n## Pomicanje vremena\n\nKad je glagol izvještavanja u prošlosti (*said, told*), vrijeme u prepričanoj rečenici pomiče se **jedan korak u prošlost**:\n\n| Upravni govor | Neupravni govor |\n|---|---|\n| Present Simple: *\"I **work**.\"* | Past Simple: *she **worked*** |\n| Present Continuous: *\"I **am working**.\"* | Past Continuous: *she **was working*** |\n| Past Simple: *\"I **worked**.\"* | Past Perfect: *she **had worked*** |\n| Present Perfect: *\"I **have worked**.\"* | Past Perfect: *she **had worked*** |\n| will: *\"I **will** work.\"* | would: *she **would** work* |\n| can: *\"I **can** work.\"* | could: *she **could** work* |\n| must: *\"I **must** work.\"* | had to: *she **had to** work* |\n\n## Mijenjaju se i zamjenice i izrazi vremena\n\n| Upravni | Neupravni |\n|---|---|\n| now | then |\n| today | that day |\n| tomorrow | the next day / the following day |\n| yesterday | the day before / the previous day |\n| here | there |\n| this | that |\n\n*\"I will call you **tomorrow**,\" he said.* → *He said **he would call me the next day**.*\n\n==Kad se vrijeme pomakne, provjeri i zamjenice i izraze vremena.==\n\n## Say ili tell?\n\n- **say** (something): *She **said** that she was tired.*\n- **tell** + osoba: *She **told me** that she was tired.*\n\nNikad *\"She said me\"*.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Reported speech",
+              "url": "https://en.wikipedia.org/wiki/Reported_speech"
+            },
+            {
+              "naziv": "British Council: Reported speech",
+              "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/reported-speech-1-statements"
+            }
+          ]
+        },
+        {
+          "id": "pitanja",
+          "naslov": "Prepričana pitanja i naredbe",
+          "minuta": 7,
+          "sadrzaj": "## Pitanja\n\nU prepričanom pitanju red riječi je kao u **izjavnoj** rečenici, bez *do/does/did* i bez upitnika.\n\n**Pitanja s upitnom riječi:**\n\n*\"Where **do you live**?\"* → *She asked me **where I lived**.*\n\n**Da/ne pitanja** dobivaju **if** ili **whether**:\n\n*\"**Are you** hungry?\"* → *He asked **if I was** hungry.*\n\n| Krivo | Pravilno |\n|---|---|\n| She asked where did I live. | She asked where **I lived**. |\n| He asked was I hungry. | He asked **if I was** hungry. |\n\n## Naredbe i molbe\n\nKoristi se **tell / ask + objekt + to + infinitiv**:\n\n*\"Close the door!\"* → *She **told me to close** the door.*\n*\"Please help me.\"* → *He **asked me to help** him.*\n\nZabrana: **not to**\n\n*\"Don't be late!\"* → *Mum **told me not to be** late.*\n\n==Naredba u neupravnom govoru: told/asked + osoba + (not) to + glagol.==\n\n## Kad se vrijeme ne pomiče\n\n- kad je glagol izvještavanja u sadašnjosti: *She **says** she **is** tired.*\n- za opće istine (može se, nije obavezno): *The teacher said that water **boils** at 100 °C.*",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Reported speech",
+              "url": "https://en.wikipedia.org/wiki/Reported_speech"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "'I am tired,' she said. Neupravno:",
+          "odgovori": [
+            "She said she is tired.",
+            "She said she was tired.",
+            "She said I was tired.",
+            "She told she was tired."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Present Simple → Past Simple, I → she."
+        },
+        {
+          "pitanje": "'I will help you tomorrow,' he said. Neupravno:",
+          "odgovori": [
+            "He said he will help me tomorrow.",
+            "He said he would help me the next day.",
+            "He said he helped me the next day.",
+            "He told he would help me tomorrow."
+          ],
+          "tocno": 1,
+          "objasnjenje": "will → would, tomorrow → the next day."
+        },
+        {
+          "pitanje": "Koja je rečenica pravilna?",
+          "odgovori": [
+            "She asked where did I live.",
+            "She asked where I lived.",
+            "She asked where I did live.",
+            "She asked me where do I live."
+          ],
+          "tocno": 1,
+          "objasnjenje": "Prepričano pitanje ima izjavni red riječi."
+        },
+        {
+          "pitanje": "'Don't touch it!' Neupravno:",
+          "odgovori": [
+            "He told me don't touch it.",
+            "He told me not to touch it.",
+            "He said me not touch it.",
+            "He told to me not touching it."
+          ],
+          "tocno": 1,
+          "objasnjenje": "told + osoba + not to + glagol."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
