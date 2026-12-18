@@ -1,0 +1,195 @@
+{
+  "tema": "mol-i-stehiometrija",
+  "naslov": "Mol i stehiometrija",
+  "podnaslov": "Kako kemičari \"broje\" atome: mol, molarna masa i računanje po jednadžbi reakcije.",
+  "kategorija": "Kemija",
+  "za": [
+    "srednja škola"
+  ],
+  "minDana": 4,
+  "napomena": "Uz sebe drži periodni sustav. Gotovo svaki zadatak svodi se na isti put: masa → množina → (omjer iz jednadžbe) → masa.",
+  "kljucneRijeci": [
+    "mol",
+    "mola",
+    "mol kemija",
+    "mnozina",
+    "množina",
+    "molarna masa",
+    "avogadro",
+    "stehiometrija",
+    "kemijski racun",
+    "kemijski račun",
+    "kemija",
+    "jednadzba reakcije",
+    "jednadžba reakcije"
+  ],
+  "moduli": [
+    {
+      "naslov": "Mol i molarna masa",
+      "lekcije": [
+        {
+          "id": "mol",
+          "naslov": "Što je mol",
+          "minuta": 8,
+          "sadrzaj": "Atomi su premali da bismo ih brojali jedan po jedan. Zato kemičari koriste \"pakiranje\" atoma, kao što trgovina prodaje jaja na tucet (12 komada).\n\nTo pakiranje je **mol**:\n\n> **1 mol = 6,022 · 10²³ čestica** (Avogadrova konstanta, N_A)\n\nTo je ogroman broj: 602 200 000 000 000 000 000 000. ==Mol je samo broj, kao tucet, samo puno veći.==\n\n## Množina\n\nKoličina tvari izražena u molovima zove se **množina** i označava se **n**. Jedinica je **mol**.\n\n- 1 mol atoma ugljika = 6,022 · 10²³ atoma C\n- 2 mola molekula vode = 2 · 6,022 · 10²³ molekula H₂O\n\n## Veza broja čestica i množine\n\n> **N = n · N_A**\n\n**Primjer:** koliko je molekula u 3 mola CO₂?\n\nN = 3 · 6,022 · 10²³ = **1,807 · 10²⁴ molekula**\n\n> Zašto baš taj broj? Odabran je tako da masa 1 mola neke tvari u gramima bude brojčano jednaka relativnoj atomskoj ili molekulskoj masi. To je sjajno za računanje, vidjet ćeš u idućoj lekciji.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Mol",
+              "url": "https://hr.wikipedia.org/wiki/Mol"
+            },
+            {
+              "naziv": "Wikipedia (en): Avogadro constant",
+              "url": "https://en.wikipedia.org/wiki/Avogadro_constant"
+            }
+          ]
+        },
+        {
+          "id": "molarna",
+          "naslov": "Molarna masa",
+          "minuta": 9,
+          "sadrzaj": "**Molarna masa (M)** je masa jednog mola tvari. Jedinica je **g/mol**.\n\n==Molarnu masu očitaš iz periodnog sustava: brojčano je jednaka relativnoj atomskoj masi (A_r), odnosno zbroju masa svih atoma u molekuli.==\n\n## Atomi\n\n| Element | A_r | M |\n|---|---|---|\n| H | 1 | 1 g/mol |\n| C | 12 | 12 g/mol |\n| O | 16 | 16 g/mol |\n| Na | 23 | 23 g/mol |\n| Cl | 35,5 | 35,5 g/mol |\n\n## Molekule: zbroji sve atome\n\n- **H₂O**: 2 · 1 + 16 = **18 g/mol**\n- **CO₂**: 12 + 2 · 16 = **44 g/mol**\n- **NaCl**: 23 + 35,5 = **58,5 g/mol**\n- **H₂SO₄**: 2 · 1 + 32 + 4 · 16 = **98 g/mol**\n\n## Ključna formula\n\n> **n = m / M**\n\n- **n**: množina (mol)\n- **m**: masa (g)\n- **M**: molarna masa (g/mol)\n\n**Primjer 1:** koliko je molova u 36 g vode?\n\nn = 36 g / 18 g/mol = **2 mol**\n\n**Primjer 2:** kolika je masa 0,5 mol CO₂?\n\nm = n · M = 0,5 · 44 = **22 g**\n\n> Indeks u formuli (mali broj dolje) množi samo atom ispred sebe. U H₂SO₄ ima 2 vodika, 1 sumpor i 4 kisika.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (hr): Mol",
+              "url": "https://hr.wikipedia.org/wiki/Mol"
+            },
+            {
+              "naziv": "Wikipedia (en): Molar mass",
+              "url": "https://en.wikipedia.org/wiki/Molar_mass"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koliko čestica sadrži 1 mol tvari?",
+          "odgovori": [
+            "6,022 · 10²³",
+            "1000",
+            "12",
+            "6,022 · 10⁻²³"
+          ],
+          "tocno": 0,
+          "objasnjenje": "To je Avogadrova konstanta."
+        },
+        {
+          "pitanje": "Kolika je molarna masa CO₂? (C = 12, O = 16)",
+          "odgovori": [
+            "28 g/mol",
+            "44 g/mol",
+            "32 g/mol",
+            "40 g/mol"
+          ],
+          "tocno": 1,
+          "objasnjenje": "12 + 2 · 16 = 44 g/mol."
+        },
+        {
+          "pitanje": "Koliko je molova u 9 g vode? (M = 18 g/mol)",
+          "odgovori": [
+            "2 mol",
+            "0,5 mol",
+            "162 mol",
+            "9 mol"
+          ],
+          "tocno": 1,
+          "objasnjenje": "n = 9 / 18 = 0,5 mol."
+        },
+        {
+          "pitanje": "Kolika je masa 2 mola NaCl? (M = 58,5 g/mol)",
+          "odgovori": [
+            "29,25 g",
+            "58,5 g",
+            "117 g",
+            "60,5 g"
+          ],
+          "tocno": 2,
+          "objasnjenje": "m = 2 · 58,5 = 117 g."
+        }
+      ]
+    },
+    {
+      "naslov": "Računanje po jednadžbi",
+      "lekcije": [
+        {
+          "id": "jednadzba",
+          "naslov": "Izjednačavanje jednadžbe",
+          "minuta": 9,
+          "sadrzaj": "Kemijska jednadžba pokazuje koje tvari reagiraju i što nastaje. Mora vrijediti **zakon očuvanja mase**: ==atoma svakog elementa mora biti jednako lijevo i desno.==\n\n## Primjer: nastanak vode\n\nNeizjednačeno: H₂ + O₂ → H₂O\n\nLijevo su 2 atoma O, desno samo 1. Postupak:\n\n1. Stavi 2 ispred vode: H₂ + O₂ → **2**H₂O (sad je O: 2 = 2, ali H: 2 lijevo, 4 desno)\n2. Stavi 2 ispred vodika: **2**H₂ + O₂ → 2H₂O\n\nProvjera: H 4 = 4 ✓, O 2 = 2 ✓\n\n## Pravila\n\n- Mijenjaš **samo koeficijente** (brojeve ispred formula), nikad indekse. H₂O ne smiješ pretvoriti u H₂O₂, to je druga tvar!\n- Kreni od elementa koji se javlja u najmanje tvari, a vodik i kisik ostavi za kraj.\n\n## Što znače koeficijenti\n\n2H₂ + O₂ → 2H₂O znači:\n\n- 2 molekule vodika + 1 molekula kisika → 2 molekule vode\n- **2 mol** vodika + **1 mol** kisika → **2 mol** vode\n\n> Upravo taj omjer molova (2 : 1 : 2) koristimo u računima. Koeficijenti NE daju omjer masa, nego omjer množina.\n\n## Još jedan primjer: gorenje metana\n\nCH₄ + 2O₂ → CO₂ + 2H₂O\n\nProvjera: C 1 = 1, H 4 = 4, O 4 = 2 + 2 ✓",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Stoichiometry",
+              "url": "https://en.wikipedia.org/wiki/Stoichiometry"
+            },
+            {
+              "naziv": "Wikipedia (en): Chemical equation",
+              "url": "https://en.wikipedia.org/wiki/Chemical_equation"
+            }
+          ]
+        },
+        {
+          "id": "racun",
+          "naslov": "Stehiometrijski račun",
+          "minuta": 12,
+          "sadrzaj": "**Stehiometrija** je računanje količina tvari u reakciji. Gotovo svaki zadatak ide istim putem:\n\n> **masa A → množina A → (omjer iz jednadžbe) → množina B → masa B**\n\n## Primjer 1\n\nKoliko grama vode nastaje gorenjem 4 g vodika?\n\n2H₂ + O₂ → 2H₂O\n\n1. **Množina vodika:** M(H₂) = 2 g/mol, n(H₂) = 4 / 2 = **2 mol**\n2. **Omjer iz jednadžbe:** n(H₂O) : n(H₂) = 2 : 2, dakle n(H₂O) = **2 mol**\n3. **Masa vode:** m = 2 · 18 = **36 g**\n\n## Primjer 2\n\nKoliko grama kisika treba za potpuno gorenje 8 g metana?\n\nCH₄ + 2O₂ → CO₂ + 2H₂O\n\n1. M(CH₄) = 12 + 4 · 1 = 16 g/mol, n(CH₄) = 8 / 16 = **0,5 mol**\n2. Omjer O₂ : CH₄ = 2 : 1, pa je n(O₂) = 2 · 0,5 = **1 mol**\n3. M(O₂) = 32 g/mol, m(O₂) = 1 · 32 = **32 g**\n\n==Najčešća greška: uzeti omjer masa umjesto omjera molova. Koeficijenti uvijek govore o MOLOVIMA.==\n\n## Plinovi\n\nPri normalnim uvjetima (0 °C, 101 325 Pa) 1 mol bilo kojeg plina zauzima oko **22,4 L**. To je **molarni volumen** V_m.\n\n> **V = n · V_m**\n\n1 mol CO₂ zauzima 22,4 L, 0,5 mol oko 11,2 L.\n\n> Napiši si put \"m → n → n → m\" na marginu zadatka. Kad se izgubiš, pogledaj gdje si na tom putu.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Stoichiometry",
+              "url": "https://en.wikipedia.org/wiki/Stoichiometry"
+            },
+            {
+              "naziv": "Wikipedia (en): Molar volume",
+              "url": "https://en.wikipedia.org/wiki/Molar_volume"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koji su koeficijenti točni za: _H₂ + _O₂ → _H₂O?",
+          "odgovori": [
+            "1, 1, 1",
+            "2, 1, 2",
+            "1, 2, 1",
+            "2, 2, 2"
+          ],
+          "tocno": 1,
+          "objasnjenje": "2H₂ + O₂ → 2H₂O. Provjera: H 4 = 4, O 2 = 2."
+        },
+        {
+          "pitanje": "Što je pogrešno pri izjednačavanju jednadžbe?",
+          "odgovori": [
+            "Mijenjati koeficijente",
+            "Mijenjati indekse u formulama",
+            "Brojati atome na obje strane",
+            "Ostaviti O za kraj"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Promjenom indeksa dobiješ drugu tvar."
+        },
+        {
+          "pitanje": "Koliko molova vode nastane iz 3 mol vodika? (2H₂ + O₂ → 2H₂O)",
+          "odgovori": [
+            "1,5 mol",
+            "3 mol",
+            "6 mol",
+            "2 mol"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Omjer H₂ : H₂O je 2 : 2, tj. 1 : 1."
+        },
+        {
+          "pitanje": "Koliki volumen pri normalnim uvjetima zauzimaju 2 mola plina?",
+          "odgovori": [
+            "22,4 L",
+            "11,2 L",
+            "44,8 L",
+            "2 L"
+          ],
+          "tocno": 2,
+          "objasnjenje": "V = 2 · 22,4 = 44,8 L."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
