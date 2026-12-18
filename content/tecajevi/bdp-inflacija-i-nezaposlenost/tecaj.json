@@ -1,0 +1,195 @@
+{
+  "tema": "bdp-inflacija-i-nezaposlenost",
+  "naslov": "BDP, inflacija i nezaposlenost",
+  "podnaslov": "Osnove makroekonomije: kako se mjeri gospodarstvo, zašto rastu cijene, nezaposlenost i uloga središnje banke.",
+  "kategorija": "Ekonomija",
+  "za": [
+    "srednja škola",
+    "fakultet",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Kad u vijestima čuješ 'BDP je porastao 3 %' ili 'inflacija je 4 %', pokušaj objasniti što to znači za običnog čovjeka. Tako se makroekonomija najbrže uči.",
+  "kljucneRijeci": [
+    "bdp",
+    "bruto domaći proizvod",
+    "bruto domaci proizvod",
+    "inflacija",
+    "nezaposlenost",
+    "makroekonomija",
+    "kamatne stope",
+    "središnja banka",
+    "hnb",
+    "ecb",
+    "euro",
+    "recesija",
+    "deflacija",
+    "ekonomija",
+    "gospodarski rast"
+  ],
+  "moduli": [
+    {
+      "naslov": "Mjerenje gospodarstva",
+      "lekcije": [
+        {
+          "id": "bdp",
+          "naslov": "Bruto domaći proizvod",
+          "minuta": 9,
+          "sadrzaj": "**Makroekonomija** proučava gospodarstvo kao cjelinu: ukupnu proizvodnju, cijene, zaposlenost. (Mikroekonomija proučava pojedine tržišne odnose, poput ponude i potražnje.)\n\n## Što je BDP\n\n==**Bruto domaći proizvod (BDP)** je tržišna vrijednost svih konačnih dobara i usluga proizvedenih u nekoj zemlji tijekom jedne godine.==\n\n- **konačnih**: ne broje se međuproizvodi (brašno za kruh), da se ne bi brojali dvaput\n- **u zemlji**: sve što je proizvedeno na teritoriju države, bez obzira tko je vlasnik\n\n## Kako se računa (rashodovni pristup)\n\n> **BDP = C + I + G + (X − M)**\n\n| Oznaka | Značenje |\n|---|---|\n| C | osobna potrošnja kućanstava |\n| I | investicije poduzeća (strojevi, zgrade) |\n| G | državna potrošnja |\n| X − M | neto izvoz: izvoz minus uvoz |\n\n## Nominalni i realni BDP\n\n- **nominalni** BDP računa se po tekućim cijenama, pa raste i kad samo cijene rastu\n- **realni** BDP uklanja utjecaj inflacije i pokazuje stvarni rast proizvodnje\n\n## BDP po stanovniku\n\nZa usporedbu zemalja BDP se dijeli brojem stanovnika. Često se izražava po **paritetu kupovne moći** (PPP), koji uzima u obzir da su cijene u različitim zemljama različite.\n\n## Gospodarski ciklus\n\n| Faza | Obilježje |\n|---|---|\n| **ekspanzija** | BDP raste, zapošljavanje raste |\n| **vrhunac** | najveća aktivnost |\n| **recesija** | BDP pada (često: dva uzastopna tromjesečja pada) |\n| **dno** | najniža točka, zatim oporavak |\n\n> BDP ne mjeri sve: ne vidi kućanske poslove, volontiranje, zagađenje ni raspodjelu bogatstva. Zato se uz njega koriste i drugi pokazatelji.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Gross domestic product",
+              "url": "https://en.wikipedia.org/wiki/Gross_domestic_product"
+            },
+            {
+              "naziv": "Wikipedia (en): Business cycle",
+              "url": "https://en.wikipedia.org/wiki/Business_cycle"
+            }
+          ]
+        },
+        {
+          "id": "nezaposlenost",
+          "naslov": "Nezaposlenost",
+          "minuta": 7,
+          "sadrzaj": "**Nezaposlen** je onaj tko nema posao, a **aktivno ga traži** i spreman je raditi.\n\n> **stopa nezaposlenosti = nezaposleni / radna snaga · 100 %**\n\n**Radna snaga** = zaposleni + nezaposleni. Učenici, umirovljenici i oni koji ne traže posao nisu u radnoj snazi.\n\n==Student koji ne traži posao nije nezaposlen: on uopće nije dio radne snage.==\n\n## Vrste nezaposlenosti\n\n| Vrsta | Uzrok | Primjer |\n|---|---|---|\n| **frikcijska** | vrijeme potrebno za traženje posla | netko je dao otkaz i traži bolji posao |\n| **strukturna** | vještine ne odgovaraju potrebama tržišta | rudar kad se zatvore rudnici |\n| **ciklička** | pad gospodarstva (recesija) | otpuštanja u krizi |\n| **sezonska** | posao postoji samo dio godine | konobar na moru zimi |\n\nSezonska nezaposlenost u Hrvatskoj je izražena zbog turizma.\n\n## Posljedice\n\n- pojedinac gubi prihod, vještine i samopouzdanje\n- država ima manje poreza, a više izdataka za naknade\n- mladi odlaze raditi u inozemstvo\n\nPotpuna zaposlenost ne znači nezaposlenost od 0 %, jer uvijek postoji frikcijska nezaposlenost.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Unemployment",
+              "url": "https://en.wikipedia.org/wiki/Unemployment"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što BDP mjeri?",
+          "odgovori": [
+            "Ukupni dug države",
+            "Vrijednost svih konačnih dobara i usluga proizvedenih u zemlji u godini",
+            "Broj zaposlenih",
+            "Količinu novca u banci"
+          ],
+          "tocno": 1,
+          "objasnjenje": "BDP je vrijednost konačne proizvodnje u zemlji."
+        },
+        {
+          "pitanje": "Što je G u formuli BDP = C + I + G + (X − M)?",
+          "odgovori": [
+            "Rast",
+            "Državna potrošnja",
+            "Porezi",
+            "Zlato"
+          ],
+          "tocno": 1,
+          "objasnjenje": "G je državna potrošnja."
+        },
+        {
+          "pitanje": "Koja je vrsta nezaposlenosti konobara na moru tijekom zime?",
+          "odgovori": [
+            "Ciklička",
+            "Strukturna",
+            "Sezonska",
+            "Frikcijska"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Posao postoji samo u sezoni."
+        },
+        {
+          "pitanje": "Ubraja li se student koji ne traži posao u nezaposlene?",
+          "odgovori": [
+            "Da",
+            "Ne, nije dio radne snage",
+            "Samo ljeti",
+            "Ovisi o fakultetu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Nezaposlen je samo onaj tko aktivno traži posao."
+        }
+      ]
+    },
+    {
+      "naslov": "Cijene i novac",
+      "lekcije": [
+        {
+          "id": "inflacija",
+          "naslov": "Inflacija",
+          "minuta": 9,
+          "sadrzaj": "==**Inflacija** je opći i trajni rast razine cijena. S inflacijom isti novac kupuje manje.==\n\nMjeri se **indeksom potrošačkih cijena** (u eurozoni HICP): prati se cijena \"košarice\" proizvoda i usluga koje kućanstva tipično kupuju.\n\n**Primjer:** košarica je lani stajala 100 €, a ove godine 110 €. Inflacija = (110 − 100) / 100 = **10 %**.\n\n## Uzroci\n\n| Vrsta | Uzrok |\n|---|---|\n| **inflacija potražnje** | ljudi i država žele kupiti više nego što se može proizvesti |\n| **inflacija troškova** | rastu troškovi proizvodnje: energija, sirovine, plaće |\n| **monetarna** | u optjecaju ima previše novca u odnosu na robu |\n\nInflaciju u Europi 2021. – 2023. potaknuli su rast cijena energije, poremećaji u opskrbi nakon pandemije i rat u Ukrajini.\n\n## Posljedice\n\n- pada **kupovna moć**: 1000 € uz 10 % inflacije vrijedi kao oko 909 € prije\n- štete oni s fiksnim primanjima i oni koji drže gotovinu\n- dužnicima donekle odgovara: dug \"realno\" postaje manji\n- teže je planirati\n\n| Pojam | Značenje |\n|---|---|\n| **niska stabilna inflacija** | oko 2 %, cilj ECB-a |\n| **hiperinflacija** | ekstremno brz rast cijena (Njemačka 1923., Jugoslavija 1993.) |\n| **deflacija** | pad razine cijena; opasna jer ljudi odgađaju kupnju |\n\n> Pravilo 72: podijeli 72 s godišnjom stopom inflacije i dobiješ približan broj godina za koliko se cijene udvostruče. Uz 6 % to je oko 12 godina.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Inflation",
+              "url": "https://en.wikipedia.org/wiki/Inflation"
+            },
+            {
+              "naziv": "Wikipedia (en): Consumer price index",
+              "url": "https://en.wikipedia.org/wiki/Consumer_price_index"
+            }
+          ]
+        },
+        {
+          "id": "banka",
+          "naslov": "Središnja banka i kamatne stope",
+          "minuta": 8,
+          "sadrzaj": "**Središnja banka** brine o stabilnosti cijena i financijskog sustava. Ne radi s građanima, nego s državom i poslovnim bankama.\n\nHrvatska je od **1. siječnja 2023.** u **eurozoni**. Monetarnu politiku za cijelu eurozonu vodi **Europska središnja banka (ECB)** u Frankfurtu, a **Hrvatska narodna banka (HNB)** je dio Eurosustava i sudjeluje u odlukama.\n\n## Glavni alat: kamatne stope\n\n==Kad je inflacija previsoka, središnja banka **podiže** kamatne stope. Kad je gospodarstvo preslabo, **spušta** ih.==\n\n| Više kamatne stope | Niže kamatne stope |\n|---|---|\n| krediti su skuplji | krediti su jeftiniji |\n| ljudi više štede, manje troše | ljudi više troše i ulažu |\n| potražnja pada, inflacija se smiruje | gospodarstvo se potiče |\n| rata stambenog kredita s promjenjivom kamatom raste | rata pada |\n\nECB je od srpnja 2022. naglo dizao kamatne stope kako bi suzbio visoku inflaciju.\n\n## Fiskalna politika\n\nUz **monetarnu** politiku (novac i kamate, središnja banka) postoji i **fiskalna** politika (porezi i državna potrošnja, Vlada i Sabor).\n\n| Politika | Tko | Alati |\n|---|---|---|\n| monetarna | ECB / HNB | kamatne stope, količina novca |\n| fiskalna | Vlada | porezi, proračun, državna potrošnja |\n\nKad država troši više nego što prikupi poreza, ima **proračunski deficit** i zadužuje se. Ukupni dug države zove se **javni dug** i često se izražava kao postotak BDP-a.",
+          "izvori": [
+            {
+              "naziv": "Hrvatska narodna banka",
+              "url": "https://www.hnb.hr/"
+            },
+            {
+              "naziv": "Wikipedia (en): European Central Bank",
+              "url": "https://en.wikipedia.org/wiki/European_Central_Bank"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Košarica je stajala 200 €, a sad 210 €. Kolika je inflacija?",
+          "odgovori": [
+            "10 %",
+            "5 %",
+            "2 %",
+            "210 %"
+          ],
+          "tocno": 1,
+          "objasnjenje": "(210 − 200) / 200 = 5 %."
+        },
+        {
+          "pitanje": "Što ECB radi kad je inflacija previsoka?",
+          "odgovori": [
+            "Spušta kamatne stope",
+            "Podiže kamatne stope",
+            "Tiska više novca",
+            "Ukida euro"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Više kamate smanjuju potrošnju i inflaciju."
+        },
+        {
+          "pitanje": "Kolika je ciljana inflacija ECB-a?",
+          "odgovori": [
+            "0 %",
+            "Oko 2 %",
+            "10 %",
+            "Nema cilja"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Cilj je inflacija od 2 % srednjoročno."
+        },
+        {
+          "pitanje": "Što je deflacija?",
+          "odgovori": [
+            "Rast cijena",
+            "Pad razine cijena",
+            "Pad BDP-a",
+            "Rast nezaposlenosti"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Deflacija je opći pad cijena."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
