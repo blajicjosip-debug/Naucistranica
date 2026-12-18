@@ -1,0 +1,194 @@
+{
+  "tema": "kruzno-gibanje-i-gravitacija",
+  "naslov": "Kružno gibanje i gravitacija",
+  "podnaslov": "Period i frekvencija, centripetalna sila, Newtonov zakon gravitacije, težina, sateliti i Keplerovi zakoni.",
+  "kategorija": "Fizika",
+  "za": [
+    "srednja škola",
+    "matura"
+  ],
+  "minDana": 2,
+  "napomena": "Centripetalna sila nije nova, posebna sila. To je uloga koju preuzme neka postojeća sila: napetost užeta, trenje, gravitacija. Uvijek se pitaj koja sila tu vuče prema središtu.",
+  "kljucneRijeci": [
+    "kružno gibanje",
+    "kruzno gibanje",
+    "centripetalna sila",
+    "centripetalno ubrzanje",
+    "gravitacija",
+    "newtonov zakon gravitacije",
+    "sateliti",
+    "keplerovi zakoni",
+    "težina",
+    "tezina",
+    "period",
+    "kutna brzina",
+    "fizika",
+    "matura",
+    "prva kozmička brzina"
+  ],
+  "moduli": [
+    {
+      "naslov": "Kružno gibanje",
+      "lekcije": [
+        {
+          "id": "jednoliko",
+          "naslov": "Jednoliko kružno gibanje",
+          "minuta": 9,
+          "sadrzaj": "Tijelo se giba **jednoliko po kružnici** kad u jednakim vremenima prelazi jednake lukove.\n\n## Veličine\n\n| Veličina | Oznaka | Formula | Jedinica |\n|---|---|---|---|\n| **period** (vrijeme jednog obilaska) | T | T = t / N (N obilazaka za vrijeme t) | s |\n| **frekvencija** (obilasci u sekundi) | f | f = 1/T | Hz |\n| **obodna brzina** | v | v = 2rπ / T | m/s |\n| **kutna brzina** | ω | ω = 2π / T | rad/s |\n\nVeza: **v = ω · r**\n\n**Primjer:** kotač polumjera 0,5 m napravi okret za 2 s.\nω = 2π/2 = π ≈ 3,14 rad/s, v = π · 0,5 ≈ **1,57 m/s**\n\n## Brzina mijenja smjer\n\nIznos brzine je stalan, ali **smjer se stalno mijenja**: brzina je uvijek tangenta na kružnicu. Zato kružno gibanje **ima ubrzanje**, iako je \"jednoliko\".\n\n==Kad bi sila koja drži tijelo na kružnici nestala, tijelo bi nastavilo ravno, po tangenti.== Zato iskre s brusilice odlijeću ravno, a kamen iz praćke leti u smjeru tangente.\n\n## Centripetalno ubrzanje i sila\n\nUbrzanje je usmjereno **prema središtu** kružnice:\n\n> **a = v² / r = ω² · r**\n\nPrema drugom Newtonovu zakonu, mora postojati sila prema središtu, **centripetalna sila**:\n\n> **F = m · v² / r**\n\n**Primjer:** auto mase 1000 kg ide kroz zavoj polumjera 20 m brzinom 10 m/s.\nF = 1000 · 100 / 20 = **5000 N**. Tu silu daje **trenje** guma o cestu. Na zaleđenoj cesti trenja nema dovoljno, pa auto izleti ravno.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Circular motion",
+              "url": "https://en.wikipedia.org/wiki/Circular_motion"
+            },
+            {
+              "naziv": "Wikipedia (en): Centripetal force",
+              "url": "https://en.wikipedia.org/wiki/Centripetal_force"
+            }
+          ]
+        },
+        {
+          "id": "primjeri",
+          "naslov": "Što daje centripetalnu silu",
+          "minuta": 7,
+          "sadrzaj": "| Situacija | Centripetalnu silu daje |\n|---|---|\n| kamen na užetu | napetost užeta |\n| auto u zavoju | trenje između guma i ceste |\n| Mjesec oko Zemlje | gravitacija |\n| elektron oko jezgre (klasični model) | električna sila |\n| vlak u zavoju | tračnice (i nagib pruge) |\n\n## \"Centrifugalna sila\"\n\nKad sjediš u autu koji skreće, osjećaš da te \"baca\" prema van. Zapravo tvoje tijelo po **tromosti** želi nastaviti ravno, a auto skreće ispod tebe. Sjedalo i vrata te guraju prema središtu zavoja.\n\n==Centrifugalna sila je prividna sila koju osjećaš samo u sustavu koji se okreće. Gledano izvana, postoji samo centripetalna sila.==\n\n## Primjene\n\n- **centrifuga** u laboratoriju odvaja tvari različite gustoće\n- **perilica** tijekom centrifuge izbacuje vodu kroz rupice bubnja\n- ceste i staze u zavojima imaju **nagib** kako bi pomogle vozilima\n- vrtuljci, \"looping\" na toboganu: na vrhu petlje mora biti dovoljno velika brzina da v²/r bude barem g",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Centrifugal force",
+              "url": "https://en.wikipedia.org/wiki/Centrifugal_force"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kamo je usmjereno centripetalno ubrzanje?",
+          "odgovori": [
+            "U smjeru gibanja",
+            "Prema središtu kružnice",
+            "Od središta",
+            "Okomito na ravninu gibanja"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Centripetalno znači prema središtu."
+        },
+        {
+          "pitanje": "Što se dogodi ako puknu uže dok vrtiš kamen?",
+          "odgovori": [
+            "Kamen leti prema središtu",
+            "Kamen leti po tangenti",
+            "Kamen nastavlja kružiti",
+            "Kamen stane"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bez sile tijelo nastavlja ravno."
+        },
+        {
+          "pitanje": "Auto mase 800 kg ide brzinom 20 m/s kroz zavoj polumjera 40 m. Kolika je centripetalna sila?",
+          "odgovori": [
+            "400 N",
+            "8000 N",
+            "16 000 N",
+            "320 N"
+          ],
+          "tocno": 1,
+          "objasnjenje": "F = 800 · 400 / 40 = 8000 N."
+        },
+        {
+          "pitanje": "Što daje centripetalnu silu autu u zavoju?",
+          "odgovori": [
+            "Motor",
+            "Trenje guma o cestu",
+            "Gravitacija",
+            "Otpor zraka"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Trenje drži auto na putanji."
+        }
+      ]
+    },
+    {
+      "naslov": "Gravitacija",
+      "lekcije": [
+        {
+          "id": "newton",
+          "naslov": "Newtonov zakon gravitacije",
+          "minuta": 9,
+          "sadrzaj": "**Isaac Newton** shvatio je da ista sila zbog koje jabuka pada drži Mjesec u putanji oko Zemlje.\n\n## Zakon opće gravitacije\n\n==Svaka dva tijela privlače se silom proporcionalnom umnošku njihovih masa i obrnuto proporcionalnom kvadratu udaljenosti.==\n\n> **F = G · m₁ · m₂ / r²**\n\n**G ≈ 6,67 · 10⁻¹¹ N·m²/kg²** je gravitacijska konstanta. Toliko je mala da privlačenje svakodnevnih predmeta ne primjećujemo.\n\n| Promjena | Sila |\n|---|---|\n| jedna masa se udvostruči | 2 puta veća |\n| udaljenost se udvostruči | **4 puta manja** |\n| udaljenost se utrostruči | 9 puta manja |\n\n## Gravitacijsko ubrzanje\n\nNa površini planeta:\n\n> **g = G · M / R²**\n\nZa Zemlju (M ≈ 5,97 · 10²⁴ kg, R ≈ 6371 km) to daje **g ≈ 9,81 m/s²**.\n\n## Masa i težina\n\n| | Masa | Težina |\n|---|---|---|\n| što je | količina tvari | sila kojom planet privlači tijelo |\n| jedinica | kg | N |\n| ovisi o mjestu | ne | da |\n| kako se mjeri | vagom (usporedbom masa) | Fg = m · g, dinamometrom |\n\nNa Mjesecu je g ≈ 1,62 m/s², oko **šest puta manje** nego na Zemlji. Astronaut mase 60 kg ima masu 60 kg i na Mjesecu, ali težinu oko 97 N umjesto oko 589 N.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Newton's law of universal gravitation",
+              "url": "https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation"
+            },
+            {
+              "naziv": "Wikipedia (en): Gravity of Earth",
+              "url": "https://en.wikipedia.org/wiki/Gravity_of_Earth"
+            }
+          ]
+        },
+        {
+          "id": "sateliti",
+          "naslov": "Sateliti i Keplerovi zakoni",
+          "minuta": 8,
+          "sadrzaj": "## Zašto satelit ne pada?\n\nSatelit **stalno pada** prema Zemlji, ali se istodobno giba tako brzo da Zemljina površina \"bježi\" ispod njega. Gravitacija je za satelit **centripetalna sila**.\n\n> G · M · m / r² = m · v² / r → **v = √(G · M / r)**\n\n==Brzina satelita ne ovisi o njegovoj masi, nego samo o masi planeta i polumjeru putanje.==\n\n| Brzina | Iznos (Zemlja) | Značenje |\n|---|---|---|\n| **prva kozmička** | oko 7,9 km/s | kružna putanja tik iznad površine |\n| **druga kozmička** | oko 11,2 km/s | napuštanje Zemljine gravitacije |\n\nMeđunarodna svemirska postaja (ISS) leti na oko 400 km visine i obiđe Zemlju za oko 90 minuta.\n\n**Geostacionarni** sateliti (za TV i vremensku prognozu) na visini od oko 36 000 km obilaze Zemlju za 24 sata, pa stalno stoje iznad iste točke.\n\n## Keplerovi zakoni\n\n**Johannes Kepler** je početkom 17. stoljeća iz opažanja Tycha Brahea otkrio tri zakona gibanja planeta:\n\n| Zakon | Sadržaj |\n|---|---|\n| **1.** | planeti se gibaju po **elipsama**, a Sunce je u jednom žarištu |\n| **2.** | spojnica Sunce – planet u jednakim vremenima prebriše jednake površine: planet je **brži bliže Suncu** |\n| **3.** | T² / a³ je jednako za sve planete (a je velika poluos): **dalji planeti imaju dulju godinu** |\n\nNewton je kasnije pokazao da sva tri zakona slijede iz njegova zakona gravitacije.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Kepler's laws of planetary motion",
+              "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion"
+            },
+            {
+              "naziv": "Wikipedia (en): Orbital speed",
+              "url": "https://en.wikipedia.org/wiki/Orbital_speed"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Kako se mijenja gravitacijska sila ako se udaljenost udvostruči?",
+          "odgovori": [
+            "Udvostruči se",
+            "Prepolovi se",
+            "Smanji se 4 puta",
+            "Ne mijenja se"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Sila je obrnuto proporcionalna kvadratu udaljenosti."
+        },
+        {
+          "pitanje": "Što je od navedenog isto na Zemlji i na Mjesecu?",
+          "odgovori": [
+            "Težina",
+            "Masa",
+            "Gravitacijsko ubrzanje",
+            "Sila teža"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Masa ne ovisi o mjestu."
+        },
+        {
+          "pitanje": "Kolika je prva kozmička brzina za Zemlju?",
+          "odgovori": [
+            "340 m/s",
+            "7,9 km/s",
+            "11,2 km/s",
+            "300 000 km/s"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Oko 7,9 km/s."
+        },
+        {
+          "pitanje": "Gdje se planet giba najbrže prema 2. Keplerovu zakonu?",
+          "odgovori": [
+            "Najdalje od Sunca",
+            "Najbliže Suncu",
+            "Jednako svugdje",
+            "Na polovici putanje"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Bliže Suncu planet je brži."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
