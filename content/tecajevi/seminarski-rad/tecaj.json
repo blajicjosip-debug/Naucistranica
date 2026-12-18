@@ -1,0 +1,242 @@
+{
+  "tema": "seminarski-rad",
+  "naslov": "Kako napisati seminarski rad",
+  "podnaslov": "Od odabira teme do popisa literature: struktura, izvori, citiranje i kako izbjeći plagijat.",
+  "kategorija": "Studiranje",
+  "za": [
+    "fakultet",
+    "srednja škola"
+  ],
+  "minDana": 2,
+  "napomena": "Svaki fakultet i profesor imaju svoje upute za oblikovanje. Ovaj tečaj daje općenita pravila, a upute tvog kolegija uvijek imaju prednost.",
+  "kljucneRijeci": [
+    "seminarski rad",
+    "seminar",
+    "seminarski",
+    "esej",
+    "zavrsni rad",
+    "završni rad",
+    "citiranje",
+    "literatura",
+    "plagijat",
+    "apa",
+    "harvard",
+    "fakultet",
+    "studij",
+    "pisanje rada"
+  ],
+  "moduli": [
+    {
+      "naslov": "Priprema",
+      "lekcije": [
+        {
+          "id": "tema",
+          "naslov": "Tema i istraživačko pitanje",
+          "minuta": 8,
+          "sadrzaj": "Najčešća greška studenata je **preširoka tema**. \"Klimatske promjene\" su tema za knjigu, a ne za seminar od 10 stranica.\n\n## Suzi temu\n\n| Preširoko | Dovoljno usko |\n|---|---|\n| Klimatske promjene | Utjecaj toplinskih valova na turizam u Dalmaciji |\n| Društvene mreže | Kako TikTok utječe na koncentraciju srednjoškolaca |\n| Rimsko Carstvo | Uloga Dioklecijanove palače u razvoju Splita |\n\n## Postavi pitanje\n\n==Dobar seminar odgovara na jedno jasno pitanje.== Umjesto \"pisat ću o TikToku\", zapiši: \"Smanjuje li svakodnevno korištenje TikToka sposobnost koncentracije kod učenika?\"\n\nPitanje ti pomaže da znaš što ide u rad, a što ne. Sve što ne pomaže odgovoru izbaci.\n\n## Plan prije pisanja\n\nPrije prve rečenice napravi **kostur rada**: naslove poglavlja i 2 do 3 točke ispod svakog. Pokaži ga mentoru ako možeš. Puno je lakše ispraviti kostur nego 10 gotovih stranica.\n\n## Raspodjela vremena\n\n| Faza | Udio vremena |\n|---|---|\n| traženje i čitanje izvora | 40 % |\n| pisanje | 35 % |\n| uređivanje i provjera | 25 % |\n\n> Ne ostavljaj sve za zadnju noć. Rad napisan u jednom dahu gotovo uvijek se vidi.",
+          "izvori": [
+            {
+              "naziv": "Hrčak: portal hrvatskih znanstvenih časopisa",
+              "url": "https://hrcak.srce.hr/"
+            }
+          ]
+        },
+        {
+          "id": "izvori",
+          "naslov": "Gdje tražiti izvore",
+          "minuta": 9,
+          "sadrzaj": "Wikipedia je dobra za prvi pregled teme, ali ==u popisu literature fakultetskog rada Wikipedia u pravilu nije prihvatljiv izvor.== Iskoristi je da nađeš pojmove i izvore koje ona sama navodi.\n\n## Dobri izvori\n\n- **Hrčak** (hrcak.srce.hr): besplatni hrvatski znanstveni i stručni časopisi\n- **Google Scholar**: tražilica znanstvenih radova\n- **Fakultetska i gradska knjižnica**: knjige i udžbenici\n- **Službene stranice institucija**: Državni zavod za statistiku, ministarstva, EU\n- **Baze kojima fakultet daje pristup** (preko knjižnice): Web of Science, Scopus i slično\n\n## Kako procijeniti izvor\n\nPostavi si četiri pitanja:\n\n1. **Tko je autor?** Stručnjak, institucija ili anonimni blog?\n2. **Kada je objavljeno?** Za neke teme pet godina je puno.\n3. **Gdje je objavljeno?** Recenzirani časopis vrijedi više od portala.\n4. **Navodi li izvore?** Ozbiljan tekst uvijek pokazuje odakle mu podaci.\n\n## Bilježi od prvog dana\n\nZa svaki izvor koji pročitaš odmah zapiši: autora, naslov, godinu, izdavača ili časopis, stranice i poveznicu. Tko to ne radi, na kraju sat vremena traži \"onaj članak od prije dva tjedna\".\n\n> Alati poput Zotera (besplatan) sami spremaju podatke o izvorima i slažu popis literature.",
+          "izvori": [
+            {
+              "naziv": "Hrčak: portal hrvatskih znanstvenih časopisa",
+              "url": "https://hrcak.srce.hr/"
+            },
+            {
+              "naziv": "Zotero",
+              "url": "https://www.zotero.org/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Koja je tema najprikladnija za seminar od 10 stranica?",
+          "odgovori": [
+            "Drugi svjetski rat",
+            "Ekonomija",
+            "Uloga žena u NOB-u u Dalmaciji",
+            "Psihologija"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Uska tema omogućuje da se o njoj kaže nešto konkretno."
+        },
+        {
+          "pitanje": "Kako je najbolje koristiti Wikipediju za seminar?",
+          "odgovori": [
+            "Kopirati dijelove",
+            "Navesti je kao glavni izvor",
+            "Za prvi pregled i pronalazak izvora",
+            "Nikako je ne otvarati"
+          ],
+          "tocno": 2,
+          "objasnjenje": "Wikipedia je dobar početak, ali u literaturu idu izvori koje ona navodi."
+        },
+        {
+          "pitanje": "Gdje možeš besplatno naći hrvatske znanstvene časopise?",
+          "odgovori": [
+            "Na Hrčku",
+            "Na Instagramu",
+            "Na Netflixu",
+            "Samo u knjižnici u Beču"
+          ],
+          "tocno": 0,
+          "objasnjenje": "Hrčak je portal hrvatskih znanstvenih i stručnih časopisa."
+        }
+      ]
+    },
+    {
+      "naslov": "Pisanje",
+      "lekcije": [
+        {
+          "id": "struktura",
+          "naslov": "Struktura rada",
+          "minuta": 9,
+          "sadrzaj": "Gotovo svaki seminarski rad ima iste dijelove.\n\n| Dio | Što sadrži | Opseg |\n|---|---|---|\n| **Naslovna stranica** | fakultet, kolegij, naslov, ime, mentor, mjesto i datum | 1 str. |\n| **Sadržaj** | popis poglavlja sa stranicama | 1 str. |\n| **Uvod** | tema, cilj, pitanje, pregled rada | oko 10 % |\n| **Razrada** | glavni dio, u poglavljima | oko 75 % |\n| **Zaključak** | odgovor na pitanje, sažetak, otvorena pitanja | oko 10 % |\n| **Literatura** | svi korišteni izvori | prema potrebi |\n\n## Uvod\n\nU uvodu ==kažeš o čemu je rad, zašto je važan i koje je tvoje pitanje==. Na kraju uvoda ukratko najavi poglavlja: \"U drugom poglavlju opisuje se…, a u trećem…\"\n\nSavjet: uvod piši **zadnji**. Tek kad je rad gotov, znaš što je u njemu.\n\n## Razrada\n\n- svako poglavlje ima jednu glavnu misao\n- svaki odlomak počinje rečenicom koja kaže o čemu je odlomak\n- tvrdnje potkrijepi izvorima, podacima ili primjerima\n\n## Zaključak\n\nU zaključku **nema novih informacija**. Odgovori na pitanje iz uvoda, sažmi glavne nalaze i, ako želiš, predloži što bi se moglo dalje istražiti.\n\n> Uobičajeno oblikovanje (ako upute ne kažu drugačije): Times New Roman ili Arial 12, prored 1,5, poravnanje s obje strane, brojevi stranica.",
+          "izvori": [
+            {
+              "naziv": "Hrčak: portal hrvatskih znanstvenih časopisa",
+              "url": "https://hrcak.srce.hr/"
+            }
+          ]
+        },
+        {
+          "id": "stil",
+          "naslov": "Akademski stil",
+          "minuta": 7,
+          "sadrzaj": "Seminar nije sastav ni objava na društvenim mrežama.\n\n## Pravila stila\n\n- **piši jasno i jednostavno**, duge rečenice nisu znak pameti\n- **izbjegavaj razgovorni jezik**: ne \"skroz\", \"baš\", \"fakat\", \"super\"\n- **nemoj pretjerivati**: ne \"svi znaju\" ili \"uvijek\", nego \"većina istraživanja pokazuje\"\n- **tvrdnje potkrijepi**: svaka važna tvrdnja treba izvor ili argument\n\n## Prva osoba ili ne?\n\nU hrvatskoj akademskoj tradiciji češći su bezlični oblici: \"U radu se analizira…\", \"Može se zaključiti…\". U nekim područjima dopušteno je \"u ovom radu analiziram\". ==Provjeri što tvoj profesor očekuje i drži se jednog načina kroz cijeli rad.==\n\n| Razgovorno | Akademski |\n|---|---|\n| Ovo je skroz bitno. | Ovo je pitanje od velike važnosti. |\n| Svi znaju da… | Brojni autori ističu da… (Horvat, 2020) |\n| Mislim da je to loše. | Rezultati upućuju na negativne učinke. |\n\n## Uređivanje\n\nKad završiš, ostavi rad barem jedan dan pa ga pročitaj **naglas**. Uho uhvati čudne rečenice koje oko preskoči. Provjeri pravopis, a onda neka ga pročita još netko.",
+          "izvori": [
+            {
+              "naziv": "APA Style",
+              "url": "https://apastyle.apa.org/"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Što NE ide u zaključak?",
+          "odgovori": [
+            "Odgovor na istraživačko pitanje",
+            "Sažetak glavnih nalaza",
+            "Potpuno nove informacije",
+            "Prijedlog daljnjeg istraživanja"
+          ],
+          "tocno": 2,
+          "objasnjenje": "U zaključku se ne uvode nove informacije."
+        },
+        {
+          "pitanje": "Kada je najbolje napisati uvod?",
+          "odgovori": [
+            "Prvi",
+            "Zadnji, kad je rad gotov",
+            "Na pola rada",
+            "Nije potreban"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Tek kad je rad gotov, znaš što točno najavljuješ."
+        },
+        {
+          "pitanje": "Koja je rečenica najprikladnija za seminar?",
+          "odgovori": [
+            "Ovo je fakat super bitno.",
+            "Svi znaju da je to tako.",
+            "Brojni autori ističu važnost ove teme.",
+            "Ja mislim da je to skroz krivo."
+          ],
+          "tocno": 2,
+          "objasnjenje": "Akademski stil je odmjeren i potkrijepljen."
+        }
+      ]
+    },
+    {
+      "naslov": "Izvori i citiranje",
+      "lekcije": [
+        {
+          "id": "citiranje",
+          "naslov": "Citiranje i popis literature",
+          "minuta": 10,
+          "sadrzaj": "Citiranjem pokazuješ **čije su ideje** i omogućuješ čitatelju da provjeri izvor.\n\n## Citat ili parafraza\n\n- **Doslovni citat**: točno prepisane riječi, u **navodnicima**, s autorom, godinom i stranicom.\n- **Parafraza**: tuđa ideja **tvojim riječima**, bez navodnika, ali **i dalje s oznakom izvora**.\n\n==I parafraza mora imati izvor. Ideja nije tvoja samo zato što si je drugim riječima napisao.==\n\n## APA stil (autor, godina)\n\nJedan od najčešćih stilova. U tekstu:\n\n- … što je dovelo do pada interesa (Horvat, 2021).\n- Horvat (2021, str. 45) navodi da \"…\"\n\nU popisu literature (abecedno po prezimenu):\n\n- **Knjiga:** Horvat, A. (2021). *Naslov knjige*. Zagreb: Školska knjiga.\n- **Članak:** Kovač, M. (2019). Naslov članka. *Naziv časopisa*, 12(3), 45–60.\n- **Mrežni izvor:** Državni zavod za statistiku (2023). *Naslov stranice*. Preuzeto s https://…\n\n## Drugi stilovi\n\n| Stil | Gdje se koristi | Kako izgleda u tekstu |\n|---|---|---|\n| APA | društvene znanosti, psihologija | (Horvat, 2021) |\n| Harvard | ekonomija, mnoga područja | (Horvat 2021) |\n| Chicago / fusnote | povijest, humanistika | broj i fusnota na dnu stranice |\n\n> Nije važno koji stil odabereš, nego da se ==držiš jednog stila dosljedno kroz cijeli rad== (osim ako profesor odredi koji).",
+          "izvori": [
+            {
+              "naziv": "APA Style",
+              "url": "https://apastyle.apa.org/"
+            },
+            {
+              "naziv": "Wikipedia (en): APA style",
+              "url": "https://en.wikipedia.org/wiki/APA_style"
+            }
+          ]
+        },
+        {
+          "id": "plagijat",
+          "naslov": "Plagijat i umjetna inteligencija",
+          "minuta": 8,
+          "sadrzaj": "**Plagijat** je predstavljanje tuđeg rada, ideja ili riječi kao svojih. Na fakultetu to je ozbiljan prekršaj: posljedice idu od pada ispita do stegovnog postupka.\n\n## Što je plagijat\n\n- prepisivanje teksta bez navodnika i izvora\n- parafraziranje bez navođenja izvora\n- \"preslagivanje\" tuđeg teksta mijenjanjem pokoje riječi\n- predaja tuđeg rada ili rada koji si kupio\n- predaja istog svog rada na dva kolegija bez dopuštenja\n\nFakulteti koriste programe za otkrivanje plagijata koji uspoređuju rad s milijunima tekstova.\n\n## Kako ga izbjeći\n\n1. Bilježi izvore **od prvog dana**.\n2. Kad čitaš, zatvori izvor i zapiši ideju **svojim riječima**.\n3. Ako nisi siguran treba li izvor, **navedi ga**. Previše citata nije problem, premalo jest.\n\n## Umjetna inteligencija\n\nAlati poput ChatGPT-a i Claudea mogu pomoći u učenju, ali ==pravila o njihovoj upotrebi određuje tvoj fakultet i profesor==. Ako nisu izričito dopušteni, predaja teksta koji je napisao AI može se smatrati varanjem.\n\nUz to, AI zna **izmisliti izvore**: navede članak koji ne postoji, s uvjerljivim autorom i naslovom. Svaki izvor uvijek sam provjeri.\n\n> Pošteno korištenje (ako je dopušteno): objašnjavanje teme koju ne razumiješ, ideje za strukturu, provjera pravopisa. Ali rad i misli moraju biti tvoji.",
+          "izvori": [
+            {
+              "naziv": "Wikipedia (en): Plagiarism",
+              "url": "https://en.wikipedia.org/wiki/Plagiarism"
+            }
+          ]
+        }
+      ],
+      "kviz": [
+        {
+          "pitanje": "Treba li navesti izvor kod parafraze?",
+          "odgovori": [
+            "Ne, jer su riječi moje",
+            "Da, ideja je i dalje tuđa",
+            "Samo ako je duža od stranice",
+            "Samo u APA stilu"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Parafraza je tuđa ideja tvojim riječima, pa treba izvor."
+        },
+        {
+          "pitanje": "Što je najvažnije kod stila citiranja?",
+          "odgovori": [
+            "Da bude APA",
+            "Da bude dosljedan kroz cijeli rad",
+            "Da ima što više fusnota",
+            "Da su izvori na engleskom"
+          ],
+          "tocno": 1,
+          "objasnjenje": "Drži se jednog stila, osim ako profesor odredi drugačije."
+        },
+        {
+          "pitanje": "Zašto treba provjeriti izvore koje predloži AI?",
+          "odgovori": [
+            "Jer su uvijek na engleskom",
+            "Jer AI zna izmisliti nepostojeće izvore",
+            "Jer su preskupi",
+            "Ne treba ih provjeravati"
+          ],
+          "tocno": 1,
+          "objasnjenje": "AI može navesti uvjerljiv, ali nepostojeći članak."
+        },
+        {
+          "pitanje": "Kako izgleda citat u tekstu po APA stilu?",
+          "odgovori": [
+            "[1]",
+            "(Horvat, 2021)",
+            "Horvat A. 2021.",
+            "¹ Horvat"
+          ],
+          "tocno": 1,
+          "objasnjenje": "APA koristi format (autor, godina)."
+        }
+      ]
+    }
+  ],
+  "azurirano": "2026-12-18"
+}
